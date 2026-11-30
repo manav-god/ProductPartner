@@ -1,3 +1,6 @@
+import { notFound } from "next/navigation";
+
+/* Temporarily hidden on main — live on the testing branch
 import type { Metadata } from "next";
 import { SportsClubManagementPage } from "@/components/solutions/SportsClubManagementPage";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -27,4 +30,9 @@ export default async function Page() {
       <SportsClubManagementPage faqs={faqs} />
     </>
   );
+}
+*/
+
+export default function Page() {
+  notFound();
 }

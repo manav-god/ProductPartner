@@ -43,31 +43,32 @@ export const primaryNav: NavItem[] = [
       },
     ],
   },
-  {
-    label: "Industries",
-    children: [
-      {
-        label: "Sports Tech",
-        href: "/sports-tech",
-        description: "Software for leagues, clubs, teams and tournament organizers.",
-      },
-      {
-        label: "Healthcare",
-        href: "/healthcare-technology",
-        description: "Software for clinical, patient and healthcare operations.",
-      },
-      {
-        label: "Logistics & Transportation",
-        href: "/logistics-transportation-technology",
-        description: "Software for freight, fleets, warehouses and delivery.",
-      },
-      {
-        label: "Ecommerce",
-        href: "/ecommerce",
-        description: "Software for storefronts, platforms and digital commerce.",
-      },
-    ],
-  },
+  // Temporarily hidden on main — live on the testing branch
+  // {
+  //   label: "Industries",
+  //   children: [
+  //     {
+  //       label: "Sports Tech",
+  //       href: "/sports-tech",
+  //       description: "Software for leagues, clubs, teams and tournament organizers.",
+  //     },
+  //     {
+  //       label: "Healthcare",
+  //       href: "/healthcare-technology",
+  //       description: "Software for clinical, patient and healthcare operations.",
+  //     },
+  //     {
+  //       label: "Logistics & Transportation",
+  //       href: "/logistics-transportation-technology",
+  //       description: "Software for freight, fleets, warehouses and delivery.",
+  //     },
+  //     {
+  //       label: "Ecommerce",
+  //       href: "/ecommerce",
+  //       description: "Software for storefronts, platforms and digital commerce.",
+  //     },
+  //   ],
+  // },
   {
     label: "Our work",
     href: "/work",
@@ -89,24 +90,26 @@ export const footerServices = [
   { label: "Product Development", href: "/product-development" },
 ];
 
-export const footerIndustries = [
-  { label: "Sports Tech", href: "/sports-tech" },
-  { label: "Healthcare", href: "/healthcare-technology" },
-  { label: "Logistics & Transportation", href: "/logistics-transportation-technology" },
-  { label: "Ecommerce", href: "/ecommerce" },
-];
+// Temporarily hidden on main — live on the testing branch
+// export const footerIndustries = [
+//   { label: "Sports Tech", href: "/sports-tech" },
+//   { label: "Healthcare", href: "/healthcare-technology" },
+//   { label: "Logistics & Transportation", href: "/logistics-transportation-technology" },
+//   { label: "Ecommerce", href: "/ecommerce" },
+// ];
 
-export const footerSolutions = [
-  { label: "Inventory Management System", href: "/inventory-management-system" },
-  { label: "Multi Vendor Management System", href: "/multi-vendor-management-system" },
-  { label: "Order Management System", href: "/order-management-system" },
-  { label: "Warehouse Management System", href: "/warehouse-management-system" },
-  { label: "League Management System", href: "/league-management-system" },
-  { label: "Tournament Management System", href: "/tournament-management-system" },
-  { label: "Athlete Management System", href: "/athlete-management-system" },
-  { label: "Sports Club Management System", href: "/sports-club-management-system" },
-  { label: "Ecommerce Management System", href: "/ecommerce-management-system" },
-];
+// Temporarily hidden on main — live on the testing branch
+// export const footerSolutions = [
+//   { label: "Inventory Management System", href: "/inventory-management-system" },
+//   { label: "Multi Vendor Management System", href: "/multi-vendor-management-system" },
+//   { label: "Order Management System", href: "/order-management-system" },
+//   { label: "Warehouse Management System", href: "/warehouse-management-system" },
+//   { label: "League Management System", href: "/league-management-system" },
+//   { label: "Tournament Management System", href: "/tournament-management-system" },
+//   { label: "Athlete Management System", href: "/athlete-management-system" },
+//   { label: "Sports Club Management System", href: "/sports-club-management-system" },
+//   { label: "Ecommerce Management System", href: "/ecommerce-management-system" },
+// ];
 
 export const footerCompany = [
   // Temporarily hidden — About page

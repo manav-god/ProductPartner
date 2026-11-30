@@ -2,7 +2,7 @@ import { Inter } from "next/font/google";
 import Link from "next/link";
 import { SiteLogo } from "@/components/SiteLogo";
 import { FooterContact } from "@/components/layout/FooterContact";
-import { footerCompany, footerIndustries, footerServices, footerSolutions, socialLinks } from "@/lib/navigation";
+import { footerCompany, footerServices, socialLinks } from "@/lib/navigation";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -41,7 +41,7 @@ export function Footer() {
 
       <div className="border-t border-[rgba(14,14,14,0.1)]">
       <div className="mx-auto w-full max-w-[1500px] px-5 pt-10 sm:px-8 sm:pt-14 lg:px-12">
-        <div className="grid gap-8 sm:grid-cols-2 sm:gap-10 lg:grid-cols-3 lg:gap-x-8 xl:grid-cols-[minmax(180px,1.2fr)_minmax(0,1fr)_minmax(0,1fr)_minmax(0,1.05fr)_minmax(0,0.75fr)_minmax(0,0.7fr)] [&>*]:min-w-0">
+        <div className="grid gap-8 sm:grid-cols-2 sm:gap-10 lg:grid-cols-3 lg:gap-x-8 xl:grid-cols-[minmax(180px,1.4fr)_minmax(0,1fr)_minmax(0,0.8fr)_minmax(0,0.7fr)] [&>*]:min-w-0">
           <div>
             <SiteLogo compact withWordmark tone="ink" period={false} />
             <p className="mt-3 text-[15px] leading-6 text-[#45433f]">
@@ -49,8 +49,10 @@ export function Footer() {
             </p>
           </div>
           <FooterColumn title="Services" links={footerServices} />
+          {/* Temporarily hidden on main — live on the testing branch
           <FooterColumn title="Industries" links={footerIndustries} />
           <FooterColumn title="Solutions" links={footerSolutions} />
+          */}
           <FooterColumn title="Company" links={footerCompany} />
           <nav aria-label="Follow">
             <h2 className="text-[12px] font-semibold tracking-[0.14em] text-[#6a6864] uppercase">

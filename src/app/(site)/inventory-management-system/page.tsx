@@ -1,3 +1,6 @@
+import { notFound } from "next/navigation";
+
+/* Temporarily hidden on main — live on the testing branch
 import type { Metadata } from "next";
 import { InventoryManagementPage } from "@/components/solutions/InventoryManagementPage";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -27,4 +30,9 @@ export default async function Page() {
       <InventoryManagementPage faqs={faqs} />
     </>
   );
+}
+*/
+
+export default function Page() {
+  notFound();
 }

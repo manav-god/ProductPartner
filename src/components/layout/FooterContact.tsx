@@ -78,7 +78,7 @@ export function FooterContact() {
             </p>
             <h2
               id="footer-contact-heading"
-              className="mt-4 text-[32px] leading-[1.12] font-semibold tracking-[-0.05em] sm:text-[56px] sm:leading-[1.05] lg:text-[72px]"
+              className="mt-4 text-[32px] leading-[1.12] font-semibold tracking-[-0.05em] sm:text-[40px] sm:leading-[1.1] md:text-[56px] md:leading-[1.05] lg:text-[72px]"
             >
               <span className="block text-[#8a8883] md:inline lg:block">Building </span>
               <span className="block text-[#8a8883] md:inline lg:block">something? </span>
@@ -111,7 +111,7 @@ export function FooterContact() {
         className={
           caseStudyPage || offeringPage
             ? "mx-auto grid max-w-[1500px] gap-8 px-5 py-[50px] sm:gap-10 sm:p-[50px] lg:grid-cols-[0.9fr_1.1fr] lg:gap-16"
-            : "mx-auto grid max-w-[1500px] gap-10 p-[50px] lg:grid-cols-[0.9fr_1.1fr] lg:gap-16"
+            : "mx-auto grid max-w-[1500px] gap-8 px-5 py-[50px] sm:gap-10 sm:p-[50px] lg:grid-cols-[0.9fr_1.1fr] lg:gap-16"
         }
       >
         <div>

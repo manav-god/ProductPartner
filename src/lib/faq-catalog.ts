@@ -94,6 +94,361 @@ const serviceFaqs = {
   ],
 } satisfies Record<string, FaqItem[]>;
 
+export const inventoryManagementFaqs: FaqItem[] = [
+  {
+    question: "What is an inventory management system?",
+    answer:
+      "An inventory management system is software that tracks stock levels, locations, and movement in real time, so a business always knows what it has, where it is, and when to reorder — across one location or many.",
+  },
+  {
+    question: "Should I buy off-the-shelf inventory software or build a custom system?",
+    answer:
+      "Off-the-shelf inventory software covers standard SKU and channel setups quickly. A custom system costs more upfront but is built around your product mix, locations, and integrations, and can scale without switching platforms later.",
+  },
+  {
+    question: "Can an inventory management system integrate with my ecommerce and ERP platforms?",
+    answer:
+      "Yes. A custom-built system can integrate with your ecommerce platform, marketplaces, ERP, accounting, and warehouse systems through APIs, so stock data stays accurate everywhere.",
+  },
+  {
+    question: "How does an inventory management system prevent stockouts and overstocking?",
+    answer:
+      "By tracking real-time stock levels and sales velocity across every channel, the system can trigger low-stock alerts and demand-based replenishment before a product runs out or overstock ties up cash.",
+  },
+  {
+    question: "How long does it take to build an inventory management system?",
+    answer:
+      "Timelines depend on SKU complexity, number of locations, and integrations required, but most custom inventory systems move from discovery to a working MVP in stages rather than one long build.",
+  },
+];
+
+export const multiVendorFaqs: FaqItem[] = [
+  {
+    question: "What features should a multi vendor management system include?",
+    answer:
+      "At minimum, vendor onboarding, product and inventory management, order routing, commission management, automated payouts, and marketplace reporting. Larger marketplaces also need API integrations and role-based admin controls.",
+  },
+  {
+    question: "Should I buy a marketplace script or build a custom multi vendor management system?",
+    answer:
+      "A pre-built script is faster to launch but limits how commission rules, vendor tiers, and integrations can work. A custom system costs more upfront but is built around your business rules and can scale without re-platforming later.",
+  },
+  {
+    question: "Can a multi vendor management system integrate with our existing payment and shipping providers?",
+    answer:
+      "Yes. A custom-built system can integrate with the payment gateways, shipping providers, ERPs, and other systems your marketplace already uses through APIs.",
+  },
+  {
+    question: "How long does it take to build a multi vendor management system?",
+    answer:
+      "Timelines depend on vendor workflows, commission complexity, and integrations required, but most custom marketplace management systems move from discovery to a working MVP in stages rather than one long build.",
+  },
+];
+
+export const orderManagementFaqs: FaqItem[] = [
+  {
+    question: "What is an Order Management System (OMS)?",
+    answer:
+      "An Order Management System is software that centralizes order processing, inventory visibility, shipping, and returns across every sales channel into one connected workflow, from checkout through delivery.",
+  },
+  {
+    question: "Should I buy off-the-shelf order management software or build a custom system?",
+    answer:
+      "Off-the-shelf OMS software covers standard workflows quickly. A custom system costs more upfront but is built around your order rules, fulfillment network, and integrations, and can scale without re-platforming later.",
+  },
+  {
+    question: "Can an order management system integrate with my existing tools?",
+    answer:
+      "Yes. A custom-built system can integrate with your ecommerce platform, ERP, CRM, WMS, shipping carriers, and marketplaces through APIs, so order and inventory data stay synchronized everywhere.",
+  },
+  {
+    question: "How long does it take to build an order management system?",
+    answer:
+      "Timelines depend on channel count, order volume, and integrations required, but most custom order management systems move from discovery to a working MVP in stages rather than one long build.",
+  },
+  {
+    question: "What features should an order management system include?",
+    answer:
+      "At minimum, order processing and tracking, inventory synchronization, shipping and fulfillment automation, returns management, omnichannel integrations, and order analytics and reporting.",
+  },
+];
+
+export const warehouseManagementFaqs: FaqItem[] = [
+  {
+    question: "What features should a warehouse management system include?",
+    answer:
+      "At minimum, real-time inventory tracking, receiving and putaway, picking and packing, shipping and dispatch, and barcode or RFID scanning. Larger operations also need multi-warehouse support and ERP integration.",
+  },
+  {
+    question: "Should I buy an off-the-shelf WMS or build a custom warehouse management system?",
+    answer:
+      "An off-the-shelf WMS is faster to launch but limits how your specific layout, SKU rules, and integrations can work. A custom system costs more upfront but is built around your operation and can scale without switching platforms later.",
+  },
+  {
+    question: "Can a warehouse management system integrate with our existing ERP and ecommerce platforms?",
+    answer:
+      "Yes. A custom-built WMS can integrate with the ERP, ecommerce, and shipping systems your warehouse already uses through APIs.",
+  },
+  {
+    question: "How long does it take to build a warehouse management system?",
+    answer:
+      "Timelines depend on warehouse complexity, integrations, and automation required, but most custom WMS builds move from discovery to a working system in stages rather than one long build.",
+  },
+];
+
+export const leagueManagementFaqs: FaqItem[] = [
+  {
+    question: "What does a league management system do?",
+    answer:
+      "A league management system helps sports organizations manage team registration, player information, match fixtures, scores, standings, league administration and communication through a centralized digital platform.",
+  },
+  {
+    question: "What features should league management software include?",
+    answer:
+      "Essential features include team and player registration, scheduling, fixture management, score tracking, standings, administrative dashboards, user permissions and communication tools. Additional features depend on the sport and league structure.",
+  },
+  {
+    question: "Can you build custom league management software?",
+    answer:
+      "Yes. Product Partner develops custom sports technology platforms based on an organization's workflows, business requirements, branding and operational needs.",
+  },
+  {
+    question: "Can one platform manage multiple sports leagues?",
+    answer:
+      "Yes. A multi-tenant architecture can support multiple leagues within one platform while maintaining separate league environments, administrators, data and configurations.",
+  },
+  {
+    question: "Can a league management system include a website and mobile app?",
+    answer:
+      "Yes. A custom platform can connect a public-facing league website, administrator dashboard and mobile applications for clubs, coaches and players.",
+  },
+  {
+    question: "How long does it take to develop a league management system?",
+    answer:
+      "Development timelines depend on platform complexity, integrations, features and user roles. Product Partner's Clubucket case study reached launch in eight weeks, but this should not be treated as a standard timeline for every project.",
+  },
+  {
+    question: "How much does custom league management software cost?",
+    answer:
+      "The cost depends on the number of modules, platform architecture, integrations, design requirements and development scope. A discovery session helps establish a realistic project estimate.",
+  },
+  {
+    question: "How do I get started with a custom league management platform?",
+    answer:
+      "Start by identifying your league's operational challenges, user groups and essential features. Product Partner offers a free 45-minute discovery call to understand your requirements and discuss the next steps.",
+  },
+];
+
+export const tournamentManagementFaqs: FaqItem[] = [
+  {
+    question: "What does a tournament management system do?",
+    answer:
+      "A tournament management system helps organizers manage registrations, teams, match schedules, brackets, scores, standings and event communication through one centralized platform.",
+  },
+  {
+    question: "What features should tournament management software include?",
+    answer:
+      "Essential features include online registration, team management, fixture scheduling, bracket generation, score tracking, results publishing, administrative dashboards and participant communication.",
+  },
+  {
+    question: "Can you build custom tournament management software?",
+    answer:
+      "Yes. Product Partner develops custom sports technology platforms based on tournament formats, organizational workflows, user requirements and business objectives.",
+  },
+  {
+    question: "Can one tournament platform manage multiple sports?",
+    answer:
+      "Yes. A properly designed platform can support multiple sports, competition formats, divisions and event structures, with configurable rules and workflows.",
+  },
+  {
+    question: "Can a tournament management system include a website and mobile app?",
+    answer:
+      "Yes. A custom solution can connect a public tournament website, administrator dashboard and mobile applications for teams, coaches, players and spectators.",
+  },
+  {
+    question: "Can tournament software automatically generate fixtures and brackets?",
+    answer:
+      "Yes. Tournament platforms can be designed to generate fixtures and brackets based on defined competition formats, team counts and scheduling rules. The exact automation depends on the tournament's requirements.",
+  },
+  {
+    question: "How much does custom tournament management software cost?",
+    answer:
+      "Development costs depend on platform complexity, number of modules, integrations, user roles, design requirements and technical architecture. A discovery session helps establish the scope and estimate.",
+  },
+  {
+    question: "How long does it take to develop a tournament management system?",
+    answer:
+      "The timeline depends on the features, integrations and complexity of the platform. Product Partner first defines the scope and development milestones before establishing a realistic delivery timeline.",
+  },
+];
+
+export const athleteManagementFaqs: FaqItem[] = [
+  {
+    question: "What does an athlete management system do?",
+    answer:
+      "An athlete management system helps sports organizations manage athlete profiles, training activities, performance records, development plans and communication through a centralized platform.",
+  },
+  {
+    question: "What features should athlete management software include?",
+    answer:
+      "Core features include athlete profiles, training management, performance tracking, wellness monitoring, development plans, coach dashboards, reporting and mobile access.",
+  },
+  {
+    question: "Can you build a custom athlete management system?",
+    answer:
+      "Yes. Product Partner develops custom sports technology platforms based on an organization's athlete management workflows, user requirements, business objectives and technical needs.",
+  },
+  {
+    question: "Can an athlete management system track performance?",
+    answer:
+      "Yes. It can be designed to record fitness assessments, training metrics, performance results and individual development indicators, with dashboards to help coaches review progress.",
+  },
+  {
+    question: "Can athlete management software integrate with wearable devices?",
+    answer:
+      "Yes. A custom platform can integrate supported wearable devices, fitness trackers and external performance systems through available APIs or integration methods. The specific integration depends on the device and provider.",
+  },
+  {
+    question: "Can athletes and coaches use the same platform?",
+    answer:
+      "Yes. A role-based system can provide different interfaces and permissions for athletes, coaches, trainers, administrators and other authorized stakeholders.",
+  },
+  {
+    question: "How much does custom athlete management software cost?",
+    answer:
+      "The cost depends on platform complexity, modules, integrations, user roles, mobile requirements and data architecture. A discovery session helps establish a suitable development scope and estimate.",
+  },
+  {
+    question: "How long does it take to develop an athlete management system?",
+    answer:
+      "Development timelines depend on the platform's requirements, integrations and complexity. Product Partner defines the scope and milestones before establishing a realistic delivery timeline.",
+  },
+];
+
+export const sportsClubManagementFaqs: FaqItem[] = [
+  {
+    question: "What does a sports club management system do?",
+    answer:
+      "A sports club management system helps organizations manage memberships, player registrations, teams, coaches, schedules, payments, communication and administrative activities through one centralized platform.",
+  },
+  {
+    question: "What features should sports club management software include?",
+    answer:
+      "Essential features include member registration, membership management, team administration, coach management, scheduling, payment tracking, communication tools, reporting and mobile access.",
+  },
+  {
+    question: "Can you develop custom sports club management software?",
+    answer:
+      "Yes. Product Partner develops custom sports technology platforms based on an organization's operating workflows, membership structure, user requirements and business objectives.",
+  },
+  {
+    question: "Can one system manage multiple sports clubs?",
+    answer:
+      "Yes. A multi-tenant architecture can support multiple clubs or branches within one platform, with separate administrative environments, user permissions and configurations.",
+  },
+  {
+    question: "Can a sports club management system include a mobile app?",
+    answer:
+      "Yes. A custom platform can connect a central administration dashboard with mobile applications for coaches, members, athletes and other authorized users.",
+  },
+  {
+    question: "Can sports club software manage memberships and payments?",
+    answer:
+      "Yes. It can be designed to support membership categories, renewals, registration fees, payment collection, invoices and financial reporting through appropriate payment integrations.",
+  },
+  {
+    question: "How much does custom sports club management software cost?",
+    answer:
+      "The cost depends on the number of modules, user roles, integrations, design requirements and platform complexity. A discovery session helps establish a suitable development scope and estimate.",
+  },
+  {
+    question: "How long does it take to develop a sports club management system?",
+    answer:
+      "Development timelines depend on the platform's requirements, integrations and complexity. Product Partner defines the scope and milestones before establishing a realistic delivery timeline.",
+  },
+];
+
+export const ecommerceManagementFaqs: FaqItem[] = [
+  {
+    question: "What does an ecommerce management system do?",
+    answer:
+      "An ecommerce management system helps businesses manage products, inventory, orders, customers, payments, shipping and reporting through a centralized digital platform.",
+  },
+  {
+    question: "What features should ecommerce management software include?",
+    answer:
+      "Essential features include product catalog management, inventory tracking, order processing, customer management, payment integrations, shipping workflows, analytics and administrative dashboards.",
+  },
+  {
+    question: "What is the difference between an ecommerce platform and an ecommerce management system?",
+    answer:
+      "An ecommerce platform generally provides the infrastructure for selling online, including storefronts and checkout. An ecommerce management system focuses on coordinating the wider business operations behind online sales. Many modern platforms combine both capabilities.",
+  },
+  {
+    question: "Can I manage multiple online stores from one system?",
+    answer:
+      "Yes. A custom multi-store ecommerce system can centralize administration while supporting separate storefronts, product catalogs, pricing structures, inventory and user permissions.",
+  },
+  {
+    question: "Can ecommerce management software integrate with ERP and CRM systems?",
+    answer:
+      "Yes. Custom ecommerce platforms can integrate with supported ERP, CRM, accounting, payment and shipping systems through APIs and other integration methods.",
+  },
+  {
+    question: "Can ecommerce management software automate order processing?",
+    answer:
+      "Yes. It can support automated order routing, status updates, inventory adjustments, notifications and fulfillment workflows based on defined business rules and available integrations.",
+  },
+  {
+    question: "How much does custom ecommerce management software cost?",
+    answer:
+      "Development costs depend on platform complexity, product catalog size, integrations, user roles, storefront requirements and operational workflows. A discovery session helps establish the project scope and estimate.",
+  },
+  {
+    question: "How long does it take to develop a custom ecommerce management system?",
+    answer:
+      "The timeline depends on features, integrations, platform architecture and development complexity. Product Partner defines requirements and milestones before establishing a realistic delivery timeline.",
+  },
+];
+
+export const ecommerceFaqs: FaqItem[] = [
+  {
+    question: "What does an ecommerce development company do?",
+    answer:
+      "An ecommerce development company designs, builds and maintains digital commerce solutions. This can include online storefronts, custom ecommerce platforms, mobile applications, payment integrations, business dashboards and customer-facing experiences.",
+  },
+  {
+    question: "How much does custom ecommerce website development cost?",
+    answer:
+      "The cost depends on project complexity, design requirements, integrations, functionality and technology choices. A basic storefront generally requires less development than a custom marketplace or enterprise ecommerce platform. A discovery and scoping process helps establish a realistic project budget.",
+  },
+  {
+    question: "What is the difference between a standard ecommerce website and a custom ecommerce platform?",
+    answer:
+      "A standard ecommerce website typically uses predefined platform features and templates. A custom ecommerce platform is developed around specific business workflows, integrations and functionality. Custom development is particularly useful when standard solutions cannot accommodate important business requirements.",
+  },
+  {
+    question: "How long does it take to develop an ecommerce platform?",
+    answer:
+      "Timelines depend on the scope, technical complexity and integrations involved. A focused storefront redesign may take considerably less time than a multi-vendor marketplace or enterprise platform. Product Partner defines project timelines during the scoping stage.",
+  },
+  {
+    question: "Which technology is best for ecommerce development?",
+    answer:
+      "There is no universally best technology. The right choice depends on business requirements, scalability, integrations, performance and internal technical capabilities. Technologies such as Next.js, Node.js and AWS can support custom digital commerce experiences when they fit the project architecture.",
+  },
+  {
+    question: "Can an existing ecommerce website be redesigned without rebuilding everything?",
+    answer:
+      "Yes. Existing ecommerce platforms can often be improved through targeted redesigns, new functionality, interface improvements and integrations. The appropriate approach depends on the existing architecture and business requirements.",
+  },
+  {
+    question: "Why should I choose Product Partner for ecommerce development?",
+    answer:
+      "Product Partner combines product development, fractional product leadership and B2B product marketing. Its approach starts with understanding your business, defining the right solution and building in short, reviewable cycles. Clients also receive a full handover of code and accounts at launch.",
+  },
+];
+
 export const sportsTechFaqs: FaqItem[] = [
   {
     question: "What types of sports software can Product Partner develop?",
@@ -217,6 +572,52 @@ export const faqPages: FaqPage[] = [
     label: `Services / ${page.name}`,
     items: page.faqs.map((item) => ({ question: item.question, answer: item.answer })),
   })),
+  { path: "/ecommerce", label: "Ecommerce / Ecommerce", items: ecommerceFaqs },
+  {
+    path: "/inventory-management-system",
+    label: "Solutions / Inventory management",
+    items: inventoryManagementFaqs,
+  },
+  {
+    path: "/multi-vendor-management-system",
+    label: "Solutions / Multi vendor management",
+    items: multiVendorFaqs,
+  },
+  {
+    path: "/order-management-system",
+    label: "Solutions / Order management",
+    items: orderManagementFaqs,
+  },
+  {
+    path: "/warehouse-management-system",
+    label: "Solutions / Warehouse management",
+    items: warehouseManagementFaqs,
+  },
+  {
+    path: "/league-management-system",
+    label: "Solutions / League management",
+    items: leagueManagementFaqs,
+  },
+  {
+    path: "/tournament-management-system",
+    label: "Solutions / Tournament management",
+    items: tournamentManagementFaqs,
+  },
+  {
+    path: "/athlete-management-system",
+    label: "Solutions / Athlete management",
+    items: athleteManagementFaqs,
+  },
+  {
+    path: "/sports-club-management-system",
+    label: "Solutions / Sports club management",
+    items: sportsClubManagementFaqs,
+  },
+  {
+    path: "/ecommerce-management-system",
+    label: "Solutions / Ecommerce management",
+    items: ecommerceManagementFaqs,
+  },
   { path: "/sports-tech", label: "Sports / Sports Tech", items: sportsTechFaqs },
   industryFaq("/industries/football-management", "Sports / Football management", footballManagement),
   industryFaq("/soccer-app-development", "Sports / Soccer app", soccerAppDevelopment),

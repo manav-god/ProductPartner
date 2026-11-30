@@ -21,7 +21,7 @@ function BookCall() {
     <FillButton
       href="/contact"
       variant="orange-white"
-      className="h-11 gap-2 rounded-full px-4 text-[14px] whitespace-nowrap sm:h-14 sm:gap-2.5 sm:px-7 sm:text-[16px]"
+      className="h-auto min-h-11 max-w-full gap-2 rounded-full px-4 py-2.5 text-center text-[14px] whitespace-normal sm:min-h-14 sm:gap-2.5 sm:px-7 sm:py-0 sm:text-[16px]"
     >
       Book a call
     </FillButton>
@@ -45,7 +45,7 @@ export function OfferingPage({ page }: { page: OfferingPageData }) {
               <span className="px-2">/</span>
               {page.name}
             </p>
-            <h1 className="mt-4 max-w-[16ch] text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[48px] sm:leading-[1.05] xl:text-[60px] xl:leading-[1.05]">
+            <h1 className="mt-4 max-w-[16ch] text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.05] xl:text-[60px] xl:leading-[1.05]">
               {page.heading}
             </h1>
             <p className="mt-4 max-w-[540px] text-[16px] leading-6 text-[#45433f] sm:mt-6 sm:text-[20px] sm:leading-[33px]">
@@ -87,7 +87,7 @@ export function OfferingPage({ page }: { page: OfferingPageData }) {
 
       <section className="bg-white">
         <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
-          <h2 className="text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[48px] sm:leading-[1.08]">
+          <h2 className="text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.08]">
             {page.pain.heading}
           </h2>
           <div className="mt-8 grid gap-5">
@@ -112,7 +112,7 @@ export function OfferingPage({ page }: { page: OfferingPageData }) {
 
       <section className="bg-white">
         <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
-          <h2 className="text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[48px] sm:leading-[1.08]">
+          <h2 className="text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.08]">
             {page.build.heading}
           </h2>
           <p className="mt-8 flex gap-4 text-[16px] leading-[1.7] text-[#45433f]">
@@ -123,7 +123,7 @@ export function OfferingPage({ page }: { page: OfferingPageData }) {
           </p>
           <ul className="mt-8 grid gap-4 sm:mt-12 md:grid-cols-2 lg:grid-cols-3">
             {page.build.cards.map((card) => (
-              <li key={card.title} className="flex flex-col rounded-[22px] bg-[#f6f5f2] px-7 py-7">
+              <li key={card.title} className="flex flex-col rounded-[22px] bg-[#f6f5f2] px-5 py-6 sm:px-7 sm:py-7">
                 <h3 className="text-[22px] font-semibold tracking-[-0.03em]">{card.title}</h3>
                 <ul className="mt-4 grid gap-2">
                   {card.points.map((point) => (
@@ -149,7 +149,7 @@ export function OfferingPage({ page }: { page: OfferingPageData }) {
 
       <section className="bg-[#f4f3ef]">
         <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
-          <h2 className="text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[48px] sm:leading-[1.08]">
+          <h2 className="text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.08]">
             {page.scope.heading}
           </h2>
           <p className="mt-8 flex gap-4 text-[16px] leading-[1.7] text-[#45433f]">
@@ -185,7 +185,7 @@ export function OfferingPage({ page }: { page: OfferingPageData }) {
 
       <section className="bg-white">
         <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
-          <h2 className="text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[48px] sm:leading-[1.08]">
+          <h2 className="text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.08]">
             {page.different.heading}
           </h2>
           <p className="mt-8 flex gap-4 text-[16px] leading-[1.7] text-[#45433f]">
@@ -196,7 +196,7 @@ export function OfferingPage({ page }: { page: OfferingPageData }) {
           </p>
           <ul className="mt-8 grid gap-4 sm:mt-12 md:grid-cols-2 lg:grid-cols-3">
             {page.different.items.map((item) => (
-              <li key={item.title} className="rounded-[22px] bg-[#f6f5f2] px-7 py-7">
+              <li key={item.title} className="rounded-[22px] bg-[#f6f5f2] px-5 py-6 sm:px-7 sm:py-7">
                 <h3 className="text-[20px] font-semibold tracking-[-0.03em]">{item.title}</h3>
                 <p className="mt-3 text-[15px] leading-[1.6] text-[#45433f]">{item.body}</p>
               </li>
@@ -207,12 +207,12 @@ export function OfferingPage({ page }: { page: OfferingPageData }) {
 
       <section className="bg-white">
         <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
-          <h2 className="text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[48px] sm:leading-[1.08]">
+          <h2 className="text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.08]">
             {page.who.heading}
           </h2>
           <ul className="mt-8 grid gap-4 sm:mt-12 sm:grid-cols-2 lg:grid-cols-3">
             {page.who.people.map((person) => (
-              <li key={person.title} className="rounded-[22px] bg-[#f6f5f2] px-7 py-7">
+              <li key={person.title} className="rounded-[22px] bg-[#f6f5f2] px-5 py-6 sm:px-7 sm:py-7">
                 <p className="text-[16px] leading-[1.55]">“{person.quote}”</p>
                 <p className="mt-5 text-[14px] font-semibold text-[#6a6864]">{person.title}</p>
               </li>
@@ -226,11 +226,11 @@ export function OfferingPage({ page }: { page: OfferingPageData }) {
           <p className="text-[12px] font-semibold tracking-[0.14em] text-[#a3a19c] uppercase">
             How it works
           </p>
-          <h2 className="mt-3 text-[32px] leading-[1.12] font-semibold tracking-[-0.05em] sm:text-[48px] sm:leading-[1.1]">
+          <h2 className="mt-3 text-[32px] leading-[1.12] font-semibold tracking-[-0.05em] sm:text-[40px] md:text-[48px] sm:leading-[1.1]">
             {page.process.heading}
             <span className="text-[#ff5a1f]">.</span>
           </h2>
-          <ol className="mt-8 grid list-none gap-5 sm:mt-12 md:grid-cols-2 lg:grid-cols-4 [&:hover>li:not(:hover)]:border-transparent">
+          <ol className="mt-8 grid list-none gap-5 sm:mt-12 md:grid-cols-2 xl:grid-cols-4 [&:hover>li:not(:hover)]:border-transparent">
             {page.process.steps.map((step, index) => (
               <li
                 key={step.title}
@@ -251,7 +251,7 @@ export function OfferingPage({ page }: { page: OfferingPageData }) {
 
       <section className="bg-white">
         <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
-          <h2 className="text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[48px] sm:leading-[1.08]">
+          <h2 className="text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.08]">
             {page.deliverables.heading}
           </h2>
           <dl className="mt-8 divide-y divide-[rgba(14,14,14,0.1)] border-y border-[rgba(14,14,14,0.1)] sm:mt-10">
@@ -267,7 +267,7 @@ export function OfferingPage({ page }: { page: OfferingPageData }) {
 
       <section className="bg-[#f4f3ef]">
         <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
-          <h2 className="text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[48px] sm:leading-[1.08]">
+          <h2 className="text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.08]">
             {page.why.heading}
           </h2>
           <ul className="mt-8 grid gap-4 sm:mt-10 md:grid-cols-2">
@@ -282,7 +282,7 @@ export function OfferingPage({ page }: { page: OfferingPageData }) {
 
       <section className="bg-white">
         <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
-          <h2 className="text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[48px] sm:leading-[1.08]">
+          <h2 className="text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.08]">
             {page.angle.heading}
           </h2>
           <p className="mt-8 flex gap-4 text-[16px] leading-[1.7] text-[#45433f]">
@@ -293,7 +293,7 @@ export function OfferingPage({ page }: { page: OfferingPageData }) {
           </p>
           <ul className="mt-8 grid gap-4 sm:mt-12 md:grid-cols-2 lg:grid-cols-3">
             {page.angle.items.map((item) => (
-              <li key={item.title} className="rounded-[22px] bg-[#f6f5f2] px-7 py-7">
+              <li key={item.title} className="rounded-[22px] bg-[#f6f5f2] px-5 py-6 sm:px-7 sm:py-7">
                 <h3 className="text-[20px] font-semibold tracking-[-0.03em]">{item.title}</h3>
                 <p className="mt-3 text-[15px] leading-[1.6] text-[#45433f]">{item.body}</p>
               </li>
@@ -304,12 +304,12 @@ export function OfferingPage({ page }: { page: OfferingPageData }) {
 
       <section className="bg-white">
         <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
-          <h2 className="text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[48px] sm:leading-[1.08]">
+          <h2 className="text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.08]">
             {page.after.heading}
           </h2>
           <ul className="mt-8 grid gap-4 sm:mt-12 md:grid-cols-2 lg:grid-cols-3">
             {page.after.paths.map((path, index) => (
-              <li key={path.title} className="rounded-[22px] bg-[#f6f5f2] px-7 py-7">
+              <li key={path.title} className="rounded-[22px] bg-[#f6f5f2] px-5 py-6 sm:px-7 sm:py-7">
                 <h3 className="text-[22px] font-semibold tracking-[-0.03em]">{path.title}</h3>
                 <p className="mt-3 text-[15px] leading-[1.6] text-[#45433f]">{path.body}</p>
                 <Link
@@ -327,7 +327,7 @@ export function OfferingPage({ page }: { page: OfferingPageData }) {
 
       <section className="bg-[#f4f3ef]">
         <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
-          <h2 className="text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[48px] sm:leading-[1.08]">
+          <h2 className="text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.08]">
             {page.snapshot.heading}
           </h2>
           <p className="mt-8 flex gap-4 text-[16px] leading-[1.7] text-[#45433f]">
@@ -348,8 +348,8 @@ export function OfferingPage({ page }: { page: OfferingPageData }) {
       </section>
 
       <section className="bg-white">
-        <div className="mx-auto grid w-full max-w-[1400px] gap-8 px-5 py-[50px] sm:gap-10 sm:p-[50px] lg:grid-cols-[minmax(0,420px)_minmax(0,594px)] lg:justify-between">
-          <h2 className="text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[48px] sm:leading-[1.05]">
+        <div className="mx-auto grid w-full max-w-[1400px] gap-8 px-5 py-[50px] sm:gap-10 sm:p-[50px] xl:grid-cols-[minmax(0,420px)_minmax(0,594px)] xl:justify-between">
+          <h2 className="text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.05]">
             Questions founders ask.
           </h2>
           <div>
@@ -365,7 +365,7 @@ export function OfferingPage({ page }: { page: OfferingPageData }) {
       <section className="bg-white">
         <div className="mx-auto flex w-full max-w-[1400px] flex-col gap-8 border-t border-[rgba(14,14,14,0.1)] px-5 py-[50px] sm:p-[50px] lg:flex-row lg:items-end lg:justify-between">
           <div>
-            <h2 className="text-[36px] leading-[1.05] font-semibold tracking-[-0.05em] sm:text-[48px] lg:text-[56px]">
+            <h2 className="text-[36px] leading-[1.05] font-semibold tracking-[-0.05em] sm:text-[40px] md:text-[48px] lg:text-[56px]">
               {page.close.heading}
             </h2>
             <p className="mt-5 max-w-[52ch] text-[16px] leading-[1.7] text-[#45433f]">{page.close.body}</p>

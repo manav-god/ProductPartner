@@ -45,7 +45,7 @@ export function PortfolioSection() {
             </p>
             <h2
               id="portfolio-heading"
-              className="text-[36px] leading-[1.1] font-semibold tracking-[-0.05em] text-balance sm:text-[48px] lg:text-[56px]"
+              className="text-[36px] leading-[1.1] font-semibold tracking-[-0.05em] text-balance sm:text-[40px] md:text-[48px] lg:text-[56px]"
             >
               Partnerships that shipped<span className="text-[#ff5a1f]">.</span>
             </h2>

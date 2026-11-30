@@ -1,4 +1,5 @@
 import { Inter, JetBrains_Mono } from "next/font/google";
+import Image from "next/image";
 import Link from "next/link";
 import { FillButton } from "@/components/FillButton";
 import { FaqList } from "@/components/services/SmoothFaq";
@@ -14,7 +15,7 @@ const jetbrains = JetBrains_Mono({
 });
 
 const buttonClass =
-  "h-11 gap-2 rounded-full px-4 text-[14px] whitespace-nowrap sm:h-14 sm:gap-2.5 sm:px-7 sm:text-[16px]";
+  "h-auto min-h-11 max-w-full gap-2 rounded-full px-4 py-2.5 text-center text-[14px] whitespace-normal sm:min-h-14 sm:gap-2.5 sm:px-7 sm:py-0 sm:text-[16px]";
 
 const solutions = [
   {
@@ -113,41 +114,52 @@ export function HealthcareTechPage({
   return (
     <div className={`${inter.className} bg-white text-[#0e0e0e]`}>
       <section className="canvas-dots">
-        <div className="mx-auto flex w-full max-w-[1400px] flex-col items-center px-5 py-[72px] text-center sm:px-[50px] sm:py-[110px]">
-          <h1 className="w-full max-w-[1080px] text-balance text-[36px] leading-[1.08] font-semibold tracking-[-0.045em] sm:text-[56px] lg:text-[68px] xl:text-[80px] xl:leading-[1.02] xl:tracking-[-0.04em]">
-            Healthcare Technology Solutions
-          </h1>
-          <div className="mt-7 grid w-full max-w-[1080px] gap-4">
-            <p className="text-[16px] leading-6 text-[#45433f] sm:text-[18px] sm:leading-[1.6]">
-              Build better healthcare experiences with technology designed around people, processes, and
-              connected care.
-            </p>
-            <p className="text-[16px] leading-6 text-[#45433f] sm:text-[18px] sm:leading-[1.6]">
-              Product Partner helps healthcare organisations and digital health businesses plan, design, and
-              develop custom software solutions that support clinical workflows, administrative operations,
-              patient experiences, and data-driven decisions.
-            </p>
-            <p className="text-[16px] leading-6 text-[#45433f] sm:text-[18px] sm:leading-[1.6]">
-              From medical billing platforms and healthcare interoperability solutions to patient engagement
-              applications and laboratory management systems, we help turn complex healthcare requirements into
-              practical digital products.
-            </p>
-            <p className="text-[16px] leading-6 text-[#45433f] sm:text-[18px] sm:leading-[1.6]">
-              Have a healthcare product idea or an existing system to improve? Let&apos;s discuss your
-              requirements.
-            </p>
+        <div className="mx-auto grid w-full max-w-[1400px] items-center gap-8 px-5 py-14 sm:gap-10 sm:px-[50px] sm:py-20 lg:grid-cols-2 lg:gap-16 xl:py-24">
+          <div className="min-w-0">
+            <h1 className="w-full text-balance text-[32px] leading-[1.12] font-semibold tracking-[-0.04em] sm:text-[40px] sm:leading-[1.08] lg:text-[48px] lg:leading-[1.06] xl:text-[56px] xl:leading-[1.04]">
+              Healthcare Technology Solutions
+            </h1>
+            <div className="mt-6 grid gap-4">
+              <p className="text-[16px] leading-6 text-[#45433f] sm:text-[18px] sm:leading-[1.6]">
+                Build better healthcare experiences with technology designed around people, processes, and
+                connected care.
+              </p>
+              <p className="text-[16px] leading-6 text-[#45433f] sm:text-[18px] sm:leading-[1.6]">
+                Product Partner helps healthcare organisations and digital health businesses plan, design, and
+                develop custom software solutions that support clinical workflows, administrative operations,
+                patient experiences, and data-driven decisions.
+              </p>
+              <p className="text-[16px] leading-6 text-[#45433f] sm:text-[18px] sm:leading-[1.6]">
+                From medical billing platforms and healthcare interoperability solutions to patient engagement
+                applications and laboratory management systems, we help turn complex healthcare requirements into
+                practical digital products.
+              </p>
+              <p className="text-[16px] leading-6 text-[#45433f] sm:text-[18px] sm:leading-[1.6]">
+                Have a healthcare product idea or an existing system to improve? Let&apos;s discuss your
+                requirements.
+              </p>
+            </div>
+            <div className="mt-8">
+              <FillButton href="/contact" variant="orange-white" className={buttonClass}>
+                Discuss Your Healthcare Project
+              </FillButton>
+            </div>
           </div>
-          <div className="mt-8">
-            <FillButton href="/contact" variant="orange-white" className={buttonClass}>
-              Discuss Your Healthcare Project
-            </FillButton>
-          </div>
+          <Image
+            src="/images/hero/healthcare-web.png"
+            alt="A clinic, a heart-rate reading, and a phone showing a patient pulse"
+            width={1600}
+            height={1600}
+            priority
+            unoptimized
+            className="h-auto w-full"
+          />
         </div>
       </section>
 
       <section className="bg-white">
         <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
-          <h2 className="w-full text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[48px] sm:leading-[1.08]">
+          <h2 className="w-full text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.08]">
             Healthcare Software Development for a Connected Healthcare Ecosystem
           </h2>
           <div className="mt-6 grid w-full gap-4">
@@ -195,7 +207,7 @@ export function HealthcareTechPage({
 
       <section id="solutions" className="scroll-mt-[120px] bg-[#f6f5f2]">
         <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
-          <h2 className="w-full text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[48px] sm:leading-[1.08]">
+          <h2 className="w-full text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.08]">
             Our Healthcare Technology Solutions
           </h2>
           <p className="mt-6 flex w-full gap-4 text-[16px] leading-[1.7] text-[#45433f] sm:text-[18px]">
@@ -209,7 +221,7 @@ export function HealthcareTechPage({
           </p>
           <ul className="mt-8 grid gap-4 sm:mt-12 md:grid-cols-2">
             {solutions.map((solution) => (
-              <li key={solution.href} className="flex flex-col rounded-[22px] bg-white px-7 py-7">
+              <li key={solution.href} className="flex flex-col rounded-[22px] bg-white px-5 py-6 sm:px-7 sm:py-7">
                 <h3 className="text-[22px] font-semibold tracking-[-0.03em]">{solution.title}</h3>
                 <p className="mt-3 text-[15px] leading-[1.6] text-[#45433f]">{solution.body}</p>
                 <Link
@@ -237,7 +249,7 @@ export function HealthcareTechPage({
       <section className="bg-[#0e0e0e] text-[#f4f3ef]">
         <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
           <p className="text-[12px] font-semibold tracking-[0.14em] text-[#a3a19c] uppercase">How it works</p>
-          <h2 className="mt-3 w-full text-[32px] leading-[1.12] font-semibold tracking-[-0.05em] sm:text-[48px] sm:leading-[1.1]">
+          <h2 className="mt-3 w-full text-[32px] leading-[1.12] font-semibold tracking-[-0.05em] sm:text-[40px] md:text-[48px] sm:leading-[1.1]">
             Our Healthcare Software Development Process
           </h2>
           <div className="mt-6 grid w-full gap-4">
@@ -275,12 +287,12 @@ export function HealthcareTechPage({
 
       <section className="bg-[#f4f3ef]">
         <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
-          <h2 className="w-full text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[48px] sm:leading-[1.08]">
+          <h2 className="w-full text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.08]">
             Why Choose Product Partner?
           </h2>
           <ul className="mt-8 grid gap-4 sm:mt-12 md:grid-cols-2">
             {reasons.map((reason) => (
-              <li key={reason.title} className="rounded-[22px] bg-white px-7 py-7">
+              <li key={reason.title} className="rounded-[22px] bg-white px-5 py-6 sm:px-7 sm:py-7">
                 <h3 className="text-[20px] font-semibold tracking-[-0.03em]">{reason.title}</h3>
                 <p className="mt-3 text-[15px] leading-[1.6] text-[#45433f]">{reason.body}</p>
               </li>
@@ -291,8 +303,8 @@ export function HealthcareTechPage({
 
       {faqs.length > 0 ? (
       <section className="bg-white">
-        <div className="mx-auto grid w-full max-w-[1400px] gap-8 px-5 py-[50px] sm:gap-10 sm:p-[50px] lg:grid-cols-[minmax(0,420px)_minmax(0,594px)] lg:justify-between">
-          <h2 className="text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[48px] sm:leading-[1.05] lg:text-[52px]">
+        <div className="mx-auto grid w-full max-w-[1400px] gap-8 px-5 py-[50px] sm:gap-10 sm:p-[50px] xl:grid-cols-[minmax(0,420px)_minmax(0,594px)] xl:justify-between">
+          <h2 className="text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.05] lg:text-[52px]">
             Frequently Asked Questions
           </h2>
           <div>
@@ -308,7 +320,7 @@ export function HealthcareTechPage({
       {/*
       <section className="canvas-dots">
         <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
-          <h2 className="w-full text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[48px] sm:leading-[1.08]">
+          <h2 className="w-full text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.08]">
             Build Your Healthcare Technology Solution
           </h2>
           <div className="mt-6 grid w-full gap-4">

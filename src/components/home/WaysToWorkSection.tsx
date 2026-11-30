@@ -29,19 +29,17 @@ export function WaysToWorkSection() {
       className={`${inter.className} scroll-mt-[120px] bg-white text-[#0e0e0e]`}
     >
       <div className="mx-auto flex w-full max-w-[1400px] flex-col gap-9 px-5 py-[50px] md:gap-12 sm:p-[50px]">
-        <div className="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between lg:gap-12 sm:gap-6">
-          <div className="flex max-w-[640px] flex-col gap-4 sm:gap-[18px]">
-            <p className="text-[12px] font-semibold tracking-[0.14em] text-[#5e5c58] uppercase">
-              What we do
-            </p>
-            <h2
-              id="ways-to-work-heading"
-              className="text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] text-balance sm:text-[48px] sm:leading-[1.02] lg:text-[60px]"
-            >
-              Three ways to work together<span className="text-[#ff5a1f]">.</span>
-            </h2>
-          </div>
-          <p className="max-w-[380px] text-[16px] leading-6 text-[#45433f] sm:text-[18px] sm:leading-[1.55]">
+        <div className="flex w-full flex-col gap-4 sm:gap-5">
+          <p className="text-[12px] font-semibold tracking-[0.14em] text-[#5e5c58] uppercase">
+            What we do
+          </p>
+          <h2
+            id="ways-to-work-heading"
+            className="w-full text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.02] lg:text-[60px]"
+          >
+            Three ways to work together<span className="text-[#ff5a1f]">.</span>
+          </h2>
+          <p className="w-full text-[16px] leading-[1.55] text-[#45433f] sm:text-[18px]">
             Not sure which one you need? That’s what the first call is for.
           </p>
         </div>

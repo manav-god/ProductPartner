@@ -1,4 +1,5 @@
 import { Inter, JetBrains_Mono } from "next/font/google";
+import Image from "next/image";
 import Link from "next/link";
 import { FillButton } from "@/components/FillButton";
 import { FaqList } from "@/components/services/SmoothFaq";
@@ -14,7 +15,7 @@ const jetbrains = JetBrains_Mono({
 });
 
 const buttonClass =
-  "h-11 gap-2 rounded-full px-4 text-[14px] whitespace-nowrap sm:h-14 sm:gap-2.5 sm:px-7 sm:text-[16px]";
+  "h-auto min-h-11 max-w-full gap-2 rounded-full px-4 py-2.5 text-center text-[14px] whitespace-normal sm:min-h-14 sm:gap-2.5 sm:px-7 sm:py-0 sm:text-[16px]";
 
 const solutions = [
   {
@@ -90,42 +91,53 @@ export function SportsTechPage({
   return (
     <div className={`${inter.className} bg-white text-[#0e0e0e]`}>
       <section className="canvas-dots">
-        <div className="mx-auto flex w-full max-w-[1400px] flex-col items-center px-5 py-[72px] text-center sm:px-[50px] sm:py-[110px]">
-          <h1 className="w-full max-w-[1080px] text-balance text-[36px] leading-[1.08] font-semibold tracking-[-0.045em] sm:text-[56px] lg:text-[68px] xl:text-[80px] xl:leading-[1.02] xl:tracking-[-0.04em]">
-            Sports Tech Solutions for Every Sport
-          </h1>
-          <div className="mt-7 grid w-full max-w-[1080px] gap-4">
-            <p className="text-[16px] leading-6 text-[#45433f] sm:text-[18px] sm:leading-[1.6]">
-              Every sport has its own way of operating, competing, and engaging with players and fans. The
-              technology behind it should be designed around those unique requirements.
-            </p>
-            <p className="text-[16px] leading-6 text-[#45433f] sm:text-[18px] sm:leading-[1.6]">
-              At Product Partner, we build custom sports technology solutions for leagues, clubs, teams,
-              tournament organizers, and sports businesses. From sports management platforms and mobile
-              applications to competition management systems and digital experiences, we help transform sports
-              operations through technology.
-            </p>
-            <p className="text-[16px] leading-6 text-[#45433f] sm:text-[18px] sm:leading-[1.6]">
-              Explore our sport-specific software development capabilities and discover how we can help bring
-              your next SportsTech product to life.
-            </p>
+        <div className="mx-auto grid w-full max-w-[1400px] items-center gap-8 px-5 py-14 sm:gap-10 sm:px-[50px] sm:py-20 lg:grid-cols-2 lg:gap-16 xl:py-24">
+          <div className="min-w-0">
+            <h1 className="w-full text-balance text-[32px] leading-[1.12] font-semibold tracking-[-0.04em] sm:text-[40px] sm:leading-[1.08] lg:text-[48px] lg:leading-[1.06] xl:text-[56px] xl:leading-[1.04]">
+              Sports Tech Solutions for Every Sport
+            </h1>
+            <div className="mt-6 grid gap-4">
+              <p className="text-[16px] leading-6 text-[#45433f] sm:text-[18px] sm:leading-[1.6]">
+                Every sport has its own way of operating, competing, and engaging with players and fans. The
+                technology behind it should be designed around those unique requirements.
+              </p>
+              <p className="text-[16px] leading-6 text-[#45433f] sm:text-[18px] sm:leading-[1.6]">
+                At Product Partner, we build custom sports technology solutions for leagues, clubs, teams,
+                tournament organizers, and sports businesses. From sports management platforms and mobile
+                applications to competition management systems and digital experiences, we help transform sports
+                operations through technology.
+              </p>
+              <p className="text-[16px] leading-6 text-[#45433f] sm:text-[18px] sm:leading-[1.6]">
+                Explore our sport-specific software development capabilities and discover how we can help bring
+                your next SportsTech product to life.
+              </p>
+            </div>
+            <div className="mt-8">
+              <FillButton href="#solutions" variant="orange-white" className={buttonClass}>
+                Explore Our Sports Tech Solutions
+              </FillButton>
+            </div>
           </div>
-          <div className="mt-8">
-            <FillButton href="#solutions" variant="orange-white" className={buttonClass}>
-              Explore Our Sports Tech Solutions
-            </FillButton>
-          </div>
+          <Image
+            src="/images/hero/sports-tech-refined-web.png"
+            alt="A live sports pitch with player tracking and a phone showing the score"
+            width={1600}
+            height={1600}
+            priority
+            unoptimized
+            className="h-auto w-full"
+          />
         </div>
       </section>
 
       <section id="solutions" className="scroll-mt-[120px] bg-white">
         <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
-          <h2 className="w-full text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[48px] sm:leading-[1.08]">
+          <h2 className="w-full text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.08]">
             Sports Software and App Development Solutions
           </h2>
           <ul className="mt-8 grid gap-4 sm:mt-12 md:grid-cols-2">
             {solutions.map((solution) => (
-              <li key={solution.href} className="flex flex-col rounded-[22px] bg-[#f6f5f2] px-7 py-7">
+              <li key={solution.href} className="flex flex-col rounded-[22px] bg-[#f6f5f2] px-5 py-6 sm:px-7 sm:py-7">
                 <h3 className="text-[22px] font-semibold tracking-[-0.03em]">{solution.title}</h3>
                 <p className="mt-3 text-[15px] leading-[1.6] text-[#45433f]">{solution.body}</p>
                 <Link
@@ -153,7 +165,7 @@ export function SportsTechPage({
       <section className="bg-[#0e0e0e] text-[#f4f3ef]">
         <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
           <p className="text-[12px] font-semibold tracking-[0.14em] text-[#a3a19c] uppercase">How it works</p>
-          <h2 className="mt-3 w-full text-[32px] leading-[1.12] font-semibold tracking-[-0.05em] sm:text-[48px] sm:leading-[1.1]">
+          <h2 className="mt-3 w-full text-[32px] leading-[1.12] font-semibold tracking-[-0.05em] sm:text-[40px] md:text-[48px] sm:leading-[1.1]">
             Our Sports Tech Development Approach
           </h2>
           <p className="mt-6 flex w-full gap-4 text-[16px] leading-[1.7] text-[#b9b7b2]">
@@ -183,7 +195,7 @@ export function SportsTechPage({
 
       <section className="bg-[#f4f3ef]">
         <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
-          <h2 className="w-full text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[48px] sm:leading-[1.08]">
+          <h2 className="w-full text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.08]">
             Why Choose Product Partner for Sports Tech Development?
           </h2>
           <div className="mt-6 grid w-full gap-4">
@@ -220,8 +232,8 @@ export function SportsTechPage({
 
       {faqs.length > 0 ? (
       <section className="bg-white">
-        <div className="mx-auto grid w-full max-w-[1400px] gap-8 px-5 py-[50px] sm:gap-10 sm:p-[50px] lg:grid-cols-[minmax(0,420px)_minmax(0,594px)] lg:justify-between">
-          <h2 className="text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[48px] sm:leading-[1.05] lg:text-[52px]">
+        <div className="mx-auto grid w-full max-w-[1400px] gap-8 px-5 py-[50px] sm:gap-10 sm:p-[50px] xl:grid-cols-[minmax(0,420px)_minmax(0,594px)] xl:justify-between">
+          <h2 className="text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.05] lg:text-[52px]">
             Frequently Asked Questions
           </h2>
           <div>
@@ -237,7 +249,7 @@ export function SportsTechPage({
       {/*
       <section className="canvas-dots">
         <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
-          <h2 className="w-full text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[48px] sm:leading-[1.08]">
+          <h2 className="w-full text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.08]">
             Let&apos;s Build Your Next Sports Tech Product
           </h2>
           <p className="mt-6 flex w-full gap-4 text-[16px] leading-[1.7] text-[#45433f] sm:text-[18px]">

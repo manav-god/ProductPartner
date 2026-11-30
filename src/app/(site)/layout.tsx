@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import { CustomCursor } from "@/components/CustomCursor";
 import { SmoothScroll } from "@/components/SmoothScroll";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
@@ -73,7 +72,6 @@ export default function SiteLayout({ children }: LayoutProps<"/">) {
     >
       <body suppressHydrationWarning className="flex min-h-dvh flex-col bg-[#111111] text-white">
         <SmoothScroll />
-        <CustomCursor />
         <Header />
         <main className="flex-1 pt-[72px]">{children}</main>
         <Footer />

@@ -27,7 +27,7 @@ function StageLabel({ children }: { children: string }) {
 
 function IdeaCard() {
   return (
-    <div className="flex w-[236px] justify-center">
+    <div className="flex w-[236px] shrink-0 justify-center">
       <div
         className={`${caveat.className} relative h-[236px] w-[236px] -rotate-2 rounded-[6px] bg-[#ffe4d4] shadow-[0px_14px_15px_rgba(20,16,12,0.08)]`}
       >
@@ -48,7 +48,7 @@ function IdeaCard() {
 
 function WireframeCard() {
   return (
-    <div className="relative h-[300px] w-[236px] rounded-[18px] border border-dashed border-[rgba(14,14,14,0.28)] bg-white">
+    <div className="relative h-[300px] w-[236px] shrink-0 rounded-[18px] border border-dashed border-[rgba(14,14,14,0.28)] bg-white">
       <span className="absolute top-[21px] left-[21px] h-8 w-8 rounded-[16px] border border-[rgba(14,14,14,0.3)]" />
       <span className="absolute top-[31px] left-[63px] h-2.5 w-[152px] rounded-[5px] bg-[#e7e5e0]" />
       <span className="absolute top-[65px] left-[21px] h-[92px] w-[194px] rounded-[10px] border border-[rgba(14,14,14,0.18)]" />
@@ -62,7 +62,7 @@ function WireframeCard() {
 
 function BuildCard() {
   return (
-    <div className="relative h-[320px] w-[236px] rounded-[22px] bg-[#0e0e0e] shadow-[0px_20px_20px_rgba(20,16,12,0.16)]">
+    <div className="relative h-[320px] w-[236px] shrink-0 rounded-[22px] bg-[#0e0e0e] shadow-[0px_20px_20px_rgba(20,16,12,0.16)]">
       <span className="absolute top-[25px] left-[18px] h-2 w-[46px] rounded-[4px] bg-[#3a3936]" />
       <span className="absolute top-[18px] right-[18px] h-[22px] w-[22px] rounded-[11px] bg-[#2a2927]" />
       <p className="absolute top-[57px] left-[18px] text-[20.3px] leading-[24.2px] font-semibold tracking-[-0.66px] text-[#f4f3ef]">
@@ -106,7 +106,7 @@ function LiveChart() {
 
 function LiveCard() {
   return (
-    <div className="relative h-[236px] w-[236px] rounded-[18px] border border-[rgba(14,14,14,0.08)] bg-white shadow-[0px_14px_15px_rgba(20,16,12,0.08)]">
+    <div className="relative h-[236px] w-[236px] shrink-0 rounded-[18px] border border-[rgba(14,14,14,0.08)] bg-white shadow-[0px_14px_15px_rgba(20,16,12,0.08)]">
       <span className="absolute top-[23px] left-[23px] inline-flex h-7 items-center gap-2 rounded-full bg-[#f4f3ef] pr-3 pl-3">
         <span className="size-2 rounded-[4px] bg-[#ff5a1f]" />
         <span className="text-[12.1px] leading-none font-semibold text-[#0e0e0e]">
@@ -142,7 +142,7 @@ export function HeroBanner() {
           {eyebrow}
         </p>
 
-        <h1 className="mt-6 max-w-[860px] text-center text-[34px] leading-[1.1] font-semibold tracking-[-0.045em] text-[#0e0e0e] sm:mt-7 sm:text-[56px] sm:leading-[1.06] lg:text-[72px] lg:tracking-[-3.2px] xl:text-[88.5px] xl:leading-[94px] xl:tracking-[-4.608px]">
+        <h1 className="mt-6 max-w-[860px] text-center text-[32px] leading-[1.12] font-semibold tracking-[-0.04em] text-[#0e0e0e] sm:mt-7 sm:text-[44px] sm:leading-[1.08] md:text-[56px] md:leading-[1.06] lg:text-[72px] lg:tracking-[-3.2px] xl:text-[88.5px] xl:leading-[94px] xl:tracking-[-4.608px]">
           {titleLead}
           <br />
           {titleTail}<span className="text-[#ff5a1f]">.</span>
@@ -156,25 +156,25 @@ export function HeroBanner() {
           <FillButton
             href={primaryCta.href}
             variant="orange-white"
-            className="h-11 gap-2 rounded-full px-4 text-[14px] whitespace-nowrap sm:h-14 sm:gap-2.5 sm:px-7 sm:text-[15.7px]"
+            className="h-auto min-h-11 max-w-full gap-2 rounded-full px-4 py-2.5 text-center text-[14px] whitespace-normal sm:min-h-14 sm:gap-2.5 sm:px-7 sm:py-0 sm:text-[15.7px]"
           >
             {primaryCta.label}
           </FillButton>
           <FillButton
             href={secondaryCta.href}
             variant="white-orange"
-            className="h-11 rounded-full px-4 text-[14px] whitespace-nowrap sm:h-14 sm:px-7 sm:text-[15.8px]"
+            className="h-auto min-h-11 max-w-full rounded-full px-4 py-2.5 text-center text-[14px] whitespace-normal sm:min-h-14 sm:px-7 sm:py-0 sm:text-[15.8px]"
           >
             {secondaryCta.label}
           </FillButton>
         </div>
       </div>
 
-      <div className="mx-auto grid w-full max-w-[1400px] justify-items-center gap-x-6 gap-y-10 px-[50px] pb-[50px] sm:grid-cols-2 xl:flex xl:items-start xl:justify-between xl:gap-6">
+      <div className="mx-auto grid w-full max-w-[1400px] justify-items-center gap-x-6 gap-y-10 px-5 pb-12 sm:grid-cols-2 sm:px-[50px] sm:pb-[50px] xl:flex xl:items-start xl:justify-between xl:gap-6">
           {stages.map((stage) => (
             <div
               key={stage.label}
-              className={`flex flex-col items-start gap-2 ${stage.offset}`}
+              className={`flex w-[236px] shrink-0 flex-col items-start gap-2 ${stage.offset}`}
             >
               <StageLabel>{stage.label}</StageLabel>
               {stage.card}

@@ -17,7 +17,7 @@ export function ProblemSection() {
         </p>
         <h2
           id="problem-heading"
-          className="text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] text-balance sm:text-[48px] sm:leading-[1.02] lg:text-[72px]"
+          className="text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] text-balance sm:text-[40px] md:text-[48px] sm:leading-[1.02] lg:text-[72px]"
         >
           Building is the easy part.
           <br />

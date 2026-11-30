@@ -2,7 +2,7 @@ import { Inter } from "next/font/google";
 import Link from "next/link";
 import { SiteLogo } from "@/components/SiteLogo";
 import { FooterContact } from "@/components/layout/FooterContact";
-import { footerCompany, footerServices, socialLinks } from "@/lib/navigation";
+import { footerCompany, footerIndustries, footerServices, footerSolutions, socialLinks } from "@/lib/navigation";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -24,7 +24,7 @@ function FooterColumn({
       <ul className="mt-4 space-y-4 sm:space-y-5">
         {links.map((link) => (
           <li key={link.label}>
-            <Link href={link.href} className="text-[14px] leading-none text-[#0e0e0e]">
+            <Link href={link.href} className="text-[14px] leading-[1.4] text-[#0e0e0e]">
               {link.label}
             </Link>
           </li>
@@ -41,7 +41,7 @@ export function Footer() {
 
       <div className="border-t border-[rgba(14,14,14,0.1)]">
       <div className="mx-auto w-full max-w-[1500px] px-5 pt-10 sm:px-8 sm:pt-14 lg:px-12">
-        <div className="grid gap-8 sm:grid-cols-2 sm:gap-10 lg:grid-cols-[minmax(0,1fr)_240px_160px_160px] lg:gap-x-10">
+        <div className="grid gap-8 sm:grid-cols-2 sm:gap-10 lg:grid-cols-3 lg:gap-x-8 xl:grid-cols-[minmax(180px,1.2fr)_minmax(0,1fr)_minmax(0,1fr)_minmax(0,1.05fr)_minmax(0,0.75fr)_minmax(0,0.7fr)] [&>*]:min-w-0">
           <div>
             <SiteLogo compact withWordmark tone="ink" period={false} />
             <p className="mt-3 text-[15px] leading-6 text-[#45433f]">
@@ -49,9 +49,8 @@ export function Footer() {
             </p>
           </div>
           <FooterColumn title="Services" links={footerServices} />
-          {/* Temporarily hidden — Industry pages (kept locally, not live)
           <FooterColumn title="Industries" links={footerIndustries} />
-          */}
+          <FooterColumn title="Solutions" links={footerSolutions} />
           <FooterColumn title="Company" links={footerCompany} />
           <nav aria-label="Follow">
             <h2 className="text-[12px] font-semibold tracking-[0.14em] text-[#6a6864] uppercase">

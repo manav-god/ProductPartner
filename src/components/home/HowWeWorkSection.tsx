@@ -48,24 +48,19 @@ export function HowWeWorkSection() {
       className={`${inter.className} scroll-mt-[120px] bg-[#0e0e0e] text-[#f4f3ef]`}
     >
       <div className="mx-auto flex w-full max-w-[1400px] flex-col px-5 py-[50px] sm:p-[50px]">
-        <div className="flex flex-col gap-5 sm:gap-6 lg:flex-row lg:items-end lg:justify-between lg:gap-12">
-          <div className="flex max-w-[560px] flex-col gap-3">
-            <p className="text-[12px] font-semibold tracking-[0.14em] text-[#a3a19c] uppercase">
-              How we work
-            </p>
-            <h2
-              id="how-we-work-heading"
-              className="text-[32px] leading-[1.12] font-semibold tracking-[-0.05em] text-balance sm:text-[48px] lg:text-[56px]"
-            >
-              From first build to first{" "}
-              <span className="lg:block">
-                users, and beyond<span className="text-[#ff5a1f]">.</span>
-              </span>
-            </h2>
-          </div>
-          <p className="max-w-[360px] text-[16px] leading-6 text-[#a3a19c] sm:leading-[1.72]">
-            One partner through every stage, from the first build to growing the
-            product.
+        <div className="flex w-full flex-col gap-4 sm:gap-5">
+          <p className="text-[12px] font-semibold tracking-[0.14em] text-[#a3a19c] uppercase">
+            How we work
+          </p>
+          <h2
+            id="how-we-work-heading"
+            className="w-full text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.02] lg:text-[60px]"
+          >
+            From first build to first users, and beyond
+            <span className="text-[#ff5a1f]">.</span>
+          </h2>
+          <p className="w-full text-[16px] leading-[1.55] text-[#a3a19c] sm:text-[18px]">
+            One partner through every stage, from the first build to growing the product.
           </p>
         </div>
 
@@ -81,7 +76,7 @@ export function HowWeWorkSection() {
         </div>
 
         <ol
-          className="mt-16 grid list-none gap-5 md:grid-cols-2 lg:grid-cols-4"
+          className="mt-16 grid list-none gap-5 md:grid-cols-2 xl:grid-cols-4"
           onMouseLeave={() => setProgress(buildProgress)}
         >
           {steps.map((item, index) => (

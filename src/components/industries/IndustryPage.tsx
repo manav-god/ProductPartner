@@ -26,7 +26,7 @@ function Cta({ cta, variant }: { cta: IndustryCta; variant: "orange-white" | "wh
 
 function SectionTitle({ children }: { children: string }) {
   return (
-    <h2 className="w-full text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[48px] sm:leading-[1.08]">
+    <h2 className="w-full text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.08]">
       {children}
     </h2>
   );
@@ -60,7 +60,7 @@ export function IndustryPage({ page }: { page: IndustryPageData }) {
           <p className="inline-flex max-w-full rounded-full border border-[rgba(14,14,14,0.12)] bg-white px-4 py-2 text-[12px] font-semibold tracking-[0.12em] text-[#6a6864] uppercase">
             {page.pill}
           </p>
-          <h1 className="mt-6 w-full text-[32px] leading-[1.08] font-semibold tracking-[-0.045em] sm:text-[48px] sm:leading-[1.05] lg:text-[60px] xl:text-[68px] xl:leading-[1.02]">
+          <h1 className="mt-6 w-full text-[32px] leading-[1.08] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.05] lg:text-[60px] xl:text-[68px] xl:leading-[1.02]">
             {page.heading}
           </h1>
           <div className="mt-7 grid w-full gap-4">
@@ -72,7 +72,9 @@ export function IndustryPage({ page }: { page: IndustryPageData }) {
           </div>
           <div className="mt-8 flex flex-col items-start gap-3 sm:flex-row sm:flex-wrap">
             <Cta cta={page.primaryCta} variant="orange-white" />
-            <Cta cta={page.secondaryCta} variant="white-orange" />
+            {page.secondaryCta.href === "#work" ? null : (
+              <Cta cta={page.secondaryCta} variant="white-orange" />
+            )}
           </div>
           <div className="mt-10 rounded-[22px] bg-white p-6 shadow-[0_18px_20px_rgba(20,16,12,0.08)] sm:p-8">
             <p className="text-[15px] font-semibold">{page.heroCard.label}</p>
@@ -91,19 +93,6 @@ export function IndustryPage({ page }: { page: IndustryPageData }) {
           </div>
         </div>
       </section>
-
-      {page.keywords.length > 0 ? (
-        <div className="bg-[#0e0e0e] text-[#f4f3ef]">
-          <ul className="mx-auto flex w-full max-w-[1400px] flex-wrap gap-x-8 gap-y-3 px-5 py-5 sm:px-[50px]">
-            {page.keywords.map((keyword) => (
-              <li key={keyword} className="flex items-center gap-2.5 text-[15px] font-medium">
-                <span className="h-1.5 w-1.5 rounded-full bg-[#ff5a1f]" aria-hidden="true" />
-                {keyword}
-              </li>
-            ))}
-          </ul>
-        </div>
-      ) : null}
 
       <section className="bg-white">
         <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
@@ -129,7 +118,7 @@ export function IndustryPage({ page }: { page: IndustryPageData }) {
           {page.intro.pair.length > 0 ? (
             <ul className="mt-8 grid gap-4 md:grid-cols-2">
               {page.intro.pair.map((item) => (
-                <li key={item.title} className="rounded-[22px] bg-[#f6f5f2] px-7 py-7">
+                <li key={item.title} className="rounded-[22px] bg-[#f6f5f2] px-5 py-6 sm:px-7 sm:py-7">
                   <h3 className="text-[22px] font-semibold tracking-[-0.03em]">{item.title}</h3>
                   <p className="mt-3 text-[15px] leading-[1.6] text-[#45433f]">{item.body}</p>
                 </li>
@@ -167,7 +156,7 @@ export function IndustryPage({ page }: { page: IndustryPageData }) {
           ) : null}
           <ul className="mt-8 grid gap-4 sm:mt-12 md:grid-cols-2 xl:grid-cols-3">
             {page.services.cards.map((card) => (
-              <li key={card.title} className="flex flex-col rounded-[22px] bg-white px-7 py-7">
+              <li key={card.title} className="flex flex-col rounded-[22px] bg-white px-5 py-6 sm:px-7 sm:py-7">
                 <h3 className="text-[22px] font-semibold tracking-[-0.03em]">{card.title}</h3>
                 <div className="mt-3 grid gap-3">
                   {card.paragraphs.map((paragraph) => (
@@ -311,7 +300,7 @@ export function IndustryPage({ page }: { page: IndustryPageData }) {
       <section className="bg-[#0e0e0e] text-[#f4f3ef]">
         <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
           <p className="text-[12px] font-semibold tracking-[0.14em] text-[#a3a19c] uppercase">How it works</p>
-          <h2 className="mt-3 w-full text-[32px] leading-[1.12] font-semibold tracking-[-0.05em] sm:text-[48px] sm:leading-[1.1]">
+          <h2 className="mt-3 w-full text-[32px] leading-[1.12] font-semibold tracking-[-0.05em] sm:text-[40px] md:text-[48px] sm:leading-[1.1]">
             {page.process.heading}
           </h2>
           <div className="mt-6 grid w-full gap-4">
@@ -348,56 +337,6 @@ export function IndustryPage({ page }: { page: IndustryPageData }) {
         </div>
       </section>
 
-      <section id="work" className="scroll-mt-[120px] bg-white">
-        <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
-          <SectionTitle>{page.work.heading}</SectionTitle>
-          <div className="mt-6 grid w-full gap-4">
-            <ArrowText>{page.work.intro}</ArrowText>
-            {page.work.more?.map((paragraph) => (
-              <ArrowText key={paragraph}>{paragraph}</ArrowText>
-            ))}
-          </div>
-          <ul className="mt-8 grid gap-4 sm:mt-12 md:grid-cols-2">
-            {page.work.projects.map((project) => (
-              <li
-                key={project.title}
-                className={`rounded-[22px] bg-[#f6f5f2] px-7 py-7 ${project.wide ? "md:col-span-2" : ""}`}
-              >
-                <h3 className="text-[22px] font-semibold tracking-[-0.03em]">{project.title}</h3>
-                <div className="mt-3 grid gap-3">
-                  {project.paragraphs.map((paragraph) => (
-                    <p key={paragraph} className="text-[15px] leading-[1.6] text-[#45433f]">
-                      {paragraph}
-                    </p>
-                  ))}
-                </div>
-                {project.stat ? (
-                  <p className="mt-5 flex flex-wrap items-baseline gap-3">
-                    <span className="text-[40px] leading-none font-semibold tracking-[-0.04em]">
-                      {project.stat.value}
-                    </span>
-                    <span className="max-w-[36ch] text-[14px] leading-[1.5] text-[#6a6864]">
-                      {project.stat.label}
-                    </span>
-                  </p>
-                ) : null}
-                {project.footnote ? (
-                  <p className="mt-3 text-[15px] leading-[1.6] text-[#45433f]">{project.footnote}</p>
-                ) : null}
-              </li>
-            ))}
-          </ul>
-          {page.work.close ? (
-            <div className="mt-8">
-              <ArrowText>{page.work.close}</ArrowText>
-            </div>
-          ) : null}
-          <p className="mt-6 rounded-[18px] bg-[#fff1ea] px-6 py-5 text-[15px] leading-[1.6] text-[#1a1614]">
-            {page.work.note}
-          </p>
-        </div>
-      </section>
-
       <section className="bg-[#f4f3ef]">
         <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
           <SectionTitle>{page.why.heading}</SectionTitle>
@@ -410,7 +349,7 @@ export function IndustryPage({ page }: { page: IndustryPageData }) {
           ) : null}
           <ul className="mt-8 grid gap-4 sm:mt-12 md:grid-cols-2">
             {page.why.items.map((item) => (
-              <li key={item.title} className="rounded-[22px] bg-white px-7 py-7">
+              <li key={item.title} className="rounded-[22px] bg-white px-5 py-6 sm:px-7 sm:py-7">
                 <h3 className="text-[20px] font-semibold tracking-[-0.03em]">{item.title}</h3>
                 <div className="mt-3 grid gap-3">
                   {item.paragraphs.map((paragraph) => (
@@ -480,7 +419,7 @@ export function IndustryPage({ page }: { page: IndustryPageData }) {
           {page.cost.notes.length > 0 ? (
             <ul className="mt-8 grid gap-4 md:grid-cols-2">
               {page.cost.notes.map((note) => (
-                <li key={note} className="rounded-[22px] bg-[#f6f5f2] px-7 py-7 text-[15px] leading-[1.6]">
+                <li key={note} className="rounded-[22px] bg-[#f6f5f2] px-5 py-6 sm:px-7 sm:py-7 text-[15px] leading-[1.6]">
                   {note}
                 </li>
               ))}
@@ -564,9 +503,9 @@ export function IndustryPage({ page }: { page: IndustryPageData }) {
 
       {page.faqs.items.length > 0 ? (
         <section className="bg-white">
-          <div className="mx-auto grid w-full max-w-[1400px] gap-8 px-5 py-[50px] sm:gap-10 sm:p-[50px] lg:grid-cols-[minmax(0,420px)_minmax(0,594px)] lg:justify-between">
+          <div className="mx-auto grid w-full max-w-[1400px] gap-8 px-5 py-[50px] sm:gap-10 sm:p-[50px] xl:grid-cols-[minmax(0,420px)_minmax(0,594px)] xl:justify-between">
             <div>
-              <h2 className="text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[48px] sm:leading-[1.05] lg:text-[52px]">
+              <h2 className="text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.05] lg:text-[52px]">
                 Frequently Asked Questions
               </h2>
             </div>

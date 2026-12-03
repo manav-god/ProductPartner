@@ -1,7 +1,9 @@
 import { Inter, JetBrains_Mono } from "next/font/google";
 import Image from "next/image";
 import { FillButton } from "@/components/FillButton";
+import { IndustryStorySection, IndustryWhyCta } from "@/components/industries/IndustryStorySection";
 import { FaqList } from "@/components/services/SmoothFaq";
+import type { IndustryStory } from "@/lib/industries/types";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -54,20 +56,38 @@ const steps = [
   },
 ];
 
-const capabilities = [
-  {
-    title: "Product Development",
-    body: "Custom web and mobile products planned with long-term scalability in mind.",
-  },
-  {
-    title: "Fractional Product Leadership",
-    body: "Product advisory and leadership alongside your existing technology team.",
-  },
-  {
-    title: "Product Marketing",
-    body: "B2B SEO and AI search visibility to help the right buyers discover your business.",
-  },
-];
+const story: IndustryStory = {
+  heading: "More Orders Should Mean More Growth. Not More Complexity.",
+  paragraphs: [
+    "Running an ecommerce business is about more than listing products and accepting payments. Behind every successful order are inventory updates, customer interactions, fulfilment, payments, and countless operational decisions.",
+    "But as your business grows, things can get complicated.",
+  ],
+  points: [
+    "Customers leave their carts before completing a purchase, and the reasons aren't always clear.",
+    "Inventory, orders, and customer information live across different systems.",
+    "Your team spends too much time handling repetitive tasks that could be better connected.",
+    "Your existing ecommerce platform struggles to support new features, business models, or growing customer demands.",
+  ],
+  bridge: "Your Ecommerce Technology Should Work as Hard as Your Business Does.",
+  cards: [
+    {
+      title: "Shopping Experiences That Feel Effortless",
+      body: "Create intuitive storefronts that help customers discover products, navigate easily, and complete purchases.",
+    },
+    {
+      title: "Operations That Stay Connected",
+      body: "Connect inventory, orders, payments, customer information, and fulfilment workflows.",
+    },
+    {
+      title: "Built Around Your Business Model",
+      body: "Develop custom functionality for your products, customers, marketplace requirements, and internal processes.",
+    },
+    {
+      title: "Ready for Your Next Stage of Growth",
+      body: "Build flexible ecommerce platforms that can evolve with new products, customers, integrations, and business opportunities.",
+    },
+  ],
+};
 
 function ArrowText({
   children,
@@ -98,19 +118,25 @@ export function EcommercePage({
         <div className="mx-auto grid w-full max-w-[1400px] items-center gap-8 px-5 py-14 sm:gap-10 sm:px-[50px] sm:py-20 lg:grid-cols-2 lg:gap-16 xl:py-24">
           <div className="min-w-0">
             <p className="text-[12px] font-semibold tracking-[0.14em] text-[#5e5c58] uppercase">
-              Ecommerce · Product Development
+              Ecommerce technology development
             </p>
             <h1 className="mt-5 w-full text-balance text-[32px] leading-[1.12] font-semibold tracking-[-0.04em] sm:text-[40px] sm:leading-[1.08] lg:text-[48px] lg:leading-[1.06] xl:text-[56px] xl:leading-[1.04]">
-              Ecommerce Products, Built to Grow.
+              Your Store Is Growing. Is Your Technology Keeping Up?
             </h1>
-            <p className="mt-6 text-[16px] leading-[1.7] text-[#45433f] sm:text-[18px]">
-              We partner with ecommerce founders and businesses to plan, build and scale digital commerce
-              experiences. From custom ecommerce websites to tailored platforms and applications, we bring product
-              thinking and engineering together to build technology that lasts.
-            </p>
+            <div className="mt-6 grid gap-4">
+              <p className="text-[16px] leading-[1.7] text-[#45433f] sm:text-[18px]">
+                More customers, more orders, more moving parts. We build custom ecommerce websites, platforms, and
+                applications that help businesses simplify operations, create better shopping experiences, and grow
+                without technology getting in the way.
+              </p>
+              <p className="text-[16px] leading-[1.7] text-[#45433f] sm:text-[18px]">
+                From custom ecommerce development to connected digital commerce platforms, Product Partner helps
+                turn your business requirements into scalable products.
+              </p>
+            </div>
             <div className="mt-8 flex w-full flex-col items-start gap-3 sm:flex-row sm:flex-wrap">
               <FillButton href="/contact" variant="orange-white" className={buttonClass}>
-                Let&apos;s Build Together
+                Map Your Ecommerce Roadmap
               </FillButton>
             </div>
           </div>
@@ -125,6 +151,8 @@ export function EcommercePage({
           />
         </div>
       </section>
+
+      <IndustryStorySection story={story} />
 
       <section className="bg-white">
         <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
@@ -211,53 +239,72 @@ export function EcommercePage({
 
       <section className="bg-[#f4f3ef]">
         <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
-          <h2 className="w-full text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.08]">
-            A Product Partner, Not Just a Development Vendor
+          <p className="text-[12px] font-semibold tracking-[0.14em] text-[#6a6864] uppercase">
+            Why choose Product Partner
+          </p>
+          <h2 className="mt-3 w-full text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.08]">
+            Because Your Ecommerce Business Deserves More Than Just Another Online Store.
           </h2>
-          <div className="mt-6 grid w-full gap-4">
-            <ArrowText>What makes Product Partner different is how we work.</ArrowText>
-            <ArrowText>We bring three complementary capabilities together:</ArrowText>
+          <div className="mt-6 grid w-full max-w-[860px] gap-4">
+            <p className="text-[16px] leading-[1.7] text-[#45433f] sm:text-[18px]">
+              Getting a store online is one thing. Building a commerce experience that works for your customers and
+              your business is another.
+            </p>
+            <p className="text-[16px] leading-[1.7] text-[#45433f] sm:text-[18px]">
+              As an ecommerce business grows, so do the moving parts. More products, more orders, inventory
+              management, payment workflows, customer expectations, fulfilment, and integrations can quickly make
+              things complicated.
+            </p>
+            <p className="text-[16px] leading-[1.7] text-[#45433f] sm:text-[18px]">
+              You need an ecommerce development partner who looks beyond the storefront and understands the
+              business behind every transaction.
+            </p>
           </div>
-          <ul className="mt-8 grid gap-4 sm:mt-12 md:grid-cols-3">
-            {capabilities.map((item) => (
-              <li key={item.title} className="rounded-[22px] bg-white px-5 py-6 sm:px-7 sm:py-7">
-                <h3 className="text-[22px] font-semibold tracking-[-0.03em]">{item.title}</h3>
-                <p className="mt-3 text-[15px] leading-[1.6] text-[#45433f]">{item.body}</p>
+          <h3 className="mt-12 text-[24px] font-semibold tracking-[-0.03em] sm:text-[32px]">
+            Why Work With Product Partner for Custom Ecommerce Development?
+          </h3>
+          <ul className="mt-8 grid gap-4 md:grid-cols-2">
+            {[
+              [
+                "We think about your customers and your operations together.",
+                "A great shopping experience shouldn't come at the cost of complicated backend operations. We consider the customer journey alongside inventory, orders, payments, and fulfilment when shaping your ecommerce product.",
+              ],
+              [
+                "Your business model should shape your platform.",
+                "Whether you're building a D2C store, B2B ecommerce platform, or multi-vendor marketplace, your product needs to support the way you sell. We focus on custom functionality that fits your business requirements instead of forcing you into a predefined setup.",
+              ],
+              [
+                "We don't assume every problem needs a complete rebuild.",
+                "Sometimes you need a new ecommerce platform. Sometimes the right answer is improving your existing website, adding integrations, or developing a specific feature. We consider the practical options before recommending a direction.",
+              ],
+              [
+                "We build with your next stage in mind.",
+                "Your ecommerce needs today may look very different as your catalogue, customer base, and order volume change. We consider flexibility, maintainability, and future functionality when developing custom ecommerce solutions.",
+              ],
+            ].map(([title, body]) => (
+              <li key={title} className="rounded-[22px] bg-white px-5 py-6 sm:px-7 sm:py-7">
+                <h3 className="text-[20px] font-semibold tracking-[-0.03em]">{title}</h3>
+                <p className="mt-3 text-[15px] leading-[1.6] text-[#45433f]">{body}</p>
               </li>
             ))}
           </ul>
-          <div className="mt-8 grid w-full gap-4">
-            <ArrowText>
-              You work directly with a team that values communication, transparency and shared ownership.
-            </ArrowText>
-            <ArrowText>
-              We believe people don&apos;t work with organisations; people work with people.
-            </ArrowText>
-          </div>
         </div>
       </section>
 
       <section className="canvas-dots">
         <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
-          <h2 className="w-full text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.08]">
-            Let&apos;s Build Your Next Ecommerce Product
+            <h2 className="w-full text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.08]">
+            Let&apos;s Build an Ecommerce Experience That Works Beyond the Storefront.
           </h2>
           <div className="mt-6 grid w-full gap-4">
             <ArrowText>
-              Whether you&apos;re starting an ecommerce business, expanding an existing platform or exploring a
-              custom digital solution, the first step is understanding what you want to build.
-            </ArrowText>
-            <ArrowText>
-              Let&apos;s discuss your idea, identify the gaps and explore how the right technology can move your
-              business forward.
+              Thinking about launching an online store, developing a custom ecommerce platform, or improving an
+              existing shopping experience? Let&apos;s discuss your business goals and the technology that can
+              support them.
             </ArrowText>
             <ArrowText>Product Partner – A studio built for partners, by partners.</ArrowText>
           </div>
-          <div className="mt-7">
-            <FillButton href="/contact" variant="orange-white" className={buttonClass}>
-              Book Your Free 45-Minute Workshop
-            </FillButton>
-          </div>
+          <IndustryWhyCta cta={{ label: "Let's Talk Ecommerce", href: "/contact" }} />
         </div>
       </section>
 

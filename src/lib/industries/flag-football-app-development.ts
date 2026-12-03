@@ -9,13 +9,14 @@ export const flagFootballAppDevelopment: IndustryPageData = {
   title: "Custom Flag Football App Development for Leagues, Teams, Clubs and Organizations",
   description:
     "Build custom flag football apps for leagues, teams, clubs and organizations. Product Partner plans and develops registration, scheduling and tournament platforms.",
-  pill: "Build a flag football app that connects your players, coaches and administrators while simplifying league operations.",
+  pill: "",
+  hook: "Every League Plays Differently. Your App Should Know the Rules.",
   heading: "Custom Flag Football App Development for Leagues, Teams, Clubs and Organizations",
   ledes: [
-    "Product Partner helps sports organizations and entrepreneurs plan and develop custom flag football platforms—from player registration and team management to league scheduling, tournament operations and game-day experiences.",
-    "Whether you are launching a new flag football league, managing multiple teams or building a digital product for the growing flag football market, we help turn your idea into a working product.",
+    "From player registration and team assignments to game-day scoring and tournament brackets, flag football organizations need technology that understands their competition formats.",
+    "Product Partner develops custom flag football apps that connect players, coaches, parents, league administrators, and tournament organizers through one digital platform.",
   ],
-  primaryCta: { label: "Book a Free 45-Minute Workshop", href: "/contact" },
+  primaryCta: { label: "Book a Flag Football App Discovery Call", href: "/contact" },
   secondaryCta: { label: "Explore Our Work", href: "#work" },
   keywords: [
     "Custom sports product development for youth leagues, high school programs, tournament organizers, coaches and sports businesses across the USA.",
@@ -24,6 +25,37 @@ export const flagFootballAppDevelopment: IndustryPageData = {
     label: "Flag football application",
     items: ["Player registration", "Team management", "League scheduling", "Tournament operations", "Game-day experiences"],
     caption: "Custom flag football software across web and mobile, for leagues, teams and coaches.",
+  },
+  story: {
+    "heading": "Managing a Flag Football League? The Details Can Add Up Fast.",
+    "paragraphs": [
+      "You've got players registering, teams forming, age divisions to organize, coaches to coordinate, and games to schedule. Then there are tournament brackets, field assignments, score updates, and parents looking for the latest information.",
+      "And not every league plays the same format.",
+      "A youth 5v5 competition, a high school 7v7 program, and an adult recreational league can all have different requirements. Your software needs to account for those differences."
+    ],
+    "cards": [
+      {
+        "title": "Player registration and eligibility",
+        "body": "Organize enrollment, age groups, waivers, player details, and team assignments."
+      },
+      {
+        "title": "League and team management",
+        "body": "Manage rosters, coaches, divisions, fixtures, and standings."
+      },
+      {
+        "title": "Tournament coordination",
+        "body": "Handle brackets, seeding, field assignments, match schedules, and results."
+      },
+      {
+        "title": "Game-day information",
+        "body": "Support scorekeeping, play-by-play, player statistics, and match updates."
+      },
+      {
+        "title": "Parent and coach communication",
+        "body": "Make schedules, announcements, team information, and participant updates easier to access."
+      }
+    ],
+    "close": "A flag football platform should help your organization manage the entire season—not just record the final score."
   },
   intro: {
     heading: "What Is Custom Flag Football App Development?",
@@ -372,55 +404,41 @@ export const flagFootballAppDevelopment: IndustryPageData = {
     note: "These examples demonstrate adjacent sports product and technology experience. They should not be interpreted as completed flag-football-specific deployments or evidence of existing NFL FLAG, USA Football, NFHS, MaxPreps or registration-provider integrations.",
   },
   why: {
-    heading: "Why Choose Product Partner for Flag Football App Development?",
-    intro: [
-      "Choosing a development partner is a product decision. You need a team that understands your organization, can translate operational requirements into a workable product and can stay aligned with your goals beyond the first release.",
+    "heading": "5v5, 7v7, Youth or Adult. We Know Your Flag Football Platform Can't Be One-Size-Fits-All.",
+    "intro": [
+      "The rules and structure of a flag football competition influence how the software should work. Product Partner considers the differences between formats, participants, and league operations when developing custom flag football applications."
     ],
-    items: [
+    "items": [
       {
-        title: "Product thinking from day one",
-        paragraphs: [
-          "We approach development as product building—not simply a list of features. We help define the users, problems, priorities and product roadmap before development begins.",
-        ],
+        "title": "Competition Rules Are Part of the Product Architecture",
+        "paragraphs": [
+          "Different formats can require different field configurations, roster limits, game clocks, scoring rules, penalties, and overtime workflows. We consider these requirements when planning your platform."
+        ]
       },
       {
-        title: "Designed around flag football workflows",
-        paragraphs: [
-          "We consider the requirements of leagues, teams, tournaments and coaching programs, including different competition formats and user roles.",
-        ],
+        "title": "Registration Needs to Connect With Eligibility",
+        "paragraphs": [
+          "Age groups, player assignments, waivers, team enrollment, and eligibility records should work together. We consider these workflows rather than treating registration as an isolated form."
+        ]
       },
       {
-        title: "Connected product experiences",
-        paragraphs: [
-          "We consider the complete ecosystem: player apps, coach tools, administrative dashboards, websites and backend systems. Each part should work together around the same operating model.",
-        ],
+        "title": "Game-Day Features Need to Reflect the Action",
+        "paragraphs": [
+          "Scorekeeping and player statistics may include passing, rushing, receiving, touchdowns, interceptions, and flag pulls. We consider which game events and statistics are relevant to your chosen ruleset."
+        ]
       },
       {
-        title: "Clear scope and practical delivery",
-        paragraphs: [
-          "Our four-step process starts with a free 45-minute workshop, followed by a plain-language scope, short development cycles and a full handover at launch.",
-        ],
-      },
-      {
-        title: "Relevant sports technology experience",
-        paragraphs: [
-          "Our work across league management, multi-tenant platforms, sports coaching and marketplaces provides useful experience for organizations planning a flag football product.",
-        ],
-      },
-      {
-        title: "Product leadership when you need it",
-        paragraphs: [
-          "Through fractional product leadership, we can work alongside your team as a product advisor or embedded CTO/CPO, supporting decisions from roadmap planning to release.",
-        ],
-      },
-      {
-        title: "A partner beyond the first launch",
-        paragraphs: [
-          "A product’s requirements change as leagues grow and users adopt new workflows. We can continue supporting product development and improvements after the initial release.",
-        ],
-      },
+        "title": "Every Participant Needs the Right Information",
+        "paragraphs": [
+          "Coaches, players, parents, officials, and league administrators have different responsibilities. We plan the relevant access and user experiences around those roles."
+        ]
+      }
     ],
-    close: "Product Partner is a product studio based in India and the United Kingdom, founded by Manav Shah.",
+    "close": "Ready to Build a Flag Football App Around Your Rules?",
+    "cta": {
+      "label": "Plan My Flag Football App",
+      "href": "/contact"
+    }
   },
   cost: {
     heading: "How Much Does It Cost to Develop a Flag Football App?",

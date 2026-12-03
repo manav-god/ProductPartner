@@ -2,7 +2,9 @@ import { Inter, JetBrains_Mono } from "next/font/google";
 import Image from "next/image";
 import Link from "next/link";
 import { FillButton } from "@/components/FillButton";
+import { IndustryStorySection, IndustryWhyCta } from "@/components/industries/IndustryStorySection";
 import { FaqList } from "@/components/services/SmoothFaq";
+import type { IndustryStory } from "@/lib/industries/types";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -83,28 +85,37 @@ const steps = [
   },
 ];
 
-const reasons = [
-  {
-    title: "Product thinking before development",
-    body: "We start by understanding the operational problem and the business outcome your software needs to support.",
-  },
-  {
-    title: "Built around your logistics workflows",
-    body: "Your business model, users, shipment processes, and existing systems shape the product scope.",
-  },
-  {
-    title: "Clear and reviewable development",
-    body: "Work progresses in focused modules, giving you visibility and opportunities to provide feedback.",
-  },
-  {
-    title: "Integration-aware planning",
-    body: "We consider how your platform may connect with carrier systems, GPS and telematics providers, ERP, WMS, payment services, and other relevant tools.",
-  },
-  {
-    title: "A partner beyond the first release",
-    body: "From product discovery to launch and future improvements, we can support the product journey as your requirements evolve.",
-  },
-];
+const story: IndustryStory = {
+  heading: "Too Many Moving Parts? Your Logistics Software Should Bring Them Together.",
+  paragraphs: [
+    "Running a logistics business means keeping shipments, drivers, vehicles, warehouses, and customers moving in sync. But when everything runs on disconnected tools and manual updates, even a routine delivery can become complicated.",
+  ],
+  points: [
+    "Your operations team is constantly chasing shipment updates across different platforms.",
+    "Dispatchers spend valuable time coordinating drivers, vehicles, and delivery schedules manually.",
+    "Limited shipment visibility makes it harder to respond when delays or unexpected changes occur.",
+    "As orders, customers, and delivery locations increase, managing everything becomes more complicated.",
+  ],
+  bridge: "Your Logistics Operations Deserve a Better-Connected System.",
+  cards: [
+    {
+      title: "One View of Your Operations",
+      body: "Bring shipments, fleet activity, dispatch, and delivery information into a more connected platform.",
+    },
+    {
+      title: "Smarter Fleet and Dispatch Management",
+      body: "Simplify driver coordination, vehicle tracking, route planning, and daily dispatch workflows.",
+    },
+    {
+      title: "Visibility Beyond the Warehouse",
+      body: "Connect shipment milestones, carrier updates, and delivery information to help teams understand what's happening.",
+    },
+    {
+      title: "Built Around Your Business Model",
+      body: "Develop custom logistics software that fits your workflows, integrations, and operational requirements.",
+    },
+  ],
+};
 
 export function LogisticsTechPage({
   faqs,
@@ -116,27 +127,26 @@ export function LogisticsTechPage({
       <section className="canvas-dots">
         <div className="mx-auto grid w-full max-w-[1400px] items-center gap-8 px-5 py-14 sm:gap-10 sm:px-[50px] sm:py-20 lg:grid-cols-2 lg:gap-16 xl:py-24">
           <div className="min-w-0">
-            <h1 className="w-full text-balance text-[32px] leading-[1.12] font-semibold tracking-[-0.04em] sm:text-[40px] sm:leading-[1.08] lg:text-[48px] lg:leading-[1.06] xl:text-[56px] xl:leading-[1.04]">
-              Logistics &amp; Transportation Technology Solutions
+            <p className="text-[12px] font-semibold tracking-[0.14em] text-[#5e5c58] uppercase">
+              Logistics &amp; transportation technology
+            </p>
+            <h1 className="mt-5 w-full text-balance text-[32px] leading-[1.12] font-semibold tracking-[-0.04em] sm:text-[40px] sm:leading-[1.08] lg:text-[48px] lg:leading-[1.06] xl:text-[56px] xl:leading-[1.04]">
+              Your Business Moves Fast. Your Technology Should Keep Up.
             </h1>
             <div className="mt-6 grid gap-4">
               <p className="text-[16px] leading-6 text-[#45433f] sm:text-[18px] sm:leading-[1.6]">
-                Build smarter logistics operations with custom software designed for the way your business moves.
+                Managing shipments, fleets, deliveries, and supply chains shouldn&apos;t mean juggling disconnected
+                systems. We build custom logistics software that connects your operations, improves visibility, and
+                helps your business move forward.
               </p>
               <p className="text-[16px] leading-6 text-[#45433f] sm:text-[18px] sm:leading-[1.6]">
-                Product Partner helps logistics companies, freight businesses, transportation providers, and supply
-                chain organisations plan, design, and develop digital products that connect operations, improve
-                visibility, and support better business decisions.
-              </p>
-              <p className="text-[16px] leading-6 text-[#45433f] sm:text-[18px] sm:leading-[1.6]">
-                From transportation management systems and freight brokerage platforms to fleet management, route
-                optimization, and last-mile delivery applications, we turn complex operational requirements into
-                practical software solutions.
+                From transportation management systems to fleet and delivery applications, Product Partner turns
+                complex logistics requirements into practical digital products.
               </p>
             </div>
             <div className="mt-8">
               <FillButton href="/contact" variant="orange-white" className={buttonClass}>
-                Discuss Your Logistics Software Project
+                Map Your Logistics Roadmap
               </FillButton>
             </div>
           </div>
@@ -151,6 +161,8 @@ export function LogisticsTechPage({
           />
         </div>
       </section>
+
+      <IndustryStorySection story={story} />
 
       <section className="bg-white">
         <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
@@ -265,17 +277,61 @@ export function LogisticsTechPage({
 
       <section className="bg-[#f4f3ef]">
         <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
-          <h2 className="w-full text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.08]">
-            Why Choose Product Partner?
+          <p className="text-[12px] font-semibold tracking-[0.14em] text-[#6a6864] uppercase">
+            Why choose Product Partner
+          </p>
+          <h2 className="mt-3 w-full text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.08]">
+            Because We Know Logistics Doesn&apos;t Wait for Technology to Catch Up.
           </h2>
-          <ul className="mt-8 grid gap-4 sm:mt-12 md:grid-cols-2">
-            {reasons.map((reason) => (
-              <li key={reason.title} className="rounded-[22px] bg-white px-5 py-6 sm:px-7 sm:py-7">
-                <h3 className="text-[20px] font-semibold tracking-[-0.03em]">{reason.title}</h3>
-                <p className="mt-3 text-[15px] leading-[1.6] text-[#45433f]">{reason.body}</p>
+          <div className="mt-6 grid w-full max-w-[860px] gap-4">
+            <p className="text-[16px] leading-[1.7] text-[#45433f] sm:text-[18px]">
+              A delayed update, a missed handover, or a disconnected system can affect an entire operation.
+            </p>
+            <p className="text-[16px] leading-[1.7] text-[#45433f] sm:text-[18px]">
+              When you&apos;re managing vehicles, drivers, shipments, warehouses, carriers, and delivery schedules,
+              even a small gap in information can create more work for your team.
+            </p>
+            <p className="text-[16px] leading-[1.7] text-[#45433f] sm:text-[18px]">
+              You need more than logistics software developers. You need a partner who understands how these moving
+              parts depend on each other and can help turn operational complexity into practical technology.
+            </p>
+          </div>
+          <h3 className="mt-12 text-[24px] font-semibold tracking-[-0.03em] sm:text-[32px]">
+            What Makes Product Partner a Strong Partner for Logistics Software Development?
+          </h3>
+          <ul className="mt-8 grid gap-4 md:grid-cols-2">
+            {[
+              [
+                "We understand that every logistics operation is different.",
+                "A freight business doesn't operate like a fleet management company or a last-mile delivery provider. We consider your business model, operational structure, and workflows before recommending the right software solution.",
+              ],
+              [
+                "We think about the entire journey, not just one screen.",
+                "From order allocation and dispatch to shipment tracking and proof of delivery, logistics software needs to support connected activities. We consider how information moves between teams, systems, and operational stages.",
+              ],
+              [
+                "We take existing technology into account.",
+                "Your business may already use GPS tools, ERP software, warehouse systems, or carrier platforms. We consider the available integration options and technical dependencies rather than treating your new product as an isolated system.",
+              ],
+              [
+                "We build for the way operations change.",
+                "New delivery routes, additional vehicles, more shipments, and changing customer requirements can introduce new software needs. We consider flexibility and future functionality so your platform can evolve with your operations.",
+              ],
+            ].map(([title, body]) => (
+              <li key={title} className="rounded-[22px] bg-white px-5 py-6 sm:px-7 sm:py-7">
+                <h3 className="text-[20px] font-semibold tracking-[-0.03em]">{title}</h3>
+                <p className="mt-3 text-[15px] leading-[1.6] text-[#45433f]">{body}</p>
               </li>
             ))}
           </ul>
+          <h3 className="mt-10 text-[24px] font-semibold tracking-[-0.03em] sm:text-[32px]">
+            Let&apos;s Get Your Logistics Technology Moving in the Right Direction.
+          </h3>
+          <p className="mt-4 max-w-[860px] text-[16px] leading-[1.7] text-[#45433f] sm:text-[18px]">
+            Planning a fleet management platform, transportation management system, or custom logistics application?
+            Let&apos;s discuss the challenges your team faces and what better technology could look like.
+          </p>
+          <IndustryWhyCta cta={{ label: "Let's Talk Logistics Tech", href: "/contact" }} />
         </div>
       </section>
 

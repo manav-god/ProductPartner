@@ -9,18 +9,47 @@ export const healthcareInteroperability: IndustryPageData = {
   title: "Custom Healthcare Interoperability Software Development",
   description:
     "Build custom healthcare interoperability software with Product Partner. We develop FHIR applications, healthcare APIs and connected platforms for healthtech companies.",
-  pill: "Connect healthcare systems, make data more accessible and build better digital health experiences.",
+  pill: "",
+  hook: "Healthcare Data Shouldn't Get Lost Between Systems.",
   heading: "Custom Healthcare Interoperability Software Development",
   ledes: [
-    "Product Partner helps healthcare businesses and healthtech companies develop custom interoperability software, FHIR-based applications, healthcare APIs and connected platforms.",
+    "Connect healthcare applications, exchange clinical information, and make data more accessible with custom interoperability software.",
+    "Product Partner develops healthcare APIs, FHIR-based applications, and HL7 integration solutions that help healthcare businesses connect existing systems and build more connected digital health products.",
   ],
-  primaryCta: { label: "Book a Free 45-Minute Workshop", href: "/contact" },
+  primaryCta: { label: "Book an Interoperability Discovery Call", href: "/contact" },
   secondaryCta: { label: "Explore Our Work", href: "#work" },
   keywords: [],
   heroCard: {
     label: "Healthcare interoperability",
     items: ["FHIR applications", "Healthcare APIs", "HL7 integration", "Connected platforms"],
     caption: "Software that connects EHRs, laboratories, hospitals and digital health applications.",
+  },
+  story: {
+    "heading": "Does Your Team Still Have to Jump Between Systems to Find the Right Information?",
+    "paragraphs": [
+      "Patient information may sit in an EHR. Test results come from a laboratory system. Medication details live elsewhere. And when another application needs that information, teams can end up dealing with manual data entry, mismatched formats, or incomplete records.",
+      "This is where healthcare interoperability becomes important.",
+      "The goal isn't simply to connect two applications. It's to make sure information can be exchanged, understood, and used appropriately by the systems and people that need it."
+    ],
+    "cards": [
+      {
+        "title": "Connect different healthcare systems",
+        "body": "Support integrations between EHRs, EMRs, laboratories, pharmacies, hospitals, and digital health applications."
+      },
+      {
+        "title": "Work with healthcare data standards",
+        "body": "Build around relevant HL7 v2 messaging, FHIR resources, CDA, and DICOM requirements."
+      },
+      {
+        "title": "Make inconsistent data easier to work with",
+        "body": "Use mapping, transformation, terminology, and validation workflows to handle differences between systems."
+      },
+      {
+        "title": "Support more connected applications",
+        "body": "Develop healthcare APIs, data exchange platforms, patient data aggregation tools, and provider dashboards."
+      }
+    ],
+    "close": "The right healthcare interoperability solution should fit your existing technology environment instead of creating another disconnected layer."
   },
   intro: {
     heading: "What Is Healthcare Interoperability Software Development?",
@@ -124,29 +153,41 @@ export const healthcareInteroperability: IndustryPageData = {
     note: "These demonstrate adjacent product development experience, not completed healthcare interoperability deployments or verified FHIR/HL7 integrations.",
   },
   why: {
-    heading: "Why Choose Product Partner?",
-    items: [
-      {
-        title: "Product-first approach",
-        paragraphs: ["Define the business problem and product roadmap before development."],
-      },
-      {
-        title: "Connected experiences",
-        paragraphs: ["Plan applications, dashboards, APIs and backend workflows together."],
-      },
-      {
-        title: "Clear scope",
-        paragraphs: ["Understand integration requirements and dependencies before building."],
-      },
-      {
-        title: "Collaborative delivery",
-        paragraphs: ["Review modules in short development cycles."],
-      },
-      {
-        title: "Long-term partnership",
-        paragraphs: ["Continue developing and improving the product after launch."],
-      },
+    "heading": "Connecting Healthcare Systems Takes More Than Making APIs Talk.",
+    "intro": [
+      "A successful interoperability product needs to account for the systems involved, the structure of their data, and the meaning of the information being exchanged. That's where thoughtful product and integration planning matters."
     ],
+    "items": [
+      {
+        "title": "We Think About the Data Exchange, Not Just the Connection",
+        "paragraphs": [
+          "An API connection is only one part of interoperability. We consider data mapping, terminology, resource structures, validation, and how information is used after it reaches the receiving system."
+        ]
+      },
+      {
+        "title": "Experience-Oriented Thinking Across HL7 and FHIR Requirements",
+        "paragraphs": [
+          "Whether your product needs HL7 v2 messaging, FHIR REST APIs, CDA document exchange, or DICOM-related workflows, we consider the appropriate standards and implementation requirements for the use case."
+        ]
+      },
+      {
+        "title": "Legacy and Modern Systems Need to Work Together",
+        "paragraphs": [
+          "Healthcare environments often combine older platforms with newer applications. We consider supported interfaces, transformation layers, vendor dependencies, and practical integration options."
+        ]
+      },
+      {
+        "title": "We Consider the Full Application Around the Integration",
+        "paragraphs": [
+          "A healthcare integration platform may also need monitoring dashboards, error handling, access permissions, administrative tools, and clear data exchange visibility. We consider these product requirements alongside the technical connections."
+        ]
+      }
+    ],
+    "close": "Let's Connect the Systems Behind Your Healthcare Product. Planning a FHIR integration platform, healthcare API, or custom data exchange solution? Let's discuss your technical environment and integration goals.",
+    "cta": {
+      "label": "Discuss My Integration Project",
+      "href": "/contact"
+    }
   },
   cost: {
     heading: "How Much Does Healthcare Interoperability Software Development Cost?",

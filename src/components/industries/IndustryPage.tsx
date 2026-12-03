@@ -1,5 +1,6 @@
 import { Inter, JetBrains_Mono } from "next/font/google";
 import { FillButton } from "@/components/FillButton";
+import { IndustryStorySection, IndustryWhyCta } from "@/components/industries/IndustryStorySection";
 import { FaqList } from "@/components/services/SmoothFaq";
 import type { IndustryCta, IndustryPageData } from "@/lib/industries/types";
 
@@ -52,15 +53,43 @@ function ArrowText({
   );
 }
 
+function WhyClose({ close }: { close: string }) {
+  const split = close.match(/^(Let's|Ready to|Have a|Build a) ([^.]{8,80})\. (.+)$/);
+  if (!split) {
+    return (
+      <div className="mt-8">
+        <ArrowText>{close}</ArrowText>
+      </div>
+    );
+  }
+
+  return (
+    <div className="mt-10">
+      <h3 className="text-[24px] font-semibold tracking-[-0.03em] sm:text-[32px]">
+        {split[1]} {split[2]}.
+      </h3>
+      <div className="mt-4">
+        <ArrowText>{split[3]}</ArrowText>
+      </div>
+    </div>
+  );
+}
+
 export function IndustryPage({ page }: { page: IndustryPageData }) {
   return (
     <div className={`${inter.className} bg-white text-[#0e0e0e]`}>
       <section className="canvas-dots">
         <div className="mx-auto w-full max-w-[1400px] px-5 py-[72px] sm:px-[50px] sm:py-[110px]">
-          <p className="inline-flex max-w-full rounded-full border border-[rgba(14,14,14,0.12)] bg-white px-4 py-2 text-[12px] font-semibold tracking-[0.12em] text-[#6a6864] uppercase">
-            {page.pill}
-          </p>
-          <h1 className="mt-6 w-full text-[32px] leading-[1.08] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.05] lg:text-[60px] xl:text-[68px] xl:leading-[1.02]">
+          {page.hook ? (
+            <p className="max-w-[18em] text-[22px] leading-[1.3] font-semibold tracking-[-0.03em] sm:text-[28px]">
+              {page.hook}
+            </p>
+          ) : page.pill ? (
+            <p className="inline-flex max-w-full rounded-full border border-[rgba(14,14,14,0.12)] bg-white px-4 py-2 text-[12px] font-semibold tracking-[0.12em] text-[#6a6864] uppercase">
+              {page.pill}
+            </p>
+          ) : null}
+          <h1 className="mt-5 w-full text-[32px] leading-[1.08] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.05] lg:text-[60px] xl:text-[68px] xl:leading-[1.02]">
             {page.heading}
           </h1>
           <div className="mt-7 grid w-full gap-4">
@@ -93,6 +122,8 @@ export function IndustryPage({ page }: { page: IndustryPageData }) {
           </div>
         </div>
       </section>
+
+      {page.story ? <IndustryStorySection story={page.story} /> : null}
 
       <section className="bg-white">
         <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
@@ -339,7 +370,12 @@ export function IndustryPage({ page }: { page: IndustryPageData }) {
 
       <section className="bg-[#f4f3ef]">
         <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
-          <SectionTitle>{page.why.heading}</SectionTitle>
+          <p className="text-[12px] font-semibold tracking-[0.14em] text-[#6a6864] uppercase">
+            Why choose Product Partner
+          </p>
+          <div className="mt-3">
+            <SectionTitle>{page.why.heading}</SectionTitle>
+          </div>
           {page.why.intro && page.why.intro.length > 0 ? (
             <div className="mt-6 grid w-full gap-4">
               {page.why.intro.map((paragraph) => (
@@ -361,11 +397,8 @@ export function IndustryPage({ page }: { page: IndustryPageData }) {
               </li>
             ))}
           </ul>
-          {page.why.close ? (
-            <div className="mt-8">
-              <ArrowText>{page.why.close}</ArrowText>
-            </div>
-          ) : null}
+          {page.why.close ? <WhyClose close={page.why.close} /> : null}
+          {page.why.cta ? <IndustryWhyCta cta={page.why.cta} /> : null}
         </div>
       </section>
 

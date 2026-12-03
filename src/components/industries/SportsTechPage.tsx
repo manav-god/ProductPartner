@@ -2,7 +2,9 @@ import { Inter, JetBrains_Mono } from "next/font/google";
 import Image from "next/image";
 import Link from "next/link";
 import { FillButton } from "@/components/FillButton";
+import { IndustryStorySection, IndustryWhyCta } from "@/components/industries/IndustryStorySection";
 import { FaqList } from "@/components/services/SmoothFaq";
+import type { IndustryStory } from "@/lib/industries/types";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -60,6 +62,38 @@ const solutions = [
   },
 ];
 
+const story: IndustryStory = {
+  heading: "You Know the Game. But Is Your Technology Keeping Up?",
+  paragraphs: [
+    "Managing a sports organisation involves more than what's happening on the field. Behind every competition are registrations, team coordination, fixtures, results, and countless moving parts.",
+  ],
+  points: [
+    "Your team spends too much time managing operations instead of focusing on the game.",
+    "Player registrations, schedules, and competition updates are scattered across different tools.",
+    "Generic sports software doesn't always fit the way your league or club operates.",
+    "As competitions grow, keeping everyone connected becomes harder.",
+  ],
+  bridge: "The Right Sports Technology Makes All the Difference.",
+  cards: [
+    {
+      title: "One Connected Platform",
+      body: "Bring teams, players, administrators, and competition activities together.",
+    },
+    {
+      title: "Built Around Your Sport",
+      body: "Create software that follows your competition formats, rules, and workflows.",
+    },
+    {
+      title: "Less Manual Work. Better Visibility.",
+      body: "Simplify registrations, scheduling, scoring, and everyday sports operations.",
+    },
+    {
+      title: "Ready for What's Next",
+      body: "Build a flexible digital foundation that can evolve as your sports organisation grows.",
+    },
+  ],
+};
+
 const steps = [
   {
     title: "Discover",
@@ -93,28 +127,25 @@ export function SportsTechPage({
       <section className="canvas-dots">
         <div className="mx-auto grid w-full max-w-[1400px] items-center gap-8 px-5 py-14 sm:gap-10 sm:px-[50px] sm:py-20 lg:grid-cols-2 lg:gap-16 xl:py-24">
           <div className="min-w-0">
-            <h1 className="w-full text-balance text-[32px] leading-[1.12] font-semibold tracking-[-0.04em] sm:text-[40px] sm:leading-[1.08] lg:text-[48px] lg:leading-[1.06] xl:text-[56px] xl:leading-[1.04]">
-              Sports Tech Solutions for Every Sport
+            <p className="text-[12px] font-semibold tracking-[0.14em] text-[#5e5c58] uppercase">
+              Sports technology development
+            </p>
+            <h1 className="mt-5 w-full text-balance text-[32px] leading-[1.12] font-semibold tracking-[-0.04em] sm:text-[40px] sm:leading-[1.08] lg:text-[48px] lg:leading-[1.06] xl:text-[56px] xl:leading-[1.04]">
+              The Game Is Complex. Your Technology Shouldn&apos;t Be.
             </h1>
             <div className="mt-6 grid gap-4">
               <p className="text-[16px] leading-6 text-[#45433f] sm:text-[18px] sm:leading-[1.6]">
-                Every sport has its own way of operating, competing, and engaging with players and fans. The
-                technology behind it should be designed around those unique requirements.
+                Running a sports league, club, or tournament means managing players, teams, schedules,
+                competitions, and fans. We build custom sports technology that brings it all together.
               </p>
               <p className="text-[16px] leading-6 text-[#45433f] sm:text-[18px] sm:leading-[1.6]">
-                At Product Partner, we build custom sports technology solutions for leagues, clubs, teams,
-                tournament organizers, and sports businesses. From sports management platforms and mobile
-                applications to competition management systems and digital experiences, we help transform sports
-                operations through technology.
-              </p>
-              <p className="text-[16px] leading-6 text-[#45433f] sm:text-[18px] sm:leading-[1.6]">
-                Explore our sport-specific software development capabilities and discover how we can help bring
-                your next SportsTech product to life.
+                From sports management platforms to mobile applications, Product Partner helps turn your sports
+                vision into scalable digital products.
               </p>
             </div>
             <div className="mt-8">
-              <FillButton href="#solutions" variant="orange-white" className={buttonClass}>
-                Explore Our Sports Tech Solutions
+              <FillButton href="/contact" variant="orange-white" className={buttonClass}>
+                Map Your Sports Tech Vision
               </FillButton>
             </div>
           </div>
@@ -129,6 +160,8 @@ export function SportsTechPage({
           />
         </div>
       </section>
+
+      <IndustryStorySection story={story} />
 
       <section id="solutions" className="scroll-mt-[120px] bg-white">
         <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
@@ -195,38 +228,64 @@ export function SportsTechPage({
 
       <section className="bg-[#f4f3ef]">
         <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
-          <h2 className="w-full text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.08]">
-            Why Choose Product Partner for Sports Tech Development?
+          <p className="text-[12px] font-semibold tracking-[0.14em] text-[#6a6864] uppercase">
+            Why choose Product Partner
+          </p>
+          <h2 className="mt-3 w-full text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.08]">
+            Because We Understand There&apos;s More to Sports Than the Game.
           </h2>
-          <div className="mt-6 grid w-full gap-4">
-            <p className="flex gap-4 text-[16px] leading-[1.7] text-[#45433f] sm:text-[18px]">
-              <span className="mt-[2px] shrink-0 text-[18px] leading-none text-[#ff5a1f]" aria-hidden="true">
-                →
-              </span>
-              <span className="min-w-0 flex-1">
-                We combine product thinking with software engineering to build digital solutions around the real
-                needs of sports organizations.
-              </span>
+          <div className="mt-6 grid w-full max-w-[860px] gap-4">
+            <p className="text-[16px] leading-[1.7] text-[#45433f] sm:text-[18px]">
+              Building sports technology isn&apos;t just about developing an app. It&apos;s about understanding
+              everything that happens behind the scenes.
             </p>
-            <p className="flex gap-4 text-[16px] leading-[1.7] text-[#45433f]">
-              <span className="mt-[2px] shrink-0 text-[18px] leading-none text-[#ff5a1f]" aria-hidden="true">
-                →
-              </span>
-              <span className="min-w-0 flex-1">
-                Our portfolio includes Liga D1, a soccer league website, app, and admin console, and Club Duelz, a
-                multi-sport competition and fan engagement platform.
-              </span>
+            <p className="text-[16px] leading-[1.7] text-[#45433f] sm:text-[18px]">
+              Running a league, managing a club, or organising a tournament comes with its own challenges. You
+              might be dealing with player registrations, changing schedules, team coordination, competition
+              rules, and communication across multiple groups.
             </p>
-            <p className="flex gap-4 text-[16px] leading-[1.7] text-[#45433f]">
-              <span className="mt-[2px] shrink-0 text-[18px] leading-none text-[#ff5a1f]" aria-hidden="true">
-                →
-              </span>
-              <span className="min-w-0 flex-1">
-                These projects reflect our understanding of the different workflows involved in building sports
-                technology products.
-              </span>
+            <p className="text-[16px] leading-[1.7] text-[#45433f] sm:text-[18px]">
+              You don&apos;t need another generic software solution. You need a technology partner who understands
+              how your sports business works and can turn those everyday challenges into a product that makes
+              sense.
             </p>
           </div>
+          <h3 className="mt-12 text-[24px] font-semibold tracking-[-0.03em] sm:text-[32px]">
+            What Makes Product Partner the Right Sports Technology Development Partner?
+          </h3>
+          <ul className="mt-8 grid gap-4 md:grid-cols-2">
+            {[
+              [
+                "We don't force your sport into a predefined system.",
+                "Every sport has different formats, rules, and management requirements. We take the time to understand how your organisation operates before shaping the right sports management software or application around it.",
+              ],
+              [
+                "Your product should work for everyone using it.",
+                "Administrators, coaches, players, teams, and fans don't need the same experience. We consider different user roles and build connected digital experiences that make sports platforms easier to use and manage.",
+              ],
+              [
+                "We think beyond the first version of your idea.",
+                "Maybe you need a simple tournament platform today, but your long-term vision includes league management, player profiles, live scoring, or a wider sports community. We consider where your product could go, not just what it needs right now.",
+              ],
+              [
+                "You stay involved in the decisions that matter.",
+                "We believe good partnerships are built on communication, honest discussions, and shared understanding. You'll have visibility into important product and technical decisions, along with ownership of your product and code.",
+              ],
+            ].map(([title, body]) => (
+              <li key={title} className="rounded-[22px] bg-white px-5 py-6 sm:px-7 sm:py-7">
+                <h3 className="text-[20px] font-semibold tracking-[-0.03em]">{title}</h3>
+                <p className="mt-3 text-[15px] leading-[1.6] text-[#45433f]">{body}</p>
+              </li>
+            ))}
+          </ul>
+          <h3 className="mt-10 text-[24px] font-semibold tracking-[-0.03em] sm:text-[32px]">
+            Let&apos;s Build Something That Moves Your Sports Business Forward.
+          </h3>
+          <p className="mt-4 max-w-[860px] text-[16px] leading-[1.7] text-[#45433f] sm:text-[18px]">
+            Have a sports app idea, a league management challenge, or an existing platform that needs improvement?
+            Let&apos;s talk about what you&apos;re trying to achieve.
+          </p>
+          <IndustryWhyCta cta={{ label: "Let's Talk SportsTech", href: "/contact" }} />
         </div>
       </section>
 

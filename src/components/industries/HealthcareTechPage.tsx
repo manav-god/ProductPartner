@@ -2,7 +2,9 @@ import { Inter, JetBrains_Mono } from "next/font/google";
 import Image from "next/image";
 import Link from "next/link";
 import { FillButton } from "@/components/FillButton";
+import { IndustryStorySection, IndustryWhyCta } from "@/components/industries/IndustryStorySection";
 import { FaqList } from "@/components/services/SmoothFaq";
+import type { IndustryStory } from "@/lib/industries/types";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -83,28 +85,37 @@ const steps = [
   },
 ];
 
-const reasons = [
-  {
-    title: "Product thinking before development",
-    body: "We focus on the problem your software needs to solve, not just the features on a requirements list.",
-  },
-  {
-    title: "Built around your workflows",
-    body: "Your organisation’s processes, users, and existing technology shape the product scope and development decisions.",
-  },
-  {
-    title: "Clear, reviewable development cycles",
-    body: "Work progresses in focused modules, giving you opportunities to review and provide feedback along the way.",
-  },
-  {
-    title: "A partner beyond the first release",
-    body: "From early product planning to launch and future improvements, we can support the product journey as your requirements develop.",
-  },
-  {
-    title: "A practical approach to ownership",
-    body: "Our delivery process includes an agreed code and account handover, so you have clarity over the product being built.",
-  },
-];
+const story: IndustryStory = {
+  heading: "Your Healthcare Team Has Enough to Manage. Your Technology Should Make It Easier.",
+  paragraphs: [
+    "Behind every patient interaction are appointments, medical records, billing, prescriptions, reports, and countless operational tasks. When these processes rely on disconnected systems, even simple workflows become complicated.",
+  ],
+  points: [
+    "Your team spends more time managing paperwork and repetitive tasks than improving operational efficiency.",
+    "Patient information is spread across different systems, making coordination more difficult.",
+    "Manual billing, appointment management, and reporting slow down everyday operations.",
+    "Existing software doesn't always match the way your healthcare organisation works.",
+  ],
+  bridge: "Healthcare Technology Should Bring Everything Closer Together.",
+  cards: [
+    {
+      title: "Connected Healthcare Workflows",
+      body: "Bring patient information, administrative processes, and operational systems together through integrated digital solutions.",
+    },
+    {
+      title: "Better Patient Experiences",
+      body: "Create intuitive applications and portals that make appointments, communication, and access to relevant health information easier.",
+    },
+    {
+      title: "Software That Fits Your Organisation",
+      body: "Build custom healthcare applications around your clinical workflows, business requirements, and existing systems.",
+    },
+    {
+      title: "Technology Ready to Evolve",
+      body: "Develop flexible healthcare platforms that can adapt as your services, teams, and operational requirements grow.",
+    },
+  ],
+};
 
 export function HealthcareTechPage({
   faqs,
@@ -116,32 +127,26 @@ export function HealthcareTechPage({
       <section className="canvas-dots">
         <div className="mx-auto grid w-full max-w-[1400px] items-center gap-8 px-5 py-14 sm:gap-10 sm:px-[50px] sm:py-20 lg:grid-cols-2 lg:gap-16 xl:py-24">
           <div className="min-w-0">
-            <h1 className="w-full text-balance text-[32px] leading-[1.12] font-semibold tracking-[-0.04em] sm:text-[40px] sm:leading-[1.08] lg:text-[48px] lg:leading-[1.06] xl:text-[56px] xl:leading-[1.04]">
-              Healthcare Technology Solutions
+            <p className="text-[12px] font-semibold tracking-[0.14em] text-[#5e5c58] uppercase">
+              Healthcare technology development
+            </p>
+            <h1 className="mt-5 w-full text-balance text-[32px] leading-[1.12] font-semibold tracking-[-0.04em] sm:text-[40px] sm:leading-[1.08] lg:text-[48px] lg:leading-[1.06] xl:text-[56px] xl:leading-[1.04]">
+              Healthcare Is About People. Your Technology Should Work for Them.
             </h1>
             <div className="mt-6 grid gap-4">
               <p className="text-[16px] leading-6 text-[#45433f] sm:text-[18px] sm:leading-[1.6]">
-                Build better healthcare experiences with technology designed around people, processes, and
-                connected care.
+                Managing patient care, clinical workflows, and healthcare operations shouldn&apos;t mean struggling
+                with disconnected systems. We build custom healthcare software that helps hospitals, clinics, and
+                digital health businesses create better-connected experiences.
               </p>
               <p className="text-[16px] leading-6 text-[#45433f] sm:text-[18px] sm:leading-[1.6]">
-                Product Partner helps healthcare organisations and digital health businesses plan, design, and
-                develop custom software solutions that support clinical workflows, administrative operations,
-                patient experiences, and data-driven decisions.
-              </p>
-              <p className="text-[16px] leading-6 text-[#45433f] sm:text-[18px] sm:leading-[1.6]">
-                From medical billing platforms and healthcare interoperability solutions to patient engagement
-                applications and laboratory management systems, we help turn complex healthcare requirements into
-                practical digital products.
-              </p>
-              <p className="text-[16px] leading-6 text-[#45433f] sm:text-[18px] sm:leading-[1.6]">
-                Have a healthcare product idea or an existing system to improve? Let&apos;s discuss your
-                requirements.
+                From healthcare management platforms to patient-facing applications, Product Partner turns complex
+                healthcare requirements into practical digital solutions.
               </p>
             </div>
             <div className="mt-8">
               <FillButton href="/contact" variant="orange-white" className={buttonClass}>
-                Discuss Your Healthcare Project
+                Discuss Your Healthcare Roadmap
               </FillButton>
             </div>
           </div>
@@ -156,6 +161,8 @@ export function HealthcareTechPage({
           />
         </div>
       </section>
+
+      <IndustryStorySection story={story} />
 
       <section className="bg-white">
         <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
@@ -287,17 +294,63 @@ export function HealthcareTechPage({
 
       <section className="bg-[#f4f3ef]">
         <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
-          <h2 className="w-full text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.08]">
-            Why Choose Product Partner?
+          <p className="text-[12px] font-semibold tracking-[0.14em] text-[#6a6864] uppercase">
+            Why choose Product Partner
+          </p>
+          <h2 className="mt-3 w-full text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.08]">
+            Because Healthcare Technology Should Make Work Easier, Not More Complicated.
           </h2>
-          <ul className="mt-8 grid gap-4 sm:mt-12 md:grid-cols-2">
-            {reasons.map((reason) => (
-              <li key={reason.title} className="rounded-[22px] bg-white px-5 py-6 sm:px-7 sm:py-7">
-                <h3 className="text-[20px] font-semibold tracking-[-0.03em]">{reason.title}</h3>
-                <p className="mt-3 text-[15px] leading-[1.6] text-[#45433f]">{reason.body}</p>
+          <div className="mt-6 grid w-full max-w-[860px] gap-4">
+            <p className="text-[16px] leading-[1.7] text-[#45433f] sm:text-[18px]">
+              Your healthcare team already has enough to think about. Your software shouldn&apos;t add to the
+              workload.
+            </p>
+            <p className="text-[16px] leading-[1.7] text-[#45433f] sm:text-[18px]">
+              From managing patient information and appointments to coordinating clinical teams, billing, and
+              connected systems, healthcare operations involve many moving parts.
+            </p>
+            <p className="text-[16px] leading-[1.7] text-[#45433f] sm:text-[18px]">
+              Choosing a healthcare software development company is about more than finding developers. It&apos;s
+              about finding a partner who understands the importance of reliable workflows, thoughtful user
+              experiences, and responsible technology decisions.
+            </p>
+          </div>
+          <h3 className="mt-12 text-[24px] font-semibold tracking-[-0.03em] sm:text-[32px]">
+            Why Do Healthcare Businesses Choose a Product-Focused Development Partner?
+          </h3>
+          <ul className="mt-8 grid gap-4 md:grid-cols-2">
+            {[
+              [
+                "We look at the people behind the workflows.",
+                "A patient, doctor, administrator, and laboratory professional all interact with healthcare technology differently. We consider their needs when shaping healthcare software, portals, and applications.",
+              ],
+              [
+                "We understand that disconnected systems create extra work.",
+                "Healthcare organisations often rely on multiple tools to manage their operations. We consider how your existing systems, data flows, and integration requirements fit together when planning connected healthcare solutions.",
+              ],
+              [
+                "We take sensitive information seriously.",
+                "Healthcare products require careful consideration of data access, permissions, security, and applicable privacy obligations. These aren't details to leave until the end of development. They need to be considered as part of the product requirements.",
+              ],
+              [
+                "We focus on useful technology, not unnecessary complexity.",
+                "Not every healthcare business needs an oversized platform. We help you think through the features, functionality, and user experience that actually support your operational goals.",
+              ],
+            ].map(([title, body]) => (
+              <li key={title} className="rounded-[22px] bg-white px-5 py-6 sm:px-7 sm:py-7">
+                <h3 className="text-[20px] font-semibold tracking-[-0.03em]">{title}</h3>
+                <p className="mt-3 text-[15px] leading-[1.6] text-[#45433f]">{body}</p>
               </li>
             ))}
           </ul>
+          <h3 className="mt-10 text-[24px] font-semibold tracking-[-0.03em] sm:text-[32px]">
+            Let&apos;s Make Your Healthcare Product Work Better for the People Who Use It.
+          </h3>
+          <p className="mt-4 max-w-[860px] text-[16px] leading-[1.7] text-[#45433f] sm:text-[18px]">
+            Whether you&apos;re planning a patient engagement app, healthcare management platform, or a connected
+            digital health solution, let&apos;s discuss your idea and requirements.
+          </p>
+          <IndustryWhyCta cta={{ label: "Let's Talk Healthcare Tech", href: "/contact" }} />
         </div>
       </section>
 

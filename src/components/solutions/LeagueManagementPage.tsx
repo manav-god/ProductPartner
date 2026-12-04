@@ -42,14 +42,27 @@ const features = [
   },
 ];
 
-const customPoints = [
-  "Build workflows around your existing league operations.",
-  "Manage multiple leagues through a multi-tenant architecture.",
-  "Create customized dashboards and user permissions.",
-  "Integrate third-party services and existing systems.",
-  "Develop branded web and mobile experiences.",
-  "Expand features as participation and operational complexity grow.",
-];
+/** The "Why Choose Product Partner" section, word for word as approved. */
+const whyChoose = {
+  title: "Why Choose Product Partner for League Management Software Development?",
+  intro: [
+    "Product Partner is a sports technology development partner specializing in custom league management software for sports organizations, league operators, tournament organizers, and sports businesses.",
+    "We combine product strategy, UI/UX design, and software engineering to build tailored sports league management systems that simplify administration, connect stakeholders, and streamline competition management.",
+  ],
+  points: [
+    { title: "Built Around Your League's Operations", body: "Every sports league has unique competition formats, administrative workflows, and participant requirements. We develop custom league management software that aligns with your league structure, user roles, scheduling rules, and operational goals." },
+    { title: "Simplify Team and Player Management", body: "Manage team registrations, player profiles, onboarding, team assignments, and participant records through a centralized platform. Reduce administrative complexity and keep league information organized." },
+    { title: "Smarter Scheduling and Competition Management", body: "Simplify fixture creation, match scheduling, venue allocation, and competition coordination. Build flexible league scheduling software that supports multiple teams, divisions, seasons, and tournament formats." },
+    { title: "Connected Results, Standings and Performance Tracking", body: "Manage match results, points tables, leaderboards, and performance statistics through structured dashboards. Give administrators, coaches, teams, and players convenient access to relevant competition information." },
+    { title: "Scalable Sports Technology Architecture", body: "Build a flexible sports league management system with customized dashboards, role-based access, third-party integrations, and connected web and mobile experiences. Our development approach supports evolving operational requirements as your league grows." },
+    { title: "Development Support Beyond Launch", body: "From product discovery and technical planning to development, deployment, maintenance, and enhancements, Product Partner supports the complete software development lifecycle." },
+  ],
+  closingTitle: "Build a League Management Platform That Works Your Way.",
+  closing: [
+    "Whether you need custom league management software, sports tournament management software, or comprehensive sports league automation solutions, Product Partner helps turn your operational requirements into practical digital products.",
+    "Let's discuss your league management software requirements and plan your next sports technology product.",
+  ],
+};
 
 const projects = [
   {
@@ -101,7 +114,7 @@ export function LeagueManagementPage({
     <div className={`${inter.className} bg-white text-[#0e0e0e]`}>
       <section className="canvas-dots">
         <div className="mx-auto flex w-full max-w-[1400px] flex-col items-center px-5 py-[72px] text-center sm:px-[50px] sm:py-[110px]">
-          <p className="text-[12px] font-semibold tracking-[0.14em] text-[#5e5c58] uppercase">
+          <p className="inline-flex max-w-full items-center justify-center rounded-full border border-[rgba(14,14,14,0.18)] bg-white px-4 py-2.5 text-center text-[11px] leading-[1.4] font-semibold tracking-[0.12em] text-[#0e0e0e] uppercase sm:min-h-[35px] sm:px-[17px] sm:py-1.5 sm:text-[11.3px] sm:leading-[1.3] sm:tracking-[1.68px]">
             League Management Software
           </p>
           <h1 className="mt-6 w-full max-w-[1080px] text-balance text-[32px] leading-[1.15] font-semibold tracking-[-0.04em] sm:text-[42px] sm:leading-[1.1] md:text-[52px] lg:text-[68px] xl:text-[80px] xl:leading-[1.02] xl:tracking-[-0.04em]">
@@ -184,22 +197,28 @@ export function LeagueManagementPage({
       <section className="bg-white">
         <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
           <h2 className="w-full text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.08]">
-            Why Choose Custom League Management Software?
+            {whyChoose.title}
           </h2>
           <div className="mt-6 grid w-full gap-4">
-            <ArrowText>
-              Off-the-shelf software can work well for organizations with standard requirements. However, leagues
-              with unique competition formats, multiple divisions, complex administrative structures or specific
-              branding requirements may need something more flexible.
-            </ArrowText>
-            <ArrowText>Custom league management software allows you to:</ArrowText>
-            {customPoints.map((point) => (
-              <ArrowText key={point}>{point}</ArrowText>
+            {whyChoose.intro.map((text) => (
+              <ArrowText key={text}>{text}</ArrowText>
             ))}
-            <ArrowText>
-              The objective is not simply to digitize existing processes. It is to create a scalable digital
-              infrastructure that supports your league&apos;s long-term growth.
-            </ArrowText>
+          </div>
+          <ul className="mt-8 grid gap-4 sm:mt-12 md:grid-cols-2">
+            {whyChoose.points.map((item) => (
+              <li key={item.title} className="rounded-[22px] bg-[#f4f3ef] px-5 py-6 sm:px-7 sm:py-7">
+                <h3 className="text-[22px] font-semibold tracking-[-0.03em]">{item.title}</h3>
+                <p className="mt-3 text-[15px] leading-[1.6] text-[#45433f]">{item.body}</p>
+              </li>
+            ))}
+          </ul>
+          <h3 className="mt-10 w-full text-[24px] leading-[1.2] font-semibold tracking-[-0.035em] sm:mt-14 sm:text-[30px]">
+            {whyChoose.closingTitle}
+          </h3>
+          <div className="mt-5 grid w-full gap-4">
+            {whyChoose.closing.map((text) => (
+              <ArrowText key={text}>{text}</ArrowText>
+            ))}
           </div>
         </div>
       </section>

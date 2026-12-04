@@ -1,6 +1,6 @@
 import { Inter, JetBrains_Mono } from "next/font/google";
 import { FillButton } from "@/components/FillButton";
-import { IndustryStorySection, IndustryWhyCta } from "@/components/industries/IndustryStorySection";
+import { IndustryCtaBox, IndustryStorySection } from "@/components/industries/IndustryStorySection";
 import { FaqList } from "@/components/services/SmoothFaq";
 import type { IndustryCta, IndustryPageData } from "@/lib/industries/types";
 
@@ -53,26 +53,17 @@ function ArrowText({
   );
 }
 
-function WhyClose({ close }: { close: string }) {
-  const split = close.match(/^(Let's|Ready to|Have a|Build a) ([^.]{8,80})\. (.+)$/);
-  if (!split) {
+/** The closing line ("Let's … . …") as a heading and a sentence, with the page's button, in one centred box. */
+function WhyClose({ close, cta }: { close?: string; cta?: IndustryPageData["why"]["cta"] }) {
+  const split = close?.match(/^(Let's|Ready to|Have a|Build a) ([^.]{8,80})\. (.+)$/);
+  if (split) {
     return (
-      <div className="mt-8">
-        <ArrowText>{close}</ArrowText>
-      </div>
+      <IndustryCtaBox title={`${split[1]} ${split[2]}.`} cta={cta}>
+        <p>{split[3]}</p>
+      </IndustryCtaBox>
     );
   }
-
-  return (
-    <div className="mt-10">
-      <h3 className="text-[24px] font-semibold tracking-[-0.03em] sm:text-[32px]">
-        {split[1]} {split[2]}.
-      </h3>
-      <div className="mt-4">
-        <ArrowText>{split[3]}</ArrowText>
-      </div>
-    </div>
-  );
+  return <IndustryCtaBox cta={cta}>{close ? <p>{close}</p> : null}</IndustryCtaBox>;
 }
 
 export function IndustryPage({ page }: { page: IndustryPageData }) {
@@ -81,7 +72,7 @@ export function IndustryPage({ page }: { page: IndustryPageData }) {
       <section className="canvas-dots">
         <div className="mx-auto w-full max-w-[1400px] px-5 py-[72px] sm:px-[50px] sm:py-[110px]">
           {page.hook ? (
-            <p className="max-w-[18em] text-[22px] leading-[1.3] font-semibold tracking-[-0.03em] sm:text-[28px]">
+            <p className="inline-flex max-w-full items-center justify-center rounded-full border border-[rgba(14,14,14,0.18)] bg-white px-4 py-2.5 text-center text-[11px] leading-[1.4] font-semibold tracking-[0.12em] text-[#0e0e0e] uppercase sm:min-h-[35px] sm:px-[17px] sm:py-1.5 sm:text-[11.3px] sm:leading-[1.3] sm:tracking-[1.68px]">
               {page.hook}
             </p>
           ) : page.pill ? (
@@ -397,8 +388,7 @@ export function IndustryPage({ page }: { page: IndustryPageData }) {
               </li>
             ))}
           </ul>
-          {page.why.close ? <WhyClose close={page.why.close} /> : null}
-          {page.why.cta ? <IndustryWhyCta cta={page.why.cta} /> : null}
+          {page.why.close || page.why.cta ? <WhyClose close={page.why.close} cta={page.why.cta} /> : null}
         </div>
       </section>
 

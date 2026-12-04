@@ -42,14 +42,28 @@ const features = [
   },
 ];
 
-const customPoints = [
-  "Design tournament workflows around your competition structure.",
-  "Support multiple sports and tournament formats.",
-  "Manage different divisions, teams and user roles.",
-  "Build branded tournament websites and mobile applications.",
-  "Integrate external services and existing systems.",
-  "Expand platform capabilities as your events grow.",
-];
+/** The "Why Choose Product Partner" section, word for word as approved. */
+const whyChoose = {
+  title: "Why Choose Product Partner for Tournament Management Software Development?",
+  intro: [
+    "Product Partner is a sports technology development partner helping sports organizations, tournament organizers, clubs, and associations build custom tournament management software around their competition requirements.",
+    "We combine product strategy, UI/UX design, and software engineering to develop digital platforms that simplify tournament administration, automate competition workflows, and connect organizers, teams, players, and spectators.",
+  ],
+  points: [
+    { title: "Tournament Workflows Designed Around Your Competition", body: "Every tournament has different rules, formats, divisions, and operational requirements. We develop customized tournament management systems that support your competition structure, registration processes, scheduling logic, and administrative workflows." },
+    { title: "Automated Brackets, Fixtures and Match Scheduling", body: "Simplify tournament planning with configurable bracket generation, fixture management, and match scheduling. Support single-elimination, double-elimination, round-robin, and group-stage formats based on your competition requirements." },
+    { title: "Centralized Team and Participant Management", body: "Manage team registrations, player profiles, participant information, tournament categories, and entry records through a centralized platform. Reduce manual administration and keep competition data organized." },
+    { title: "Connected Scores, Results and Leaderboards", body: "Enable match result tracking, points table updates, competition standings, and performance reporting. Give organizers and participants a consistent view of tournament progress and outcomes." },
+    { title: "Better Coordination Across Tournament Operations", body: "Connect organizers, referees, team managers, players, and spectators through role-based dashboards, event notifications, and centralized communication. Keep important tournament information accessible throughout the competition." },
+    { title: "Flexible Architecture for Growing Sports Events", body: "Build scalable sports tournament management software with secure access controls, third-party integrations, configurable modules, and connected web and mobile experiences. Adapt the platform as your event formats, participation requirements, and operational needs evolve." },
+    { title: "End-to-End Product Development and Technical Support", body: "From requirement discovery and product planning to development, deployment, maintenance, and future enhancements, Product Partner supports your tournament platform throughout its software development lifecycle." },
+  ],
+  closingTitle: "Turn Complex Tournament Operations into Connected Digital Experiences.",
+  closing: [
+    "Whether you need online tournament management software, tournament registration and management software, or a comprehensive sports competition management platform, Product Partner helps translate your requirements into a practical technology solution.",
+    "Have a tournament platform in mind? Let's discuss your requirements and build the right solution together.",
+  ],
+};
 
 const projects = [
   {
@@ -105,7 +119,7 @@ export function TournamentManagementPage({
     <div className={`${inter.className} bg-white text-[#0e0e0e]`}>
       <section className="canvas-dots">
         <div className="mx-auto flex w-full max-w-[1400px] flex-col items-center px-5 py-[72px] text-center sm:px-[50px] sm:py-[110px]">
-          <p className="text-[12px] font-semibold tracking-[0.14em] text-[#5e5c58] uppercase">
+          <p className="inline-flex max-w-full items-center justify-center rounded-full border border-[rgba(14,14,14,0.18)] bg-white px-4 py-2.5 text-center text-[11px] leading-[1.4] font-semibold tracking-[0.12em] text-[#0e0e0e] uppercase sm:min-h-[35px] sm:px-[17px] sm:py-1.5 sm:text-[11.3px] sm:leading-[1.3] sm:tracking-[1.68px]">
             Tournament Management Software
           </p>
           <h1 className="mt-6 w-full max-w-[1080px] text-balance text-[32px] leading-[1.15] font-semibold tracking-[-0.04em] sm:text-[42px] sm:leading-[1.1] md:text-[52px] lg:text-[68px] xl:text-[80px] xl:leading-[1.02] xl:tracking-[-0.04em]">
@@ -186,22 +200,28 @@ export function TournamentManagementPage({
       <section className="bg-white">
         <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
           <h2 className="w-full text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.08]">
-            Why Choose Custom Tournament Management Software?
+            {whyChoose.title}
           </h2>
           <div className="mt-6 grid w-full gap-4">
-            <ArrowText>
-              Ready-made tournament software can work well for standard competitions. However, organizations managing
-              multiple sports, unique tournament formats, complex divisions or specific operational workflows may
-              require a more flexible solution.
-            </ArrowText>
-            <ArrowText>Custom tournament management software allows your organization to:</ArrowText>
-            {customPoints.map((point) => (
-              <ArrowText key={point}>{point}</ArrowText>
+            {whyChoose.intro.map((text) => (
+              <ArrowText key={text}>{text}</ArrowText>
             ))}
-            <ArrowText>
-              Rather than adapting your tournament operations to predefined software, you can build a digital platform
-              around your organization&apos;s actual requirements.
-            </ArrowText>
+          </div>
+          <ul className="mt-8 grid gap-4 sm:mt-12 md:grid-cols-2">
+            {whyChoose.points.map((item) => (
+              <li key={item.title} className="rounded-[22px] bg-[#f4f3ef] px-5 py-6 sm:px-7 sm:py-7">
+                <h3 className="text-[22px] font-semibold tracking-[-0.03em]">{item.title}</h3>
+                <p className="mt-3 text-[15px] leading-[1.6] text-[#45433f]">{item.body}</p>
+              </li>
+            ))}
+          </ul>
+          <h3 className="mt-10 w-full text-[24px] leading-[1.2] font-semibold tracking-[-0.035em] sm:mt-14 sm:text-[30px]">
+            {whyChoose.closingTitle}
+          </h3>
+          <div className="mt-5 grid w-full gap-4">
+            {whyChoose.closing.map((text) => (
+              <ArrowText key={text}>{text}</ArrowText>
+            ))}
           </div>
         </div>
       </section>

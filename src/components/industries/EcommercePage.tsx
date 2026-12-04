@@ -1,7 +1,7 @@
 import { Inter, JetBrains_Mono } from "next/font/google";
 import Image from "next/image";
 import { FillButton } from "@/components/FillButton";
-import { IndustryStorySection, IndustryWhyCta } from "@/components/industries/IndustryStorySection";
+import { IndustryCtaBox, IndustryStorySection } from "@/components/industries/IndustryStorySection";
 import { FaqList } from "@/components/services/SmoothFaq";
 import type { IndustryStory } from "@/lib/industries/types";
 
@@ -117,7 +117,7 @@ export function EcommercePage({
       <section className="canvas-dots">
         <div className="mx-auto grid w-full max-w-[1400px] items-center gap-8 px-5 py-14 sm:gap-10 sm:px-[50px] sm:py-20 lg:grid-cols-2 lg:gap-16 xl:py-24">
           <div className="min-w-0">
-            <p className="text-[12px] font-semibold tracking-[0.14em] text-[#5e5c58] uppercase">
+            <p className="inline-flex max-w-full items-center justify-center rounded-full border border-[rgba(14,14,14,0.18)] bg-white px-4 py-2.5 text-center text-[11px] leading-[1.4] font-semibold tracking-[0.12em] text-[#0e0e0e] uppercase sm:min-h-[35px] sm:px-[17px] sm:py-1.5 sm:text-[11.3px] sm:leading-[1.3] sm:tracking-[1.68px]">
               Ecommerce technology development
             </p>
             <h1 className="mt-5 w-full text-balance text-[32px] leading-[1.12] font-semibold tracking-[-0.04em] sm:text-[40px] sm:leading-[1.08] lg:text-[48px] lg:leading-[1.06] xl:text-[56px] xl:leading-[1.04]">
@@ -293,18 +293,17 @@ export function EcommercePage({
 
       <section className="canvas-dots">
         <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
-            <h2 className="w-full text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.08]">
-            Let&apos;s Build an Ecommerce Experience That Works Beyond the Storefront.
-          </h2>
-          <div className="mt-6 grid w-full gap-4">
-            <ArrowText>
+          <IndustryCtaBox
+            title={<>Let&apos;s Build an Ecommerce Experience That Works Beyond the Storefront.</>}
+            cta={{ label: "Let's Talk Ecommerce", href: "/contact" }}
+          >
+            <p>
               Thinking about launching an online store, developing a custom ecommerce platform, or improving an
               existing shopping experience? Let&apos;s discuss your business goals and the technology that can
               support them.
-            </ArrowText>
-            <ArrowText>Product Partner – A studio built for partners, by partners.</ArrowText>
-          </div>
-          <IndustryWhyCta cta={{ label: "Let's Talk Ecommerce", href: "/contact" }} />
+            </p>
+            <p>Product Partner – A studio built for partners, by partners.</p>
+          </IndustryCtaBox>
         </div>
       </section>
 

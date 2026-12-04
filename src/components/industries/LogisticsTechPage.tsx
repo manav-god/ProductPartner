@@ -2,7 +2,7 @@ import { Inter, JetBrains_Mono } from "next/font/google";
 import Image from "next/image";
 import Link from "next/link";
 import { FillButton } from "@/components/FillButton";
-import { IndustryStorySection, IndustryWhyCta } from "@/components/industries/IndustryStorySection";
+import { IndustryCtaBox, IndustryStorySection } from "@/components/industries/IndustryStorySection";
 import { FaqList } from "@/components/services/SmoothFaq";
 import type { IndustryStory } from "@/lib/industries/types";
 
@@ -127,7 +127,7 @@ export function LogisticsTechPage({
       <section className="canvas-dots">
         <div className="mx-auto grid w-full max-w-[1400px] items-center gap-8 px-5 py-14 sm:gap-10 sm:px-[50px] sm:py-20 lg:grid-cols-2 lg:gap-16 xl:py-24">
           <div className="min-w-0">
-            <p className="text-[12px] font-semibold tracking-[0.14em] text-[#5e5c58] uppercase">
+            <p className="inline-flex max-w-full items-center justify-center rounded-full border border-[rgba(14,14,14,0.18)] bg-white px-4 py-2.5 text-center text-[11px] leading-[1.4] font-semibold tracking-[0.12em] text-[#0e0e0e] uppercase sm:min-h-[35px] sm:px-[17px] sm:py-1.5 sm:text-[11.3px] sm:leading-[1.3] sm:tracking-[1.68px]">
               Logistics &amp; transportation technology
             </p>
             <h1 className="mt-5 w-full text-balance text-[32px] leading-[1.12] font-semibold tracking-[-0.04em] sm:text-[40px] sm:leading-[1.08] lg:text-[48px] lg:leading-[1.06] xl:text-[56px] xl:leading-[1.04]">
@@ -324,14 +324,12 @@ export function LogisticsTechPage({
               </li>
             ))}
           </ul>
-          <h3 className="mt-10 text-[24px] font-semibold tracking-[-0.03em] sm:text-[32px]">
-            Let&apos;s Get Your Logistics Technology Moving in the Right Direction.
-          </h3>
-          <p className="mt-4 max-w-[860px] text-[16px] leading-[1.7] text-[#45433f] sm:text-[18px]">
+          <IndustryCtaBox title={<>Let&apos;s Get Your Logistics Technology Moving in the Right Direction.</>} cta={{ label: "Let's Talk Logistics Tech", href: "/contact" }}>
+            <p>
             Planning a fleet management platform, transportation management system, or custom logistics application?
             Let&apos;s discuss the challenges your team faces and what better technology could look like.
-          </p>
-          <IndustryWhyCta cta={{ label: "Let's Talk Logistics Tech", href: "/contact" }} />
+            </p>
+          </IndustryCtaBox>
         </div>
       </section>
 

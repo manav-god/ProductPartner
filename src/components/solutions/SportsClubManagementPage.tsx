@@ -50,14 +50,28 @@ const features = [
   },
 ];
 
-const customPoints = [
-  "Design workflows around your club's operating model.",
-  "Manage multiple teams, programs and locations.",
-  "Create role-based experiences for members, coaches and administrators.",
-  "Integrate payment gateways and external services.",
-  "Build branded websites and mobile applications.",
-  "Expand platform functionality as your organization grows.",
-];
+/** The "Why Choose Product Partner" section, word for word as approved. */
+const whyChoose = {
+  title: "Why Choose Product Partner for Sports Club Management Software Development?",
+  intro: [
+    "Product Partner is a sports technology development partner specializing in building custom sports club management software tailored to the operational needs of sports organizations, clubs, academies, and facility operators.",
+    "We combine product strategy, UI/UX design, and engineering expertise to develop connected digital platforms that simplify club administration, improve member experiences, and streamline sports facility operations.",
+  ],
+  points: [
+    { title: "Technology Built Around Your Sports Organization", body: "Every sports organization operates differently. We develop customized sports club management systems around your membership structures, administrative workflows, facility requirements, and business objectives." },
+    { title: "Simplified Membership and Club Administration", body: "Centralize member registrations, subscriptions, renewals, player profiles, coach records, and administrative activities through one connected platform." },
+    { title: "Smarter Sports Facility and Booking Management", body: "Streamline court reservations, facility scheduling, training sessions, event bookings, and resource allocation with tailored sports facility management solutions." },
+    { title: "Connected Payments and Financial Operations", body: "Simplify membership fee collection, recurring subscriptions, invoicing, billing workflows, and payment tracking through integrated payment solutions." },
+    { title: "Data-Driven Management and Reporting", body: "Gain better operational visibility through real-time dashboards, membership insights, booking reports, financial tracking, and customizable analytics." },
+    { title: "Scalable, Secure, and Integration-Ready Architecture", body: "Build a flexible technology foundation with role-based access, secure data management, third-party integrations, and scalable architecture that supports your organization's growth." },
+    { title: "Continuous Technical Support and Product Evolution", body: "Our development approach extends beyond launch. We provide ongoing technical support, maintenance, enhancements, and feature development as your sports management requirements evolve." },
+  ],
+  closingTitle: "Build a Smarter Sports Management Experience with Product Partner.",
+  closing: [
+    "From custom sports club management software to comprehensive sports club automation solutions, we help sports organizations transform complex operations into connected digital experiences.",
+    "Let's discuss your sports club management software requirements and build a platform around your vision.",
+  ],
+};
 
 const steps = [
   {
@@ -98,7 +112,7 @@ export function SportsClubManagementPage({
     <div className={`${inter.className} bg-white text-[#0e0e0e]`}>
       <section className="canvas-dots">
         <div className="mx-auto flex w-full max-w-[1400px] flex-col items-center px-5 py-[72px] text-center sm:px-[50px] sm:py-[110px]">
-          <p className="text-[12px] font-semibold tracking-[0.14em] text-[#5e5c58] uppercase">
+          <p className="inline-flex max-w-full items-center justify-center rounded-full border border-[rgba(14,14,14,0.18)] bg-white px-4 py-2.5 text-center text-[11px] leading-[1.4] font-semibold tracking-[0.12em] text-[#0e0e0e] uppercase sm:min-h-[35px] sm:px-[17px] sm:py-1.5 sm:text-[11.3px] sm:leading-[1.3] sm:tracking-[1.68px]">
             Sports Club Management Software
           </p>
           <h1 className="mt-6 w-full max-w-[1080px] text-balance text-[32px] leading-[1.15] font-semibold tracking-[-0.04em] sm:text-[42px] sm:leading-[1.1] md:text-[52px] lg:text-[68px] xl:text-[80px] xl:leading-[1.02] xl:tracking-[-0.04em]">
@@ -179,22 +193,28 @@ export function SportsClubManagementPage({
       <section className="bg-white">
         <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
           <h2 className="w-full text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.08]">
-            Why Choose Custom Sports Club Management Software?
+            {whyChoose.title}
           </h2>
           <div className="mt-6 grid w-full gap-4">
-            <ArrowText>
-              Ready-made platforms can work well for clubs with standard operating requirements. However,
-              organizations managing multiple sports, membership structures, locations or specialized programs may
-              require a more flexible solution.
-            </ArrowText>
-            <ArrowText>Custom sports club management software allows your organization to:</ArrowText>
-            {customPoints.map((point) => (
-              <ArrowText key={point}>{point}</ArrowText>
+            {whyChoose.intro.map((text) => (
+              <ArrowText key={text}>{text}</ArrowText>
             ))}
-            <ArrowText>
-              Rather than changing your club&apos;s operations to fit predefined software, you can build a platform
-              around your organization&apos;s actual requirements.
-            </ArrowText>
+          </div>
+          <ul className="mt-8 grid gap-4 sm:mt-12 md:grid-cols-2">
+            {whyChoose.points.map((item) => (
+              <li key={item.title} className="rounded-[22px] bg-[#f4f3ef] px-5 py-6 sm:px-7 sm:py-7">
+                <h3 className="text-[22px] font-semibold tracking-[-0.03em]">{item.title}</h3>
+                <p className="mt-3 text-[15px] leading-[1.6] text-[#45433f]">{item.body}</p>
+              </li>
+            ))}
+          </ul>
+          <h3 className="mt-10 w-full text-[24px] leading-[1.2] font-semibold tracking-[-0.035em] sm:mt-14 sm:text-[30px]">
+            {whyChoose.closingTitle}
+          </h3>
+          <div className="mt-5 grid w-full gap-4">
+            {whyChoose.closing.map((text) => (
+              <ArrowText key={text}>{text}</ArrowText>
+            ))}
           </div>
         </div>
       </section>

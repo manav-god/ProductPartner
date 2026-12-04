@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import { FillButton } from "@/components/FillButton";
 import type { IndustryCta, IndustryStory } from "@/lib/industries/types";
 
@@ -64,12 +65,38 @@ export function IndustryStorySection({ story }: { story: IndustryStory }) {
   );
 }
 
-export function IndustryWhyCta({ cta }: { cta: IndustryCta }) {
+/**
+ * A closing call to action in its own box: heading, text and button, all centred. Used at the end of the industry
+ * pages and the industry hub pages, so every CTA of this kind looks the same.
+ */
+export function IndustryCtaBox({
+  title,
+  children,
+  cta,
+}: {
+  title?: ReactNode;
+  children?: ReactNode;
+  cta?: IndustryCta;
+}) {
   return (
-    <div className="mt-8">
-      <FillButton href={cta.href} variant="orange-white" className={buttonClass}>
-        {cta.label}
-      </FillButton>
+    <div className="mt-10 flex flex-col items-center rounded-[28px] border border-[rgba(14,14,14,0.08)] bg-white px-6 py-10 text-center sm:mt-14 sm:px-12 sm:py-14">
+      {title ? (
+        <h3 className="max-w-[900px] text-balance text-[24px] leading-[1.2] font-semibold tracking-[-0.03em] sm:text-[32px]">
+          {title}
+        </h3>
+      ) : null}
+      {children ? (
+        <div className={`${title ? "mt-4" : ""} grid max-w-[760px] gap-3 text-[16px] leading-[1.7] text-[#45433f] sm:text-[18px]`}>
+          {children}
+        </div>
+      ) : null}
+      {cta ? (
+        <div className="mt-8">
+          <FillButton href={cta.href} variant="orange-white" className={buttonClass}>
+            {cta.label}
+          </FillButton>
+        </div>
+      ) : null}
     </div>
   );
 }

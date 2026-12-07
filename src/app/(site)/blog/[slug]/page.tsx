@@ -3,6 +3,7 @@ import type { SerializedEditorState } from "@payloadcms/richtext-lexical/lexical
 import { JsonLd } from "@/components/seo/JsonLd";
 import { notFound } from "next/navigation";
 import { BlogPostView } from "@/components/blog/BlogPost";
+import { focusKeywords } from "@/lib/focus-keywords";
 import { getPublishedPost } from "@/lib/posts";
 import { pageUrl } from "@/lib/schema";
 import "../blog.css";
@@ -20,6 +21,24 @@ type Cover = {
   alt?: string | null;
 };
 
+type PostSeo = {
+  title: string;
+  excerpt?: string | null;
+  metaTitle?: string | null;
+  metaDescription?: string | null;
+  focusKeywords?: { phrase?: string | null }[] | null;
+};
+
+function postSeo(post: PostSeo) {
+  const title = post.metaTitle?.trim() || `${post.title} | Product Partner`;
+  const description =
+    post.metaDescription?.trim() || post.excerpt?.trim() || undefined;
+  const keywords = focusKeywords(
+    (post.focusKeywords ?? []).map((row) => row.phrase),
+  );
+  return { title, description, keywords };
+}
+
 export async function generateMetadata({ params }: Args): Promise<Metadata> {
   const { slug } = await params;
 
@@ -29,12 +48,12 @@ export async function generateMetadata({ params }: Args): Promise<Metadata> {
 
     const cover =
       post.cover && typeof post.cover === "object" ? post.cover : null;
-    const title = `${post.title} | Product Partner`;
-    const description = post.excerpt || undefined;
+    const { title, description, keywords } = postSeo(post as unknown as PostSeo);
 
     return {
       title: { absolute: title },
       description,
+      ...(keywords.length > 0 ? { keywords } : {}),
       alternates: {
         canonical: `https://productpartner.net/blog/${post.slug}/`,
       },
@@ -73,6 +92,7 @@ export default async function BlogPostPage({ params }: Args) {
   const cover =
     post.cover && typeof post.cover === "object" ? (post.cover as Cover) : null;
   const url = pageUrl(`/blog/${post.slug}`);
+  const seo = postSeo(post as unknown as PostSeo);
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -81,7 +101,13 @@ export default async function BlogPostPage({ params }: Args) {
         "@type": "BlogPosting",
         "@id": `${url}#article`,
         headline: post.title,
-        description: post.excerpt || undefined,
+        description: seo.description,
+        ...(seo.keywords.length > 0
+          ? { keywords: seo.keywords.join(", ") }
+          : {}),
+        ...(seo.keywords[0]
+          ? { about: { "@type": "Thing", name: seo.keywords[0] } }
+          : {}),
         image: cover?.url || undefined,
         datePublished: post.createdAt,
         dateModified: post.updatedAt,
@@ -99,8 +125,8 @@ export default async function BlogPostPage({ params }: Args) {
         "@type": "WebPage",
         "@id": `${url}#webpage`,
         url,
-        name: `${post.title} | Product Partner`,
-        description: post.excerpt || undefined,
+        name: seo.title,
+        description: seo.description,
         isPartOf: { "@id": "https://productpartner.net/#website" },
         mainEntity: { "@id": `${url}#article` },
         breadcrumb: { "@id": `${url}#breadcrumb` },

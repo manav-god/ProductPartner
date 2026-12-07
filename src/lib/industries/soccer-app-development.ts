@@ -403,7 +403,7 @@ export const soccerAppDevelopment: IndustryPageData = {
       {
         question: "Can you build a soccer league management application?",
         answer:
-          "Yes. Product Partner develops custom soccer league management applications designed to simplify competition operations and league administration. Our solutions include league creation, team registration, player management, division management, fixture scheduling, match scoring, live standings, performance tracking, and administrative dashboards. We build scalable, role-based platforms tailored to the specific needs of soccer leagues, clubs, and sports organizations.",
+          "Yes. A soccer league management application can support league creation, team onboarding, divisions, fixtures, match scoring, standings, competition administration and role-based dashboards. We have experience in building soccer league management applications.",
       },
       {
         question: "Can a soccer app support both iOS and Android?",

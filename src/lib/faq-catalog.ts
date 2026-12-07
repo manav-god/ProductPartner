@@ -225,7 +225,7 @@ export const leagueManagementFaqs: FaqItem[] = [
   {
     question: "How long does it take to develop a league management system?",
     answer:
-      "Development timelines depend on platform complexity, integrations, features and user roles. Product Partner's Clubucket case study reached launch in eight weeks, but this should not be treated as a standard timeline for every project.",
+      "Development timelines depend on platform complexity, integrations, features and user roles, but on a broader level, 5 weeks are more than enough to build for any league following a standard operational flow.",
   },
   {
     question: "How much does custom league management software cost?",

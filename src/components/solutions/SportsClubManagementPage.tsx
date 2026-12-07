@@ -230,9 +230,9 @@ export function SportsClubManagementPage({
               organizations and founders.
             </ArrowText>
             <ArrowText>
-              Our experience in sports technology includes Clubucket, a multi-tenant sports platform where leagues
-              operate in their own digital environments, and Liga D1, a connected soccer platform covering a website,
-              league application and administration console.
+              Our experience in sports technology includes a multi-tenant sports platform where leagues operate in
+              their own digital environments, and a connected soccer platform covering a website, league application
+              and administration console.
             </ArrowText>
             <ArrowText>
               These projects reflect our approach to building connected sports technology ecosystems that bring

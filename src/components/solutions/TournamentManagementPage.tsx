@@ -71,12 +71,12 @@ const projects = [
     body: "Club Duelz is an AI-native sports platform built around competitions, broadcasts and fan feeds across different sports. Product Partner works with the platform on product advisory and SEO and AI search visibility.",
   },
   {
-    title: "Clubucket – Connected Sports Management",
-    body: "Clubucket is a multi-tenant platform where individual leagues operate in their own digital environments, supported by administrative tools and applications for clubs, coaches and players.",
+    title: "Connected Sports Management",
+    body: "We partnered with a founder to build a multi-tenant platform where individual leagues operate in their own digital environments, supported by administrative tools and applications for clubs, coaches and players.",
   },
   {
-    title: "Liga D1 – Digital Soccer Competition Ecosystem",
-    body: "For Liga D1, we worked on streamlining league operations through a dedicated website, league application and administration console covering fixtures, scoring and team onboarding.",
+    title: "Digital Soccer Competition Ecosystem",
+    body: "We worked with a league to streamline league operations through a dedicated website, league application and administration console covering fixtures, scoring and team onboarding.",
   },
 ];
 

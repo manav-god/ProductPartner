@@ -41,7 +41,7 @@ export const getPublishedPost = unstable_cache(
           },
         ],
       },
-      depth: 1,
+      depth: 2,
       limit: 1,
     });
 

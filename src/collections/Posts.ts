@@ -119,5 +119,31 @@ export const Posts: CollectionConfig = {
         { label: "Published", value: "published" },
       ],
     },
+    {
+      name: "author",
+      type: "relationship",
+      relationTo: "authors",
+      admin: {
+        position: "sidebar",
+        description: "Leave empty to show Product Partner.",
+      },
+    },
+    {
+      name: "category",
+      type: "relationship",
+      relationTo: "blog-categories",
+      admin: {
+        position: "sidebar",
+      },
+    },
+    {
+      name: "tags",
+      type: "relationship",
+      relationTo: "blog-tags",
+      hasMany: true,
+      admin: {
+        position: "sidebar",
+      },
+    },
   ],
 };

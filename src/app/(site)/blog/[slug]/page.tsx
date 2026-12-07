@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import type { SerializedEditorState } from "@payloadcms/richtext-lexical/lexical";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { notFound } from "next/navigation";
-import { BlogPostView } from "@/components/blog/BlogPost";
+import { BlogPostView, type BlogAuthor } from "@/components/blog/BlogPost";
 import { focusKeywords } from "@/lib/focus-keywords";
 import { getPublishedPost } from "@/lib/posts";
 import { pageUrl } from "@/lib/schema";
@@ -28,6 +28,46 @@ type PostSeo = {
   metaDescription?: string | null;
   focusKeywords?: { phrase?: string | null }[] | null;
 };
+
+type Named = { name?: string | null };
+
+type PostLinks = {
+  author?:
+    | (Named & {
+        role?: string | null;
+        bio?: string | null;
+        linkedinUrl?: string | null;
+        photo?: Cover | number | null;
+      })
+    | number
+    | null;
+  category?: Named | number | null;
+  tags?: (Named | number)[] | null;
+};
+
+function postLinks(post: PostLinks) {
+  const a =
+    post.author && typeof post.author === "object" ? post.author : null;
+  const photo = a?.photo && typeof a.photo === "object" ? a.photo : null;
+  const author: BlogAuthor | null = a?.name?.trim()
+    ? {
+        name: a.name.trim(),
+        role: a.role?.trim() || null,
+        bio: a.bio?.trim() || null,
+        photoUrl: photo?.url || null,
+        photoAlt: photo?.alt || null,
+        linkedinUrl: a.linkedinUrl?.trim() || null,
+      }
+    : null;
+  const category =
+    post.category && typeof post.category === "object"
+      ? post.category.name?.trim() || null
+      : null;
+  const tags = (post.tags ?? [])
+    .map((tag) => (tag && typeof tag === "object" ? tag.name?.trim() : ""))
+    .filter((name): name is string => Boolean(name));
+  return { author, category, tags };
+}
 
 function postSeo(post: PostSeo) {
   const title = post.metaTitle?.trim() || `${post.title} | Product Partner`;
@@ -93,6 +133,7 @@ export default async function BlogPostPage({ params }: Args) {
     post.cover && typeof post.cover === "object" ? (post.cover as Cover) : null;
   const url = pageUrl(`/blog/${post.slug}`);
   const seo = postSeo(post as unknown as PostSeo);
+  const links = postLinks(post as unknown as PostLinks);
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -112,11 +153,25 @@ export default async function BlogPostPage({ params }: Args) {
         datePublished: post.createdAt,
         dateModified: post.updatedAt,
         inLanguage: "en-US",
-        author: {
-          "@type": "Organization",
-          name: "Product Partner",
-          url: "https://productpartner.net/",
-        },
+        ...(links.category ? { articleSection: links.category } : {}),
+        author: links.author
+          ? {
+              "@type": "Person",
+              name: links.author.name,
+              ...(links.author.role ? { jobTitle: links.author.role } : {}),
+              ...(links.author.photoUrl
+                ? { image: links.author.photoUrl }
+                : {}),
+              ...(links.author.linkedinUrl
+                ? { sameAs: [links.author.linkedinUrl] }
+                : {}),
+              worksFor: { "@id": "https://productpartner.net/#organization" },
+            }
+          : {
+              "@type": "Organization",
+              name: "Product Partner",
+              url: "https://productpartner.net/",
+            },
         publisher: { "@id": "https://productpartner.net/#organization" },
         mainEntityOfPage: { "@id": `${url}#webpage` },
         isPartOf: { "@id": "https://productpartner.net/#website" },
@@ -168,6 +223,9 @@ export default async function BlogPostPage({ params }: Args) {
       cover={cover}
       content={(post.content as SerializedEditorState | null) ?? null}
       publishedAt={post.createdAt}
+      author={links.author}
+      category={links.category}
+      tags={links.tags}
     />
     </>
   );

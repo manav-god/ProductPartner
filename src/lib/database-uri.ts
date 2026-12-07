@@ -16,11 +16,15 @@ export function databaseUri() {
     if (direct) {
       const ref = direct[1];
       url.hostname = POOLER_HOST;
-      url.port = "5432";
       const user = decodeURIComponent(url.username);
       if (user === "postgres") {
         url.username = `postgres.${ref}`;
       }
+    }
+    // Transaction mode (6543). Session mode (5432) caps the whole project at
+    // 15 clients, which serverless instances run out of.
+    if (url.hostname === POOLER_HOST) {
+      url.port = "6543";
     }
     url.searchParams.set("sslmode", "no-verify");
     return url.toString();

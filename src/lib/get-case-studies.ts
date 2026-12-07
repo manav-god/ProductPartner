@@ -1,6 +1,7 @@
 import { unstable_cache } from "next/cache";
 import { caseStudies, type CaseStudy } from "@/lib/case-studies";
 import { getCms } from "@/lib/cms";
+import { focusKeywords as cleanFocusKeywords } from "@/lib/focus-keywords";
 
 type UploadDoc = {
   url?: string | null;
@@ -14,9 +15,6 @@ type Row = {
   cover?: UploadDoc | number | null;
   imageAlt?: string | null;
   tags?: { label: string }[] | null;
-  titleBefore?: string | null;
-  titleHighlight?: string | null;
-  titleAfter?: string | null;
   description?: string | null;
   slogan?: string | null;
   role?: string | null;
@@ -35,10 +33,20 @@ type Row = {
   results?: { stat?: string | null; label: string; body: string }[] | null;
   metaTitle?: string | null;
   metaDescription?: string | null;
+  focusKeywords?: { phrase?: string | null }[] | null;
+  createdAt?: string | Date | null;
+  updatedAt?: string | Date | null;
 };
 
 function text(value: string | null | undefined) {
   return value ?? "";
+}
+
+function iso(value: string | Date | null | undefined) {
+  if (!value) return undefined;
+  const time = value instanceof Date ? value.getTime() : Date.parse(value);
+  if (Number.isNaN(time)) return undefined;
+  return new Date(time).toISOString();
 }
 
 export function mapCaseStudy(doc: Row): CaseStudy {
@@ -51,9 +59,6 @@ export function mapCaseStudy(doc: Row): CaseStudy {
     image: cover?.url || "",
     imageAlt: text(doc.imageAlt),
     tags: (doc.tags ?? []).map((tag) => tag.label),
-    titleBefore: text(doc.titleBefore),
-    titleHighlight: text(doc.titleHighlight),
-    titleAfter: text(doc.titleAfter),
     description: text(doc.description),
     slogan: text(doc.slogan),
     title: doc.title,
@@ -81,6 +86,13 @@ export function mapCaseStudy(doc: Row): CaseStudy {
     })),
     metaTitle: text(doc.metaTitle),
     metaDescription: text(doc.metaDescription),
+    focusKeywords: cleanFocusKeywords(
+      Array.isArray(doc.focusKeywords)
+        ? doc.focusKeywords.map((keyword) => keyword?.phrase)
+        : [],
+    ),
+    createdAt: iso(doc.createdAt),
+    updatedAt: iso(doc.updatedAt),
   };
 }
 
@@ -96,7 +108,7 @@ const loadPublishedCaseStudies = unstable_cache(
     });
     return result.docs.map((doc) => mapCaseStudy(doc as Row));
   },
-  ["published-case-studies"],
+  ["published-case-studies", "focus-keywords"],
   { revalidate: 60 },
 );
 
@@ -126,7 +138,7 @@ const loadPublishedCaseStudy = unstable_cache(
     const doc = result.docs[0];
     return doc ? mapCaseStudy(doc as Row) : null;
   },
-  ["published-case-study"],
+  ["published-case-study", "focus-keywords"],
   { revalidate: 60 },
 );
 

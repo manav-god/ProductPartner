@@ -7,7 +7,7 @@ export function CaseStudyCard({ study }: { study: CaseStudy }) {
       <Link
         href={study.href}
         className="absolute inset-0 z-10 cursor-pointer"
-        aria-label={`Read case study: ${study.titleBefore}${study.titleHighlight}${study.titleAfter}`}
+        aria-label={`Read case study: ${study.title}`}
       />
 
       <div className="h-[224px] w-full overflow-hidden bg-[#f4f3ef]">
@@ -32,9 +32,7 @@ export function CaseStudyCard({ study }: { study: CaseStudy }) {
         </div>
 
         <h3 className="mb-[15px] text-[20px] font-semibold leading-8 tracking-tight text-[#0e0e0e] md:text-[22px]">
-          {study.titleBefore}
-          <span>{study.titleHighlight}</span>
-          {study.titleAfter}
+          {study.title}
         </h3>
 
         <p className="mb-5 line-clamp-2 text-[16px] leading-7 text-[#0e0e0e]/75">

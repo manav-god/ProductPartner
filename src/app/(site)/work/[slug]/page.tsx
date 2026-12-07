@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { notFound } from "next/navigation";
 import { CaseStudyContent } from "@/components/work/CaseStudyContent";
+import { focusKeywords } from "@/lib/focus-keywords";
 import { getPublishedCaseStudy } from "@/lib/get-case-studies";
+import { pageUrl } from "@/lib/schema";
 
 export const revalidate = 60;
 
@@ -20,13 +22,23 @@ export async function generateMetadata({
     return { title: { absolute: "Case Study | Product Partner" } };
   }
 
-  const title = study.metaTitle;
-  const description = study.metaDescription;
-  const url = `https://productpartner.net/work/${study.slug}/`;
+  const title =
+    study.metaTitle.trim() || study.title || "Case Study | Product Partner";
+  const description =
+    study.metaDescription.trim() ||
+    study.lead.trim() ||
+    study.description.trim() ||
+    undefined;
+  const keywords = focusKeywords(study.focusKeywords);
+  const url = pageUrl(`/work/${study.slug}`);
+  const image = study.image
+    ? [{ url: study.image, alt: study.imageAlt || study.title }]
+    : undefined;
 
   return {
     title: { absolute: title },
     description,
+    ...(keywords.length > 0 ? { keywords } : {}),
     authors: [{ name: "Product Partner" }],
     robots: {
       index: true,
@@ -44,12 +56,13 @@ export async function generateMetadata({
       title,
       description,
       url,
-      images: [{ url: study.image, alt: study.imageAlt }],
+      images: image,
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
+      images: image,
     },
   };
 }
@@ -62,7 +75,14 @@ export default async function CaseStudyPage({ params }: PageProps) {
     notFound();
   }
 
-  const url = `https://productpartner.net/work/${study.slug}/`;
+  const url = pageUrl(`/work/${study.slug}`);
+  const keywords = focusKeywords(study.focusKeywords);
+  const title = study.metaTitle.trim() || study.title;
+  const description =
+    study.metaDescription.trim() ||
+    study.lead.trim() ||
+    study.description.trim();
+  const image = study.image || undefined;
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -72,23 +92,36 @@ export default async function CaseStudyPage({ params }: PageProps) {
         "@id": `${url}#article`,
         url,
         headline: study.title,
-        description: study.lead,
-        image: study.image,
-        dateModified: "2026-09-20",
+        description: study.lead || description || undefined,
+        ...(keywords.length > 0 ? { keywords: keywords.join(", ") } : {}),
+        ...(keywords[0]
+          ? { about: { "@type": "Thing", name: keywords[0] } }
+          : { about: { "@id": "https://productpartner.net/#organization" } }),
+        image,
+        ...(study.createdAt ? { datePublished: study.createdAt } : {}),
+        ...(study.updatedAt || study.createdAt
+          ? { dateModified: study.updatedAt || study.createdAt }
+          : {}),
         inLanguage: "en-US",
         author: {
           "@type": "Organization",
           name: "Product Partner",
+          url: "https://productpartner.net/",
         },
+        publisher: {
+          "@type": "Organization",
+          name: "Product Partner",
+          url: "https://productpartner.net/",
+        },
+        mainEntityOfPage: { "@id": `${url}#webpage` },
         isPartOf: { "@id": "https://productpartner.net/#website" },
-        about: { "@id": "https://productpartner.net/#organization" },
       },
       {
         "@type": "WebPage",
         "@id": `${url}#webpage`,
         url,
-        name: study.metaTitle,
-        description: study.metaDescription,
+        name: title,
+        description: description || undefined,
         isPartOf: { "@id": "https://productpartner.net/#website" },
         mainEntity: { "@id": `${url}#article` },
         breadcrumb: { "@id": `${url}#breadcrumb` },

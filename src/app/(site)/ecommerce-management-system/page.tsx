@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withPageSeoOverride } from "@/lib/page-seo";
 import { EcommerceManagementPage } from "@/components/solutions/EcommerceManagementPage";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { ecommerceManagementFaqs } from "@/lib/faq-catalog";
@@ -11,7 +12,7 @@ const description =
 
 export const revalidate = 60;
 
-export const metadata: Metadata = {
+const baseMetadata: Metadata = {
   title: { absolute: title },
   description,
   robots: { index: true, follow: true },
@@ -27,4 +28,8 @@ export default async function Page() {
       <EcommerceManagementPage faqs={faqs} />
     </>
   );
+}
+
+export async function generateMetadata(): Promise<Metadata> {
+  return withPageSeoOverride("/ecommerce-management-system", baseMetadata);
 }

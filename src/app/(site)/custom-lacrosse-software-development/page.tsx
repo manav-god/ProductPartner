@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
+import { withPageSeoOverride } from "@/lib/page-seo";
 import { ConnectedIndustryPage } from "@/components/industries/ConnectedIndustryPage";
 import { lacrosseSoftwareDevelopment } from "@/lib/industries/lacrosse-software-development";
 
-export const metadata: Metadata = {
+const baseMetadata: Metadata = {
   title: { absolute: lacrosseSoftwareDevelopment.metaTitle },
   description: lacrosseSoftwareDevelopment.metaDescription,
   keywords: lacrosseSoftwareDevelopment.searchKeywords,
@@ -13,4 +14,8 @@ export const revalidate = 60;
 
 export default function CustomLacrosseSoftwareDevelopmentPage() {
   return <ConnectedIndustryPage page={lacrosseSoftwareDevelopment} path="/custom-lacrosse-software-development" />;
+}
+
+export async function generateMetadata(): Promise<Metadata> {
+  return withPageSeoOverride("/custom-lacrosse-software-development", baseMetadata);
 }

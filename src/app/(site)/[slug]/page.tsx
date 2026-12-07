@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withPageSeoOverride } from "@/lib/page-seo";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { OfferingPage } from "@/components/services/OfferingPage";
@@ -25,7 +26,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
   const url = `https://productpartner.net/${page.slug}/`;
 
-  return {
+  return withPageSeoOverride(`/${page.slug}`, {
     title: page.title,
     description: page.description,
     authors: [{ name: "Product Partner" }],
@@ -49,7 +50,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       title: page.title,
       description: page.description,
     },
-  };
+  });
 }
 
 export default async function OfferingRoute({ params }: PageProps) {

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withPageSeoOverride } from "@/lib/page-seo";
 import { AthleteManagementPage } from "@/components/solutions/AthleteManagementPage";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { athleteManagementFaqs } from "@/lib/faq-catalog";
@@ -11,7 +12,7 @@ const description =
 
 export const revalidate = 60;
 
-export const metadata: Metadata = {
+const baseMetadata: Metadata = {
   title: { absolute: title },
   description,
   robots: { index: true, follow: true },
@@ -27,4 +28,8 @@ export default async function Page() {
       <AthleteManagementPage faqs={faqs} />
     </>
   );
+}
+
+export async function generateMetadata(): Promise<Metadata> {
+  return withPageSeoOverride("/athlete-management-system", baseMetadata);
 }

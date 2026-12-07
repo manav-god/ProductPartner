@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
+import { withPageSeoOverride } from "@/lib/page-seo";
 import { ConnectedIndustryPage } from "@/components/industries/ConnectedIndustryPage";
 import { transportationManagement } from "@/lib/industries/transportation-management";
 
-export const metadata: Metadata = {
+const baseMetadata: Metadata = {
   title: { absolute: transportationManagement.metaTitle },
   description: transportationManagement.metaDescription,
   keywords: transportationManagement.searchKeywords,
@@ -13,4 +14,8 @@ export const revalidate = 60;
 
 export default function TransportationManagementPage() {
   return <ConnectedIndustryPage page={transportationManagement} path="/transportation-management-system-development" />;
+}
+
+export async function generateMetadata(): Promise<Metadata> {
+  return withPageSeoOverride("/transportation-management-system-development", baseMetadata);
 }

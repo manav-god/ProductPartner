@@ -66,12 +66,12 @@ const whyChoose = {
 
 const projects = [
   {
-    title: "Clubucket – Multi-Tenant League Management Platform",
-    body: "We partnered on Clubucket, a multi-tenant sports platform where each league operates in its own digital environment, supported by administrative tools and applications for clubs, coaches and players. Our involvement covered product roadmapping, module sign-offs and onboarding the first league.",
+    title: "Multi-Tenant League Management Platform",
+    body: "We partnered with a founder to create a multi-tenant sports platform where each league operates in its own digital environment, supported by administrative tools and applications for clubs, coaches and players. Our involvement covered product roadmapping, module sign-offs and onboarding the first league.",
   },
   {
-    title: "Liga D1 – Connected Soccer League Ecosystem",
-    body: "For Liga D1, we streamlined league operations through a dedicated website, league application and administrative console covering fixtures, scoring and team onboarding.",
+    title: "Connected Soccer League Ecosystem",
+    body: "We partnered with a founder to streamline league operations through a dedicated website, league application and administrative console covering fixtures, scoring and team onboarding.",
   },
 ];
 

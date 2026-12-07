@@ -56,6 +56,60 @@ export const Posts: CollectionConfig = {
       }),
     },
     {
+      type: "collapsible",
+      label: "SEO",
+      admin: {
+        description:
+          "What Google shows for this post. Leave a field empty to use the post title and excerpt.",
+      },
+      fields: [
+        {
+          name: "focusKeywords",
+          label: "Focus keywords",
+          type: "array",
+          labels: {
+            singular: "Focus keyword",
+            plural: "Focus keywords",
+          },
+          maxRows: 5,
+          admin: {
+            description:
+              "Put the main phrase first. Add another row only for a close variation. Five phrases at most.",
+          },
+          fields: [
+            {
+              name: "phrase",
+              label: "Keyword",
+              type: "text",
+              required: true,
+              maxLength: 80,
+              admin: {
+                placeholder: "sports app development",
+              },
+            },
+          ],
+        },
+        {
+          name: "metaTitle",
+          label: "Meta title",
+          type: "text",
+          admin: {
+            description:
+              "The blue link in search results. Start it with the focus keyword.",
+          },
+        },
+        {
+          name: "metaDescription",
+          label: "Meta description",
+          type: "textarea",
+          admin: {
+            description:
+              "The sentence under that link. Include the focus keyword once, in a normal sentence.",
+          },
+        },
+      ],
+    },
+    {
       name: "status",
       type: "select",
       required: true,

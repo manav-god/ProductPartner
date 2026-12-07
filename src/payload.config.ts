@@ -73,7 +73,7 @@ export default buildConfig({
     push: false,
     pool: {
       connectionString: databaseUri(),
-      max: 2,
+      max: 5,
       idleTimeoutMillis: 10000,
       connectionTimeoutMillis: 8000,
       query_timeout: 8000,

@@ -79,9 +79,6 @@ async function main() {
         cover: media.id,
         imageAlt: study.imageAlt,
         tags: study.tags.map((label) => ({ label })),
-        titleBefore: study.titleBefore,
-        titleHighlight: study.titleHighlight,
-        titleAfter: study.titleAfter,
         description: study.description,
         slogan: study.slogan,
         role: study.role,
@@ -107,6 +104,7 @@ async function main() {
         })),
         metaTitle: study.metaTitle,
         metaDescription: study.metaDescription,
+        focusKeywords: study.focusKeywords.map((phrase) => ({ phrase })),
       },
     });
 

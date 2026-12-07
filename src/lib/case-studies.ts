@@ -5,9 +5,6 @@ export type CaseStudyCardData = {
   image: string;
   imageAlt: string;
   tags: string[];
-  titleBefore: string;
-  titleHighlight: string;
-  titleAfter: string;
   description: string;
   slogan: string;
 };
@@ -46,6 +43,9 @@ export type CaseStudy = CaseStudyCardData & {
   results: CaseStudyResult[];
   metaTitle: string;
   metaDescription: string;
+  focusKeywords: string[];
+  createdAt?: string;
+  updatedAt?: string;
 };
 
 export const caseStudies: CaseStudy[] = [
@@ -57,9 +57,6 @@ export const caseStudies: CaseStudy[] = [
       "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=1400&q=80",
     imageAlt: "Athlete training with a fitness app on a phone",
     tags: ["Health & Fitness", "iOS & AI"],
-    titleBefore: "AI Fitness Platform hiked ",
-    titleHighlight: "Challenge engagement by 40%",
-    titleAfter: " with Live Camera Rep Counting",
     description:
       "An iOS app that counts push-ups from the live camera and turns workouts into multiplayer challenges, with on-device pose detection and real-time leaderboards.",
     slogan: "Count on-device. Compete live.",
@@ -185,6 +182,10 @@ export const caseStudies: CaseStudy[] = [
     metaTitle: "Case Study: On-Device Rep Counting for iOS | Product Partner",
     metaDescription:
       "Product Partner helped a fitness team run live camera challenges on the phone, lifting engagement by 40% without wearables or uploaded video.",
+    focusKeywords: [
+      "AI fitness challenge platform",
+      "on-device rep counting",
+    ],
   },
   {
     id: "ai-image-video-generation-platform",
@@ -194,9 +195,6 @@ export const caseStudies: CaseStudy[] = [
       "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1400&q=80",
     imageAlt: "AI-generated visual creation on a digital interface",
     tags: ["AI / Consumer", "Full Stack"],
-    titleBefore: "AI Platform unified ",
-    titleHighlight: "image & video generation",
-    titleAfter: " across Mobile, API, Admin, and Cloud",
     description:
       "A production-ready image and video generation platform that unifies mobile creation, multi-provider AI workflows, billing, moderation, and operations.",
     slogan: "Create once. Route anywhere.",
@@ -327,6 +325,7 @@ export const caseStudies: CaseStudy[] = [
     metaTitle: "Case Study: Shipping a Consumer AI Studio | Product Partner",
     metaDescription:
       "Product Partner took a consumer AI product from model demos to App Store launch, with job queues, credit checks, and an operations console.",
+    focusKeywords: ["AI image and video generation platform"],
   },
 ];
 

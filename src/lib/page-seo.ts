@@ -90,3 +90,40 @@ export function withAdminSeo(
     },
   };
 }
+
+const loadPageSeoOverride = unstable_cache(
+  async (
+    path: string,
+  ): Promise<Pick<PageSeoEntry, "metaTitle" | "metaDescription"> | null> => {
+    try {
+      const payload = await getCms();
+      const result = await payload.find({
+        collection: "page-seo",
+        where: { path: { equals: path } },
+        depth: 0,
+        limit: 1,
+      });
+      const doc = result.docs[0];
+      const metaTitle = typeof doc?.metaTitle === "string" ? doc.metaTitle.trim() : "";
+      const metaDescription =
+        typeof doc?.metaDescription === "string" ? doc.metaDescription.trim() : "";
+      return metaTitle && metaDescription ? { metaTitle, metaDescription } : null;
+    } catch {
+      return null;
+    }
+  },
+  ["page-seo-override"],
+  { revalidate: 60 },
+);
+
+/**
+ * Uses the page's Page SEO entry when one exists; otherwise keeps the
+ * title and description written in the page code.
+ */
+export async function withPageSeoOverride(
+  path: string,
+  metadata: Metadata,
+): Promise<Metadata> {
+  const seo = await loadPageSeoOverride(path);
+  return seo ? withAdminSeo(metadata, seo) : metadata;
+}

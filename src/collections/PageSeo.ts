@@ -1,4 +1,5 @@
 import type { CollectionConfig } from "payload";
+import { seoPagePaths } from "@/lib/seo-pages";
 
 export const PageSeo: CollectionConfig = {
   slug: "page-seo",
@@ -10,7 +11,8 @@ export const PageSeo: CollectionConfig = {
     group: "SEO",
     useAsTitle: "label",
     defaultColumns: ["label", "path", "metaTitle"],
-    description: "Meta title and meta description for each public page.",
+    description:
+      "Meta title and meta description for any public page. An entry here replaces the text written in the page code. Each page can have one entry.",
   },
   access: {
     read: () => true,
@@ -20,18 +22,28 @@ export const PageSeo: CollectionConfig = {
   },
   fields: [
     {
-      name: "label",
-      type: "text",
-      required: true,
-    },
-    {
       name: "path",
+      label: "Page",
       type: "text",
       required: true,
       unique: true,
       index: true,
       admin: {
-        description: "Page path, such as / or /contact. Do not add a trailing slash.",
+        components: {
+          Field: "/components/admin/PageSeoPathField#PageSeoPathField",
+        },
+      },
+      validate: (value: string | null | undefined) =>
+        typeof value === "string" && seoPagePaths.has(value)
+          ? true
+          : "Choose a page from the list.",
+    },
+    {
+      name: "label",
+      type: "text",
+      required: true,
+      admin: {
+        description: "Filled in from the page you choose. You can rename it.",
       },
     },
     {

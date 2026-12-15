@@ -223,11 +223,6 @@ export const leagueManagementFaqs: FaqItem[] = [
       "Yes. A custom platform can connect a public-facing league website, administrator dashboard and mobile applications for clubs, coaches and players.",
   },
   {
-    question: "How long does it take to develop a league management system?",
-    answer:
-      "Development timelines depend on platform complexity, integrations, features and user roles, but on a broader level, 5 weeks are more than enough to build for any league following a standard operational flow.",
-  },
-  {
     question: "How much does custom league management software cost?",
     answer:
       "The cost depends on the number of modules, platform architecture, integrations, design requirements and development scope. A discovery session helps establish a realistic project estimate.",

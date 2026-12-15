@@ -4,6 +4,12 @@ import { RichText } from "@payloadcms/richtext-lexical/react";
 import type { SerializedEditorState } from "@payloadcms/richtext-lexical/lexical";
 import { ArrowRight } from "@/components/icons";
 import {
+  BlogButton,
+  BlogImage,
+  type BlogButtonFields,
+  type BlogImageFields,
+} from "@/components/blog/BlogBlocks";
+import {
   contentsFromLexical,
   plainHeading,
   uniqueHeadingId,
@@ -12,6 +18,8 @@ import {
 type Cover = {
   url?: string | null;
   alt?: string | null;
+  width?: number | null;
+  height?: number | null;
 };
 
 export type BlogAuthor = {
@@ -88,7 +96,14 @@ export function BlogPostView({
           ) : null}
           {cover?.url ? (
             // eslint-disable-next-line @next/next/no-img-element
-            <img src={cover.url} alt={cover.alt || ""} className="blog-cover" />
+            <img
+              src={cover.url}
+              alt={cover.alt || ""}
+              width={cover.width ?? undefined}
+              height={cover.height ?? undefined}
+              fetchPriority="high"
+              className="blog-cover"
+            />
           ) : null}
 
           <div className="blog-layout">
@@ -112,6 +127,18 @@ export function BlogPostView({
                     data={content}
                     converters={({ defaultConverters }) => ({
                       ...defaultConverters,
+                      blocks: {
+                        blogImage: ({ node }: { node: { fields: unknown } }) => (
+                          <BlogImage
+                            fields={node.fields as BlogImageFields}
+                          />
+                        ),
+                        blogButton: ({ node }: { node: { fields: unknown } }) => (
+                          <BlogButton
+                            fields={node.fields as BlogButtonFields}
+                          />
+                        ),
+                      },
                       heading: ({ node, nodesToJSX }) => {
                         const tag = headingTags.has(node.tag) ? node.tag : "h2";
                         const text = plainHeading(node);

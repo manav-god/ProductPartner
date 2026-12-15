@@ -1,8 +1,10 @@
 import {
+  BlocksFeature,
   EXPERIMENTAL_TableFeature,
   lexicalEditor,
 } from "@payloadcms/richtext-lexical";
 import type { CollectionConfig } from "payload";
+import { BlogButtonBlock, BlogImageBlock } from "./blog-blocks";
 
 export const Posts: CollectionConfig = {
   slug: "posts",
@@ -48,10 +50,16 @@ export const Posts: CollectionConfig = {
     {
       name: "content",
       type: "richText",
+      admin: {
+        description:
+          "To add an image or a button, press + (or type /) on an empty line and pick Image or Button. Drag the ⋮⋮ handle on the left of any block to move it.",
+      },
       editor: lexicalEditor({
         features: ({ defaultFeatures }) => [
-          ...defaultFeatures,
+          // The Image block replaces the built-in upload, so images come from the Blog folder and get a size and caption.
+          ...defaultFeatures.filter((feature) => feature.key !== "upload"),
           EXPERIMENTAL_TableFeature(),
+          BlocksFeature({ blocks: [BlogImageBlock, BlogButtonBlock] }),
         ],
       }),
     },

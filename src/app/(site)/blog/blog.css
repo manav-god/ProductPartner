@@ -595,3 +595,69 @@
     padding: 20px;
   }
 }
+
+/* Image and Button blocks placed inside a post's content. */
+.blog-prose .blog-figure {
+  margin: 32px 0;
+}
+
+.blog-prose .blog-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.blog-prose .blog-figure--medium {
+  max-width: 66%;
+}
+
+.blog-prose .blog-figure--small {
+  max-width: 40%;
+}
+
+.blog-prose .blog-figure.blog-align--center {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.blog-prose .blog-figure.blog-align--right {
+  margin-left: auto;
+}
+
+@media (max-width: 640px) {
+  .blog-prose .blog-figure--medium,
+  .blog-prose .blog-figure--small {
+    max-width: 100%;
+  }
+}
+
+.blog-prose .blog-figure figcaption {
+  margin-top: 10px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: rgba(14, 14, 14, 0.6);
+  text-align: center;
+}
+
+.blog-prose .blog-button-row {
+  margin: 28px 0;
+}
+
+.blog-prose .blog-button-row.blog-align--center {
+  text-align: center;
+}
+
+.blog-prose .blog-button-row.blog-align--right {
+  text-align: right;
+}
+
+/* The site's FillButton; undo the orange link colour and underline used for text links in a post. */
+.blog-prose a.blog-button {
+  text-decoration: none;
+  color: #0e0e0e;
+}
+
+.blog-prose a.blog-button.fill-btn-black-orange {
+  color: #fff;
+}

@@ -13,6 +13,8 @@ const geistSans = Geist({
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
+  // Only a few lines on the home page use it, so don't preload it on every page.
+  preload: false,
 });
 
 export const metadata: Metadata = {

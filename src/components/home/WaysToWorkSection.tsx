@@ -16,7 +16,7 @@ function ServiceMark({ icon }: { icon: WayToWork["icon"] }) {
   return (
     <span className="grid size-10 place-items-center rounded-[12px] bg-white" aria-hidden="true">
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={icon} alt="" className="size-7" />
+      <img src={icon} alt="" width={28} height={28} loading="lazy" decoding="async" className="size-7" />
     </span>
   );
 }

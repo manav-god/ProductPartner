@@ -5,6 +5,8 @@ import { getPublishedPosts } from "@/lib/posts";
 type Cover = {
   url?: string | null;
   alt?: string | null;
+  width?: number | null;
+  height?: number | null;
 };
 
 type PostCard = {
@@ -44,7 +46,7 @@ export async function BlogIndex() {
           </p>
         ) : (
           <div className="blog-grid">
-            {posts.map((post) => {
+            {posts.map((post, index) => {
               const cover =
                 post.cover && typeof post.cover === "object" ? post.cover : null;
 
@@ -57,7 +59,14 @@ export async function BlogIndex() {
                   {cover?.url ? (
                     <div className="blog-card-media">
                       {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img src={cover.url} alt={cover.alt || ""} />
+                      <img
+                        src={cover.url}
+                        alt={cover.alt || ""}
+                        width={cover.width ?? undefined}
+                        height={cover.height ?? undefined}
+                        loading={index < 3 ? "eager" : "lazy"}
+                        decoding="async"
+                      />
                     </div>
                   ) : null}
                   <div className="blog-card-body">

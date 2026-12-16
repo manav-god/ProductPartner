@@ -3,9 +3,10 @@ import type { SerializedEditorState } from "@payloadcms/richtext-lexical/lexical
 import { JsonLd } from "@/components/seo/JsonLd";
 import { notFound } from "next/navigation";
 import { BlogPostView, type BlogAuthor } from "@/components/blog/BlogPost";
+import { blogStructure } from "@/lib/blog-structure";
 import { focusKeywords } from "@/lib/focus-keywords";
 import { getPublishedPost } from "@/lib/posts";
-import { pageUrl } from "@/lib/schema";
+import { faqEntities, pageUrl } from "@/lib/schema";
 import "../blog.css";
 
 export const revalidate = 60;
@@ -135,6 +136,9 @@ export default async function BlogPostPage({ params }: Args) {
   const seo = postSeo(post as unknown as PostSeo);
   const links = postLinks(post as unknown as PostLinks);
 
+  const content = (post.content as SerializedEditorState | null) ?? null;
+  const { faqs, words, readMinutes } = blogStructure(content);
+
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -150,9 +154,12 @@ export default async function BlogPostPage({ params }: Args) {
           ? { about: { "@type": "Thing", name: seo.keywords[0] } }
           : {}),
         image: cover?.url || undefined,
+        url,
         datePublished: post.createdAt,
         dateModified: post.updatedAt,
         inLanguage: "en-US",
+        ...(words > 0 ? { wordCount: words } : {}),
+        timeRequired: `PT${readMinutes}M`,
         ...(links.category ? { articleSection: links.category } : {}),
         author: links.author
           ? {
@@ -211,6 +218,17 @@ export default async function BlogPostPage({ params }: Args) {
           },
         ],
       },
+      ...(faqs.length > 0
+        ? [
+            {
+              "@type": "FAQPage",
+              "@id": `${url}#faq`,
+              url,
+              isPartOf: { "@id": `${url}#webpage` },
+              mainEntity: faqEntities(faqs),
+            },
+          ]
+        : []),
     ],
   };
 
@@ -218,15 +236,17 @@ export default async function BlogPostPage({ params }: Args) {
     <>
       <JsonLd data={jsonLd} />
       <BlogPostView
-      title={post.title}
-      excerpt={post.excerpt}
-      cover={cover}
-      content={(post.content as SerializedEditorState | null) ?? null}
-      publishedAt={post.createdAt}
-      author={links.author}
-      category={links.category}
-      tags={links.tags}
-    />
+        title={post.title}
+        slug={post.slug}
+        views={Number((post as { views?: number | null }).views) || 0}
+        summary={post.excerpt}
+        url={url}
+        cover={cover}
+        content={content}
+        publishedAt={post.createdAt}
+        updatedAt={post.updatedAt}
+        author={links.author}
+      />
     </>
   );
 }

@@ -128,6 +128,22 @@ export const Posts: CollectionConfig = {
       ],
     },
     {
+      name: "views",
+      label: "Views",
+      type: "number",
+      defaultValue: 0,
+      min: 0,
+      // Only the site's view counter changes this (directly in the database), so saving a post never resets it.
+      access: {
+        update: () => false,
+      },
+      admin: {
+        position: "sidebar",
+        readOnly: true,
+        description: "Counted on the website: one view per visitor per day. Search engine bots are not counted.",
+      },
+    },
+    {
       name: "author",
       type: "relationship",
       relationTo: "authors",

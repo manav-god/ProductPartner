@@ -70,6 +70,11 @@ function postLinks(post: PostLinks) {
   return { author, category, tags };
 }
 
+function keyTakeawaysOf(post: unknown) {
+  const rows = (post as { keyTakeaways?: { point?: string | null }[] | null }).keyTakeaways ?? [];
+  return rows.map((row) => row?.point?.trim() ?? "").filter(Boolean);
+}
+
 function postSeo(post: PostSeo) {
   const title = post.metaTitle?.trim() || `${post.title} | Product Partner`;
   const description =
@@ -237,6 +242,7 @@ export default async function BlogPostPage({ params }: Args) {
       <JsonLd data={jsonLd} />
       <BlogPostView
         title={post.title}
+        keyTakeaways={keyTakeawaysOf(post)}
         slug={post.slug}
         views={Number((post as { views?: number | null }).views) || 0}
         summary={post.excerpt}

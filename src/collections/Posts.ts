@@ -36,8 +36,37 @@ export const Posts: CollectionConfig = {
       index: true,
     },
     {
+      // Saved as "excerpt" in the database; shown as Summary everywhere in the admin.
       name: "excerpt",
+      label: "Summary",
       type: "textarea",
+      admin: {
+        description:
+          "Two or three sentences on what the post covers. Shown in the Summary box at the top of the post and on the post's card on the blog page. Google uses it too when the Meta description is empty.",
+      },
+    },
+    {
+      name: "keyTakeaways",
+      label: "Key Takeaways",
+      type: "array",
+      labels: {
+        singular: "Point",
+        plural: "Points",
+      },
+      maxRows: 8,
+      admin: {
+        description:
+          "The main points of the post, one per row. Shown in the Key Takeaways box beside the cover image. Leave empty to hide the box.",
+      },
+      fields: [
+        {
+          name: "point",
+          label: "Point",
+          type: "textarea",
+          required: true,
+          maxLength: 300,
+        },
+      ],
     },
     {
       name: "cover",
@@ -68,7 +97,7 @@ export const Posts: CollectionConfig = {
       label: "SEO",
       admin: {
         description:
-          "What Google shows for this post. Leave a field empty to use the post title and excerpt.",
+          "What Google shows for this post. Leave a field empty to use the post title and summary.",
       },
       fields: [
         {

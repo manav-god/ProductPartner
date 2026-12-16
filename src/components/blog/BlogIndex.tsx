@@ -1,5 +1,10 @@
-import Link from "next/link";
-import { ArrowRight } from "@/components/icons";
+import { Suspense } from "react";
+import {
+  BlogCards,
+  BlogFilter,
+  type BlogCard,
+  type BlogCategoryOption,
+} from "@/components/blog/BlogFilter";
 import { getPublishedPosts } from "@/lib/posts";
 
 type Cover = {
@@ -9,22 +14,46 @@ type Cover = {
   height?: number | null;
 };
 
-type PostCard = {
+type PostDoc = {
   id: number | string;
   slug: string;
   title: string;
   excerpt?: string | null;
   cover?: Cover | number | null;
+  category?: { name?: string | null; slug?: string | null } | number | null;
 };
 
+function toCard(post: PostDoc): BlogCard {
+  const cover = post.cover && typeof post.cover === "object" ? post.cover : null;
+  const category =
+    post.category && typeof post.category === "object" && post.category.slug && post.category.name?.trim()
+      ? { slug: post.category.slug, name: post.category.name.trim() }
+      : null;
+  return {
+    id: post.id,
+    slug: post.slug,
+    title: post.title,
+    excerpt: post.excerpt,
+    cover: cover ? { url: cover.url, alt: cover.alt, width: cover.width, height: cover.height } : null,
+    category,
+  };
+}
+
 export async function BlogIndex() {
-  let posts: PostCard[] = [];
+  let posts: BlogCard[] = [];
 
   try {
-    posts = (await getPublishedPosts()) as PostCard[];
+    posts = ((await getPublishedPosts()) as unknown as PostDoc[]).map(toCard);
   } catch {
     posts = [];
   }
+
+  // Only categories that have a published post get a button.
+  const categories: BlogCategoryOption[] = [
+    ...new Map(
+      posts.flatMap((post) => (post.category ? [[post.category.slug, post.category] as const] : [])),
+    ).values(),
+  ].sort((a, b) => a.name.localeCompare(b.name));
 
   return (
     <div className="blog-page">
@@ -44,43 +73,12 @@ export async function BlogIndex() {
           <p className="blog-empty">
             No posts yet. Publish one from the admin and it will show up here.
           </p>
+        ) : categories.length === 0 ? (
+          <BlogCards posts={posts} />
         ) : (
-          <div className="blog-grid">
-            {posts.map((post, index) => {
-              const cover =
-                post.cover && typeof post.cover === "object" ? post.cover : null;
-
-              return (
-                <Link
-                  key={post.id}
-                  href={`/blog/${post.slug}`}
-                  className="blog-card"
-                >
-                  {cover?.url ? (
-                    <div className="blog-card-media">
-                      {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img
-                        src={cover.url}
-                        alt={cover.alt || ""}
-                        width={cover.width ?? undefined}
-                        height={cover.height ?? undefined}
-                        loading={index < 3 ? "eager" : "lazy"}
-                        decoding="async"
-                      />
-                    </div>
-                  ) : null}
-                  <div className="blog-card-body">
-                    <h2>{post.title}</h2>
-                    {post.excerpt ? <p>{post.excerpt}</p> : null}
-                    <span className="blog-card-more">
-                      Read article
-                      <ArrowRight className="h-3.5 w-3.5" />
-                    </span>
-                  </div>
-                </Link>
-              );
-            })}
-          </div>
+          <Suspense fallback={<BlogCards posts={posts} />}>
+            <BlogFilter posts={posts} categories={categories} />
+          </Suspense>
         )}
       </div>
     </div>

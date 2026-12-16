@@ -1,4 +1,5 @@
 import type { CollectionConfig } from "payload";
+import { autoSlugField } from "@/lib/slug-field";
 
 export const BlogCategories: CollectionConfig = {
   slug: "blog-categories",
@@ -24,16 +25,7 @@ export const BlogCategories: CollectionConfig = {
       type: "text",
       required: true,
     },
-    {
-      name: "slug",
-      type: "text",
-      required: true,
-      unique: true,
-      index: true,
-      admin: {
-        description: "Lowercase words joined by hyphens, such as sports-tech.",
-      },
-    },
+    autoSlugField({ collection: "blog-categories", from: "name", example: "sports-tech" }),
     {
       name: "description",
       type: "textarea",

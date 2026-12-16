@@ -189,14 +189,5 @@ export const Posts: CollectionConfig = {
         position: "sidebar",
       },
     },
-    {
-      name: "tags",
-      type: "relationship",
-      relationTo: "blog-tags",
-      hasMany: true,
-      admin: {
-        position: "sidebar",
-      },
-    },
   ],
 };

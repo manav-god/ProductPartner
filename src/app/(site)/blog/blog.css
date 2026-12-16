@@ -1067,3 +1067,57 @@
     font-size: 17px;
   }
 }
+
+/* Category filter on the blog page. */
+.blog-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0 0 28px;
+}
+
+@media (min-width: 1024px) {
+  .blog-filter {
+    margin-bottom: 36px;
+  }
+}
+
+.blog-filter button {
+  padding: 9px 18px;
+  border: 1px solid rgba(14, 14, 14, 0.16);
+  border-radius: 999px;
+  background: #ffffff;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.3;
+  color: #0e0e0e;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.blog-filter button:hover {
+  border-color: #ff5900;
+  color: #ff5900;
+}
+
+.blog-filter button.is-active {
+  border-color: #0e0e0e;
+  background: #0e0e0e;
+  color: #ffffff;
+}
+
+.blog-card-category {
+  display: inline-block;
+  width: fit-content;
+  margin-bottom: 10px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  color: #ff5900;
+}

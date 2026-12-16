@@ -43,7 +43,6 @@ type PostLinks = {
     | number
     | null;
   category?: Named | number | null;
-  tags?: (Named | number)[] | null;
 };
 
 function postLinks(post: PostLinks) {
@@ -64,10 +63,7 @@ function postLinks(post: PostLinks) {
     post.category && typeof post.category === "object"
       ? post.category.name?.trim() || null
       : null;
-  const tags = (post.tags ?? [])
-    .map((tag) => (tag && typeof tag === "object" ? tag.name?.trim() : ""))
-    .filter((name): name is string => Boolean(name));
-  return { author, category, tags };
+  return { author, category };
 }
 
 function keyTakeawaysOf(post: unknown) {

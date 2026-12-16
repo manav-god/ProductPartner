@@ -8,7 +8,6 @@ import { fileURLToPath } from "url";
 import sharp from "sharp";
 import { Authors } from "./collections/Authors";
 import { BlogCategories } from "./collections/BlogCategories";
-import { BlogTags } from "./collections/BlogTags";
 import { CaseStudies } from "./collections/CaseStudies";
 import { Faqs } from "./collections/Faqs";
 import { Inquiries } from "./collections/Inquiries";
@@ -57,7 +56,6 @@ export default buildConfig({
     Media,
     Posts,
     BlogCategories,
-    BlogTags,
     Authors,
     CaseStudies,
     PageSeo,

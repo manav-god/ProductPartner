@@ -1,4 +1,5 @@
 import type { CollectionConfig } from "payload";
+import { autoSlugField } from "@/lib/slug-field";
 
 export const Authors: CollectionConfig = {
   slug: "authors",
@@ -24,16 +25,7 @@ export const Authors: CollectionConfig = {
       type: "text",
       required: true,
     },
-    {
-      name: "slug",
-      type: "text",
-      required: true,
-      unique: true,
-      index: true,
-      admin: {
-        description: "Lowercase words joined by hyphens, such as manav-shah.",
-      },
-    },
+    autoSlugField({ collection: "authors", from: "name", example: "manav-shah" }),
     {
       name: "role",
       label: "Job title",

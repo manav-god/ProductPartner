@@ -159,6 +159,7 @@ function PostRichText({ data, headingIds }: { data: SerializedEditorState; headi
 
 export function BlogPostView({
   title,
+  keyTakeaways = [],
   slug,
   views = 0,
   summary,
@@ -170,10 +171,12 @@ export function BlogPostView({
   author,
 }: {
   title: string;
+  /** Points from the post's Key Takeaways field in the admin. */
+  keyTakeaways?: string[];
   slug: string;
   /** The saved view count; the page adds the reader's own view. */
   views?: number;
-  /** The post's excerpt, shown in the Summary box at the start of the article. */
+  /** The post's Summary (saved as "excerpt"), shown in the Summary box at the start of the article. */
   summary?: string | null;
   url: string;
   cover?: Cover | null;
@@ -182,7 +185,10 @@ export function BlogPostView({
   updatedAt?: string | null;
   author?: BlogAuthor | null;
 }) {
-  const { body, takeaways, faqs, contents, readMinutes } = blogStructure(content ?? null);
+  const structure = blogStructure(content ?? null);
+  const { body, faqs, contents, readMinutes } = structure;
+  // The admin's Key Takeaways field comes first; older posts can still use a "Key Takeaways" list in the content.
+  const takeaways = keyTakeaways.length > 0 ? keyTakeaways : structure.takeaways;
   const published = formatDate(publishedAt);
   const updated = formatDate(updatedAt);
   const writer: BlogAuthor = author ?? {

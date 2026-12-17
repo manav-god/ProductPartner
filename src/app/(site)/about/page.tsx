@@ -7,7 +7,7 @@ import { AboutContent } from "@/components/about/AboutContent";
 const title = "About | Product Partner";
 const description =
   "Two co-founders kept watching well-built products fail. Product Partner is the team they built to close that gap: we shape the product, build it, and stay for growth.";
-const url = "https://productpartner.net/about/";
+const url = "https://www.productpartner.net/about";
 
 export const metadata: Metadata = {
   title,
@@ -43,9 +43,9 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://productpartner.net/#organization",
+      "@id": "https://www.productpartner.net/#organization",
       name: "Product Partner",
-      url: "https://productpartner.net/",
+      url: "https://www.productpartner.net/",
       founders: [
         {
           "@type": "Person",
@@ -68,7 +68,7 @@ const jsonLd = {
     },
     {
       "@type": "AboutPage",
-      "@id": "https://productpartner.net/about#webpage",
+      "@id": "https://www.productpartner.net/about#webpage",
       url,
       name: title,
       description:
@@ -78,13 +78,13 @@ const jsonLd = {
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://productpartner.net/about/#breadcrumb",
+      "@id": "https://www.productpartner.net/about#breadcrumb",
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://productpartner.net/",
+          item: "https://www.productpartner.net/",
         },
         {
           "@type": "ListItem",

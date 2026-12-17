@@ -7,7 +7,7 @@ export const revalidate = 60;
 const title = "Contact | Product Partner";
 const description =
   "Get in touch with Product Partner. Tell us what you're building, we'll help shape the roadmap, team, and delivery plan.";
-const url = "https://productpartner.net/contact/";
+const url = "https://www.productpartner.net/contact";
 
 const pageMetadata: Metadata = {
   title,
@@ -42,12 +42,12 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://productpartner.net/#organization",
+      "@id": "https://www.productpartner.net/#organization",
       name: "Product Partner",
-      url: "https://productpartner.net/",
+      url: "https://www.productpartner.net/",
       logo: {
         "@type": "ImageObject",
-        url: "https://productpartner.net/logo.png",
+        url: "https://www.productpartner.net/logo.png",
       },
       contactPoint: {
         "@type": "ContactPoint",
@@ -58,24 +58,24 @@ const jsonLd = {
     },
     {
       "@type": "WebPage",
-      "@id": "https://productpartner.net/contact/#webpage",
+      "@id": "https://www.productpartner.net/contact#webpage",
       url,
       name: title,
       description,
-      isPartOf: { "@id": "https://productpartner.net/#website" },
-      about: { "@id": "https://productpartner.net/#organization" },
+      isPartOf: { "@id": "https://www.productpartner.net/#website" },
+      about: { "@id": "https://www.productpartner.net/#organization" },
       dateModified: "2026-09-19",
       inLanguage: "en-US",
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://productpartner.net/contact/#breadcrumb",
+      "@id": "https://www.productpartner.net/contact#breadcrumb",
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://productpartner.net/",
+          item: "https://www.productpartner.net/",
         },
         {
           "@type": "ListItem",

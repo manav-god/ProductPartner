@@ -12,7 +12,7 @@ const title =
   "Product Development Services | MVP & Product Engineering | Product Partner";
 const description =
   "Product development services for startups and businesses in the USA. From product discovery and MVP development to product engineering, launch, and scale.";
-const url = "https://productpartner.net/product-development/";
+const url = "https://www.productpartner.net/product-development";
 
 const pageMetadata: Metadata = {
   title,
@@ -36,7 +36,7 @@ const pageMetadata: Metadata = {
     url,
     images: [
       {
-        url: "https://productpartner.net/og/product-development.jpg",
+        url: "https://www.productpartner.net/og/product-development.jpg",
         width: 1200,
         height: 630,
       },
@@ -47,7 +47,7 @@ const pageMetadata: Metadata = {
     title: "Product Development Services | Product Partner",
     description:
       "From product discovery and MVP development to product engineering, launch, and scale.",
-    images: ["https://productpartner.net/og/product-development.jpg"],
+    images: ["https://www.productpartner.net/og/product-development.jpg"],
   },
 };
 
@@ -56,12 +56,12 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://productpartner.net/#organization",
+      "@id": "https://www.productpartner.net/#organization",
       name: "Product Partner",
-      url: "https://productpartner.net/",
+      url: "https://www.productpartner.net/",
       logo: {
         "@type": "ImageObject",
-        url: "https://productpartner.net/logo.png",
+        url: "https://www.productpartner.net/logo.png",
       },
       sameAs: [
         "https://www.linkedin.com/company/productpartner",
@@ -70,26 +70,26 @@ const jsonLd = {
     },
     {
       "@type": "WebSite",
-      "@id": "https://productpartner.net/#website",
-      url: "https://productpartner.net/",
+      "@id": "https://www.productpartner.net/#website",
+      url: "https://www.productpartner.net/",
       name: "Product Partner",
-      publisher: { "@id": "https://productpartner.net/#organization" },
+      publisher: { "@id": "https://www.productpartner.net/#organization" },
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://productpartner.net/product-development/#breadcrumb",
+      "@id": "https://www.productpartner.net/product-development#breadcrumb",
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://productpartner.net/",
+          item: "https://www.productpartner.net/",
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Services",
-          item: "https://productpartner.net/#services",
+          item: "https://www.productpartner.net/#services",
         },
         {
           "@type": "ListItem",
@@ -101,10 +101,10 @@ const jsonLd = {
     },
     {
       "@type": "Service",
-      "@id": "https://productpartner.net/product-development/#service",
+      "@id": "https://www.productpartner.net/product-development#service",
       name: "Product Development Services",
       serviceType: "Product Development & Engineering",
-      provider: { "@id": "https://productpartner.net/#organization" },
+      provider: { "@id": "https://www.productpartner.net/#organization" },
       areaServed: "Worldwide",
       audience: {
         "@type": "Audience",
@@ -184,38 +184,38 @@ const jsonLd = {
     },
     {
       "@type": "DefinedTerm",
-      "@id": "https://productpartner.net/product-development/#definition",
+      "@id": "https://www.productpartner.net/product-development#definition",
       name: "Product Development",
       description:
         "Product development is the process of turning a product opportunity or idea into a usable, tested, launched, and continuously improved product.",
-      inDefinedTermSet: "https://productpartner.net/glossary/",
+      inDefinedTermSet: "https://www.productpartner.net/glossary",
     },
     {
       "@type": "DefinedTerm",
       "@id":
-        "https://productpartner.net/product-development/#product-development-debt",
+        "https://www.productpartner.net/product-development#product-development-debt",
       name: "Product Development Debt",
       description:
         "Product development debt happens when rushed product decisions, unclear requirements, weak architecture, fragmented systems, and short-term fixes accumulate and make future development harder.",
-      inDefinedTermSet: "https://productpartner.net/glossary/",
+      inDefinedTermSet: "https://www.productpartner.net/glossary",
     },
     {
       "@type": "WebPage",
-      "@id": "https://productpartner.net/product-development/#webpage",
+      "@id": "https://www.productpartner.net/product-development#webpage",
       url,
       name: title,
       description,
-      isPartOf: { "@id": "https://productpartner.net/#website" },
-      about: { "@id": "https://productpartner.net/product-development/#service" },
+      isPartOf: { "@id": "https://www.productpartner.net/#website" },
+      about: { "@id": "https://www.productpartner.net/product-development#service" },
       breadcrumb: {
-        "@id": "https://productpartner.net/product-development/#breadcrumb",
+        "@id": "https://www.productpartner.net/product-development#breadcrumb",
       },
       dateModified: "2026-09-19",
       inLanguage: "en-US",
     },
     {
       "@type": "FAQPage",
-      "@id": "https://productpartner.net/product-development/#faq",
+      "@id": "https://www.productpartner.net/product-development#faq",
       mainEntity: [
         {
           "@type": "Question",

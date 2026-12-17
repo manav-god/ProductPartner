@@ -96,7 +96,7 @@ export default async function CaseStudyPage({ params }: PageProps) {
         ...(keywords.length > 0 ? { keywords: keywords.join(", ") } : {}),
         ...(keywords[0]
           ? { about: { "@type": "Thing", name: keywords[0] } }
-          : { about: { "@id": "https://productpartner.net/#organization" } }),
+          : { about: { "@id": "https://www.productpartner.net/#organization" } }),
         image,
         ...(study.createdAt ? { datePublished: study.createdAt } : {}),
         ...(study.updatedAt || study.createdAt
@@ -106,15 +106,15 @@ export default async function CaseStudyPage({ params }: PageProps) {
         author: {
           "@type": "Organization",
           name: "Product Partner",
-          url: "https://productpartner.net/",
+          url: "https://www.productpartner.net/",
         },
         publisher: {
           "@type": "Organization",
           name: "Product Partner",
-          url: "https://productpartner.net/",
+          url: "https://www.productpartner.net/",
         },
         mainEntityOfPage: { "@id": `${url}#webpage` },
-        isPartOf: { "@id": "https://productpartner.net/#website" },
+        isPartOf: { "@id": "https://www.productpartner.net/#website" },
       },
       {
         "@type": "WebPage",
@@ -122,7 +122,7 @@ export default async function CaseStudyPage({ params }: PageProps) {
         url,
         name: title,
         description: description || undefined,
-        isPartOf: { "@id": "https://productpartner.net/#website" },
+        isPartOf: { "@id": "https://www.productpartner.net/#website" },
         mainEntity: { "@id": `${url}#article` },
         breadcrumb: { "@id": `${url}#breadcrumb` },
         inLanguage: "en-US",
@@ -135,13 +135,13 @@ export default async function CaseStudyPage({ params }: PageProps) {
             "@type": "ListItem",
             position: 1,
             name: "Home",
-            item: "https://productpartner.net/",
+            item: "https://www.productpartner.net/",
           },
           {
             "@type": "ListItem",
             position: 2,
             name: "Our Work",
-            item: "https://productpartner.net/work/",
+            item: "https://www.productpartner.net/work",
           },
           {
             "@type": "ListItem",

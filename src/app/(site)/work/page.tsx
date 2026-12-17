@@ -7,7 +7,7 @@ export const revalidate = 60;
 const title = "Our Work | Product Partner";
 const description =
   "Product partnerships that deliver results. Selected engagements across product development, fractional leadership, and go-to-market.";
-const url = "https://productpartner.net/work/";
+const url = "https://www.productpartner.net/work";
 
 const pageMetadata: Metadata = {
   title,
@@ -42,24 +42,24 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "CollectionPage",
-      "@id": "https://productpartner.net/work/#webpage",
+      "@id": "https://www.productpartner.net/work#webpage",
       url,
       name: title,
       description,
-      isPartOf: { "@id": "https://productpartner.net/#website" },
-      about: { "@id": "https://productpartner.net/#organization" },
+      isPartOf: { "@id": "https://www.productpartner.net/#website" },
+      about: { "@id": "https://www.productpartner.net/#organization" },
       dateModified: "2026-09-20",
       inLanguage: "en-US",
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://productpartner.net/work/#breadcrumb",
+      "@id": "https://www.productpartner.net/work#breadcrumb",
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://productpartner.net/",
+          item: "https://www.productpartner.net/",
         },
         {
           "@type": "ListItem",

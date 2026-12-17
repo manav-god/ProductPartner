@@ -9,7 +9,7 @@ export const revalidate = 60;
 const title = "Privacy Policy | Product Partner";
 const description =
   "How Product Partner collects, uses, and protects personal information when you use our website and services.";
-const url = "https://productpartner.net/privacy/";
+const url = "https://www.productpartner.net/privacy";
 
 const pageMetadata: Metadata = {
   title,

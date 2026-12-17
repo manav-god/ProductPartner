@@ -4,7 +4,9 @@ import { offeringPages } from "@/lib/offering-pages";
 import { getPublishedPosts } from "@/lib/posts";
 import { seoPages } from "@/lib/seo-pages";
 
-const siteUrl = "https://productpartner.net";
+import { SITE_URL } from "@/lib/site-url";
+
+const siteUrl = SITE_URL;
 
 export const revalidate = 60;
 
@@ -19,133 +21,133 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 1,
     },
     {
-      url: `${siteUrl}/work/`,
+      url: `${siteUrl}/work`,
       lastModified,
       changeFrequency: "weekly",
       priority: 0.9,
     },
     {
-      url: `${siteUrl}/product-development/`,
+      url: `${siteUrl}/product-development`,
       lastModified,
       changeFrequency: "monthly",
       priority: 0.9,
     },
     {
-      url: `${siteUrl}/product-management/`,
+      url: `${siteUrl}/product-management`,
       lastModified,
       changeFrequency: "monthly",
       priority: 0.9,
     },
     ...offeringPages.map((page) => ({
-      url: `${siteUrl}/${page.slug}/`,
+      url: `${siteUrl}/${page.slug}`,
       lastModified,
       changeFrequency: "monthly" as const,
       priority: 0.8,
     })),
     {
-      url: `${siteUrl}/product-marketing/`,
+      url: `${siteUrl}/product-marketing`,
       lastModified,
       changeFrequency: "monthly",
       priority: 0.9,
     },
     {
-      url: `${siteUrl}/blog/`,
+      url: `${siteUrl}/blog`,
       lastModified,
       changeFrequency: "weekly",
       priority: 0.8,
     },
     {
-      url: `${siteUrl}/logistics-transportation-technology/`,
+      url: `${siteUrl}/logistics-transportation-technology`,
       lastModified,
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
-      url: `${siteUrl}/healthcare-technology/`,
+      url: `${siteUrl}/healthcare-technology`,
       lastModified,
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
-      url: `${siteUrl}/sports-tech/`,
+      url: `${siteUrl}/sports-tech`,
       lastModified,
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
-      url: `${siteUrl}/ecommerce/`,
+      url: `${siteUrl}/ecommerce`,
       lastModified,
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
-      url: `${siteUrl}/inventory-management-system/`,
+      url: `${siteUrl}/inventory-management-system`,
       lastModified,
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
-      url: `${siteUrl}/multi-vendor-management-system/`,
+      url: `${siteUrl}/multi-vendor-management-system`,
       lastModified,
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
-      url: `${siteUrl}/order-management-system/`,
+      url: `${siteUrl}/order-management-system`,
       lastModified,
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
-      url: `${siteUrl}/warehouse-management-system/`,
+      url: `${siteUrl}/warehouse-management-system`,
       lastModified,
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
-      url: `${siteUrl}/league-management-system/`,
+      url: `${siteUrl}/league-management-system`,
       lastModified,
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
-      url: `${siteUrl}/tournament-management-system/`,
+      url: `${siteUrl}/tournament-management-system`,
       lastModified,
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
-      url: `${siteUrl}/athlete-management-system/`,
+      url: `${siteUrl}/athlete-management-system`,
       lastModified,
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
-      url: `${siteUrl}/sports-club-management-system/`,
+      url: `${siteUrl}/sports-club-management-system`,
       lastModified,
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
-      url: `${siteUrl}/ecommerce-management-system/`,
+      url: `${siteUrl}/ecommerce-management-system`,
       lastModified,
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
-      url: `${siteUrl}/contact/`,
+      url: `${siteUrl}/contact`,
       lastModified,
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
-      url: `${siteUrl}/privacy/`,
+      url: `${siteUrl}/privacy`,
       lastModified,
       changeFrequency: "yearly",
       priority: 0.3,
     },
     {
-      url: `${siteUrl}/terms/`,
+      url: `${siteUrl}/terms`,
       lastModified,
       changeFrequency: "yearly",
       priority: 0.3,
@@ -155,7 +157,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Every other public page (the Page SEO list of site pages), so new pages are never left out.
   const listed = new Set(pages.map((page) => new URL(page.url).pathname));
   const otherPages: MetadataRoute.Sitemap = seoPages
-    .map((page) => (page.path === "/" ? "/" : `${page.path}/`))
+    .map((page) => page.path)
     .filter((path) => !listed.has(path))
     .map((path) => ({
       url: `${siteUrl}${path}`,
@@ -166,7 +168,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   const caseStudies = await getPublishedCaseStudies();
   const caseStudyPages: MetadataRoute.Sitemap = caseStudies.map((study) => ({
-    url: `${siteUrl}/work/${study.slug}/`,
+    url: `${siteUrl}/work/${study.slug}`,
     lastModified,
     changeFrequency: "monthly" as const,
     priority: 0.7,
@@ -184,7 +186,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   }
 
   const postPages: MetadataRoute.Sitemap = posts.map((post) => ({
-    url: `${siteUrl}/blog/${post.slug}/`,
+    url: `${siteUrl}/blog/${post.slug}`,
     lastModified,
     changeFrequency: "monthly" as const,
     priority: 0.6,

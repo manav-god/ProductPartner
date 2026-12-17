@@ -18,7 +18,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://productpartner.net"),
+  metadataBase: new URL("https://www.productpartner.net"),
   title: {
     default: "Product Partner",
     template: "%s | Product Partner",
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     title: "Product Partner",
     description:
       "Product Partner helps teams design, build, and ship software products people love.",
-    url: "https://productpartner.net/",
+    url: "https://www.productpartner.net/",
     images: [
       {
         url: "/og/share-icon.png",

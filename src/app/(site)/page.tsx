@@ -17,7 +17,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const seo = await resolvePageSeo("/");
   return withAdminSeo(
     {
-      openGraph: { url: "https://productpartner.net/" },
+      openGraph: { url: "https://www.productpartner.net/" },
       twitter: { card: "summary" },
     },
     seo,

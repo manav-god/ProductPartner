@@ -97,14 +97,14 @@ export async function generateMetadata({ params }: Args): Promise<Metadata> {
       description,
       ...(keywords.length > 0 ? { keywords } : {}),
       alternates: {
-        canonical: `https://productpartner.net/blog/${post.slug}/`,
+        canonical: `https://www.productpartner.net/blog/${post.slug}`,
       },
       openGraph: {
         type: "article",
         siteName: "Product Partner",
         title,
         description,
-        url: `https://productpartner.net/blog/${post.slug}/`,
+        url: `https://www.productpartner.net/blog/${post.slug}`,
         images: cover?.url ? [{ url: cover.url, alt: cover.alt || post.title }] : undefined,
       },
       twitter: {
@@ -173,16 +173,16 @@ export default async function BlogPostPage({ params }: Args) {
               ...(links.author.linkedinUrl
                 ? { sameAs: [links.author.linkedinUrl] }
                 : {}),
-              worksFor: { "@id": "https://productpartner.net/#organization" },
+              worksFor: { "@id": "https://www.productpartner.net/#organization" },
             }
           : {
               "@type": "Organization",
               name: "Product Partner",
-              url: "https://productpartner.net/",
+              url: "https://www.productpartner.net/",
             },
-        publisher: { "@id": "https://productpartner.net/#organization" },
+        publisher: { "@id": "https://www.productpartner.net/#organization" },
         mainEntityOfPage: { "@id": `${url}#webpage` },
-        isPartOf: { "@id": "https://productpartner.net/#website" },
+        isPartOf: { "@id": "https://www.productpartner.net/#website" },
       },
       {
         "@type": "WebPage",
@@ -190,7 +190,7 @@ export default async function BlogPostPage({ params }: Args) {
         url,
         name: seo.title,
         description: seo.description,
-        isPartOf: { "@id": "https://productpartner.net/#website" },
+        isPartOf: { "@id": "https://www.productpartner.net/#website" },
         mainEntity: { "@id": `${url}#article` },
         breadcrumb: { "@id": `${url}#breadcrumb` },
         inLanguage: "en-US",
@@ -203,13 +203,13 @@ export default async function BlogPostPage({ params }: Args) {
             "@type": "ListItem",
             position: 1,
             name: "Home",
-            item: "https://productpartner.net/",
+            item: "https://www.productpartner.net/",
           },
           {
             "@type": "ListItem",
             position: 2,
             name: "Blog",
-            item: "https://productpartner.net/blog/",
+            item: "https://www.productpartner.net/blog",
           },
           {
             "@type": "ListItem",

@@ -12,7 +12,7 @@ const title =
   "Product Marketing Services | Positioning, GTM & SEO/AEO/GEO | Product Partner";
 const description =
   "Product marketing services for B2B, SportsTech and ecommerce brands. From positioning and messaging to go-to-market strategy, SEO, AEO, GEO, and demand generation.";
-const url = "https://productpartner.net/product-marketing/";
+const url = "https://www.productpartner.net/product-marketing";
 
 const pageMetadata: Metadata = {
   title,
@@ -36,7 +36,7 @@ const pageMetadata: Metadata = {
     url,
     images: [
       {
-        url: "https://productpartner.net/og/product-marketing.jpg",
+        url: "https://www.productpartner.net/og/product-marketing.jpg",
         width: 1200,
         height: 630,
       },
@@ -47,7 +47,7 @@ const pageMetadata: Metadata = {
     title: "Product Marketing Services | Product Partner",
     description:
       "Positioning, messaging, go-to-market strategy, SEO, AEO, GEO, and demand generation for B2B, SportsTech, and ecommerce brands.",
-    images: ["https://productpartner.net/og/product-marketing.jpg"],
+    images: ["https://www.productpartner.net/og/product-marketing.jpg"],
   },
 };
 
@@ -56,12 +56,12 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://productpartner.net/#organization",
+      "@id": "https://www.productpartner.net/#organization",
       name: "Product Partner",
-      url: "https://productpartner.net/",
+      url: "https://www.productpartner.net/",
       logo: {
         "@type": "ImageObject",
-        url: "https://productpartner.net/logo.png",
+        url: "https://www.productpartner.net/logo.png",
       },
       sameAs: [
         "https://www.linkedin.com/company/productpartner",
@@ -70,26 +70,26 @@ const jsonLd = {
     },
     {
       "@type": "WebSite",
-      "@id": "https://productpartner.net/#website",
-      url: "https://productpartner.net/",
+      "@id": "https://www.productpartner.net/#website",
+      url: "https://www.productpartner.net/",
       name: "Product Partner",
-      publisher: { "@id": "https://productpartner.net/#organization" },
+      publisher: { "@id": "https://www.productpartner.net/#organization" },
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://productpartner.net/product-marketing/#breadcrumb",
+      "@id": "https://www.productpartner.net/product-marketing#breadcrumb",
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://productpartner.net/",
+          item: "https://www.productpartner.net/",
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Services",
-          item: "https://productpartner.net/#services",
+          item: "https://www.productpartner.net/#services",
         },
         {
           "@type": "ListItem",
@@ -101,10 +101,10 @@ const jsonLd = {
     },
     {
       "@type": "Service",
-      "@id": "https://productpartner.net/product-marketing/#service",
+      "@id": "https://www.productpartner.net/product-marketing#service",
       name: "Product Marketing Services",
       serviceType: "Product Marketing",
-      provider: { "@id": "https://productpartner.net/#organization" },
+      provider: { "@id": "https://www.productpartner.net/#organization" },
       areaServed: "Worldwide",
       audience: {
         "@type": "Audience",
@@ -184,38 +184,38 @@ const jsonLd = {
     },
     {
       "@type": "DefinedTerm",
-      "@id": "https://productpartner.net/product-marketing/#definition",
+      "@id": "https://www.productpartner.net/product-marketing#definition",
       name: "Product Marketing",
       description:
         "Product marketing is the discipline of positioning, messaging, launching, promoting, and growing a product based on customer needs and market opportunities.",
-      inDefinedTermSet: "https://productpartner.net/glossary/",
+      inDefinedTermSet: "https://www.productpartner.net/glossary",
     },
     {
       "@type": "DefinedTerm",
       "@id":
-        "https://productpartner.net/product-marketing/#product-marketing-debt",
+        "https://www.productpartner.net/product-marketing#product-marketing-debt",
       name: "Product Marketing Debt",
       description:
         "Product marketing debt happens when outdated claims, inconsistent terminology, changing customer objections, and new competitors accumulate and make messaging harder to trust.",
-      inDefinedTermSet: "https://productpartner.net/glossary/",
+      inDefinedTermSet: "https://www.productpartner.net/glossary",
     },
     {
       "@type": "WebPage",
-      "@id": "https://productpartner.net/product-marketing/#webpage",
+      "@id": "https://www.productpartner.net/product-marketing#webpage",
       url,
       name: title,
       description,
-      isPartOf: { "@id": "https://productpartner.net/#website" },
-      about: { "@id": "https://productpartner.net/product-marketing/#service" },
+      isPartOf: { "@id": "https://www.productpartner.net/#website" },
+      about: { "@id": "https://www.productpartner.net/product-marketing#service" },
       breadcrumb: {
-        "@id": "https://productpartner.net/product-marketing/#breadcrumb",
+        "@id": "https://www.productpartner.net/product-marketing#breadcrumb",
       },
       dateModified: "2026-09-19",
       inLanguage: "en-US",
     },
     {
       "@type": "FAQPage",
-      "@id": "https://productpartner.net/product-marketing/#faq",
+      "@id": "https://www.productpartner.net/product-marketing#faq",
       mainEntity: [
         {
           "@type": "Question",

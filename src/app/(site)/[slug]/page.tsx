@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageUrl } from "@/lib/site-url";
 import { withPageSeoOverride } from "@/lib/page-seo";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -24,7 +25,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const page = getOffering(slug);
   if (!page) return { title: { absolute: "Product Partner" } };
 
-  const url = `https://productpartner.net/${page.slug}/`;
+  const url = `https://www.productpartner.net/${page.slug}`;
 
   return withPageSeoOverride(`/${page.slug}`, {
     title: page.title,
@@ -59,7 +60,7 @@ export default async function OfferingRoute({ params }: PageProps) {
   if (!page) notFound();
 
   const path = `/${page.slug}`;
-  const url = `https://productpartner.net${path}/`;
+  const url = pageUrl(path);
   const faqs = await resolvePageFaqs(path, page.faqs);
   const faqSchema = faqPageGraph(path, faqs);
 
@@ -76,13 +77,13 @@ export default async function OfferingRoute({ params }: PageProps) {
                   "@type": "ListItem",
                   position: 1,
                   name: "Home",
-                  item: "https://productpartner.net/",
+                  item: "https://www.productpartner.net/",
                 },
                 {
                   "@type": "ListItem",
                   position: 2,
                   name: "Product Development",
-                  item: "https://productpartner.net/product-development/",
+                  item: "https://www.productpartner.net/product-development",
                 },
                 {
                   "@type": "ListItem",

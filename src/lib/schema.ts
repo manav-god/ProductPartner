@@ -1,6 +1,8 @@
 import type { FaqItem } from "@/lib/page-faqs";
 
-const siteUrl = "https://productpartner.net";
+import { SITE_URL } from "@/lib/site-url";
+
+const siteUrl = SITE_URL;
 
 type GraphNode = {
   "@type"?: string;
@@ -36,7 +38,7 @@ export function websiteNode() {
 
 export function pageUrl(path: string) {
   if (path === "/") return `${siteUrl}/`;
-  return `${siteUrl}${path.replace(/\/$/, "")}/`;
+  return `${siteUrl}${path.replace(/\/$/, "")}`;
 }
 
 export function faqEntities(faqs: FaqItem[]) {

@@ -12,7 +12,7 @@ const title =
   "Product Management Services | Product Strategy & Growth | Product Partner";
 const description =
   "Product management services that connect customer needs, product strategy, technology, and growth. Build better products with Product Partner.";
-const url = "https://productpartner.net/product-management/";
+const url = "https://www.productpartner.net/product-management";
 
 const pageMetadata: Metadata = {
   title,
@@ -36,7 +36,7 @@ const pageMetadata: Metadata = {
     url,
     images: [
       {
-        url: "https://productpartner.net/og/product-management.jpg",
+        url: "https://www.productpartner.net/og/product-management.jpg",
         width: 1200,
         height: 630,
       },
@@ -47,7 +47,7 @@ const pageMetadata: Metadata = {
     title: "Product Management Services | Product Partner",
     description:
       "Product management services that connect customer needs, product strategy, technology, and growth.",
-    images: ["https://productpartner.net/og/product-management.jpg"],
+    images: ["https://www.productpartner.net/og/product-management.jpg"],
   },
 };
 
@@ -56,12 +56,12 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://productpartner.net/#organization",
+      "@id": "https://www.productpartner.net/#organization",
       name: "Product Partner",
-      url: "https://productpartner.net/",
+      url: "https://www.productpartner.net/",
       logo: {
         "@type": "ImageObject",
-        url: "https://productpartner.net/logo.png",
+        url: "https://www.productpartner.net/logo.png",
       },
       sameAs: [
         "https://www.linkedin.com/company/productpartner",
@@ -70,26 +70,26 @@ const jsonLd = {
     },
     {
       "@type": "WebSite",
-      "@id": "https://productpartner.net/#website",
-      url: "https://productpartner.net/",
+      "@id": "https://www.productpartner.net/#website",
+      url: "https://www.productpartner.net/",
       name: "Product Partner",
-      publisher: { "@id": "https://productpartner.net/#organization" },
+      publisher: { "@id": "https://www.productpartner.net/#organization" },
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://productpartner.net/product-management/#breadcrumb",
+      "@id": "https://www.productpartner.net/product-management#breadcrumb",
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://productpartner.net/",
+          item: "https://www.productpartner.net/",
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Services",
-          item: "https://productpartner.net/#services",
+          item: "https://www.productpartner.net/#services",
         },
         {
           "@type": "ListItem",
@@ -101,10 +101,10 @@ const jsonLd = {
     },
     {
       "@type": "Service",
-      "@id": "https://productpartner.net/product-management/#service",
+      "@id": "https://www.productpartner.net/product-management#service",
       name: "Product Management Services",
       serviceType: "Product Management & Fractional Product Leadership",
-      provider: { "@id": "https://productpartner.net/#organization" },
+      provider: { "@id": "https://www.productpartner.net/#organization" },
       areaServed: "Worldwide",
       audience: {
         "@type": "Audience",
@@ -163,38 +163,38 @@ const jsonLd = {
     },
     {
       "@type": "DefinedTerm",
-      "@id": "https://productpartner.net/product-management/#definition",
+      "@id": "https://www.productpartner.net/product-management#definition",
       name: "Product Management",
       description:
         "Product management is the discipline of identifying customer problems, defining product opportunities, prioritizing what to build, and guiding products from discovery through development and growth.",
-      inDefinedTermSet: "https://productpartner.net/glossary/",
+      inDefinedTermSet: "https://www.productpartner.net/glossary",
     },
     {
       "@type": "DefinedTerm",
       "@id":
-        "https://productpartner.net/product-management/#product-management-debt",
+        "https://www.productpartner.net/product-management#product-management-debt",
       name: "Product Management Debt",
       description:
         "Product management debt happens when old assumptions, outdated priorities, fragmented customer insights, and legacy decisions continue influencing what a team builds.",
-      inDefinedTermSet: "https://productpartner.net/glossary/",
+      inDefinedTermSet: "https://www.productpartner.net/glossary",
     },
     {
       "@type": "WebPage",
-      "@id": "https://productpartner.net/product-management/#webpage",
+      "@id": "https://www.productpartner.net/product-management#webpage",
       url,
       name: title,
       description,
-      isPartOf: { "@id": "https://productpartner.net/#website" },
-      about: { "@id": "https://productpartner.net/product-management/#service" },
+      isPartOf: { "@id": "https://www.productpartner.net/#website" },
+      about: { "@id": "https://www.productpartner.net/product-management#service" },
       breadcrumb: {
-        "@id": "https://productpartner.net/product-management/#breadcrumb",
+        "@id": "https://www.productpartner.net/product-management#breadcrumb",
       },
       dateModified: "2026-09-19",
       inLanguage: "en-US",
     },
     {
       "@type": "FAQPage",
-      "@id": "https://productpartner.net/product-management/#faq",
+      "@id": "https://www.productpartner.net/product-management#faq",
       mainEntity: [
         {
           "@type": "Question",

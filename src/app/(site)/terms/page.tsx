@@ -9,7 +9,7 @@ export const revalidate = 60;
 const title = "Terms of Use | Product Partner";
 const description =
   "Terms governing use of the Product Partner website and engagement with our product partnership services.";
-const url = "https://productpartner.net/terms/";
+const url = "https://www.productpartner.net/terms";
 
 const pageMetadata: Metadata = {
   title,

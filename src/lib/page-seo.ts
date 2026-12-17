@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { unstable_cache } from "next/cache";
 import { getCms } from "@/lib/cms";
+import { pageUrl } from "@/lib/site-url";
 import {
   pageSeoDefaults,
   type FaqItem,
@@ -61,10 +62,22 @@ export const resolvePageSeo = unstable_cache(
   { revalidate: 60 },
 );
 
+/** Every page gets one canonical address (www, no trailing slash); og:url matches it. */
+export function withCanonical(path: string, metadata: Metadata): Metadata {
+  const url = pageUrl(path);
+  const openGraph = metadata.openGraph && typeof metadata.openGraph === "object" ? metadata.openGraph : {};
+  return {
+    ...metadata,
+    alternates: { ...metadata.alternates, canonical: metadata.alternates?.canonical ?? url },
+    openGraph: { ...openGraph, url: openGraph.url ?? url },
+  };
+}
+
 export function withAdminSeo(
   metadata: Metadata,
-  seo: Pick<PageSeoEntry, "metaTitle" | "metaDescription">,
+  seo: Pick<PageSeoEntry, "metaTitle" | "metaDescription"> & { path?: string },
 ): Metadata {
+  if (seo.path) metadata = withCanonical(seo.path, metadata);
   const openGraph =
     metadata.openGraph && typeof metadata.openGraph === "object"
       ? metadata.openGraph
@@ -125,5 +138,6 @@ export async function withPageSeoOverride(
   metadata: Metadata,
 ): Promise<Metadata> {
   const seo = await loadPageSeoOverride(path);
-  return seo ? withAdminSeo(metadata, seo) : metadata;
+  const withUrl = withCanonical(path, metadata);
+  return seo ? withAdminSeo(withUrl, seo) : withUrl;
 }

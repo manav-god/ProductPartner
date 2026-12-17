@@ -23,42 +23,42 @@ const solutions = [
   {
     title: "Custom Logistics Software Development",
     body: "Build a logistics platform around your business model, workflows, and operational requirements. From shipment management and dispatch to customer portals and reporting, develop software that connects the moving parts of your logistics operation.",
-    href: "/custom-logistics-software-development",
+    href: "/logistics-transportation-technology/custom-logistics-software-development",
   },
   {
     title: "Transportation Management System (TMS) Development",
     body: "Plan, execute, and monitor freight movements with a custom transportation management system. Support load planning, carrier selection, shipment tracking, dispatch, freight documentation, and transportation reporting.",
-    href: "/transportation-management-system-development",
+    href: "/logistics-transportation-technology/transportation-management-system-development",
   },
   {
     title: "3PL Management Software Development",
     body: "Manage third-party logistics operations with software designed for client accounts, orders, warehouse workflows, shipments, billing, and operational reporting. Build a platform that supports the way your 3PL business serves multiple customers.",
-    href: "/3pl-management-software-development",
+    href: "/logistics-transportation-technology/3pl-management-software-development",
   },
   {
     title: "Last-Mile Delivery Software Development",
     body: "Improve the final stage of order fulfilment with delivery management software for dispatchers, drivers, and customers. Support route assignments, delivery tracking, estimated arrival times, notifications, and proof of delivery.",
-    href: "/last-mile-delivery-software-development",
+    href: "/logistics-transportation-technology/last-mile-delivery-software-development",
   },
   {
     title: "Supply Chain Visibility Software Development",
     body: "Bring shipment and supply chain information into a more connected view. Develop visibility platforms that consolidate tracking events, carrier updates, shipment milestones, and operational exceptions to help teams understand what is happening across their supply chain.",
-    href: "/supply-chain-visibility-software-development",
+    href: "/logistics-transportation-technology/supply-chain-visibility-software-development",
   },
   {
     title: "Freight Brokerage Software Development",
     body: "Build digital tools for freight brokers to manage loads, carriers, quotes, rate confirmations, dispatch, and customer communication. Connect brokerage workflows in a platform designed around your business operations.",
-    href: "/freight-brokerage-software-development",
+    href: "/logistics-transportation-technology/freight-brokerage-software-development",
   },
   {
     title: "Custom Fleet Management Software Development",
     body: "Manage vehicles, drivers, fleet activity, and maintenance through custom fleet management software. Build operational dashboards and connected applications that support GPS tracking, vehicle status, driver workflows, and fleet reporting.",
-    href: "/custom-fleet-management-software-development",
+    href: "/logistics-transportation-technology/custom-fleet-management-software-development",
   },
   {
     title: "Custom Route Optimization Software Development",
     body: "Plan more efficient delivery and transportation routes using software that considers stops, vehicle capacity, delivery windows, and operational constraints. Build route planning tools that help dispatchers coordinate daily movements more effectively.",
-    href: "/custom-route-optimization-software-development",
+    href: "/logistics-transportation-technology/custom-route-optimization-software-development",
   },
 ];
 

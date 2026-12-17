@@ -97,15 +97,15 @@ export const footerIndustries = [
 ];
 
 export const footerSolutions = [
-  { label: "Inventory Management System", href: "/inventory-management-system" },
-  { label: "Multi Vendor Management System", href: "/multi-vendor-management-system" },
-  { label: "Order Management System", href: "/order-management-system" },
-  { label: "Warehouse Management System", href: "/warehouse-management-system" },
-  { label: "League Management System", href: "/league-management-system" },
-  { label: "Tournament Management System", href: "/tournament-management-system" },
-  { label: "Athlete Management System", href: "/athlete-management-system" },
-  { label: "Sports Club Management System", href: "/sports-club-management-system" },
-  { label: "Ecommerce Management System", href: "/ecommerce-management-system" },
+  { label: "Inventory Management System", href: "/ecommerce/inventory-management-system" },
+  { label: "Multi Vendor Management System", href: "/ecommerce/multi-vendor-management-system" },
+  { label: "Order Management System", href: "/ecommerce/order-management-system" },
+  { label: "Warehouse Management System", href: "/ecommerce/warehouse-management-system" },
+  { label: "League Management System", href: "/sports-tech/league-management-system" },
+  { label: "Tournament Management System", href: "/sports-tech/tournament-management-system" },
+  { label: "Athlete Management System", href: "/sports-tech/athlete-management-system" },
+  { label: "Sports Club Management System", href: "/sports-tech/sports-club-management-system" },
+  { label: "Ecommerce Management System", href: "/ecommerce/ecommerce-management-system" },
 ];
 
 export const footerCompany = [

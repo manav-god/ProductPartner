@@ -23,42 +23,42 @@ const solutions = [
   {
     title: "Medical Billing Software Development",
     body: "Simplify billing operations with custom medical billing software designed to support claims processing, payment workflows, patient billing, and revenue cycle operations. Build a system that helps billing teams reduce repetitive administrative work and gain better visibility into outstanding payments and claims.",
-    href: "/custom-medical-billing-software-development",
+    href: "/healthcare-technology/custom-medical-billing-software-development",
   },
   {
     title: "Healthcare Interoperability Software Development",
     body: "Connect healthcare applications and information systems through healthcare interoperability solutions. We can help plan and build integrations that support data exchange between EHRs, EMRs, laboratories, pharmacies, payers, and other healthcare platforms using relevant standards and APIs.",
-    href: "/custom-healthcare-interoperability-software-development",
+    href: "/healthcare-technology/custom-healthcare-interoperability-software-development",
   },
   {
     title: "Clinical Decision Support Software Development",
     body: "Give healthcare professionals better access to relevant clinical information within their workflows. Custom clinical decision support software can organise patient data, surface clinical guidelines, deliver configurable alerts, and support evidence-informed decisions without replacing professional judgement.",
-    href: "/clinical-decision-support-software-development",
+    href: "/healthcare-technology/clinical-decision-support-software-development",
   },
   {
     title: "Patient Engagement Software Development",
     body: "Create more connected patient experiences with digital tools for appointment management, secure communication, patient education, reminders, forms, and access to relevant health information. Build patient portals and engagement applications around the needs of your care teams and patients.",
-    href: "/patient-engagement-software-development",
+    href: "/healthcare-technology/patient-engagement-software-development",
   },
   {
     title: "Healthcare Data Analytics Software Development",
     body: "Turn healthcare data into information that supports operational planning and better visibility. Develop healthcare analytics dashboards and data platforms to bring together relevant information from clinical, administrative, financial, and operational systems.",
-    href: "/healthcare-data-analytics-software-development",
+    href: "/healthcare-technology/healthcare-data-analytics-software-development",
   },
   {
     title: "Mental Health App Development",
     body: "Build digital mental health products that make it easier to access and manage behavioural health services. From therapy platforms and virtual care experiences to mood tracking, secure messaging, and provider dashboards, develop experiences around the needs of patients and mental health professionals.",
-    href: "/mental-health-app-development",
+    href: "/healthcare-technology/mental-health-app-development",
   },
   {
     title: "Pharmacy Management Software Development",
     body: "Support pharmacy operations with custom pharmacy management software for prescription workflows, inventory visibility, dispensing operations, purchase management, and reporting. Design software that helps pharmacies coordinate day-to-day activities and connect with relevant healthcare systems.",
-    href: "/pharmacy-management-software-development",
+    href: "/healthcare-technology/pharmacy-management-software-development",
   },
   {
     title: "Laboratory Management Software Development",
     body: "Manage laboratory workflows with software designed for test orders, sample tracking, result management, quality processes, and reporting. Build laboratory information systems that help diagnostic centres and clinical laboratories coordinate work and exchange information with connected healthcare platforms.",
-    href: "/laboratory-management-software-development",
+    href: "/healthcare-technology/laboratory-management-software-development",
   },
 ];
 

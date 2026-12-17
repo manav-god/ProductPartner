@@ -23,42 +23,42 @@ const solutions = [
   {
     title: "Football Management Software",
     body: "Build digital platforms for American football teams, leagues, clubs, and competition organizers. Manage team operations, player information, schedules, game administration, and league activities through custom software.",
-    href: "/industries/football-management",
+    href: "/sports-tech/football-management",
   },
   {
     title: "Soccer App Development",
     body: "Create connected soccer experiences for leagues, clubs, teams, coaches, players, and fans. Develop applications for fixtures, team registration, match scoring, standings, and league administration.",
-    href: "/soccer-app-development",
+    href: "/sports-tech/soccer-app-development",
   },
   {
     title: "Basketball App Development",
     body: "Develop basketball applications for clubs, leagues, academies, and tournament organizers. Support player profiles, team rosters, game schedules, scoring, statistics, and competition management.",
-    href: "/basketball-management-software-development",
+    href: "/sports-tech/basketball-management-software-development",
   },
   {
     title: "Golf App Development",
     body: "Build custom golf applications and platforms for golf clubs, courses, players, leagues, and golf technology businesses. Explore digital scoring, player profiles, tournament management, course information, and golf-related integrations.",
-    href: "/custom-golf-app-development",
+    href: "/sports-tech/custom-golf-app-development",
   },
   {
     title: "Pickleball App Development",
     body: "Create pickleball software for clubs, facilities, tournament organizers, and player communities. Connect player registration, court bookings, event management, tournament brackets, and match results.",
-    href: "/custom-pickleball-app-development",
+    href: "/sports-tech/custom-pickleball-app-development",
   },
   {
     title: "Lacrosse Software Solutions",
     body: "Develop digital solutions for lacrosse teams, clubs, leagues, and tournament organizers. Support player and team registration, rosters, schedules, game results, standings, and communication workflows.",
-    href: "/custom-lacrosse-software-development",
+    href: "/sports-tech/custom-lacrosse-software-development",
   },
   {
     title: "Tennis App Development",
     body: "Build tennis applications for clubs, academies, players, and tournament organizers. Create connected experiences for court bookings, player profiles, match scheduling, tournament draws, scoring, and club management.",
-    href: "/custom-tennis-app-development",
+    href: "/sports-tech/custom-tennis-app-development",
   },
   {
     title: "Flag Football Software Solutions",
     body: "Develop custom flag football platforms for youth leagues, adult competitions, clubs, and tournament organizers. Manage teams, player registrations, schedules, results, standings, and competition operations.",
-    href: "/custom-flag-football-app-development",
+    href: "/sports-tech/custom-flag-football-app-development",
   },
 ];
 

@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { getPublishedCaseStudies } from "@/lib/get-case-studies";
 import { offeringPages } from "@/lib/offering-pages";
 import { getPublishedPosts } from "@/lib/posts";
+import { seoPages } from "@/lib/seo-pages";
 
 const siteUrl = "https://productpartner.net";
 
@@ -151,6 +152,18 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     },
   ];
 
+  // Every other public page (the Page SEO list of site pages), so new pages are never left out.
+  const listed = new Set(pages.map((page) => new URL(page.url).pathname));
+  const otherPages: MetadataRoute.Sitemap = seoPages
+    .map((page) => (page.path === "/" ? "/" : `${page.path}/`))
+    .filter((path) => !listed.has(path))
+    .map((path) => ({
+      url: `${siteUrl}${path}`,
+      lastModified,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    }));
+
   const caseStudies = await getPublishedCaseStudies();
   const caseStudyPages: MetadataRoute.Sitemap = caseStudies.map((study) => ({
     url: `${siteUrl}/work/${study.slug}/`,
@@ -177,5 +190,5 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.6,
   }));
 
-  return [...pages, ...caseStudyPages, ...postPages];
+  return [...pages, ...otherPages, ...caseStudyPages, ...postPages];
 }

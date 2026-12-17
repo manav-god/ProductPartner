@@ -7,7 +7,7 @@ const baseMetadata: Metadata = {
   title: { absolute: fleetManagement.metaTitle },
   description: fleetManagement.metaDescription,
   keywords: fleetManagement.searchKeywords,
-  robots: { index: false, follow: false },
+  robots: { index: true, follow: true },
 };
 
 export const revalidate = 60;

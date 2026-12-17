@@ -7,7 +7,7 @@ const baseMetadata: Metadata = {
   title: { absolute: medicalBillingSoftwareDevelopment.metaTitle },
   description: medicalBillingSoftwareDevelopment.metaDescription,
   keywords: medicalBillingSoftwareDevelopment.searchKeywords,
-  robots: { index: false, follow: false },
+  robots: { index: true, follow: true },
 };
 
 export const revalidate = 60;

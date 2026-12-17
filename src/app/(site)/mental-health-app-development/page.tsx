@@ -7,7 +7,7 @@ const baseMetadata: Metadata = {
   title: { absolute: mentalHealthApp.metaTitle },
   description: mentalHealthApp.metaDescription,
   keywords: mentalHealthApp.searchKeywords,
-  robots: { index: false, follow: false },
+  robots: { index: true, follow: true },
 };
 
 export const revalidate = 60;

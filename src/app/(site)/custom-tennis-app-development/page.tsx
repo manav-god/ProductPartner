@@ -7,7 +7,7 @@ const baseMetadata: Metadata = {
   title: { absolute: tennisAppDevelopment.metaTitle },
   description: tennisAppDevelopment.metaDescription,
   keywords: tennisAppDevelopment.searchKeywords,
-  robots: { index: false, follow: false },
+  robots: { index: true, follow: true },
 };
 
 export const revalidate = 60;

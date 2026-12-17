@@ -7,7 +7,7 @@ const baseMetadata: Metadata = {
   title: { absolute: patientEngagement.metaTitle },
   description: patientEngagement.metaDescription,
   keywords: patientEngagement.searchKeywords,
-  robots: { index: false, follow: false },
+  robots: { index: true, follow: true },
 };
 
 export const revalidate = 60;

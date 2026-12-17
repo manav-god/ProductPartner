@@ -7,7 +7,7 @@ const baseMetadata: Metadata = {
   title: { absolute: freightBrokerage.metaTitle },
   description: freightBrokerage.metaDescription,
   keywords: freightBrokerage.searchKeywords,
-  robots: { index: false, follow: false },
+  robots: { index: true, follow: true },
 };
 
 export const revalidate = 60;

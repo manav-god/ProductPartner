@@ -7,7 +7,7 @@ const baseMetadata: Metadata = {
   title: { absolute: supplyChainVisibility.metaTitle },
   description: supplyChainVisibility.metaDescription,
   keywords: supplyChainVisibility.searchKeywords,
-  robots: { index: false, follow: false },
+  robots: { index: true, follow: true },
 };
 
 export const revalidate = 60;

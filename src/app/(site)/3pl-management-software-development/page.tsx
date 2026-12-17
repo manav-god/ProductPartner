@@ -7,7 +7,7 @@ const baseMetadata: Metadata = {
   title: { absolute: threePlManagement.metaTitle },
   description: threePlManagement.metaDescription,
   keywords: threePlManagement.searchKeywords,
-  robots: { index: false, follow: false },
+  robots: { index: true, follow: true },
 };
 
 export const revalidate = 60;

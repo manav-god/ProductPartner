@@ -7,7 +7,7 @@ const baseMetadata: Metadata = {
   title: { absolute: flagFootballAppDevelopment.metaTitle },
   description: flagFootballAppDevelopment.metaDescription,
   keywords: flagFootballAppDevelopment.searchKeywords,
-  robots: { index: false, follow: false },
+  robots: { index: true, follow: true },
 };
 
 export const revalidate = 60;

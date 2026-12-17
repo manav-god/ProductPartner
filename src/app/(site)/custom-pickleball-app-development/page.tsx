@@ -7,7 +7,7 @@ const baseMetadata: Metadata = {
   title: { absolute: pickleballAppDevelopment.metaTitle },
   description: pickleballAppDevelopment.metaDescription,
   keywords: pickleballAppDevelopment.searchKeywords,
-  robots: { index: false, follow: false },
+  robots: { index: true, follow: true },
 };
 
 export const revalidate = 60;

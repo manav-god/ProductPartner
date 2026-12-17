@@ -7,7 +7,7 @@ const baseMetadata: Metadata = {
   title: { absolute: lastMileDelivery.metaTitle },
   description: lastMileDelivery.metaDescription,
   keywords: lastMileDelivery.searchKeywords,
-  robots: { index: false, follow: false },
+  robots: { index: true, follow: true },
 };
 
 export const revalidate = 60;

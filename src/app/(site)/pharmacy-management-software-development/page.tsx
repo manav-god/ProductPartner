@@ -7,7 +7,7 @@ const baseMetadata: Metadata = {
   title: { absolute: pharmacyManagement.metaTitle },
   description: pharmacyManagement.metaDescription,
   keywords: pharmacyManagement.searchKeywords,
-  robots: { index: false, follow: false },
+  robots: { index: true, follow: true },
 };
 
 export const revalidate = 60;

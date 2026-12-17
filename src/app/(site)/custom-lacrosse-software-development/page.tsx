@@ -7,7 +7,7 @@ const baseMetadata: Metadata = {
   title: { absolute: lacrosseSoftwareDevelopment.metaTitle },
   description: lacrosseSoftwareDevelopment.metaDescription,
   keywords: lacrosseSoftwareDevelopment.searchKeywords,
-  robots: { index: false, follow: false },
+  robots: { index: true, follow: true },
 };
 
 export const revalidate = 60;

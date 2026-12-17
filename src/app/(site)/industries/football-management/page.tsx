@@ -7,7 +7,7 @@ const baseMetadata: Metadata = {
   title: { absolute: footballManagement.metaTitle },
   description: footballManagement.metaDescription,
   keywords: footballManagement.searchKeywords,
-  robots: { index: false, follow: false },
+  robots: { index: true, follow: true },
 };
 
 export const revalidate = 60;

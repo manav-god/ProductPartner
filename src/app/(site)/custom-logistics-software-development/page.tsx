@@ -7,7 +7,7 @@ const baseMetadata: Metadata = {
   title: { absolute: logisticsSoftware.metaTitle },
   description: logisticsSoftware.metaDescription,
   keywords: logisticsSoftware.searchKeywords,
-  robots: { index: false, follow: false },
+  robots: { index: true, follow: true },
 };
 
 export const revalidate = 60;

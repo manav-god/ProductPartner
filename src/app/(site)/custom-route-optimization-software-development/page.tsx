@@ -7,7 +7,7 @@ const baseMetadata: Metadata = {
   title: { absolute: routeOptimization.metaTitle },
   description: routeOptimization.metaDescription,
   keywords: routeOptimization.searchKeywords,
-  robots: { index: false, follow: false },
+  robots: { index: true, follow: true },
 };
 
 export const revalidate = 60;

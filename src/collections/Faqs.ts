@@ -1,6 +1,8 @@
 import type { CollectionConfig } from "payload";
 import { faqPages } from "@/lib/faq-catalog";
 
+const faqPagePaths = new Set(faqPages.map((page) => page.path));
+
 export const Faqs: CollectionConfig = {
   slug: "faqs",
   labels: {
@@ -27,14 +29,19 @@ export const Faqs: CollectionConfig = {
       required: true,
     },
     {
+      // Stored as text: some page addresses are longer than a Postgres enum label allows (63 bytes).
       name: "page",
-      type: "select",
+      type: "text",
       required: true,
       unique: true,
-      options: faqPages.map((page) => ({ label: page.label, value: page.path })),
       admin: {
         position: "sidebar",
+        components: {
+          Field: "/components/admin/FaqPageField#FaqPageField",
+        },
       },
+      validate: (value: string | null | undefined) =>
+        typeof value === "string" && faqPagePaths.has(value) ? true : "Choose a page from the list.",
     },
     {
       name: "items",

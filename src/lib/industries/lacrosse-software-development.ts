@@ -9,19 +9,52 @@ export const lacrosseSoftwareDevelopment: IndustryPageData = {
   title: "Custom Lacrosse Software Development for Clubs, Leagues, Teams & Sports Organizations",
   description:
     "Build custom lacrosse software for clubs, leagues, teams and sports organizations. Product Partner plans, designs and develops registration, scheduling and tournament platforms.",
-  pill: "Build lacrosse software around the way your organization operates.",
+  pill: "",
+  hook: "Every Season Brings New Teams, Players, and Moving Parts.",
   heading: "Custom Lacrosse Software Development for Clubs, Leagues, Teams & Sports Organizations",
   ledes: [
-    "Product Partner helps founders, lacrosse clubs, leagues, tournament organizers and sports organizations plan and build custom digital products—from player registration and team management to tournament platforms, scheduling systems and connected club operations.",
-    "Whether you're launching a new lacrosse technology product or improving how your organization manages players, teams and competitions, we bring product strategy, design and engineering together to turn your idea into a working platform.",
+    "Managing lacrosse programs involves more than game schedules. Player registration, team rosters, field assignments, practice planning, and tournament operations all need to stay connected.",
+    "Product Partner develops custom lacrosse software that helps clubs, leagues, teams, and tournament organizers manage their programs through practical web and mobile platforms.",
   ],
-  primaryCta: { label: "Book a Free 45-Minute Workshop", href: "/contact" },
+  primaryCta: { label: "Book a Lacrosse Software Discovery Call", href: "/contact" },
   secondaryCta: { label: "Explore Our Work", href: "#work" },
   keywords: ["Custom web and mobile development", "Product strategy", "Platform architecture"],
   heroCard: {
     label: "Lacrosse software",
     items: ["Player registration", "Team management", "Tournament platforms", "Scheduling systems"],
     caption: "Custom lacrosse software across mobile and desktop, for clubs, leagues and teams.",
+  },
+  story: {
+    "heading": "New Season. New Rosters. Same Administrative Headaches?",
+    "paragraphs": [
+      "If you manage a lacrosse club or league, you know how quickly the details add up.",
+      "Players need to register. Teams need to be formed. Coaches need rosters and practice schedules. Fields need to be allocated. Parents and players need updates. Then the tournament calendar starts filling up.",
+      "Managing all of this manually can take attention away from the actual development of your program.",
+      "Custom lacrosse software can help bring those responsibilities into a more organized system."
+    ],
+    "cards": [
+      {
+        "title": "Player and family registration",
+        "body": "Organize player information, enrollment, waivers, memberships, and relevant parent or guardian access."
+      },
+      {
+        "title": "Team and roster management",
+        "body": "Keep team assignments, coach details, player availability, and communication organized."
+      },
+      {
+        "title": "Season and field scheduling",
+        "body": "Coordinate practices, games, facilities, and league fixtures."
+      },
+      {
+        "title": "Tournament operations",
+        "body": "Manage event registration, brackets, match schedules, results, and standings."
+      },
+      {
+        "title": "Club and league administration",
+        "body": "Bring multiple teams, divisions, programs, and seasons into connected workflows."
+      }
+    ],
+    "close": "The objective is simple: make it easier to manage a lacrosse program without losing track of the people who make it happen."
   },
   intro: {
     heading: "What is custom lacrosse software development?",
@@ -266,48 +299,41 @@ export const lacrosseSoftwareDevelopment: IndustryPageData = {
     note: "These are examples of adjacent sports product and platform experience, not claims of completed lacrosse software deployments.",
   },
   why: {
-    heading: "Why choose Product Partner for lacrosse software development?",
-    intro: [
-      "Building lacrosse software is not only about writing code. The product needs to account for how clubs register players, how coaches manage teams, how leagues coordinate schedules and how tournament organizers run events.",
+    "heading": "Lacrosse Programs Have a Lot to Coordinate. Your Software Should Understand the Season.",
+    "intro": [
+      "Lacrosse organizations often manage several teams, age groups, programs, and competitions at once. Product Partner considers how these relationships affect the software, from player enrollment to the final tournament result."
     ],
-    items: [
+    "items": [
       {
-        title: "Product thinking before development",
-        paragraphs: [
-          "We begin with the problem, target users and business model. This helps avoid building features that do not contribute to the product’s purpose.",
-        ],
+        "title": "We Consider the Structure of Your Program",
+        "paragraphs": [
+          "Youth clubs, school programs, regional leagues, and tournament businesses have different administrative requirements. We consider age groups, divisions, rosters, and organization structures when shaping the platform."
+        ]
       },
       {
-        title: "Custom-built around your workflows",
-        paragraphs: [
-          "Your organization may have unique registration requirements, age divisions, roster rules, scheduling needs or tournament formats. We scope the platform around those requirements instead of forcing every workflow into a standard template.",
-        ],
+        "title": "Field and Facility Scheduling Gets Proper Attention",
+        "paragraphs": [
+          "Lacrosse scheduling involves more than assigning a date and time. We consider field availability, location allocation, practice sessions, match fixtures, and schedule changes."
+        ]
       },
       {
-        title: "Connected web, mobile and admin experiences",
-        paragraphs: [
-          "We can bring the player and parent application, coach tools, organization portal and backend systems together under one product direction.",
-        ],
+        "title": "Parents, Coaches, and Players Have Different Needs",
+        "paragraphs": [
+          "A parent needs relevant participant information. A coach needs team and practice details. An administrator needs the wider program view. We consider these distinct experiences when designing lacrosse applications."
+        ]
       },
       {
-        title: "Designed with future growth in mind",
-        paragraphs: [
-          "If your product may expand to additional teams, clubs, leagues or regions, we consider architecture, roles, permissions and data separation early in the process.",
-        ],
-      },
-      {
-        title: "Transparent scope and delivery",
-        paragraphs: [
-          "Our four-step process keeps deliverables, timelines and reviews clear. You know what is being built and when you will review it.",
-        ],
-      },
-      {
-        title: "A direct working relationship",
-        paragraphs: [
-          "Product Partner is a product studio built around working closely with founders and organizations. You work with a team focused on getting the product from idea to launch—not simply handing over a development ticket.",
-        ],
-      },
+        "title": "One Product Can Support Multiple Programs",
+        "paragraphs": [
+          "For organizations managing several teams, clubs, or leagues, we consider separate workspaces, user permissions, and shared administration within a connected platform."
+        ]
+      }
     ],
+    "close": "Let's Give Your Lacrosse Organization a Better Way to Manage the Season.",
+    "cta": {
+      "label": "Plan My Lacrosse Platform",
+      "href": "/contact"
+    }
   },
   cost: {
     heading: "How much does lacrosse software development cost?",

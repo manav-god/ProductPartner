@@ -6,16 +6,17 @@ export const medicalBillingSoftwareDevelopment: IndustryPageData = {
   metaDescription:
     "Build custom medical billing software for healthcare providers and billing companies. Product Partner plans and develops claims, payment and revenue cycle platforms.",
   searchKeywords: ["Custom medical billing software development"],
-  title: "Custom Medical Billing Software Development for Healthcare Providers and Billing Companies",
+  title: "Custom Medical Billing Software Development for Healthcare Providers and RCM Companies",
   description:
     "Build custom medical billing software for healthcare providers and billing companies. Product Partner plans and develops claims, payment and revenue cycle platforms.",
-  pill: "Build medical billing software that connects claims, payments and revenue cycle workflows in one purpose-built platform.",
-  heading: "Custom Medical Billing Software Development for Healthcare Providers and Billing Companies",
+  pill: "",
+  hook: "Medical Billing Has Enough Moving Parts. Your Software Should Bring Them Together.",
+  heading: "Custom Medical Billing Software Development for Healthcare Providers and RCM Companies",
   ledes: [
-    "Product Partner helps healthcare organizations and technology businesses plan and develop custom medical billing applications—from claims processing and eligibility verification to payment posting, denial management and financial reporting.",
-    "Whether you are building a new healthcare billing product, modernizing an existing platform or automating complex billing operations, we help turn your requirements into a working digital product.",
+    "Build medical billing software that connects claims, payments, eligibility checks, and revenue cycle workflows in one purpose-built platform.",
+    "Product Partner develops custom medical billing applications around your billing operations, payer requirements, and business model—whether you're modernizing an existing system or building a new healthcare billing product.",
   ],
-  primaryCta: { label: "Book a Free 45-Minute Workshop", href: "/contact" },
+  primaryCta: { label: "Book a Medical Billing Discovery Call", href: "/contact" },
   secondaryCta: { label: "Explore Our Work", href: "#work" },
   keywords: [
     "Custom software product development for healthcare providers, medical billing companies, RCM businesses and healthcare technology startups across the USA.",
@@ -24,6 +25,33 @@ export const medicalBillingSoftwareDevelopment: IndustryPageData = {
     label: "Medical billing software",
     items: ["Claims processing", "Eligibility verification", "Payment posting", "Denial management", "Financial reporting"],
     caption: "A purpose-built billing platform for claims, payments and revenue cycle workflows.",
+  },
+  story: {
+    "heading": "Still Chasing Claim Updates Across Different Systems?",
+    "paragraphs": [
+      "A claim gets submitted. Then comes the eligibility check, payer response, payment posting, possible rejection, and follow-up. Meanwhile, your billing team is managing patient balances, documentation, and outstanding accounts.",
+      "When these activities sit across disconnected systems, even routine billing work can become difficult to track.",
+      "Your medical billing software should help your team see what's happening at every stage."
+    ],
+    "cards": [
+      {
+        "title": "Claims that are easier to manage",
+        "body": "Organize claim creation, validation, submission, status tracking, corrections, and resubmissions."
+      },
+      {
+        "title": "Fewer gaps in eligibility workflows",
+        "body": "Bring coverage checks, benefit information, and prior authorization tracking into the billing process."
+      },
+      {
+        "title": "Clearer payment and denial visibility",
+        "body": "Manage remittance information, payment posting, denial categories, appeals, and outstanding balances."
+      },
+      {
+        "title": "Reporting that helps your team stay informed",
+        "body": "Monitor accounts receivable, reimbursement trends, collections, and billing activity through relevant dashboards."
+      }
+    ],
+    "close": "Whether you're a healthcare provider, medical billing company, or RCM business, the right platform should reflect how your billing operation actually works—not force your team into a generic invoicing system."
   },
   intro: {
     heading: "What Is Medical Billing Software Development?",
@@ -381,55 +409,41 @@ export const medicalBillingSoftwareDevelopment: IndustryPageData = {
     note: "These examples demonstrate adjacent software product development experience. They are not medical billing deployments and should not be interpreted as evidence of healthcare billing integrations, HIPAA compliance, EDI certification or medical claims processing experience.",
   },
   why: {
-    heading: "Why Choose Product Partner for Medical Billing Software Development?",
-    intro: [
-      "Choosing a development partner for medical billing software is a product decision. You need a team that can understand your business workflows, translate complex requirements into a workable platform and plan for the integrations and operational needs that matter.",
+    "heading": "Medical Billing Is a Business-Critical Operation. We Build With That in Mind.",
+    "intro": [
+      "A medical billing platform needs to account for much more than invoices and payment records. Claims, payer rules, transaction standards, and financial workflows all influence how the product should work."
     ],
-    items: [
+    "items": [
       {
-        title: "Product thinking from day one",
-        paragraphs: [
-          "We approach development as product building—not simply a list of features. We help define the users, problems, priorities and product roadmap before development begins.",
-        ],
+        "title": "We Understand the Revenue Cycle Behind the Software",
+        "paragraphs": [
+          "We consider how charge capture, claim submission, eligibility, payment posting, denials, and accounts receivable connect. This helps shape a platform around your actual revenue cycle requirements."
+        ]
       },
       {
-        title: "Built around your billing workflows",
-        paragraphs: [
-          "We consider how claims, payments, eligibility, denials, reporting and user roles fit together. The product scope is based on the actual operating model rather than a generic billing template.",
-        ],
+        "title": "Technical Thinking for Healthcare Transactions",
+        "paragraphs": [
+          "Medical billing products may require EDI workflows such as 837 claims, 835 remittance advice, and 270/271 eligibility transactions. We consider relevant transaction standards, validation, acknowledgements, and integration dependencies."
+        ]
       },
       {
-        title: "Integration-aware product planning",
-        paragraphs: [
-          "Medical billing products often depend on EHRs, practice management systems, clearinghouses, payer interfaces and payment providers. We identify the required connections early and assess their technical feasibility and access requirements.",
-        ],
+        "title": "Designed for Different Billing Business Models",
+        "paragraphs": [
+          "An independent practice, hospital, and third-party billing company don't have identical requirements. We consider multi-client environments, provider records, payer workflows, staff permissions, and reporting needs."
+        ]
       },
       {
-        title: "Security and compliance considerations from the start",
-        paragraphs: [
-          "We account for privacy, access permissions, auditability and secure data handling in product planning. HIPAA compliance is an organizational and operational responsibility; software features alone cannot establish compliance.",
-        ],
-      },
-      {
-        title: "Clear scope and practical delivery",
-        paragraphs: [
-          "Our four-step process starts with a free 45-minute workshop, followed by a plain-language scope, short development cycles and a full handover at launch.",
-        ],
-      },
-      {
-        title: "Product leadership when you need it",
-        paragraphs: [
-          "Through fractional product leadership, we can work alongside your team as a product advisor or embedded CTO/CPO, supporting decisions from roadmap planning to release.",
-        ],
-      },
-      {
-        title: "A partner beyond the first launch",
-        paragraphs: [
-          "Billing requirements, payer interfaces and operational needs evolve. We can continue supporting product development and improvements after the initial release.",
-        ],
-      },
+        "title": "Clear Thinking Around Sensitive Financial and Patient Data",
+        "paragraphs": [
+          "We consider access permissions, audit trails, data handling, and applicable security requirements as part of the product architecture. Compliance depends on the wider organisation, safeguards, and operating practices—not software alone."
+        ]
+      }
     ],
-    close: "Product Partner is a product studio based in India and the United Kingdom, founded by Manav Shah.",
+    "close": "Let's Make Your Billing Workflows Easier to Manage. Building a medical billing platform or looking to modernize an existing RCM system? Let's discuss your product requirements.",
+    "cta": {
+      "label": "Discuss My Billing Software",
+      "href": "/contact"
+    }
   },
   cost: {
     heading: "How Much Does It Cost to Develop Medical Billing Software?",

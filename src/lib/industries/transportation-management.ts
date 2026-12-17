@@ -6,21 +6,55 @@ export const transportationManagement: IndustryPageData = {
   metaDescription:
     "Build custom transportation management software with Product Partner. We develop freight planning, carrier and shipment visibility platforms.",
   searchKeywords: ["Transportation management system development"],
-  title: "Transportation Management System Development",
+  title: "Transportation Management System Development for Smarter Freight Operations",
   description:
     "Build custom transportation management software with Product Partner. We develop freight planning, carrier and shipment visibility platforms.",
-  pill: "Build smarter transportation operations with custom software designed around your freight workflows.",
-  heading: "Transportation Management System Development",
+  pill: "",
+  hook: "Every Shipment Needs a Plan. Every Carrier Needs Coordination.",
+  heading: "Transportation Management System Development for Smarter Freight Operations",
   ledes: [
-    "Product Partner develops custom transportation management software to help businesses plan shipments, coordinate carriers, manage freight operations and improve transportation visibility. From freight planning and carrier management to shipment tracking and transportation analytics, we turn complex operational requirements into practical digital products.",
+    "Develop a custom Transportation Management System (TMS) that brings freight planning, carrier management, dispatch, shipment tracking, and transportation reporting into one connected platform.",
+    "Product Partner builds transportation management software around your freight workflows, business rules, and integration requirements.",
   ],
-  primaryCta: { label: "Book a Free 45-Minute Workshop", href: "/contact" },
+  primaryCta: { label: "Book a TMS Discovery Call", href: "/contact" },
   secondaryCta: { label: "Explore Our Work", href: "#work" },
   keywords: [],
   heroCard: {
     label: "Transportation management",
     items: ["Freight planning", "Carrier management", "Shipment tracking", "Transportation analytics"],
     caption: "Software for shipments, carriers and freight visibility.",
+  },
+  story: {
+    "heading": "How Much Time Does Your Team Spend Coordinating Freight Instead of Managing It?",
+    "paragraphs": [
+      "A shipment needs to move. Someone has to select a carrier, compare rates, plan the load, arrange dispatch, track its progress, and follow up when something changes.",
+      "Now multiply that across hundreds of shipments, different carriers, and multiple transportation modes.",
+      "If these activities rely on separate tools and manual updates, your team can spend more time coordinating information than making transportation decisions.",
+      "A custom TMS can bring those workflows together."
+    ],
+    "cards": [
+      {
+        "title": "Freight planning and load management",
+        "body": "Organize transportation orders, shipment consolidation, load assignments, and scheduling."
+      },
+      {
+        "title": "Carrier selection and rate management",
+        "body": "Manage carrier profiles, rates, tendering, and transportation agreements."
+      },
+      {
+        "title": "Shipment execution and visibility",
+        "body": "Track milestones, carrier updates, delivery information, and operational exceptions."
+      },
+      {
+        "title": "Freight auditing and reporting",
+        "body": "Bring transportation costs, freight invoices, payment workflows, and carrier performance into clearer view."
+      },
+      {
+        "title": "Connected transportation systems",
+        "body": "Support integrations with ERP, WMS, EDI networks, GPS providers, and carrier APIs."
+      }
+    ],
+    "close": "Whether you're a shipper, freight broker, carrier, or 3PL provider, your transportation management software should reflect how your freight actually moves."
   },
   intro: {
     heading: "What is transportation management system development?",
@@ -147,33 +181,41 @@ export const transportationManagement: IndustryPageData = {
     note: "These projects demonstrate adjacent experience in custom platform development, operational workflows and digital product delivery. They are not TMS implementations or direct transportation technology deployments.",
   },
   why: {
-    heading: "Why choose Product Partner?",
-    intro: [
-      "A transportation management system needs to connect multiple users, operational stages and external platforms. Its design should reflect how transportation decisions are made and how freight moves through the business.",
-      "Product Partner brings together:",
+    "heading": "A TMS Should Help Your Team Make Better Freight Decisions, Not Add More Administration.",
+    "intro": [
+      "Transportation management software sits between orders, carriers, shipments, and financial workflows. Product Partner considers these relationships when developing custom TMS platforms."
     ],
-    items: [
+    "items": [
       {
-        title: "Product-first development",
-        paragraphs: ["Plan software around real transportation workflows and business objectives."],
+        "title": "We Understand Different Transportation Models",
+        "paragraphs": [
+          "Inbound freight, outbound distribution, full truckload, less-than-truckload, and multimodal transportation all bring different requirements. We consider your operating model when defining the TMS functionality."
+        ]
       },
       {
-        title: "Custom web and mobile development",
-        paragraphs: ["Build applications for administrators, dispatchers, carriers, drivers and customers."],
+        "title": "Carrier Management Is More Than a Contact List",
+        "paragraphs": [
+          "Carrier onboarding, rate agreements, capacity, tendering, load assignments, and performance records need to work together. We consider these commercial and operational relationships."
+        ]
       },
       {
-        title: "Product leadership",
-        paragraphs: ["Get support with roadmaps, requirements, prioritization and product decisions."],
+        "title": "Planning Logic That Reflects Real Constraints",
+        "paragraphs": [
+          "Shipment consolidation, vehicle capacity, service requirements, delivery windows, and transportation costs can influence planning decisions. We consider these constraints when shaping TMS workflows."
+        ]
       },
       {
-        title: "Structured delivery",
-        paragraphs: ["Work through defined scopes, short development cycles and regular reviews."],
-      },
-      {
-        title: "Clear handover",
-        paragraphs: ["Receive the code and accounts at launch, with the option to continue working with Product Partner."],
-      },
+        "title": "Built Around Your Existing Transportation Ecosystem",
+        "paragraphs": [
+          "We plan for relevant ERP, WMS, EDI, GPS, carrier, and customer portal integrations, based on supported interfaces and available data."
+        ]
+      }
     ],
+    "close": "Let's Build a TMS Around the Way You Move Freight.",
+    "cta": {
+      "label": "Plan My TMS Platform",
+      "href": "/contact"
+    }
   },
   cost: {
     heading: "How much does transportation management system development cost?",

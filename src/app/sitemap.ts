@@ -53,7 +53,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: "weekly",
       priority: 0.8,
     },
-    /* Temporarily hidden on main — live on the testing branch
     {
       url: `${siteUrl}/logistics-transportation-technology/`,
       lastModified,
@@ -132,7 +131,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: "monthly",
       priority: 0.8,
     },
-    */
     {
       url: `${siteUrl}/contact/`,
       lastModified,

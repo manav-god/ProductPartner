@@ -1,11 +1,9 @@
-import { notFound } from "next/navigation";
-
-/* Temporarily hidden on main — live on the testing branch
 import type { Metadata } from "next";
+import { withPageSeoOverride } from "@/lib/page-seo";
 import { ConnectedIndustryPage } from "@/components/industries/ConnectedIndustryPage";
 import { soccerAppDevelopment } from "@/lib/industries/soccer-app-development";
 
-export const metadata: Metadata = {
+const baseMetadata: Metadata = {
   title: { absolute: soccerAppDevelopment.metaTitle },
   description: soccerAppDevelopment.metaDescription,
   keywords: soccerAppDevelopment.searchKeywords,
@@ -17,8 +15,7 @@ export const revalidate = 60;
 export default function SoccerAppDevelopmentPage() {
   return <ConnectedIndustryPage page={soccerAppDevelopment} path="/soccer-app-development" />;
 }
-*/
 
-export default function Page() {
-  notFound();
+export async function generateMetadata(): Promise<Metadata> {
+  return withPageSeoOverride("/soccer-app-development", baseMetadata);
 }

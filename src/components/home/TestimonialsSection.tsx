@@ -6,12 +6,12 @@ const inter = Inter({
 });
 
 const clientLogos = [
-  { src: "/images/clientlogo/trimmed/clubeduelz.png", alt: "Club Duelz" },
-  { src: "/images/clientlogo/trimmed/mediawise.png", alt: "Mediawise" },
-  { src: "/images/clientlogo/trimmed/statepharm.png", alt: "Statepharm" },
-  { src: "/images/clientlogo/trimmed/logo4.png", alt: "Client logo" },
-  { src: "/images/clientlogo/trimmed/logo5-clear.png", alt: "Client logo" },
-  { src: "/images/clientlogo/trimmed/dared.png", alt: "Dared" },
+  { src: "/images/clientlogo/web/clubeduelz.webp", width: 43, alt: "Club Duelz" },
+  { src: "/images/clientlogo/web/mediawise.webp", width: 46, alt: "Mediawise" },
+  { src: "/images/clientlogo/web/statepharm.webp", width: 57, alt: "Statepharm" },
+  { src: "/images/clientlogo/web/logo4.webp", width: 93, alt: "Client logo" },
+  { src: "/images/clientlogo/web/logo5-clear.webp", width: 28, alt: "Client logo" },
+  { src: "/images/clientlogo/web/dared.webp", width: 44, alt: "Dared" },
 ];
 
 const quotes = [
@@ -85,6 +85,10 @@ export function TestimonialsSection() {
                   src={logo.src}
                   alt={index < clientLogos.length ? logo.alt : ""}
                   aria-hidden={index >= clientLogos.length ? true : undefined}
+                  width={logo.width}
+                  height={44}
+                  loading="lazy"
+                  decoding="async"
                   className="h-11 w-auto shrink-0"
                 />
               ))}
@@ -98,6 +102,10 @@ export function TestimonialsSection() {
                 key={logo.src}
                 src={logo.src}
                 alt={logo.alt}
+                width={logo.width}
+                height={44}
+                loading="lazy"
+                decoding="async"
                 className="h-11 w-auto"
               />
             ))}

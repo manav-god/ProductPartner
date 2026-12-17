@@ -2,7 +2,7 @@
 
 import { FormEvent, useState } from "react";
 import { FillButton } from "@/components/FillButton";
-import { PhoneField } from "@/components/PhoneField";
+import { LazyPhoneField } from "@/components/LazyPhoneField";
 import { ArrowRight } from "@/components/icons";
 
 type Status = "idle" | "loading" | "success" | "error";
@@ -104,7 +104,7 @@ export function ContactForm({ tone = "dark" }: { tone?: "dark" | "light" }) {
           className={inputClass}
         />
       </label>
-      <PhoneField tone={tone} />
+      <LazyPhoneField tone={tone} />
       <label className="block sm:col-span-2">
         <span className={labelClass}>How can we help?</span>
         <textarea

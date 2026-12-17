@@ -1,11 +1,9 @@
-import { notFound } from "next/navigation";
-
-/* Temporarily hidden on main — live on the testing branch
 import type { Metadata } from "next";
+import { withPageSeoOverride } from "@/lib/page-seo";
 import { ConnectedIndustryPage } from "@/components/industries/ConnectedIndustryPage";
 import { lastMileDelivery } from "@/lib/industries/last-mile-delivery";
 
-export const metadata: Metadata = {
+const baseMetadata: Metadata = {
   title: { absolute: lastMileDelivery.metaTitle },
   description: lastMileDelivery.metaDescription,
   keywords: lastMileDelivery.searchKeywords,
@@ -17,8 +15,7 @@ export const revalidate = 60;
 export default function LastMileDeliveryPage() {
   return <ConnectedIndustryPage page={lastMileDelivery} path="/last-mile-delivery-software-development" />;
 }
-*/
 
-export default function Page() {
-  notFound();
+export async function generateMetadata(): Promise<Metadata> {
+  return withPageSeoOverride("/last-mile-delivery-software-development", baseMetadata);
 }

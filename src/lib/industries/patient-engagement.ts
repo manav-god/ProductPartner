@@ -6,21 +6,54 @@ export const patientEngagement: IndustryPageData = {
   metaDescription:
     "Build custom patient engagement software with Product Partner. We develop patient portals, mobile apps and communication platforms for healthcare organizations.",
   searchKeywords: ["Patient engagement software development"],
-  title: "Patient Engagement Software Development",
+  title: "Patient Engagement Software Development for Connected Healthcare Experiences",
   description:
     "Build custom patient engagement software with Product Partner. We develop patient portals, mobile apps and communication platforms for healthcare organizations.",
-  pill: "Build better digital experiences that keep patients connected to their healthcare providers.",
-  heading: "Patient Engagement Software Development",
+  pill: "",
+  hook: "The Patient Experience Doesn't End at the Appointment.",
+  heading: "Patient Engagement Software Development for Connected Healthcare Experiences",
   ledes: [
-    "Product Partner develops custom patient engagement software designed to simplify healthcare communication, improve patient access and support connected care journeys. From patient portals and mobile applications to appointment management and secure communication platforms, we help healthcare organizations turn product ideas into practical digital solutions.",
+    "Build patient engagement software that makes it easier for people to connect with healthcare providers, access relevant information, and stay involved in their care journey.",
+    "Product Partner develops custom patient portals, healthcare mobile apps, appointment management systems, and secure communication platforms around the needs of patients and care teams.",
   ],
-  primaryCta: { label: "Book a Free 45-Minute Workshop", href: "/contact" },
+  primaryCta: { label: "Book a Patient Engagement Discovery Call", href: "/contact" },
   secondaryCta: { label: "Explore Our Work", href: "#work" },
   keywords: [],
   heroCard: {
     label: "Patient engagement",
     items: ["Patient portals", "Mobile applications", "Appointment management", "Secure communication"],
     caption: "Digital experiences that connect patients with their healthcare providers.",
+  },
+  story: {
+    "heading": "How Easy Is It for Patients to Stay Connected With Your Healthcare Team?",
+    "paragraphs": [
+      "Think about the patient journey. Someone needs to book an appointment, complete an intake form, receive a reminder, access information, ask a question, and follow up after a visit.",
+      "If every interaction requires a separate phone call or disconnected system, the experience can become frustrating for patients and administrative teams alike.",
+      "Patient engagement software can bring these touchpoints into a more connected experience."
+    ],
+    "cards": [
+      {
+        "title": "Appointments without unnecessary back-and-forth",
+        "body": "Support scheduling, rescheduling, reminders, and appointment information."
+      },
+      {
+        "title": "A clearer place for patient information",
+        "body": "Provide access to relevant records, forms, instructions, and health information through patient portals."
+      },
+      {
+        "title": "Communication that continues beyond the visit",
+        "body": "Support secure messaging, notifications, follow-ups, and patient education."
+      },
+      {
+        "title": "Digital experiences that work across devices",
+        "body": "Build patient engagement web platforms and mobile applications around different user needs."
+      },
+      {
+        "title": "Better visibility into engagement",
+        "body": "Provide reporting on platform usage, communication activity, and patient interaction patterns."
+      }
+    ],
+    "close": "The aim is to make healthcare interactions easier to navigate while giving care teams a more organised way to manage patient communication."
   },
   intro: {
     heading: "What is patient engagement software development?",
@@ -143,32 +176,41 @@ export const patientEngagement: IndustryPageData = {
     note: "These projects demonstrate experience in developing connected digital products and user-facing platforms. They are adjacent product-development examples, not patient engagement or healthcare deployment case studies.",
   },
   why: {
-    heading: "Why choose Product Partner?",
-    intro: [
-      "Patient engagement products need to work for patients as well as the teams responsible for delivering care. Product Partner approaches development with a focus on usability, product strategy and practical implementation.",
+    "heading": "A Good Patient App Should Feel Simple for Patients and Practical for Care Teams.",
+    "intro": [
+      "Patients want clear information and convenient access. Healthcare providers need communication tools that fit their workflows. Product Partner considers both sides when developing patient engagement software."
     ],
-    items: [
+    "items": [
       {
-        title: "Product-first development",
-        paragraphs: ["Plan around real user needs and defined product outcomes."],
+        "title": "We Design Around the Complete Patient Journey",
+        "paragraphs": [
+          "From registration and appointment booking to reminders, digital forms, follow-ups, and patient education, we consider how each interaction connects rather than treating every feature as a separate tool."
+        ]
       },
       {
-        title: "Custom web and mobile applications",
-        paragraphs: ["Build experiences around your workflows rather than forcing your product into a generic template."],
+        "title": "Patient Portals That Connect With Healthcare Operations",
+        "paragraphs": [
+          "A patient-facing application often needs to exchange relevant information with EHR and practice management systems. We consider FHIR APIs, available interfaces, and the data workflows required to support that experience."
+        ]
       },
       {
-        title: "Product leadership",
-        paragraphs: ["Get support with roadmaps, requirements and product decisions."],
+        "title": "Different Patients Need Different Experiences",
+        "paragraphs": [
+          "Accessibility, clear navigation, mobile usability, and straightforward interactions all matter. We consider the intended patient audience and the needs of the care team when shaping the product."
+        ]
       },
       {
-        title: "Structured delivery",
-        paragraphs: ["Work through clear scopes, short development cycles and regular reviews."],
-      },
-      {
-        title: "Clear handover",
-        paragraphs: ["Receive the code and accounts at launch, with the option to continue working with Product Partner."],
-      },
+        "title": "Communication Features With Appropriate Privacy Considerations",
+        "paragraphs": [
+          "Secure messaging, account permissions, notifications, and patient information access need to be considered within the application's data and privacy requirements."
+        ]
+      }
     ],
+    "close": "Let's Make the Patient Journey More Connected. Planning a patient portal, healthcare mobile app, or custom patient engagement platform? Let's discuss the experience you want to create.",
+    "cta": {
+      "label": "Shape My Patient Experience Platform",
+      "href": "/contact"
+    }
   },
   cost: {
     heading: "How much does patient engagement software development cost?",

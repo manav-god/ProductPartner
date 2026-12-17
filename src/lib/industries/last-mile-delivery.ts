@@ -6,21 +6,55 @@ export const lastMileDelivery: IndustryPageData = {
   metaDescription:
     "Build custom last-mile delivery software with Product Partner. We develop dispatch, route optimization, driver and delivery tracking platforms.",
   searchKeywords: ["Last-mile delivery software development"],
-  title: "Last-Mile Delivery Software Development",
+  title: "Last-Mile Delivery Software Development for Smarter Delivery Operations",
   description:
     "Build custom last-mile delivery software with Product Partner. We develop dispatch, route optimization, driver and delivery tracking platforms.",
-  pill: "Deliver better customer experiences with software built around your delivery operations.",
-  heading: "Last-Mile Delivery Software Development",
+  pill: "",
+  hook: "The Final Delivery Is Where the Customer Experience Happens.",
+  heading: "Last-Mile Delivery Software Development for Smarter Delivery Operations",
   ledes: [
-    "Product Partner develops custom last-mile delivery software to help businesses manage dispatch, optimize delivery routes, coordinate drivers and provide customers with real-time shipment visibility. From driver applications and delivery tracking platforms to route optimization and proof-of-delivery systems, we turn complex delivery workflows into practical digital products.",
+    "Coordinate dispatch, drivers, delivery routes, customer notifications, and proof of delivery through custom last-mile delivery software.",
+    "Product Partner develops delivery management platforms, dispatcher dashboards, and driver applications designed around your delivery model and customer experience.",
   ],
-  primaryCta: { label: "Book a Free 45-Minute Workshop", href: "/contact" },
+  primaryCta: { label: "Book a Delivery Software Discovery Call", href: "/contact" },
   secondaryCta: { label: "Explore Our Work", href: "#work" },
   keywords: [],
   heroCard: {
     label: "Last-mile delivery",
     items: ["Dispatch", "Route optimization", "Driver applications", "Delivery tracking"],
     caption: "Software for drivers, routes and customer delivery visibility.",
+  },
+  story: {
+    "heading": "The Order Has Left the Warehouse. Now Comes the Hardest Part.",
+    "paragraphs": [
+      "A driver is running late. A customer wants an updated arrival time. Another delivery needs to be reassigned. A recipient isn't available, and your dispatcher needs to know what happens next.",
+      "For courier companies, retailers, distributors, and delivery businesses, the final delivery stage can involve dozens of small decisions throughout the day.",
+      "When those decisions happen across disconnected tools, coordinating deliveries becomes harder than it needs to be.",
+      "Your last-mile delivery software should connect dispatchers, drivers, and customers."
+    ],
+    "cards": [
+      {
+        "title": "Dispatch without the confusion",
+        "body": "Assign orders, allocate drivers, manage delivery priorities, and update tasks."
+      },
+      {
+        "title": "Routes that reflect delivery requirements",
+        "body": "Support multi-stop routing, time windows, vehicle capacity, and delivery scheduling."
+      },
+      {
+        "title": "Drivers with the right information",
+        "body": "Provide mobile access to assigned deliveries, navigation details, customer instructions, and status updates."
+      },
+      {
+        "title": "Customers who know what's happening",
+        "body": "Support tracking pages, estimated arrival times, notifications, and delivery rescheduling."
+      },
+      {
+        "title": "Clear delivery confirmation",
+        "body": "Capture proof of delivery through photos, signatures, barcode scans, and delivery notes."
+      }
+    ],
+    "close": "Whether you're handling parcel deliveries, grocery orders, retail fulfilment, or B2B distribution, the right platform should make the final delivery stage easier to coordinate."
   },
   intro: {
     heading: "What is last-mile delivery software development?",
@@ -147,33 +181,42 @@ export const lastMileDelivery: IndustryPageData = {
     note: "These projects demonstrate adjacent experience in custom platform development, multi-user workflows and digital product delivery. They are not direct last-mile delivery software or logistics technology deployments.",
   },
   why: {
-    heading: "Why choose Product Partner?",
-    intro: [
-      "Last-mile software needs to connect dispatchers, drivers, customers and external delivery partners. The platform should reflect how orders are assigned, how delivery exceptions are handled and what information each user needs.",
-      "Product Partner brings together:",
+    "heading": "Last-Mile Delivery Is a Live Operation. Your Software Needs to Keep Up With It.",
+    "intro": [
+      "Last-mile delivery is different from planning a shipment several days in advance. Routes change, drivers encounter exceptions, customers need updates, and dispatchers have to respond while deliveries are already in progress.",
+      "Product Partner considers these real-time operational needs when developing last-mile delivery platforms."
     ],
-    items: [
+    "items": [
       {
-        title: "Product-first development",
-        paragraphs: ["Plan software around real delivery workflows and business objectives."],
+        "title": "Dispatcher and Driver Experiences Need to Work Together",
+        "paragraphs": [
+          "We consider how dispatch teams assign jobs, monitor progress, communicate changes, and handle exceptions while drivers use mobile applications to complete their deliveries."
+        ]
       },
       {
-        title: "Custom web and mobile development",
-        paragraphs: ["Build applications for dispatchers, drivers, administrators and customers."],
+        "title": "Delivery Exceptions Deserve Their Own Workflows",
+        "paragraphs": [
+          "Failed attempts, unavailable recipients, address issues, cancellations, and rescheduling all need clear handling. We consider these scenarios rather than designing only for successful deliveries."
+        ]
       },
       {
-        title: "Product leadership",
-        paragraphs: ["Get support with roadmaps, requirements, prioritization and product decisions."],
+        "title": "Customer Visibility Is Part of the Product",
+        "paragraphs": [
+          "Tracking pages, ETA updates, delivery notifications, and proof-of-delivery records can shape the customer experience. We consider how these features connect with the operational platform."
+        ]
       },
       {
-        title: "Structured delivery",
-        paragraphs: ["Work through defined scopes, short development cycles and regular reviews."],
-      },
-      {
-        title: "Clear handover",
-        paragraphs: ["Receive the code and accounts at launch, with the option to continue working with Product Partner."],
-      },
+        "title": "Built for Different Delivery Models",
+        "paragraphs": [
+          "Courier services, ecommerce retailers, grocery delivery businesses, furniture distributors, and multi-carrier operators have different requirements. We consider your delivery model before shaping the application."
+        ]
+      }
     ],
+    "close": "Let's Make the Last Mile Easier to Manage.",
+    "cta": {
+      "label": "Plan My Delivery Platform",
+      "href": "/contact"
+    }
   },
   cost: {
     heading: "How much does last-mile delivery software development cost?",

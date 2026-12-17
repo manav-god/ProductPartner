@@ -1,11 +1,9 @@
-import { notFound } from "next/navigation";
-
-/* Temporarily hidden on main — live on the testing branch
 import type { Metadata } from "next";
+import { withPageSeoOverride } from "@/lib/page-seo";
 import { ConnectedIndustryPage } from "@/components/industries/ConnectedIndustryPage";
 import { healthcareDataAnalytics } from "@/lib/industries/healthcare-data-analytics";
 
-export const metadata: Metadata = {
+const baseMetadata: Metadata = {
   title: { absolute: healthcareDataAnalytics.metaTitle },
   description: healthcareDataAnalytics.metaDescription,
   keywords: healthcareDataAnalytics.searchKeywords,
@@ -17,8 +15,7 @@ export const revalidate = 60;
 export default function HealthcareDataAnalyticsPage() {
   return <ConnectedIndustryPage page={healthcareDataAnalytics} path="/healthcare-data-analytics-software-development" />;
 }
-*/
 
-export default function Page() {
-  notFound();
+export async function generateMetadata(): Promise<Metadata> {
+  return withPageSeoOverride("/healthcare-data-analytics-software-development", baseMetadata);
 }

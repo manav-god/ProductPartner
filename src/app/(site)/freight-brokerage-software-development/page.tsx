@@ -1,11 +1,9 @@
-import { notFound } from "next/navigation";
-
-/* Temporarily hidden on main — live on the testing branch
 import type { Metadata } from "next";
+import { withPageSeoOverride } from "@/lib/page-seo";
 import { ConnectedIndustryPage } from "@/components/industries/ConnectedIndustryPage";
 import { freightBrokerage } from "@/lib/industries/freight-brokerage";
 
-export const metadata: Metadata = {
+const baseMetadata: Metadata = {
   title: { absolute: freightBrokerage.metaTitle },
   description: freightBrokerage.metaDescription,
   keywords: freightBrokerage.searchKeywords,
@@ -17,8 +15,7 @@ export const revalidate = 60;
 export default function FreightBrokeragePage() {
   return <ConnectedIndustryPage page={freightBrokerage} path="/freight-brokerage-software-development" />;
 }
-*/
 
-export default function Page() {
-  notFound();
+export async function generateMetadata(): Promise<Metadata> {
+  return withPageSeoOverride("/freight-brokerage-software-development", baseMetadata);
 }

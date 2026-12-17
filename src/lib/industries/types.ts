@@ -3,6 +3,15 @@ export type IndustryCta = {
   href: string;
 };
 
+export type IndustryStory = {
+  heading: string;
+  paragraphs: string[];
+  points?: string[];
+  bridge?: string;
+  cards: { title: string; body: string }[];
+  close?: string;
+};
+
 export type IndustryPageData = {
   slug: string;
   metaTitle: string;
@@ -11,6 +20,7 @@ export type IndustryPageData = {
   title: string;
   description: string;
   pill: string;
+  hook?: string;
   heading: string;
   ledes: string[];
   primaryCta: IndustryCta;
@@ -21,6 +31,7 @@ export type IndustryPageData = {
     items: string[];
     caption: string;
   };
+  story?: IndustryStory;
   intro: {
     heading: string;
     paragraphs: string[];
@@ -85,6 +96,7 @@ export type IndustryPageData = {
     intro?: string[];
     items: { title: string; paragraphs: string[] }[];
     close?: string;
+    cta?: IndustryCta;
   };
   cost: {
     heading: string;

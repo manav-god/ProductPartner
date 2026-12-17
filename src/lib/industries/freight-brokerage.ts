@@ -6,21 +6,55 @@ export const freightBrokerage: IndustryPageData = {
   metaDescription:
     "Build custom freight brokerage software with Product Partner. We develop load management, carrier sourcing and brokerage TMS platforms.",
   searchKeywords: ["Freight brokerage software development"],
-  title: "Freight Brokerage Software Development",
+  title: "Freight Brokerage Software Development for Connected Brokerage Operations",
   description:
     "Build custom freight brokerage software with Product Partner. We develop load management, carrier sourcing and brokerage TMS platforms.",
-  pill: "Build smarter freight brokerage operations with software designed around your loads, carriers and customers.",
-  heading: "Freight Brokerage Software Development",
+  pill: "",
+  hook: "Every Load Has a Customer, a Carrier, a Rate, and a Margin to Manage.",
+  heading: "Freight Brokerage Software Development for Connected Brokerage Operations",
   ledes: [
-    "Product Partner develops custom freight brokerage software to help businesses manage loads, source carriers, coordinate dispatch, track shipments and streamline freight transactions. From carrier management and customer portals to freight accounting and brokerage TMS platforms, we turn complex brokerage workflows into practical digital products.",
+    "Manage load creation, carrier sourcing, freight quotes, dispatch, shipment tracking, and brokerage financial workflows through custom freight brokerage software.",
+    "Product Partner develops brokerage platforms and TMS applications designed around how your team connects shippers with carriers and manages freight transactions.",
   ],
-  primaryCta: { label: "Book a Free 45-Minute Workshop", href: "/contact" },
+  primaryCta: { label: "Book a Freight Brokerage Discovery Call", href: "/contact" },
   secondaryCta: { label: "Explore Our Work", href: "#work" },
   keywords: [],
   heroCard: {
     label: "Freight brokerage",
     items: ["Load management", "Carrier sourcing", "Dispatch", "Freight accounting"],
     caption: "Software for loads, carriers and brokerage transactions.",
+  },
+  story: {
+    "heading": "Still Managing Loads, Carrier Updates, and Customer Quotes Across Different Tools?",
+    "paragraphs": [
+      "A shipper requests a quote. Your team needs to price the load, find an available carrier, negotiate a rate, confirm the details, and arrange dispatch.",
+      "Then come shipment updates, documents, customer communication, invoicing, and carrier payments.",
+      "And while all of this is happening, your team needs to understand whether the load is actually profitable.",
+      "That's why freight brokerage software needs to manage more than load tracking."
+    ],
+    "cards": [
+      {
+        "title": "Load and quote management",
+        "body": "Organize customer requests, load details, lane pricing, and quote status."
+      },
+      {
+        "title": "Carrier sourcing and onboarding",
+        "body": "Manage carrier profiles, documents, insurance information, verification workflows, and availability."
+      },
+      {
+        "title": "Rate and dispatch coordination",
+        "body": "Support customer rates, carrier rates, load tendering, assignments, and dispatch updates."
+      },
+      {
+        "title": "Shipment and document visibility",
+        "body": "Track load milestones, carrier updates, shipping documents, and operational exceptions."
+      },
+      {
+        "title": "Financial workflows",
+        "body": "Connect customer invoicing, carrier payments, accessorial charges, and brokerage margin reporting."
+      }
+    ],
+    "close": "Whether you're handling FTL, LTL, or a mix of freight services, your brokerage platform should connect the commercial and operational sides of every load."
   },
   intro: {
     heading: "What is freight brokerage software development?",
@@ -147,33 +181,41 @@ export const freightBrokerage: IndustryPageData = {
     note: "These projects demonstrate adjacent experience in custom platform architecture, multi-user workflows and digital product delivery. They are not direct freight brokerage or transportation software deployments.",
   },
   why: {
-    heading: "Why choose Product Partner?",
-    intro: [
-      "Freight brokerage software needs to connect customers, carriers, dispatchers and finance teams through a consistent operating workflow. Its architecture should reflect how your brokerage sources capacity, manages loads and earns revenue.",
-      "Product Partner brings together:",
+    "heading": "Freight Brokerage Is a Balancing Act Between Moving Loads and Protecting Margins.",
+    "intro": [
+      "A freight brokerage platform needs to connect three important relationships: the shipper, the carrier, and your own brokerage operation. Product Partner considers how these relationships influence your product's workflows and data."
     ],
-    items: [
+    "items": [
       {
-        title: "Product-first development",
-        paragraphs: ["Plan software around real brokerage workflows and business requirements."],
+        "title": "We Understand the Commercial Side of Brokerage",
+        "paragraphs": [
+          "Customer rates, carrier costs, negotiated pricing, accessorial charges, and gross margin information all matter. We consider these financial relationships when shaping freight brokerage software."
+        ]
       },
       {
-        title: "Custom web and mobile development",
-        paragraphs: ["Build applications for brokers, carriers, customers and operations teams."],
+        "title": "Carrier Onboarding Needs More Than a Registration Form",
+        "paragraphs": [
+          "Carrier profiles, insurance documents, authority information, verification workflows, and ongoing records can be important parts of the platform. We consider these requirements in the carrier management experience."
+        ]
       },
       {
-        title: "Product leadership",
-        paragraphs: ["Get support with roadmaps, requirements, prioritization and product decisions."],
+        "title": "Loads Need to Stay Connected From Quote to Settlement",
+        "paragraphs": [
+          "We consider the relationship between quote requests, load creation, carrier sourcing, tendering, dispatch, tracking, documents, customer invoices, and carrier payments."
+        ]
       },
       {
-        title: "Structured delivery",
-        paragraphs: ["Work through defined scopes, short development cycles and regular reviews."],
-      },
-      {
-        title: "Clear handover",
-        paragraphs: ["Receive the code and accounts at launch, with the option to continue working with Product Partner."],
-      },
+        "title": "Brokerage Integrations Need to Fit the Operating Model",
+        "paragraphs": [
+          "Load boards, carrier APIs, EDI networks, accounting systems, and visibility providers may all play a role. We consider the relevant connections and available interfaces for your platform."
+        ]
+      }
     ],
+    "close": "Let's Build a Better Digital Workspace for Your Brokerage.",
+    "cta": {
+      "label": "Discuss My Brokerage Platform",
+      "href": "/contact"
+    }
   },
   cost: {
     heading: "How much does freight brokerage software development cost?",

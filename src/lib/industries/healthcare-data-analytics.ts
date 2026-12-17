@@ -6,21 +6,55 @@ export const healthcareDataAnalytics: IndustryPageData = {
   metaDescription:
     "Build custom healthcare data analytics software with Product Partner. We develop dashboards, reporting tools and connected data platforms for healthcare organizations.",
   searchKeywords: ["Healthcare data analytics software development"],
-  title: "Healthcare Data Analytics Software Development",
+  title: "Healthcare Data Analytics Software Development for Better Business Visibility",
   description:
     "Build custom healthcare data analytics software with Product Partner. We develop dashboards, reporting tools and connected data platforms for healthcare organizations.",
-  pill: "Turn complex healthcare data into meaningful insights with custom analytics software.",
-  heading: "Healthcare Data Analytics Software Development",
+  pill: "",
+  hook: "Your Healthcare Data Holds Answers. Bring It Into View.",
+  heading: "Healthcare Data Analytics Software Development for Better Business Visibility",
   ledes: [
-    "Product Partner develops custom healthcare data analytics software designed to help healthcare organizations organize information, understand performance and make data-informed decisions. From healthcare dashboards and reporting applications to connected data platforms and analytics tools, we help turn product ideas into practical digital solutions.",
+    "Turn fragmented healthcare information into structured reports, interactive dashboards, and useful analytical insights.",
+    "Product Partner develops custom healthcare data analytics software that connects relevant data sources and helps healthcare organisations understand clinical, financial, and operational information.",
   ],
-  primaryCta: { label: "Book a Free 45-Minute Workshop", href: "/contact" },
+  primaryCta: { label: "Book a Healthcare Analytics Discovery Call", href: "/contact" },
   secondaryCta: { label: "Explore Our Work", href: "#work" },
   keywords: [],
   heroCard: {
     label: "Healthcare analytics",
     items: ["Dashboards", "Reporting applications", "Connected data platforms", "Analytics tools"],
     caption: "Software that organizes healthcare information and surfaces useful insights.",
+  },
+  story: {
+    "heading": "You Have the Data. But Can Your Team Actually Use It?",
+    "paragraphs": [
+      "Patient information is in one system. Claims and billing records are somewhere else. Laboratory results, appointments, and operational reports are stored separately.",
+      "When healthcare data is scattered across different platforms, answering even basic business questions can take time.",
+      "How are resources being used? Which operational areas need attention? How are financial workflows performing? Are there patterns worth investigating?",
+      "Healthcare analytics software can help bring relevant information into one clearer view."
+    ],
+    "cards": [
+      {
+        "title": "Bring information together",
+        "body": "Connect relevant EHR, claims, laboratory, financial, and operational data sources."
+      },
+      {
+        "title": "Make reporting easier to understand",
+        "body": "Build dashboards and visualisations around the metrics your organisation needs to monitor."
+      },
+      {
+        "title": "Understand operational performance",
+        "body": "Review appointment activity, resource utilisation, capacity, and administrative indicators."
+      },
+      {
+        "title": "Explore financial and claims information",
+        "body": "Organise billing, reimbursement, claims, and revenue-related reporting."
+      },
+      {
+        "title": "Support deeper analysis",
+        "body": "Use appropriate analytical and predictive models to investigate trends and patterns, with suitable validation."
+      }
+    ],
+    "close": "Good healthcare analytics isn't about displaying more charts. It's about helping the right people understand the information relevant to their responsibilities."
   },
   intro: {
     heading: "What is healthcare data analytics software development?",
@@ -148,33 +182,41 @@ export const healthcareDataAnalytics: IndustryPageData = {
     note: "These projects demonstrate experience in developing structured digital platforms, data-driven workflows and AI-enabled products. They are adjacent product-development examples, not healthcare analytics or clinical data deployment case studies.",
   },
   why: {
-    heading: "Why choose Product Partner?",
-    intro: [
-      "Healthcare analytics products need more than attractive dashboards. They require a clear product strategy, well-defined data requirements and software architecture that supports the intended use cases.",
-      "Product Partner brings together:",
+    "heading": "Healthcare Analytics Should Answer Real Questions, Not Just Fill a Dashboard.",
+    "intro": [
+      "A healthcare analytics platform is only as useful as the data behind it and the questions it is designed to answer. Product Partner approaches analytics development by considering the entire journey from source data to usable information."
     ],
-    items: [
+    "items": [
       {
-        title: "Product-first development",
-        paragraphs: ["Plan the software around business objectives and user requirements."],
+        "title": "We Start With the Questions Your Business Needs Answered",
+        "paragraphs": [
+          "Clinical, financial, and operational teams look at different indicators. We consider the intended users and decisions before shaping dashboards, reports, and analytical functionality."
+        ]
       },
       {
-        title: "Custom web and mobile development",
-        paragraphs: ["Build analytics applications around specific workflows and audiences."],
+        "title": "We Think About the Data Behind Every Visualisation",
+        "paragraphs": [
+          "EHRs, claims platforms, laboratory systems, and administrative applications may structure information differently. We consider data pipelines, ETL, transformation, validation, and normalization when planning the analytics architecture."
+        ]
       },
       {
-        title: "Product leadership",
-        paragraphs: ["Get support with roadmaps, requirements, prioritization and product decisions."],
+        "title": "Dashboards Designed Around Different Responsibilities",
+        "paragraphs": [
+          "Executives may need high-level performance views, while operational teams need detailed reports. We consider role-specific dashboards and permissions rather than creating one interface for everyone."
+        ]
       },
       {
-        title: "Structured delivery",
-        paragraphs: ["Work through defined scopes, short development cycles and regular reviews."],
-      },
-      {
-        title: "Clear handover",
-        paragraphs: ["Receive the code and accounts at launch, with the option to continue working with Product Partner."],
-      },
+        "title": "Room for More Advanced Analytics",
+        "paragraphs": [
+          "As your product develops, you may need trend analysis, population health reporting, or predictive healthcare analytics. We consider how analytical models can fit the product, with appropriate data quality, evaluation, and oversight."
+        ]
+      }
     ],
+    "close": "Let's Turn Your Healthcare Data Into a More Useful Resource. Planning a healthcare analytics platform, reporting dashboard, or connected data solution? Let's discuss your data sources and business objectives.",
+    "cta": {
+      "label": "Explore My Analytics Platform",
+      "href": "/contact"
+    }
   },
   cost: {
     heading: "How much does healthcare data analytics software development cost?",

@@ -6,21 +6,55 @@ export const threePlManagement: IndustryPageData = {
   metaDescription:
     "Build custom 3PL management software with Product Partner. We develop multi-client warehouse, billing and fulfillment platforms for logistics businesses.",
   searchKeywords: ["3PL management software development"],
-  title: "3PL Management Software Development",
+  title: "3PL Management Software Development for Multi-Client Logistics Operations",
   description:
     "Build custom 3PL management software with Product Partner. We develop multi-client warehouse, billing and fulfillment platforms for logistics businesses.",
-  pill: "Build smarter third-party logistics operations with software designed around your clients, warehouses and workflows.",
-  heading: "3PL Management Software Development",
+  pill: "",
+  hook: "Every Client Has Different Needs. Your Warehouse Needs One Clear System.",
+  heading: "3PL Management Software Development for Multi-Client Logistics Operations",
   ledes: [
-    "Product Partner develops custom 3PL management software to help logistics businesses manage multiple clients, coordinate warehouse operations, track inventory, process orders and automate billing workflows. From multi-client warehouse management systems to customer portals and fulfillment platforms, we turn complex operational requirements into practical digital products.",
+    "Manage multiple customers, warehouse activities, inventory, order fulfilment, and client billing through custom 3PL management software.",
+    "Product Partner develops third-party logistics platforms that connect multi-client warehouse workflows, customer portals, WMS functionality, and business integrations around your fulfilment model.",
   ],
-  primaryCta: { label: "Book a Free 45-Minute Workshop", href: "/contact" },
+  primaryCta: { label: "Book a 3PL Software Discovery Call", href: "/contact" },
   secondaryCta: { label: "Explore Our Work", href: "#work" },
   keywords: [],
   heroCard: {
     label: "3PL management",
     items: ["Multi-client warehouses", "Inventory tracking", "Order processing", "Client billing"],
     caption: "Software for clients, warehouses and fulfillment workflows.",
+  },
+  story: {
+    "heading": "One Warehouse. Multiple Clients. Different Rules for Every Account.",
+    "paragraphs": [
+      "One client charges by pallet storage. Another has special picking and packing requirements. A third needs a different reporting format. Meanwhile, your warehouse team is receiving stock, processing orders, managing returns, and preparing shipments.",
+      "That's the reality of running a 3PL business.",
+      "A standard warehouse system may manage inventory, but managing multiple customers also means handling separate accounts, service agreements, pricing rules, and billing workflows.",
+      "Your 3PL software needs to understand both sides of the operation."
+    ],
+    "cards": [
+      {
+        "title": "Separate client environments",
+        "body": "Manage customer accounts, product catalogues, inventory, permissions, and reporting."
+      },
+      {
+        "title": "Connected warehouse execution",
+        "body": "Support receiving, putaway, stock allocation, picking, packing, shipping, and returns."
+      },
+      {
+        "title": "Client-specific billing",
+        "body": "Organize rate cards, storage charges, handling fees, fulfilment costs, and invoice generation."
+      },
+      {
+        "title": "Customer visibility",
+        "body": "Give clients access to order status, inventory information, reports, invoices, and service requests."
+      },
+      {
+        "title": "Connected fulfilment systems",
+        "body": "Integrate with relevant ecommerce platforms, ERP, EDI, carrier, and payment systems."
+      }
+    ],
+    "close": "The right 3PL management platform should help you manage multiple customer relationships without losing control of your warehouse operations."
   },
   intro: {
     heading: "What is 3PL management software development?",
@@ -147,33 +181,42 @@ export const threePlManagement: IndustryPageData = {
     note: "These projects demonstrate adjacent experience in multi-user platform architecture, custom workflows and digital product delivery. They are not direct 3PL, warehouse or fulfillment software deployments.",
   },
   why: {
-    heading: "Why choose Product Partner?",
-    intro: [
-      "A 3PL platform needs to support multiple customers, different warehouse workflows and interconnected operational processes. Its architecture should reflect how your business manages inventory, fulfills orders and charges clients.",
-      "Product Partner brings together:",
+    "heading": "3PL Software Has to Balance Two Businesses: Your Operations and Your Clients' Expectations.",
+    "intro": [
+      "A third-party logistics provider isn't simply managing its own inventory. It's managing the products, service commitments, and commercial requirements of multiple customers within shared operational environments.",
+      "Product Partner understands that this changes how 3PL software needs to be designed."
     ],
-    items: [
+    "items": [
       {
-        title: "Product-first development",
-        paragraphs: ["Define features around real warehouse workflows and business requirements."],
+        "title": "Multi-Client Architecture Is Central to the Product",
+        "paragraphs": [
+          "We consider customer account separation, client-specific permissions, inventory ownership, individual pricing rules, and shared warehouse resources when planning your platform."
+        ]
       },
       {
-        title: "Custom web and mobile development",
-        paragraphs: ["Build applications for administrators, warehouse teams, clients and logistics partners."],
+        "title": "Warehouse Workflows and Client Billing Need to Connect",
+        "paragraphs": [
+          "Receiving, storage, handling, picking, packing, shipping, and returns can all affect what each client is charged. We consider these relationships when designing warehouse and billing functionality."
+        ]
       },
       {
-        title: "Product leadership",
-        paragraphs: ["Get support with roadmaps, requirements, prioritization and product decisions."],
+        "title": "Client Portals Should Reflect the Service You Provide",
+        "paragraphs": [
+          "Your customers may need inventory visibility, order tracking, fulfilment reports, invoices, and service requests. We consider how these experiences fit into your wider 3PL platform."
+        ]
       },
       {
-        title: "Structured delivery",
-        paragraphs: ["Work through defined scopes, short development cycles and regular reviews."],
-      },
-      {
-        title: "Clear handover",
-        paragraphs: ["Receive the code and accounts at launch, with the option to continue working with Product Partner."],
-      },
+        "title": "Designed Around Your Fulfilment Model",
+        "paragraphs": [
+          "Whether you manage ecommerce fulfilment, contract warehousing, distribution, or broader third-party logistics operations, your software should reflect the services you actually provide."
+        ]
+      }
     ],
+    "close": "Ready to Give Your 3PL Business a More Connected Operating System?",
+    "cta": {
+      "label": "Discuss My 3PL Platform",
+      "href": "/contact"
+    }
   },
   cost: {
     heading: "How much does 3PL management software development cost?",

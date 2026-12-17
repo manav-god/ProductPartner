@@ -9,19 +9,48 @@ export const golfAppDevelopment: IndustryPageData = {
   title: "Custom Golf App Development for Golf Courses, Clubs & Sports Businesses",
   description:
     "Build custom golf apps for golf courses, clubs and sports businesses. Product Partner plans, designs and develops course, club and tournament platforms.",
-  pill: "Build a golf app around the way your business actually operates.",
+  pill: "",
+  hook: "A Better Golf Experience Starts Before the First Tee.",
   heading: "Custom Golf App Development for Golf Courses, Clubs & Sports Businesses",
   ledes: [
-    "Product Partner helps founders, golf businesses and sports organizations plan and build custom golf applications—from golfer-facing mobile experiences to golf course management platforms, tournament systems and connected digital products.",
-    "Whether you're launching a new golf technology product or modernizing an existing operation, we bring product strategy, design and engineering together to turn your idea into a working platform.",
+    "Golf technology should make it easier to enjoy the course and manage everything around it. Product Partner develops custom golf apps for golfers, clubs, course operators, and golf businesses.",
+    "From tee-time booking and digital scorecards to tournament management and golf course platforms, we turn golf product ideas into connected digital experiences.",
   ],
-  primaryCta: { label: "Book a Free 45-Minute Workshop", href: "/contact" },
+  primaryCta: { label: "Book a Golf App Discovery Call", href: "/contact" },
   secondaryCta: { label: "Explore Our Work", href: "#work" },
   keywords: ["Custom web and mobile development", "Product strategy", "Platform architecture"],
   heroCard: {
     label: "Golf application",
     items: ["Golfer-facing apps", "Course management", "Tournament systems", "Connected products"],
     caption: "Custom golf software across mobile and desktop, for golfers, courses and clubs.",
+  },
+  story: {
+    "heading": "Still Juggling Tee-Time Bookings, Member Information, and Tournament Updates?",
+    "paragraphs": [
+      "A golf course has more happening than what's visible on the fairway.",
+      "Players want to find available tee times. Club members need updates. Course staff manage reservations and operations. Tournament organizers coordinate participants, pairings, scores, and leaderboards.",
+      "When these activities are spread across different tools, the experience becomes harder for everyone.",
+      "A custom golf app can help connect the golfer experience with the systems behind the course."
+    ],
+    "cards": [
+      {
+        "title": "For golfers",
+        "body": "Access course information, digital scorecards, round history, and relevant player statistics."
+      },
+      {
+        "title": "For golf clubs",
+        "body": "Manage memberships, events, communication, and member information."
+      },
+      {
+        "title": "For course operators",
+        "body": "Support tee-time reservations, booking workflows, staff activities, and operational reporting."
+      },
+      {
+        "title": "For tournament organizers",
+        "body": "Coordinate registrations, pairings, scoring, results, and leaderboards."
+      }
+    ],
+    "close": "The best golf application isn't necessarily the one with the most features. It's the one that makes the right parts of the golf experience work better."
   },
   intro: {
     heading: "What is custom golf app development?",
@@ -229,48 +258,41 @@ export const golfAppDevelopment: IndustryPageData = {
     note: "These are examples of adjacent sports product and platform experience, not claims of completed golf application deployments.",
   },
   why: {
-    heading: "Why choose Product Partner for golf app development?",
-    intro: [
-      "Building a golf app is not only about writing code. The product must account for how golfers, clubs, course operators, administrators and competition organizers actually use it.",
+    "heading": "Golf Is a Different Kind of Game. Its Technology Needs a Different Approach.",
+    "intro": [
+      "Golf combines individual player experiences with course operations, memberships, reservations, and competition management. Product Partner considers these different requirements when developing custom golf applications."
     ],
-    items: [
+    "items": [
       {
-        title: "Product thinking before development",
-        paragraphs: [
-          "We begin with the problem, target users and business model. This helps avoid building features that do not contribute to the product’s purpose.",
-        ],
+        "title": "We Look Beyond the Digital Scorecard",
+        "paragraphs": [
+          "A golf app can involve GPS course maps, yardages, scorecards, round history, and performance insights. We consider the technical requirements behind these experiences, not just their visual design."
+        ]
       },
       {
-        title: "Custom-built around your workflows",
-        paragraphs: [
-          "Your golf business may have unique membership rules, booking processes, tournament formats or reporting needs. We scope the platform around those requirements instead of forcing every workflow into a standard template.",
-        ],
+        "title": "The Course and the Golfer Need Connected Experiences",
+        "paragraphs": [
+          "We think about both sides of the product: the golfer-facing mobile application and the administrative systems that support course operations, bookings, and memberships."
+        ]
       },
       {
-        title: "Web, mobile and backend under one product direction",
-        paragraphs: [
-          "We can bring the application, administrative tools and backend systems together as one connected product.",
-        ],
+        "title": "Your Golf Business May Have More Than One Location",
+        "paragraphs": [
+          "Planning to support several courses, clubs, or operators? We consider multi-location and multi-tenant architecture, user permissions, and separate management environments."
+        ]
       },
       {
-        title: "Designed with future growth in mind",
-        paragraphs: [
-          "If your product may expand to additional courses, clubs, leagues or user groups, we consider architecture, roles, permissions and data separation early in the process.",
-        ],
-      },
-      {
-        title: "Transparent scope and delivery",
-        paragraphs: [
-          "Our four-step process keeps deliverables, timelines and reviews clear. You know what is being built and when you will review it.",
-        ],
-      },
-      {
-        title: "A direct working relationship",
-        paragraphs: [
-          "Product Partner is a product studio built around working closely with founders and organizations. You work with a team focused on getting the product from idea to launch—not simply handing over a development ticket.",
-        ],
-      },
+        "title": "Integrations Need to Fit the Golf Experience",
+        "paragraphs": [
+          "Mapping, GPS, payments, course data, handicap services, and wearables may all play a role. We assess the available integration options against your product requirements."
+        ]
+      }
     ],
+    "close": "Have a Golf Technology Idea? Let's Put It on the Course.",
+    "cta": {
+      "label": "Explore My Golf App Idea",
+      "href": "/contact"
+    }
   },
   cost: {
     heading: "How much does golf app development cost?",

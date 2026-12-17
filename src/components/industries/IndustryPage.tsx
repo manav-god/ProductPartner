@@ -1,5 +1,6 @@
 import { Inter, JetBrains_Mono } from "next/font/google";
 import { FillButton } from "@/components/FillButton";
+import { IndustryCtaBox, IndustryStorySection } from "@/components/industries/IndustryStorySection";
 import { FaqList } from "@/components/services/SmoothFaq";
 import type { IndustryCta, IndustryPageData } from "@/lib/industries/types";
 
@@ -52,15 +53,34 @@ function ArrowText({
   );
 }
 
+/** The closing line ("Let's … . …") as a heading and a sentence, with the page's button, in one centred box. */
+function WhyClose({ close, cta }: { close?: string; cta?: IndustryPageData["why"]["cta"] }) {
+  const split = close?.match(/^(Let's|Ready to|Have a|Build a) ([^.]{8,80})\. (.+)$/);
+  if (split) {
+    return (
+      <IndustryCtaBox title={`${split[1]} ${split[2]}.`} cta={cta}>
+        <p>{split[3]}</p>
+      </IndustryCtaBox>
+    );
+  }
+  return <IndustryCtaBox cta={cta}>{close ? <p>{close}</p> : null}</IndustryCtaBox>;
+}
+
 export function IndustryPage({ page }: { page: IndustryPageData }) {
   return (
     <div className={`${inter.className} bg-white text-[#0e0e0e]`}>
       <section className="canvas-dots">
         <div className="mx-auto w-full max-w-[1400px] px-5 py-[72px] sm:px-[50px] sm:py-[110px]">
-          <p className="inline-flex max-w-full rounded-full border border-[rgba(14,14,14,0.12)] bg-white px-4 py-2 text-[12px] font-semibold tracking-[0.12em] text-[#6a6864] uppercase">
-            {page.pill}
-          </p>
-          <h1 className="mt-6 w-full text-[32px] leading-[1.08] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.05] lg:text-[60px] xl:text-[68px] xl:leading-[1.02]">
+          {page.hook ? (
+            <p className="inline-flex max-w-full items-center justify-center rounded-full border border-[rgba(14,14,14,0.18)] bg-white px-4 py-2.5 text-center text-[11px] leading-[1.4] font-semibold tracking-[0.12em] text-[#0e0e0e] uppercase sm:min-h-[35px] sm:px-[17px] sm:py-1.5 sm:text-[11.3px] sm:leading-[1.3] sm:tracking-[1.68px]">
+              {page.hook}
+            </p>
+          ) : page.pill ? (
+            <p className="inline-flex max-w-full rounded-full border border-[rgba(14,14,14,0.12)] bg-white px-4 py-2 text-[12px] font-semibold tracking-[0.12em] text-[#6a6864] uppercase">
+              {page.pill}
+            </p>
+          ) : null}
+          <h1 className="mt-5 w-full text-[32px] leading-[1.08] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.05] lg:text-[60px] xl:text-[68px] xl:leading-[1.02]">
             {page.heading}
           </h1>
           <div className="mt-7 grid w-full gap-4">
@@ -93,6 +113,8 @@ export function IndustryPage({ page }: { page: IndustryPageData }) {
           </div>
         </div>
       </section>
+
+      {page.story ? <IndustryStorySection story={page.story} /> : null}
 
       <section className="bg-white">
         <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
@@ -339,7 +361,12 @@ export function IndustryPage({ page }: { page: IndustryPageData }) {
 
       <section className="bg-[#f4f3ef]">
         <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
-          <SectionTitle>{page.why.heading}</SectionTitle>
+          <p className="text-[12px] font-semibold tracking-[0.14em] text-[#6a6864] uppercase">
+            Why choose Product Partner
+          </p>
+          <div className="mt-3">
+            <SectionTitle>{page.why.heading}</SectionTitle>
+          </div>
           {page.why.intro && page.why.intro.length > 0 ? (
             <div className="mt-6 grid w-full gap-4">
               {page.why.intro.map((paragraph) => (
@@ -361,11 +388,7 @@ export function IndustryPage({ page }: { page: IndustryPageData }) {
               </li>
             ))}
           </ul>
-          {page.why.close ? (
-            <div className="mt-8">
-              <ArrowText>{page.why.close}</ArrowText>
-            </div>
-          ) : null}
+          {page.why.close || page.why.cta ? <WhyClose close={page.why.close} cta={page.why.cta} /> : null}
         </div>
       </section>
 

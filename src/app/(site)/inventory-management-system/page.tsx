@@ -1,7 +1,5 @@
-import { notFound } from "next/navigation";
-
-/* Temporarily hidden on main — live on the testing branch
 import type { Metadata } from "next";
+import { withPageSeoOverride } from "@/lib/page-seo";
 import { InventoryManagementPage } from "@/components/solutions/InventoryManagementPage";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { inventoryManagementFaqs } from "@/lib/faq-catalog";
@@ -14,7 +12,7 @@ const description =
 
 export const revalidate = 60;
 
-export const metadata: Metadata = {
+const baseMetadata: Metadata = {
   title: { absolute: title },
   description,
   robots: { index: true, follow: true },
@@ -31,8 +29,7 @@ export default async function Page() {
     </>
   );
 }
-*/
 
-export default function Page() {
-  notFound();
+export async function generateMetadata(): Promise<Metadata> {
+  return withPageSeoOverride("/inventory-management-system", baseMetadata);
 }

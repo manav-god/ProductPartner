@@ -15,14 +15,14 @@ export const footballManagement: IndustryPageData = {
   title: "Football Management Software Development for Clubs, Teams & Leagues",
   description:
     "Build custom football management software for clubs, teams and leagues. Product Partner develops scalable soccer and American football management platforms.",
-  pill: "Build a better way to manage your football organization.",
+  pill: "",
+  hook: "Every Team Has a Game Plan. Your Software Should Too.",
   heading: "Football Management Software Development for Clubs, Teams & Leagues",
   ledes: [
-    "From soccer clubs and academies to American football teams and leagues, managing a football organization involves multiple people, processes and responsibilities.",
-    "Product Partner helps football businesses and sports organizations turn their operational requirements into custom digital platforms. We plan, design and develop football management software that brings team administration, player management, league operations and communication into connected digital experiences.",
-    "Whether you are building a new football SaaS product, digitizing an existing organization or creating a custom platform for multiple clubs and leagues, we help you define the right product and build it with long-term growth in mind.",
+    "Managing a football organization means keeping players, coaches, teams, schedules, and competitions connected. Product Partner builds custom football management software that brings these activities into one organized digital experience.",
+    "From soccer club administration to American football team management, we develop web and mobile platforms around the way your organization operates.",
   ],
-  primaryCta: { label: "Book a Free 45-Minute Workshop", href: "/contact" },
+  primaryCta: { label: "Book a Football Tech Discovery Call", href: "/contact" },
   secondaryCta: { label: "Explore Our Sports Projects", href: "#work" },
   keywords: [
     "Custom software development",
@@ -34,6 +34,33 @@ export const footballManagement: IndustryPageData = {
     items: ["Team rosters", "Match schedules", "League standings", "Player profiles"],
     caption:
       "A dashboard across desktop and mobile, with cues for both soccer and American football.",
+  },
+  story: {
+    "heading": "Managing a Football Organization Shouldn't Feel Like Managing Ten Different Systems.",
+    "paragraphs": [
+      "Player registrations in one place. Team schedules somewhere else. Coaches chasing availability. Administrators updating results manually. Sound familiar?",
+      "Whether you're running a soccer academy, managing an American football team, or coordinating a football league, keeping everyone on the same page takes time.",
+      "Your football management software should make that easier."
+    ],
+    "cards": [
+      {
+        "title": "Player and team information",
+        "body": "Keep registrations, player profiles, rosters, and team details organized."
+      },
+      {
+        "title": "Schedules that stay connected",
+        "body": "Manage matches, practices, fixtures, and availability without relying on scattered updates."
+      },
+      {
+        "title": "Competition management",
+        "body": "Bring league standings, tournament brackets, results, and match administration together."
+      },
+      {
+        "title": "Communication across the organization",
+        "body": "Give coaches, players, parents, and administrators access to the information they need."
+      }
+    ],
+    "close": "The goal isn't to add another tool to your team's workload. It's to build a football management platform that makes everyday operations easier to coordinate."
   },
   intro: {
     heading: "What Is Football Management Software Development?",
@@ -253,49 +280,41 @@ export const footballManagement: IndustryPageData = {
     note: "Portfolio accuracy note: Liga D1 is direct league and soccer experience. QB Pocket Coach AI is relevant American football coaching experience. Do not represent these projects as proof that Product Partner has already delivered every feature described on this page.",
   },
   why: {
-    heading: "Why Choose Product Partner for Football Management Software Development?",
-    items: [
-      {
-        title: "We understand sports products beyond technology",
-        paragraphs: [
-          "Football management software is not simply a collection of dashboards. It needs to reflect how clubs, leagues, teams, coaches and players actually work.",
-          "We consider the operational requirements and user experience before deciding how the product should be developed.",
-        ],
-      },
-      {
-        title: "Experience across different sports platforms",
-        paragraphs: [
-          "Our portfolio includes league management, multi-tenant sports platforms, soccer league applications, marketplaces and AI-powered coaching products.",
-          "This gives us a practical foundation for understanding different sports technology requirements.",
-        ],
-      },
-      {
-        title: "Product thinking before development",
-        paragraphs: [
-          "We help identify the right modules, user journeys and features before engineering begins.",
-          "This helps establish a focused development scope instead of creating an unnecessarily complex platform.",
-        ],
-      },
-      {
-        title: "Role-based product experiences",
-        paragraphs: [
-          "Football management platforms often serve multiple stakeholders.",
-          "We consider the different requirements of administrators, coaches, players, team managers and parents when planning the product experience.",
-        ],
-      },
-      {
-        title: "Built with future growth in mind",
-        paragraphs: [
-          "Whether you are starting with one football club or planning a SaaS platform for multiple organizations, we consider how the product can evolve as requirements grow.",
-        ],
-      },
-      {
-        title: "Direct collaboration and full handover",
-        paragraphs: [
-          "We work closely with founders and organizations throughout development. At launch, we provide a full handover of code and accounts, giving you control over your digital product.",
-        ],
-      },
+    "heading": "Your Football Organization Has Its Own Playbook. Your Software Should Follow It.",
+    "intro": [
+      "A youth soccer academy, an American football program, and a multi-club league don't manage their teams in exactly the same way. We understand that football management software needs to reflect the rules, responsibilities, and operating model of the organization using it."
     ],
+    "items": [
+      {
+        "title": "One Platform, Different Football Workflows",
+        "paragraphs": [
+          "We consider the differences between soccer club operations and American football team management, including rosters, player availability, practice planning, and competition administration."
+        ]
+      },
+      {
+        "title": "Built for More Than One Team",
+        "paragraphs": [
+          "Planning a platform for multiple clubs or leagues? We can consider multi-organization architecture, separate administrator access, team environments, and role-based permissions."
+        ]
+      },
+      {
+        "title": "The Right Tools for Every Position Off the Field",
+        "paragraphs": [
+          "Coaches, administrators, team managers, players, and parents have different needs. We design experiences around their responsibilities rather than giving everyone the same dashboard."
+        ]
+      },
+      {
+        "title": "A Product You Remain in Control Of",
+        "paragraphs": [
+          "We value direct collaboration, clear communication, and ownership. Your product should remain yours, with access to its code and accounts after handover."
+        ]
+      }
+    ],
+    "close": "Have a Football Platform in Mind? Let's Discuss the Game Plan.",
+    "cta": {
+      "label": "Plan My Football Platform",
+      "href": "/contact"
+    }
   },
   cost: {
     heading: "How Much Does Football Management Software Development Cost?",

@@ -6,22 +6,54 @@ export const fleetManagement: IndustryPageData = {
   metaDescription:
     "Build custom fleet management software with Product Partner. We develop vehicle, driver, maintenance and telematics platforms for fleet businesses.",
   searchKeywords: ["Custom fleet management software development"],
-  title: "Custom Fleet Management Software Development",
+  title: "Custom Fleet Management Software Development for Connected Fleet Operations",
   description:
     "Build custom fleet management software with Product Partner. We develop vehicle, driver, maintenance and telematics platforms for fleet businesses.",
-  pill: "Build a fleet management platform that gives your business better visibility and control over its vehicles, drivers, maintenance and day-to-day operations.",
-  heading: "Custom Fleet Management Software Development",
+  pill: "",
+  hook: "Know Your Fleet Beyond Where Your Vehicles Are.",
+  heading: "Custom Fleet Management Software Development for Connected Fleet Operations",
   ledes: [
-    "Product Partner helps businesses plan and develop custom web and mobile software around their operational needs — from fleet tracking dashboards and maintenance workflows to driver applications and connected business systems.",
-    "Whether you’re building a new fleet technology product or modernizing an existing operation, we help turn your requirements into a scalable digital product.",
+    "Bring vehicle tracking, driver workflows, maintenance, fuel records, and fleet reporting into a custom fleet management platform.",
+    "Product Partner develops fleet management software, GPS tracking dashboards, and driver applications around your vehicles, operating requirements, and existing telematics systems.",
   ],
-  primaryCta: { label: "Book a Free 45-Minute Workshop", href: "/contact" },
+  primaryCta: { label: "Book a Fleet Software Discovery Call", href: "/contact" },
   secondaryCta: { label: "Explore Our Work", href: "#work" },
   keywords: [],
   heroCard: {
     label: "Fleet management",
     items: ["Vehicle visibility", "Driver workflows", "Maintenance", "Telematics dashboards"],
     caption: "Software for vehicles, drivers and day-to-day fleet operations.",
+  },
+  story: {
+    "heading": "You Know Where Your Vehicles Are. But Do You Know How Your Fleet Is Performing?",
+    "paragraphs": [
+      "A vehicle is on the road. Another is due for maintenance. A driver has submitted an inspection. Fuel expenses need to be reviewed, and the operations team is trying to understand which vehicles are available.",
+      "GPS tracking is useful, but managing a fleet involves much more than watching vehicles move on a map.",
+      "Your fleet management software should bring vehicle activity and day-to-day fleet administration together."
+    ],
+    "cards": [
+      {
+        "title": "Vehicle and driver records",
+        "body": "Manage assignments, documents, driver information, and vehicle details."
+      },
+      {
+        "title": "GPS and telematics visibility",
+        "body": "View supported location data, trip history, geofencing events, and vehicle activity."
+      },
+      {
+        "title": "Maintenance without missed details",
+        "body": "Organize preventive maintenance, service history, inspections, repair requests, and work orders."
+      },
+      {
+        "title": "Fuel and operating expenses",
+        "body": "Record fuel transactions, monitor consumption, and review vehicle-level operating costs."
+      },
+      {
+        "title": "Fleet reporting",
+        "body": "Understand vehicle utilization, maintenance activity, expenses, and operational performance through relevant dashboards."
+      }
+    ],
+    "close": "Whether you manage delivery vehicles, commercial trucks, construction equipment, or field service fleets, your software should reflect the assets and people behind your operation."
   },
   intro: {
     heading: "What is fleet management software development?",
@@ -160,32 +192,41 @@ export const fleetManagement: IndustryPageData = {
     note: "While these are not fleet management deployments, they reflect relevant product development capabilities.",
   },
   why: {
-    heading: "Why choose Product Partner?",
-    intro: ["A product partner, not just a development vendor."],
-    items: [
-      {
-        title: "Product thinking from day one",
-        paragraphs: ["We consider user needs, workflows and product priorities before development begins."],
-      },
-      {
-        title: "Clear scope and delivery",
-        paragraphs: ["You receive a plain-language scope with a defined timeline and agreed deliverables."],
-      },
-      {
-        title: "Collaborative development",
-        paragraphs: ["Short development cycles and regular module reviews keep you involved throughout the build."],
-      },
-      {
-        title: "Web and mobile product capabilities",
-        paragraphs: ["Plan connected experiences for administrators, managers and field users."],
-      },
-      {
-        title: "A practical handover",
-        paragraphs: ["At launch, we hand over the code and accounts, with the option to continue working together."],
-      },
+    "heading": "Fleet Management Is About Keeping Vehicles Ready, Drivers Supported, and Operations Accountable.",
+    "intro": [
+      "A fleet management product needs to connect physical vehicles with the people, maintenance activities, and business systems that keep them operating. Product Partner considers these relationships when developing custom fleet software."
     ],
-    close:
-      "Product Partner is a product studio based in India and the United Kingdom, founded by Manav Shah. Our services include product development, fractional product leadership and B2B product marketing.",
+    "items": [
+      {
+        "title": "We Look Beyond the Vehicle Location Map",
+        "paragraphs": [
+          "GPS coordinates are only one part of fleet visibility. We consider trip history, vehicle status, geofencing, driver assignments, inspections, and maintenance information."
+        ]
+      },
+      {
+        "title": "Maintenance Is Part of Fleet Availability",
+        "paragraphs": [
+          "Preventive servicing, repair requests, inspection records, and work orders influence whether vehicles are ready for use. We consider these workflows when designing fleet maintenance software."
+        ]
+      },
+      {
+        "title": "Telematics Data Needs to Be Useful",
+        "paragraphs": [
+          "GPS devices and telematics providers can supply different types of vehicle data. We consider available APIs, device capabilities, data frequency, and reporting needs when planning integrations."
+        ]
+      },
+      {
+        "title": "Different Fleets Need Different Operational Tools",
+        "paragraphs": [
+          "A trucking company, delivery business, construction fleet, and field service organisation don't manage vehicles in the same way. We consider your vehicle types, users, and operating model before defining the product."
+        ]
+      }
+    ],
+    "close": "Let's Build a Fleet Platform That Goes Beyond Tracking.",
+    "cta": {
+      "label": "Plan My Fleet Platform",
+      "href": "/contact"
+    }
   },
   cost: {
     heading: "How much does custom fleet management software cost?",

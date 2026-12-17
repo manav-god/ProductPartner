@@ -9,19 +9,51 @@ export const pickleballAppDevelopment: IndustryPageData = {
   title: "Custom Pickleball App Development for Clubs, Courts, Leagues & Sports Businesses",
   description:
     "Build custom pickleball apps for clubs, courts, leagues and sports businesses. Product Partner plans, designs and develops booking, league and tournament platforms.",
-  pill: "Build a pickleball app around the way your community plays and your business operates.",
+  pill: "",
+  hook: "More Play. Less Time Figuring Out Where and When.",
   heading: "Custom Pickleball App Development for Clubs, Courts, Leagues & Sports Businesses",
   ledes: [
-    "Product Partner helps founders, pickleball clubs, facility operators and sports organizations plan and build custom pickleball applications—from court booking and player experiences to league management, tournament platforms and connected club operations.",
-    "Whether you're launching a new pickleball technology product or improving the way your organization manages players, courts and competitions, we bring product strategy, design and engineering together to turn your idea into a working platform.",
+    "From finding a game and booking a court to managing memberships and tournaments, pickleball communities need technology that keeps everyone connected.",
+    "Product Partner develops custom pickleball apps for players, clubs, facilities, and organizers, bringing court bookings, player experiences, league management, and event operations together.",
   ],
-  primaryCta: { label: "Book a Free 45-Minute Workshop", href: "/contact" },
+  primaryCta: { label: "Book a Pickleball App Discovery Call", href: "/contact" },
   secondaryCta: { label: "Explore Our Work", href: "#work" },
   keywords: ["Custom web and mobile development", "Product strategy", "Platform architecture"],
   heroCard: {
     label: "Pickleball application",
     items: ["Court booking", "Player experiences", "League management", "Tournament platforms"],
     caption: "Custom pickleball software across mobile and desktop, for players, clubs and facilities.",
+  },
+  story: {
+    "heading": "Your Courts Are Busy. But Is Managing Them Getting Harder?",
+    "paragraphs": [
+      "Players want to find open play sessions. Members want to reserve courts. Clubs need to manage memberships and events. Tournament organizers are coordinating brackets, matches, and results.",
+      "As a pickleball community grows, keeping track of all these activities can become a challenge.",
+      "A custom pickleball app should make it easier to play, connect, and manage the community."
+    ],
+    "cards": [
+      {
+        "title": "Finding games and partners",
+        "body": "Support player profiles, skill levels, matchmaking, and open-play discovery."
+      },
+      {
+        "title": "Booking courts",
+        "body": "Make court availability, reservations, cancellations, and booking rules easier to manage."
+      },
+      {
+        "title": "Organizing leagues and ladders",
+        "body": "Support player enrollment, match scheduling, standings, and league activity."
+      },
+      {
+        "title": "Running tournaments",
+        "body": "Manage singles and doubles events, divisions, brackets, court assignments, and match results."
+      },
+      {
+        "title": "Managing club memberships",
+        "body": "Bring renewals, payments, events, and member communication into one experience."
+      }
+    ],
+    "close": "Whether you're operating one facility or building a pickleball platform for multiple clubs, the technology should keep the game accessible and the operations organized."
   },
   intro: {
     heading: "What is custom pickleball app development?",
@@ -265,48 +297,41 @@ export const pickleballAppDevelopment: IndustryPageData = {
     note: "These are examples of adjacent sports product and platform experience, not claims of completed pickleball application deployments.",
   },
   why: {
-    heading: "Why choose Product Partner for pickleball app development?",
-    intro: [
-      "Building a pickleball app is not only about writing code. The product needs to account for how players find games, how clubs manage courts, how leagues organize matches and how tournament directors run events.",
+    "heading": "Pickleball Is About More Than Court Bookings. We Think About the Community Around Them.",
+    "intro": [
+      "A successful pickleball product needs to consider how players discover games, how facilities manage court availability, and how clubs bring people together. That's the perspective we bring to custom pickleball app development."
     ],
-    items: [
+    "items": [
       {
-        title: "Product thinking before development",
-        paragraphs: [
-          "We begin with the problem, target users and business model. This helps avoid building features that do not contribute to the product’s purpose.",
-        ],
+        "title": "We Understand the Social Side of the Game",
+        "paragraphs": [
+          "Player discovery, skill-level matching, partner finding, and open play can be central to the experience. We consider how these interactions should work within your application."
+        ]
       },
       {
-        title: "Custom-built around your workflows",
-        paragraphs: [
-          "Your organization may have unique booking rules, membership models, league formats or tournament requirements. We scope the platform around those needs instead of forcing every workflow into a standard template.",
-        ],
+        "title": "Court Availability Is a Product Feature, Not Just a Calendar",
+        "paragraphs": [
+          "Booking windows, recurring reservations, cancellations, waitlists, and member access rules need to work together. We consider these details when designing court booking software."
+        ]
       },
       {
-        title: "Connected web, mobile and admin experiences",
-        paragraphs: [
-          "We can bring the player application, club portal, organizer tools and backend systems together under one product direction.",
-        ],
+        "title": "We Account for Different Ways People Compete",
+        "paragraphs": [
+          "Singles, doubles, ladders, leagues, and tournaments have different requirements. We consider the formats and rules your platform needs to support."
+        ]
       },
       {
-        title: "Designed with future growth in mind",
-        paragraphs: [
-          "If your product may expand to additional clubs, courts, leagues or user groups, we consider architecture, roles, permissions and data separation early in the process.",
-        ],
-      },
-      {
-        title: "Transparent scope and delivery",
-        paragraphs: [
-          "Our four-step process keeps deliverables, timelines and reviews clear. You know what is being built and when you will review it.",
-        ],
-      },
-      {
-        title: "A direct working relationship",
-        paragraphs: [
-          "Product Partner is a product studio built around working closely with founders and organizations. You work with a team focused on getting the product from idea to launch—not simply handing over a development ticket.",
-        ],
-      },
+        "title": "Your Club Can Grow Beyond One Court",
+        "paragraphs": [
+          "If your vision includes multiple facilities, clubs, or locations, we consider how memberships, permissions, court data, and administration can work within a scalable platform."
+        ]
+      }
     ],
+    "close": "Ready to Build Something for the Pickleball Community?",
+    "cta": {
+      "label": "Let's Build My Pickleball App",
+      "href": "/contact"
+    }
   },
   cost: {
     heading: "How much does pickleball app development cost?",

@@ -1,11 +1,9 @@
-import { notFound } from "next/navigation";
-
-/* Temporarily hidden on main — live on the testing branch
 import type { Metadata } from "next";
+import { withPageSeoOverride } from "@/lib/page-seo";
 import { ConnectedIndustryPage } from "@/components/industries/ConnectedIndustryPage";
 import { routeOptimization } from "@/lib/industries/route-optimization";
 
-export const metadata: Metadata = {
+const baseMetadata: Metadata = {
   title: { absolute: routeOptimization.metaTitle },
   description: routeOptimization.metaDescription,
   keywords: routeOptimization.searchKeywords,
@@ -17,8 +15,7 @@ export const revalidate = 60;
 export default function RouteOptimizationPage() {
   return <ConnectedIndustryPage page={routeOptimization} path="/custom-route-optimization-software-development" />;
 }
-*/
 
-export default function Page() {
-  notFound();
+export async function generateMetadata(): Promise<Metadata> {
+  return withPageSeoOverride("/custom-route-optimization-software-development", baseMetadata);
 }

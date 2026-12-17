@@ -1,11 +1,9 @@
-import { notFound } from "next/navigation";
-
-/* Temporarily hidden on main — live on the testing branch
 import type { Metadata } from "next";
+import { withPageSeoOverride } from "@/lib/page-seo";
 import { ConnectedIndustryPage } from "@/components/industries/ConnectedIndustryPage";
 import { laboratoryManagement } from "@/lib/industries/laboratory-management";
 
-export const metadata: Metadata = {
+const baseMetadata: Metadata = {
   title: { absolute: laboratoryManagement.metaTitle },
   description: laboratoryManagement.metaDescription,
   keywords: laboratoryManagement.searchKeywords,
@@ -17,8 +15,7 @@ export const revalidate = 60;
 export default function LaboratoryManagementPage() {
   return <ConnectedIndustryPage page={laboratoryManagement} path="/laboratory-management-software-development" />;
 }
-*/
 
-export default function Page() {
-  notFound();
+export async function generateMetadata(): Promise<Metadata> {
+  return withPageSeoOverride("/laboratory-management-software-development", baseMetadata);
 }

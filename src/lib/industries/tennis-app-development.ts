@@ -9,13 +9,14 @@ export const tennisAppDevelopment: IndustryPageData = {
   title: "Custom Tennis App Development for Clubs, Leagues, Coaches and Players",
   description:
     "Build custom tennis apps for clubs, leagues, coaches and players. Product Partner plans and develops court booking, coaching, tournament and league platforms.",
-  pill: "Build a tennis app that connects your players, simplifies operations and creates a better experience across your tennis organization.",
+  pill: "",
+  hook: "Better Court Access. Better Player Experiences. Better Club Management.",
   heading: "Custom Tennis App Development for Clubs, Leagues, Coaches and Players",
   ledes: [
-    "Product Partner helps tennis businesses and sports organizations plan and develop custom web and mobile platforms—from court booking and player management to coaching, tournaments and league operations.",
-    "Whether you are launching a new tennis product, modernizing an existing system or connecting multiple parts of your organization, we help turn your idea into a working digital product.",
+    "Tennis organizations need to balance court availability, player development, memberships, lessons, and competitions. Product Partner builds custom tennis apps that connect these experiences through practical web and mobile platforms.",
+    "From court booking and coaching applications to tennis club management and tournament software, we develop around the needs of your players and organization.",
   ],
-  primaryCta: { label: "Book a Free 45-Minute Workshop", href: "/contact" },
+  primaryCta: { label: "Book a Tennis App Discovery Call", href: "/contact" },
   secondaryCta: { label: "Explore Our Work", href: "#work" },
   keywords: [
     "Custom product development for tennis clubs, academies, leagues, tournament organizers and sports businesses across the USA.",
@@ -24,6 +25,37 @@ export const tennisAppDevelopment: IndustryPageData = {
     label: "Tennis application",
     items: ["Court booking", "Player management", "Coaching", "Tournaments", "League operations"],
     caption: "Custom tennis software across web and mobile, for clubs, coaches and players.",
+  },
+  story: {
+    "heading": "Are Court Bookings, Coaching Schedules, and Club Activities Becoming Too Much to Manage?",
+    "paragraphs": [
+      "A player wants to book a court. A coach needs to organize lessons. Members need to renew subscriptions. Tournament organizers are managing draws, match times, and results.",
+      "For a tennis academy or club, these activities can quickly become difficult to coordinate—especially when different people use different tools.",
+      "A well-designed tennis app can make the experience simpler for players while helping staff manage the business behind the courts."
+    ],
+    "cards": [
+      {
+        "title": "Court reservations",
+        "body": "Organize availability, booking windows, cancellations, recurring reservations, and payments."
+      },
+      {
+        "title": "Coaching and lessons",
+        "body": "Manage coach availability, lesson schedules, attendance, and player development records."
+      },
+      {
+        "title": "Player and membership management",
+        "body": "Keep profiles, registrations, memberships, and participation history organized."
+      },
+      {
+        "title": "Tournaments and leagues",
+        "body": "Coordinate player entries, draws, fixtures, scores, and standings."
+      },
+      {
+        "title": "Club administration",
+        "body": "Bring payments, communication, reporting, and daily operations into a connected platform."
+      }
+    ],
+    "close": "Whether you're managing a local tennis academy or several facilities, your software should support the way your players and staff actually use the club."
   },
   intro: {
     heading: "What Is Custom Tennis App Development?",
@@ -326,49 +358,41 @@ export const tennisAppDevelopment: IndustryPageData = {
     note: "These examples demonstrate adjacent sports product and technology experience. They should not be interpreted as completed tennis-specific deployments or as evidence of existing USTA, NTRP, UTR or WTN integrations.",
   },
   why: {
-    heading: "Why Choose Product Partner for Tennis App Development?",
-    intro: [
-      "Choosing a development partner is a product decision. You need a team that understands what you are trying to build, can translate business requirements into a workable product and can stay aligned with your goals beyond the first release.",
+    "heading": "Tennis Has Different Experiences for Players, Coaches, and Clubs. We Bring Them Together.",
+    "intro": [
+      "A tennis app needs to do more than display court availability. It should support the complete experience, from booking a playing session to managing coaching activities and organizing competitions."
     ],
-    items: [
+    "items": [
       {
-        title: "Product thinking from day one",
-        paragraphs: [
-          "We approach development as product building—not simply a list of features. We help define the users, problems, priorities and product roadmap before development begins.",
-        ],
+        "title": "We Think About Court Usage and Booking Rules",
+        "paragraphs": [
+          "Singles and doubles bookings, recurring reservations, cancellations, waitlists, and member access can all affect court availability. We consider the rules behind the booking experience."
+        ]
       },
       {
-        title: "A connected product experience",
-        paragraphs: [
-          "We consider the complete ecosystem: player apps, coach tools, administrative dashboards, websites and backend systems. Each part should work together around the same operating model.",
-        ],
+        "title": "Coaching Is More Than Scheduling a Lesson",
+        "paragraphs": [
+          "Coach availability, lesson types, attendance, training plans, and player progress can all be part of a tennis coaching platform. We consider how these activities connect."
+        ]
       },
       {
-        title: "Clear scope and practical delivery",
-        paragraphs: [
-          "Our four-step process starts with a free 45-minute workshop, followed by a plain-language scope, short development cycles and a full handover at launch.",
-        ],
+        "title": "Competition Features Need to Reflect Tennis Formats",
+        "paragraphs": [
+          "Tournament draws, match scheduling, scores, results, and league standings require clearly defined competition logic. We account for these requirements when shaping tennis tournament software."
+        ]
       },
       {
-        title: "Relevant sports technology experience",
-        paragraphs: [
-          "Our work across league management, multi-tenant platforms, sports coaching and marketplaces provides useful experience for organizations planning a tennis product.",
-        ],
-      },
-      {
-        title: "Product leadership when you need it",
-        paragraphs: [
-          "Through fractional product leadership, we can work alongside your team as a product advisor or embedded CTO/CPO, supporting decisions from roadmap planning to release.",
-        ],
-      },
-      {
-        title: "A partner beyond the first launch",
-        paragraphs: [
-          "A product’s requirements change as users adopt it. We can continue supporting product development and improvements after the initial release.",
-        ],
-      },
+        "title": "Your Club's Different Locations Can Work Together",
+        "paragraphs": [
+          "For multi-location tennis organizations, we consider centralized administration alongside location-specific courts, staff, memberships, and permissions."
+        ]
+      }
     ],
-    close: "Product Partner is a product studio based in India and the United Kingdom, founded by Manav Shah.",
+    "close": "Let's Create a Better Digital Experience for Your Tennis Community.",
+    "cta": {
+      "label": "Build My Tennis App",
+      "href": "/contact"
+    }
   },
   cost: {
     heading: "How Much Does It Cost to Develop a Tennis App?",

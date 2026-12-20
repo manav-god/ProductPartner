@@ -5,6 +5,7 @@ import { faqPageByPath } from "@/lib/faq-catalog";
 import { resolvePageSeo, withAdminSeo } from "@/lib/page-seo";
 import { resolvePageFaqs } from "@/lib/resolve-faqs";
 import { applyAdminSchema } from "@/lib/schema";
+import { serviceNode } from "@/lib/service-schema";
 
 export const revalidate = 60;
 
@@ -100,18 +101,7 @@ const jsonLd = {
       ],
     },
     {
-      "@type": "Service",
-      "@id": "https://www.productpartner.net/product-management#service",
-      name: "Product Management Services",
-      serviceType: "Product Management & Fractional Product Leadership",
-      provider: { "@id": "https://www.productpartner.net/#organization" },
-      areaServed: "Worldwide",
-      audience: {
-        "@type": "Audience",
-        audienceType: "B2B SaaS, SportsTech, and ecommerce companies",
-      },
-      description:
-        "Product management services covering product strategy, discovery, roadmapping, prioritization, requirements, and product growth.",
+      ...serviceNode("/product-management"),
       hasOfferCatalog: {
         "@type": "OfferCatalog",
         name: "Product Management Services",

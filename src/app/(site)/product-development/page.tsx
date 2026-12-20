@@ -5,6 +5,7 @@ import { faqPageByPath } from "@/lib/faq-catalog";
 import { resolvePageSeo, withAdminSeo } from "@/lib/page-seo";
 import { resolvePageFaqs } from "@/lib/resolve-faqs";
 import { applyAdminSchema } from "@/lib/schema";
+import { serviceNode } from "@/lib/service-schema";
 
 export const revalidate = 60;
 
@@ -100,18 +101,7 @@ const jsonLd = {
       ],
     },
     {
-      "@type": "Service",
-      "@id": "https://www.productpartner.net/product-development#service",
-      name: "Product Development Services",
-      serviceType: "Product Development & Engineering",
-      provider: { "@id": "https://www.productpartner.net/#organization" },
-      areaServed: "Worldwide",
-      audience: {
-        "@type": "Audience",
-        audienceType: "B2B SaaS, SportsTech, and ecommerce companies",
-      },
-      description:
-        "Product development services covering discovery, MVP development, UX/UI design, engineering, launch, and post-launch iteration.",
+      ...serviceNode("/product-development"),
       hasOfferCatalog: {
         "@type": "OfferCatalog",
         name: "Product Development Services",

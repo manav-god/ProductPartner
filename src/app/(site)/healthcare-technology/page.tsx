@@ -5,6 +5,7 @@ import { HealthcareTechPage } from "@/components/industries/HealthcareTechPage";
 import { healthcareTechFaqs } from "@/lib/faq-catalog";
 import { resolvePageFaqs } from "@/lib/resolve-faqs";
 import { faqPageGraph } from "@/lib/schema";
+import { serviceSchema } from "@/lib/service-schema";
 
 const title = "Healthcare Technology Solutions | Product Partner";
 const description =
@@ -24,6 +25,7 @@ export default async function Page() {
 
   return (
     <>
+      <JsonLd data={serviceSchema("/healthcare-technology")} />
       {schema ? <JsonLd data={schema} /> : null}
       <HealthcareTechPage faqs={faqs} />
     </>

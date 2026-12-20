@@ -5,6 +5,7 @@ import { SportsTechPage } from "@/components/industries/SportsTechPage";
 import { sportsTechFaqs } from "@/lib/faq-catalog";
 import { resolvePageFaqs } from "@/lib/resolve-faqs";
 import { faqPageGraph } from "@/lib/schema";
+import { serviceSchema } from "@/lib/service-schema";
 
 const title = "Sports Tech Solutions for Every Sport | Product Partner";
 const description =
@@ -24,6 +25,7 @@ export default async function Page() {
 
   return (
     <>
+      <JsonLd data={serviceSchema("/sports-tech")} />
       {schema ? <JsonLd data={schema} /> : null}
       <SportsTechPage faqs={faqs} />
     </>

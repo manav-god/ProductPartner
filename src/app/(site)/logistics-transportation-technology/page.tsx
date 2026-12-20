@@ -5,6 +5,7 @@ import { LogisticsTechPage } from "@/components/industries/LogisticsTechPage";
 import { logisticsTechFaqs } from "@/lib/faq-catalog";
 import { resolvePageFaqs } from "@/lib/resolve-faqs";
 import { faqPageGraph } from "@/lib/schema";
+import { serviceSchema } from "@/lib/service-schema";
 
 const title = "Logistics & Transportation Technology Solutions | Product Partner";
 const description =
@@ -24,6 +25,7 @@ export default async function Page() {
 
   return (
     <>
+      <JsonLd data={serviceSchema("/logistics-transportation-technology")} />
       {schema ? <JsonLd data={schema} /> : null}
       <LogisticsTechPage faqs={faqs} />
     </>

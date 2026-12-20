@@ -5,6 +5,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { ecommerceFaqs } from "@/lib/faq-catalog";
 import { resolvePageFaqs } from "@/lib/resolve-faqs";
 import { faqPageGraph } from "@/lib/schema";
+import { serviceSchema } from "@/lib/service-schema";
 
 const title = "Ecommerce Products, Built to Grow | Product Partner";
 const description =
@@ -24,6 +25,7 @@ export default async function Page() {
 
   return (
     <>
+      <JsonLd data={serviceSchema("/ecommerce")} />
       {schema ? <JsonLd data={schema} /> : null}
       <EcommercePage faqs={faqs} />
     </>

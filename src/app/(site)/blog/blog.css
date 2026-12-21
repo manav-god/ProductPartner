@@ -382,6 +382,67 @@
   text-align: right;
 }
 
+/* CTA Section block: a box with a heading, optional text and a button (Dark, Orange or Light). */
+.blog-prose .blog-cta {
+  margin: 36px 0;
+  padding: 28px 24px;
+  border-radius: 22px;
+  background: #0e0e0e;
+  color: #f4f3ef;
+}
+
+@media (min-width: 768px) {
+  .blog-prose .blog-cta {
+    margin: 44px 0;
+    padding: 40px;
+  }
+}
+
+.blog-prose .blog-cta--orange {
+  background: #ff5a1f;
+  color: #0e0e0e;
+}
+
+.blog-prose .blog-cta--light {
+  background: #f6f5f2;
+  color: #0e0e0e;
+  border: 1px solid rgba(14, 14, 14, 0.08);
+}
+
+.bp-main.blog-prose .blog-cta .blog-cta-title {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+  color: inherit;
+}
+
+@media (min-width: 768px) {
+  .bp-main.blog-prose .blog-cta .blog-cta-title {
+    font-size: 28px;
+  }
+}
+
+.bp-main.blog-prose .blog-cta .blog-cta-text {
+  margin: 12px 0 0;
+  max-width: 60ch;
+  font-size: 16px;
+  line-height: 1.6;
+  color: inherit;
+  opacity: 0.8;
+}
+
+.bp-main.blog-prose .blog-cta .blog-cta-action {
+  margin: 24px 0 0;
+}
+
+/* On the Orange box the button is black with white text (the post's button rule below sets dark text). */
+.blog-prose .blog-cta--orange a.blog-button {
+  color: #fff;
+}
+
 /* The site's FillButton; undo the orange link colour and underline used for text links in a post. */
 .blog-prose a.blog-button {
   text-decoration: none;
@@ -625,6 +686,23 @@
 
 .blog-page.bp h1.bp-title::after {
   content: none;
+}
+
+/* The Meta description, under the heading at the top of the post. */
+.blog-page.bp .bp-description {
+  max-width: 640px;
+  margin: 12px auto 0;
+  font-size: 15px;
+  line-height: 1.6;
+  text-align: center;
+  text-wrap: pretty;
+  color: #45433f;
+}
+
+@media (min-width: 768px) {
+  .blog-page.bp .bp-description {
+    font-size: 16px;
+  }
 }
 
 @media (min-width: 768px) {
@@ -1029,8 +1107,9 @@
 }
 
 /* Summary box at the start of the article. */
+/* The Summary box sits at the start of the post's second section (before its second H2). */
 .bp-main.blog-prose .bp-summary {
-  margin: 0 0 32px;
+  margin: 8px 0 32px;
   padding: 20px 22px;
   border: 1px solid rgba(255, 89, 0, 0.22);
   border-left: 4px solid #ff5900;
@@ -1040,6 +1119,7 @@
 
 @media (min-width: 768px) {
   .bp-main.blog-prose .bp-summary {
+    margin-top: 8px;
     margin-bottom: 40px;
     padding: 24px 28px;
   }

@@ -4,7 +4,7 @@ import {
   lexicalEditor,
 } from "@payloadcms/richtext-lexical";
 import type { CollectionConfig } from "payload";
-import { BlogButtonBlock, BlogImageBlock } from "./blog-blocks";
+import { BlogButtonBlock, BlogCtaBlock, BlogImageBlock } from "./blog-blocks";
 
 export const Posts: CollectionConfig = {
   slug: "posts",
@@ -42,7 +42,7 @@ export const Posts: CollectionConfig = {
       type: "textarea",
       admin: {
         description:
-          "Two or three sentences on what the post covers. Shown in the Summary box at the top of the post and on the post's card on the blog page. Google uses it too when the Meta description is empty.",
+          "Two or three sentences on what the post covers. Shown in the Summary box at the start of the post's second section (before its second main heading) and on the post's card on the blog page. Google uses it too when the Meta description is empty.",
       },
     },
     {
@@ -81,14 +81,14 @@ export const Posts: CollectionConfig = {
       type: "richText",
       admin: {
         description:
-          "To add an image or a button, press + (or type /) on an empty line and pick Image or Button. Drag the ⋮⋮ handle on the left of any block to move it.",
+          "To add an image, a button or a CTA section, press + (or type /) on an empty line and pick Image, Button or CTA Section. Drag the ⋮⋮ handle on the left of any block to move it.",
       },
       editor: lexicalEditor({
         features: ({ defaultFeatures }) => [
           // The Image block replaces the built-in upload, so images come from the Blog folder and get a size and caption.
           ...defaultFeatures.filter((feature) => feature.key !== "upload"),
           EXPERIMENTAL_TableFeature(),
-          BlocksFeature({ blocks: [BlogImageBlock, BlogButtonBlock] }),
+          BlocksFeature({ blocks: [BlogImageBlock, BlogButtonBlock, BlogCtaBlock] }),
         ],
       }),
     },
@@ -132,7 +132,7 @@ export const Posts: CollectionConfig = {
           type: "text",
           admin: {
             description:
-              "The blue link in search results. Start it with the focus keyword.",
+              "The blue link in search results, and the heading at the top of the post (the post title is used when this is empty). Start it with the focus keyword.",
           },
         },
         {
@@ -141,7 +141,7 @@ export const Posts: CollectionConfig = {
           type: "textarea",
           admin: {
             description:
-              "The sentence under that link. Include the focus keyword once, in a normal sentence.",
+              "The sentence under that link, also shown under the heading at the top of the post. Include the focus keyword once, in a normal sentence.",
           },
         },
       ],

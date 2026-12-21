@@ -238,6 +238,8 @@ export default async function BlogPostPage({ params }: Args) {
       <JsonLd data={jsonLd} />
       <BlogPostView
         title={post.title}
+        metaTitle={(post as { metaTitle?: string | null }).metaTitle}
+        metaDescription={(post as { metaDescription?: string | null }).metaDescription}
         keyTakeaways={keyTakeawaysOf(post)}
         slug={post.slug}
         views={Number((post as { views?: number | null }).views) || 0}

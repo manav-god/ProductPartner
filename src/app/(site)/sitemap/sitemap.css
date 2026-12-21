@@ -1,89 +1,231 @@
-/* HTML sitemap page: uses the product-development page styles (pd-*) plus these cards. */
+/* Sitemap page: the "Sitemap page" board of the design file. Content width as on every other page
+   (max 1400px with 50px padding, 20px on phones). */
 
-.sitemap-page .pd-section > div {
-  padding-top: 0;
+.sm-page {
+  --ink: #0e0e0e;
+  --accent: #ff5a1f;
+  background: #ffffff;
+  color: var(--ink);
+  font-family: var(--font-inter-tight), "Inter", system-ui, sans-serif;
+  line-height: normal;
 }
 
-.sitemap-block > .pd-eyebrow {
-  margin-bottom: 20px;
+.sm-page *,
+.sm-page *::before,
+.sm-page *::after {
+  box-sizing: border-box;
 }
 
-.sitemap-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
-  gap: 20px;
-  align-items: start;
+.sm-wrap {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding-left: 50px;
+  padding-right: 50px;
 }
 
-.sitemap-card {
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  border-radius: 16px;
-  background: #1a1a1a;
-  padding: 28px;
+/* Hero: the title starts at the same height as in the design (y 178 at the top of the page). */
+.sm-hero .sm-wrap {
+  padding-top: 106px;
+  padding-bottom: 88px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
 }
 
-.sitemap-page .sitemap-card h2 {
-  font-size: 20px;
-  line-height: 1.3;
-  letter-spacing: -0.02em;
+.sm-page h1 {
   margin: 0;
+  font-size: 56px;
+  font-weight: 600;
+  letter-spacing: -0.045em;
+  line-height: 1.04;
+  text-wrap: balance;
 }
 
-.sitemap-page .sitemap-card h2::after {
-  width: 28px;
-  height: 3px;
-  margin: 14px 0 18px;
+.sm-hero p {
+  margin: 0;
+  max-width: 62ch;
+  font-size: 20px;
+  line-height: 1.6;
+  color: #45433f;
 }
 
-.pd-page .sitemap-card h2 a:not(.pd-btn) {
-  color: #ffffff;
+.sm-body {
+  padding-top: 40px;
+  padding-bottom: 104px;
+}
+
+.sm-group {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  gap: 72px;
+  align-items: start;
+  padding: 48px 0;
+  border-top: 1px solid rgba(14, 14, 14, 0.14);
+}
+
+.sm-page h2 {
+  margin: 0;
+  font-size: 30px;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+
+.sm-hub {
   text-decoration: none;
+  color: var(--ink);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.sm-hub-arrow {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--accent);
+  display: grid;
+  place-items: center;
+  font-size: 16px;
+  transition: transform 0.2s ease;
+}
+
+.sm-hub:hover .sm-hub-arrow {
+  transform: translateX(3px);
+}
+
+.sm-lists {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  margin-top: -12px;
+}
+
+.sm-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sm-eyebrow {
+  padding-top: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #5e5c58;
+}
+
+.sm-list ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 40px;
+}
+
+.sm-list li {
+  border-bottom: 1px solid rgba(14, 14, 14, 0.1);
+}
+
+.sm-list a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 56px;
+  padding: 12px 0;
+  text-decoration: none;
+  color: var(--ink);
+  font-size: 17px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  line-height: 1.3;
   transition: color 0.2s ease;
 }
 
-.pd-page .sitemap-card h2 a:not(.pd-btn):hover {
-  text-decoration: none;
-  color: #ff5900;
+.sm-list a:hover {
+  color: #55534f;
 }
 
-.pd-page .sitemap-list {
-  list-style: none;
-  margin: 0;
-  padding: 0 !important;
+.sm-arrow {
+  flex: none;
+  color: #b9b7b2;
+  transition: color 0.2s ease, transform 0.2s ease;
 }
 
-.pd-page .sitemap-list li + li {
-  border-top: 1px solid rgba(255, 255, 255, 0.06);
+.sm-list a:hover .sm-arrow {
+  color: var(--accent);
+  transform: translateX(3px);
 }
 
-.pd-page .sitemap-list li {
-  margin: 0;
-  padding: 0;
+/* Inter Tight has no "→": use the design's next fonts, not the font loader's fallback. */
+.sm-arrow,
+.sm-hub-arrow {
+  font-family: "Inter", system-ui, sans-serif;
 }
 
-.pd-page .sitemap-list a:not(.pd-btn) {
-  display: block;
-  padding: 9px 0;
-  font-size: 15px;
-  line-height: 1.5;
-  color: rgba(255, 255, 255, 0.72);
-  text-decoration: none;
-  transition: color 0.2s ease, padding-left 0.2s ease;
+.sm-page a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
 }
 
-.pd-page .sitemap-list a:not(.pd-btn):hover,
-.pd-page .sitemap-list a:not(.pd-btn):focus-visible {
-  text-decoration: none;
-  color: #ff5900;
-  padding-left: 6px;
+@media (max-width: 1023px) {
+  .sm-group {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .sm-lists {
+    margin-top: 0;
+  }
 }
 
 @media (max-width: 767px) {
-  .sitemap-grid {
-    grid-template-columns: 1fr;
+  .sm-page h1 {
+    font-size: 40px;
   }
 
-  .sitemap-card {
-    padding: 22px;
+  .sm-hero p {
+    font-size: 17px;
+  }
+
+  .sm-hero .sm-wrap {
+    padding-top: 64px;
+    padding-bottom: 56px;
+  }
+
+  .sm-page h2 {
+    font-size: 26px;
+  }
+
+  .sm-group {
+    padding: 36px 0;
+  }
+
+  .sm-list ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .sm-body {
+    padding-bottom: 64px;
+  }
+}
+
+@media (max-width: 639px) {
+  .sm-wrap {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sm-hub-arrow,
+  .sm-arrow,
+  .sm-list a {
+    transition: none;
   }
 }

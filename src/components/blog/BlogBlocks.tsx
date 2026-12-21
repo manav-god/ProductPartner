@@ -90,3 +90,46 @@ export function BlogButton({ fields }: { fields: BlogButtonFields }) {
     </p>
   );
 }
+
+export type BlogCtaFields = {
+  heading?: string | null;
+  text?: string | null;
+  buttonLabel?: string | null;
+  buttonUrl?: string | null;
+  style?: "dark" | "orange" | "light" | null;
+  newTab?: boolean | null;
+};
+
+const ctaButtonVariants: Record<"dark" | "orange" | "light", FillButtonVariant> = {
+  dark: "orange-white",
+  orange: "black-white",
+  light: "orange-black",
+};
+
+/** CTA Section block: a box with a heading, optional text and one button. */
+export function BlogCta({ fields }: { fields: BlogCtaFields }) {
+  const heading = fields.heading?.trim();
+  const label = fields.buttonLabel?.trim();
+  const href = fields.buttonUrl ? safeHref(fields.buttonUrl) : null;
+  if (!heading || !label || !href) return null;
+  const style = fields.style === "orange" || fields.style === "light" ? fields.style : "dark";
+  const text = fields.text?.trim();
+  const newTab = Boolean(fields.newTab);
+
+  return (
+    <aside className={`blog-cta blog-cta--${style}`}>
+      <p className="blog-cta-title">{heading}</p>
+      {text ? <p className="blog-cta-text">{text}</p> : null}
+      <p className="blog-cta-action">
+        <FillButton
+          href={href}
+          variant={ctaButtonVariants[style]}
+          className={`blog-button ${buttonClass}`}
+          {...(newTab ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+        >
+          {label}
+        </FillButton>
+      </p>
+    </aside>
+  );
+}

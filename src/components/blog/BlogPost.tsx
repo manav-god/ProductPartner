@@ -5,8 +5,10 @@ import type { SerializedEditorState } from "@payloadcms/richtext-lexical/lexical
 import { ChevronRight, LinkedInIcon } from "@/components/icons";
 import {
   BlogButton,
+  BlogCta,
   BlogImage,
   type BlogButtonFields,
+  type BlogCtaFields,
   type BlogImageFields,
 } from "@/components/blog/BlogBlocks";
 import {
@@ -102,8 +104,16 @@ function GoogleIcon() {
   );
 }
 
-function PostRichText({ data, headingIds }: { data: SerializedEditorState; headingIds: boolean }) {
-  const seenHeadings = new Map<string, number>();
+function PostRichText({
+  data,
+  headingIds,
+  seenHeadings = new Map<string, number>(),
+}: {
+  data: SerializedEditorState;
+  headingIds: boolean;
+  /** Shared when one post is drawn in parts, so heading ids stay the same as the contents list's. */
+  seenHeadings?: Map<string, number>;
+}) {
   return (
     <RichText
       data={data}
@@ -116,6 +126,7 @@ function PostRichText({ data, headingIds }: { data: SerializedEditorState; headi
           blogButton: ({ node }: { node: { fields: unknown } }) => (
             <BlogButton fields={node.fields as BlogButtonFields} />
           ),
+          blogCta: ({ node }: { node: { fields: unknown } }) => <BlogCta fields={node.fields as BlogCtaFields} />,
         },
         // Blank lines typed between paragraphs add no space of their own; the layout spaces the text.
         paragraph: ({ node, nodesToJSX }) => {
@@ -156,8 +167,26 @@ function PostRichText({ data, headingIds }: { data: SerializedEditorState; headi
   );
 }
 
+type BodyNode = { type?: string; tag?: string };
+
+/**
+ * The post in two parts around the Summary box: the first section, then the rest. A section starts at the
+ * top of the post and at each H2, so the box sits at the start of the second section.
+ */
+function splitAtSecondSection(body: SerializedEditorState): [SerializedEditorState, SerializedEditorState | null] {
+  const children = ((body.root as { children?: BodyNode[] }).children ?? []) as BodyNode[];
+  const isH2 = (node: BodyNode) => node.type === "heading" && node.tag === "h2";
+  const at = children.findIndex((node, index) => index > 0 && isH2(node));
+  if (at < 0) return [body, null];
+  const part = (nodes: BodyNode[]) =>
+    ({ ...body, root: { ...body.root, children: nodes } }) as unknown as SerializedEditorState;
+  return [part(children.slice(0, at)), part(children.slice(at))];
+}
+
 export function BlogPostView({
   title,
+  metaTitle,
+  metaDescription,
   keyTakeaways = [],
   slug,
   views = 0,
@@ -170,12 +199,16 @@ export function BlogPostView({
   author,
 }: {
   title: string;
+  /** The post's Meta title: the heading at the top of the post when set (else the title). */
+  metaTitle?: string | null;
+  /** The post's Meta description, shown under the heading. */
+  metaDescription?: string | null;
   /** Points from the post's Key Takeaways field in the admin. */
   keyTakeaways?: string[];
   slug: string;
   /** The saved view count; the page adds the reader's own view. */
   views?: number;
-  /** The post's Summary (saved as "excerpt"), shown in the Summary box at the start of the article. */
+  /** The post's Summary (saved as "excerpt"), shown in the Summary box at the start of the second section. */
   summary?: string | null;
   url: string;
   cover?: Cover | null;
@@ -188,6 +221,17 @@ export function BlogPostView({
   const { body, faqs, contents, readMinutes } = structure;
   // The admin's Key Takeaways field comes first; older posts can still use a "Key Takeaways" list in the content.
   const takeaways = keyTakeaways.length > 0 ? keyTakeaways : structure.takeaways;
+  const heading = metaTitle?.trim() || title;
+  const description = metaDescription?.trim();
+  const summaryText = summary?.trim();
+  const [firstPart, restPart] = body ? splitAtSecondSection(body) : [null, null];
+  const seenHeadings = new Map<string, number>();
+  const summaryBox = summaryText ? (
+    <aside className="bp-summary" aria-label="Summary">
+      <p className="bp-summary-label">Summary</p>
+      <p className="bp-summary-text">{summaryText}</p>
+    </aside>
+  ) : null;
   const published = formatDate(publishedAt);
   const updated = formatDate(updatedAt);
   const writer: BlogAuthor = author ?? {
@@ -244,7 +288,8 @@ export function BlogPostView({
             }
           />
 
-          <h1 className="bp-title">{title}</h1>
+          <h1 className="bp-title">{heading}</h1>
+          {description ? <p className="bp-description">{description}</p> : null}
 
           <ul className="bp-meta" aria-label="About this article">
             {updated ? (
@@ -326,13 +371,9 @@ export function BlogPostView({
           </div>
 
           <div id={articleId} className="bp-main blog-prose">
-            {summary?.trim() ? (
-              <aside className="bp-summary" aria-label="Summary">
-                <p className="bp-summary-label">Summary</p>
-                <p className="bp-summary-text">{summary.trim()}</p>
-              </aside>
-            ) : null}
-            {body ? <PostRichText data={body} headingIds /> : null}
+            {firstPart ? <PostRichText data={firstPart} headingIds seenHeadings={seenHeadings} /> : null}
+            {summaryBox}
+            {restPart ? <PostRichText data={restPart} headingIds seenHeadings={seenHeadings} /> : null}
           </div>
         </div>
       </div>

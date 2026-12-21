@@ -1,15 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { getPublishedCaseStudies } from "@/lib/get-case-studies";
+import { serviceFontClasses } from "@/components/services/service-fonts";
 import { offeringPages } from "@/lib/offering-pages";
 import { resolvePageSeo, withAdminSeo } from "@/lib/page-seo";
-import { getPublishedPosts } from "@/lib/posts";
 import { pageGraph } from "@/lib/schema";
 import { seoPages } from "@/lib/seo-pages";
 import { pageUrl } from "@/lib/site-url";
-import "@/app/(site)/product-development/product-development.css";
 import "./sitemap.css";
+
+// Layout follows the "Sitemap page" board of the design file; widths follow the rest of the site.
 
 export const revalidate = 60;
 
@@ -38,12 +38,27 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 type SitemapLink = { label: string; href: string };
-type SitemapGroup = { title: string; links: SitemapLink[]; hub?: SitemapLink };
+type SitemapList = { eyebrow?: string; links: SitemapLink[] };
+type SitemapGroup = { title: string; hub?: string; lists: SitemapList[] };
 
-const labelFor = (href: string) =>
-  seoPages.find((page) => page.path === href)?.label ?? href;
-const link = (href: string): SitemapLink => ({ label: labelFor(href), href });
+const labelFor = (href: string) => seoPages.find((page) => page.path === href)?.label ?? href;
 const byLabel = (a: SitemapLink, b: SitemapLink) => a.label.localeCompare(b.label);
+
+// Solution pages are listed in their own group (in this order), not under their industry.
+const solutions = {
+  Ecommerce: [
+    "/ecommerce/inventory-management-system",
+    "/ecommerce/multi-vendor-management-system",
+    "/ecommerce/order-management-system",
+    "/ecommerce/warehouse-management-system",
+  ],
+  Sports: [
+    "/sports-tech/sports-club-management-system",
+    "/sports-tech/tournament-management-system",
+    "/sports-tech/athlete-management-system",
+    "/sports-tech/league-management-system",
+  ],
+};
 
 const industryHubs = [
   "/sports-tech",
@@ -52,83 +67,57 @@ const industryHubs = [
   "/ecommerce",
 ];
 
-/** Groups every page from the Page SEO list, so a new page always shows up here (under "More pages" if no group fits). */
+// Not listed in the design.
+const notListed = new Set(["/privacy", "/terms", path]);
+
+/** Groups every page from the Page SEO list; a page added later shows under "More pages". */
 function buildGroups(): SitemapGroup[] {
-  const used = new Set<string>();
-  const take = (href: string) => {
+  const used = new Set<string>(notListed);
+  const take = (href: string): SitemapLink => {
     used.add(href);
-    return link(href);
+    return { label: labelFor(href), href };
   };
+  const solutionPaths = new Set(Object.values(solutions).flat());
 
-  const main = ["/", "/work", "/blog", "/contact"].map(take);
-  const services = ["/product-development", "/product-management", "/product-marketing"].map(take);
-  const solutions = offeringPages.map((page) => take(`/${page.slug}`)).sort(byLabel);
-  const industries: SitemapGroup[] = industryHubs.map((hub) => ({
-    title: labelFor(hub),
-    hub: take(hub),
-    links: seoPages
-      .filter((page) => page.path.startsWith(`${hub}/`))
-      .map((page) => take(page.path))
-      .sort(byLabel),
-  }));
-  const company = ["/privacy", "/terms", path].map(take);
-  const more = seoPages.filter((page) => !used.has(page.path)).map((page) => link(page.path));
-
-  return [
-    { title: "Main pages", links: main },
-    { title: "Services", links: services },
-    { title: "Solutions", links: solutions },
-    ...industries,
-    ...(more.length ? [{ title: "More pages", links: more }] : []),
-    { title: "Company", links: company },
+  const groups: SitemapGroup[] = [
+    { title: "Main pages", lists: [{ links: ["/", "/work", "/blog", "/contact"].map(take) }] },
+    {
+      title: "Services",
+      lists: [{ links: ["/product-development", "/product-management", "/product-marketing"].map(take) }],
+    },
+    {
+      title: "Product Development Services",
+      lists: [{ links: offeringPages.map((page) => take(`/${page.slug}`)).sort(byLabel) }],
+    },
+    ...industryHubs.map((hub) => {
+      used.add(hub);
+      return {
+        title: labelFor(hub),
+        hub,
+        lists: [
+          {
+            links: seoPages
+              .filter((page) => page.path.startsWith(`${hub}/`) && !solutionPaths.has(page.path))
+              .map((page) => take(page.path))
+              .sort(byLabel),
+          },
+        ],
+      };
+    }),
+    {
+      title: "Solutions (Sports & Ecommerce)",
+      lists: Object.entries(solutions).map(([eyebrow, hrefs]) => ({ eyebrow, links: hrefs.map(take) })),
+    },
   ];
-}
 
-async function getCaseStudyLinks(): Promise<SitemapLink[]> {
-  try {
-    const studies = await getPublishedCaseStudies();
-    return studies.map((study) => ({
-      label: study.title || study.slug,
-      href: `/work/${study.slug}`,
-    }));
-  } catch {
-    return [];
-  }
-}
-
-async function getPostLinks(): Promise<SitemapLink[]> {
-  try {
-    const docs = await getPublishedPosts();
-    return docs.flatMap((post) => {
-      const { slug, title: postTitle } = post as { slug?: unknown; title?: unknown };
-      if (typeof slug !== "string" || !slug) return [];
-      return [{ label: typeof postTitle === "string" && postTitle ? postTitle : slug, href: `/blog/${slug}` }];
-    });
-  } catch {
-    return [];
-  }
-}
-
-function LinkList({ links }: { links: SitemapLink[] }) {
-  return (
-    <ul className="sitemap-list">
-      {links.map((item) => (
-        <li key={item.href}>
-          <Link href={item.href}>{item.label}</Link>
-        </li>
-      ))}
-    </ul>
-  );
+  const more = seoPages.filter((page) => !used.has(page.path)).map((page) => take(page.path));
+  if (more.length) groups.push({ title: "More pages", lists: [{ links: more }] });
+  return groups;
 }
 
 export default async function SitemapPage() {
   const seo = await resolvePageSeo(path);
-  const [caseStudies, posts] = await Promise.all([getCaseStudyLinks(), getPostLinks()]);
   const groups = buildGroups();
-  const industryTitles = new Set(industryHubs.map(labelFor));
-  const before = groups.filter((group) => !industryTitles.has(group.title) && group.title !== "Company");
-  const industries = groups.filter((group) => industryTitles.has(group.title));
-  const after = groups.filter((group) => group.title === "Company");
 
   return (
     <>
@@ -143,77 +132,52 @@ export default async function SitemapPage() {
           ],
         })}
       />
-      <div className="pd-page sitemap-page">
-        <main id="main-content">
-          <section className="pd-hero">
-            <div className="mx-auto w-full max-w-[1400px] p-[50px]">
-              <span className="pd-eyebrow">Sitemap</span>
-              <h1>Every page on Product Partner</h1>
-              <p className="pd-lead">
-                Find any page on the site: our services and solutions, the industries we build for, our case
-                studies and the latest from the blog.
-              </p>
-            </div>
-          </section>
+      <div className={`sm-page ${serviceFontClasses}`}>
+        <section className="canvas-dots sm-hero">
+          <div className="sm-wrap">
+            <h1>Every page on Product Partner</h1>
+            <p>
+              Find any page on the site: our services and solutions, the industries we build for, our case
+              studies and the latest from the blog.
+            </p>
+          </div>
+        </section>
 
-          <section className="pd-section">
-            <div className="mx-auto w-full max-w-[1400px] p-[50px]">
-              <div className="sitemap-grid">
-                {before.map((group) => (
-                  <article key={group.title} className="sitemap-card">
-                    <h2>{group.title}</h2>
-                    <LinkList links={group.links} />
-                  </article>
+        <div className="sm-wrap sm-body">
+          {groups.map((group) => (
+            <section key={group.title} className="sm-group">
+              {group.hub ? (
+                <Link className="sm-hub" href={group.hub}>
+                  <h2>{group.title}</h2>
+                  <span className="sm-hub-arrow" aria-hidden="true">
+                    →
+                  </span>
+                </Link>
+              ) : (
+                <h2>{group.title}</h2>
+              )}
+              <div className="sm-lists">
+                {group.lists.map((list) => (
+                  <div key={list.eyebrow ?? "list"} className="sm-list">
+                    {list.eyebrow ? <span className="sm-eyebrow">{list.eyebrow}</span> : null}
+                    <ul>
+                      {list.links.map((item) => (
+                        <li key={item.href}>
+                          <Link href={item.href}>
+                            {item.label}
+                            <span className="sm-arrow" aria-hidden="true">
+                              →
+                            </span>
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
                 ))}
               </div>
-            </div>
-          </section>
-
-          <section className="pd-section">
-            <div className="mx-auto w-full max-w-[1400px] p-[50px] sitemap-block">
-              <span className="pd-eyebrow">Industries</span>
-              <div className="sitemap-grid">
-                {industries.map((group) => (
-                  <article key={group.title} className="sitemap-card">
-                    <h2>
-                      {group.hub ? <Link href={group.hub.href}>{group.title}</Link> : group.title}
-                    </h2>
-                    <LinkList links={group.links} />
-                  </article>
-                ))}
-              </div>
-            </div>
-          </section>
-
-          <section className="pd-section">
-            <div className="mx-auto w-full max-w-[1400px] p-[50px] sitemap-block">
-              <div className="sitemap-grid">
-                {caseStudies.length ? (
-                  <article className="sitemap-card">
-                    <h2>
-                      <Link href="/work">Case studies</Link>
-                    </h2>
-                    <LinkList links={caseStudies} />
-                  </article>
-                ) : null}
-                {posts.length ? (
-                  <article className="sitemap-card">
-                    <h2>
-                      <Link href="/blog">Blog posts</Link>
-                    </h2>
-                    <LinkList links={posts} />
-                  </article>
-                ) : null}
-                {after.map((group) => (
-                  <article key={group.title} className="sitemap-card">
-                    <h2>{group.title}</h2>
-                    <LinkList links={group.links} />
-                  </article>
-                ))}
-              </div>
-            </div>
-          </section>
-        </main>
+            </section>
+          ))}
+        </div>
       </div>
     </>
   );

@@ -18,6 +18,9 @@ export type NavItem = {
   };
 };
 
+/** "Book a call" in the Services menu: Manav's Calendly (free 45-minute product workshop). */
+export const bookCallUrl = "https://calendly.com/manav-productpartner/connect";
+
 export const primaryNav: NavItem[] = [
   {
     label: "Services",

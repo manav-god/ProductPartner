@@ -6,7 +6,7 @@ import { useEffect, useId, useState } from "react";
 import { FillButton } from "@/components/FillButton";
 import { SiteLogo } from "@/components/SiteLogo";
 import { ChevronDown } from "@/components/icons";
-import { primaryNav, type NavItem, type NavLink } from "@/lib/navigation";
+import { bookCallUrl, primaryNav, type NavItem, type NavLink } from "@/lib/navigation";
 
 function GetInTouchButton({
   className = "",
@@ -43,6 +43,7 @@ const servicePaths = [
   "/sports-mvp-app-development",
   "/web-application-development",
 ];
+const offeringPaths = servicePaths.slice(3);
 const industryPaths = ["/sports-tech", "/healthcare-technology", "/logistics-transportation-technology", "/ecommerce"];
 
 /** The top-level menu item the current page sits under (shown in semibold). */
@@ -59,6 +60,7 @@ function DesktopDropdown({ item }: { item: NavItem }) {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
   const current = currentSection(pathname) === item.label;
+  const isServices = item.label === "Services";
 
   useEffect(() => {
     setOpen(false);
@@ -69,11 +71,22 @@ function DesktopDropdown({ item }: { item: NavItem }) {
       className="relative flex h-full items-center"
       onMouseEnter={() => setOpen(true)}
       onMouseLeave={() => setOpen(false)}
+      onBlur={(event) => {
+        // Close when keyboard focus moves out of this menu (so two menus never show at once).
+        if (!event.currentTarget.contains(event.relatedTarget as Node | null)) setOpen(false);
+      }}
+      onKeyDown={(event) => {
+        if (event.key === "Escape") setOpen(false);
+      }}
     >
       <button
         type="button"
-        className={`inline-flex h-11 items-center gap-1.5 text-[15px] text-inherit transition-colors hover:opacity-60 ${
+        className={`inline-flex h-11 items-center gap-1.5 text-[15px] text-inherit transition-colors ${
           current ? "font-semibold" : "font-medium"
+        } ${
+          isServices
+            ? `-mx-3.5 rounded-full px-3.5 ${open ? "bg-[#f6f5f2]" : "hover:bg-[#f6f5f2]"}`
+            : "hover:opacity-60"
         }`}
         aria-haspopup="true"
         aria-expanded={open}
@@ -87,6 +100,9 @@ function DesktopDropdown({ item }: { item: NavItem }) {
         />
       </button>
 
+      {isServices ? (
+        <ServicesMenu item={item} open={open} pathname={pathname} onNavigate={() => setOpen(false)} />
+      ) : (
       <div
         className={`absolute left-0 top-[calc(50%+18px)] z-50 w-[320px] transition-[opacity,visibility] duration-150 ${
           open
@@ -103,6 +119,99 @@ function DesktopDropdown({ item }: { item: NavItem }) {
             ))}
           </ul>
         </div>
+      </div>
+      )}
+    </div>
+  );
+}
+
+/** Services menu (design board "Services menu, open"): the three services and a workshop card. */
+function ServicesMenu({
+  item,
+  open,
+  pathname,
+  onNavigate,
+}: {
+  item: NavItem;
+  open: boolean;
+  pathname: string;
+  onNavigate: () => void;
+}) {
+  return (
+    <div
+      className={`absolute top-full -left-[325px] z-50 w-[660px] pt-[21px] transition-[opacity,visibility] duration-150 ${
+        open ? "pointer-events-auto visible opacity-100" : "pointer-events-none invisible opacity-0"
+      }`}
+    >
+      <div className="grid grid-cols-[minmax(0,1fr)_248px] gap-3 rounded-[24px] border border-[rgba(14,14,14,0.08)] bg-white p-3 shadow-[0_24px_56px_rgba(20,16,12,0.14)]">
+        <ul className="flex flex-col gap-0.5">
+          {item.children?.map((child) => {
+            // The nine service pages sit under Product Development (as in their breadcrumb).
+            const current =
+              pathname === child.href ||
+              (child.href === "/product-development" && offeringPaths.includes(pathname));
+            return (
+              <li key={child.href + child.label}>
+                <Link
+                  href={child.href}
+                  aria-current={current ? "page" : undefined}
+                  onClick={() => {
+                    onNavigate();
+                    (document.activeElement as HTMLElement | null)?.blur();
+                  }}
+                  className={`flex flex-col gap-1 rounded-[14px] px-4 py-3.5 transition-colors hover:bg-[#f6f5f2] focus-visible:bg-[#f6f5f2] ${
+                    current ? "bg-[#f6f5f2]" : ""
+                  }`}
+                >
+                  <span className="text-[17px] leading-[20px] font-semibold tracking-[-0.02em] text-[#0e0e0e]">
+                    {child.label}
+                  </span>
+                  {child.description ? (
+                    <span className="text-[14px] leading-[1.45] text-[#6a6864]">{child.description}</span>
+                  ) : null}
+                </Link>
+              </li>
+            );
+          })}
+        </ul>
+
+        <aside className="relative flex flex-col justify-between gap-[18px] overflow-hidden rounded-[16px] bg-[#0e0e0e] p-[22px] text-[#f4f3ef]">
+          <div
+            aria-hidden="true"
+            className="absolute -top-[90px] -right-[90px] h-[260px] w-[260px] rounded-full bg-[radial-gradient(circle,rgba(255,90,31,0.55)_0,rgba(255,90,31,0.18)_38%,rgba(255,90,31,0)_68%)]"
+          />
+          <div
+            aria-hidden="true"
+            className="absolute -top-[70px] -right-[70px] h-[220px] w-[220px] rounded-full bg-[repeating-radial-gradient(circle,rgba(244,243,239,0)_0_17px,rgba(244,243,239,0.07)_17px_18px)]"
+          />
+          <div className="relative flex flex-col gap-3.5">
+            <svg aria-hidden="true" width="46" height="46" viewBox="0 0 46 46" className="block">
+              <circle cx="23" cy="23" r="19" fill="#0E0E0E" stroke="#3A3936" strokeWidth="4" />
+              <path d="M23 4 A19 19 0 1 1 4 23" fill="none" stroke="#FF5A1F" strokeWidth="4" strokeLinecap="round" />
+              <path d="M23 13 V23 H15" fill="none" stroke="#F4F3EF" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
+            <p className="text-[22px] leading-[1.12] font-semibold tracking-[-0.03em] text-[#f4f3ef]">
+              Free 45-minute product workshop
+            </p>
+            <p className="text-[14px] leading-[1.5] text-[#d9d7d2]">
+              Got something you want to build? Let&apos;s talk it through. 45 minutes, on us.
+            </p>
+          </div>
+          <a
+            href={bookCallUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={onNavigate}
+            className="relative flex min-h-12 items-center justify-between gap-2 rounded-full bg-[#ff5a1f] py-0 pr-1.5 pl-5 text-[15px] font-semibold text-[#0e0e0e] transition-colors hover:bg-[#ff6d38]"
+          >
+            Book a call
+            <span aria-hidden="true" className="grid h-9 w-9 place-items-center rounded-full bg-[#0e0e0e] text-white">
+              <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true">
+                <path d="M2 7h9M7.5 3.5 11 7l-3.5 3.5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
+            </span>
+          </a>
+        </aside>
       </div>
     </div>
   );

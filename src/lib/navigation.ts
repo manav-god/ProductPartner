@@ -114,6 +114,7 @@ export const footerCompany = [
   { label: "Our work", href: "/work" },
   { label: "Blogs", href: "/blog" },
   { label: "Contact", href: "/contact" },
+  { label: "Sitemap", href: "/sitemap" },
 ];
 
 export const socialLinks = [

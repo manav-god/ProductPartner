@@ -1,11 +1,12 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { bookCallUrl } from "@/lib/navigation";
 
 // "Bar that follows the scroll" (design board MvpStickyBar).
 // Desktop: a pill with the page name, a progress line and "Book a call"; it takes the header's
 // place once the hero button scrolls out of view and goes away when the contact form shows.
-// Phone and tablet: the same button fixed to the bottom of the screen.
+// Phone and tablet: the same button fixed to the bottom of the screen. Book a call opens Calendly.
 // It is hidden while the hero button or the contact form is on screen, so two buttons never show.
 
 export function ServiceStickyBar({ name }: { name: string }) {
@@ -66,13 +67,13 @@ export function ServiceStickyBar({ name }: { name: string }) {
           <span className="svc-bar-track" aria-hidden="true">
             <span className="svc-bar-line" ref={lineRef} />
           </span>
-          <a className="svc-bar-btn" href="#contact">
+          <a className="svc-bar-btn" href={bookCallUrl} target="_blank" rel="noopener noreferrer">
             Book a call <span aria-hidden="true">→</span>
           </a>
         </div>
       </div>
       <div className="svc-bar-phone" data-shown={shown ? "" : undefined} inert={!shown}>
-        <a className="svc-bar-phone-btn" href="#contact">
+        <a className="svc-bar-phone-btn" href={bookCallUrl} target="_blank" rel="noopener noreferrer">
           Book a call <span aria-hidden="true">→</span>
         </a>
       </div>

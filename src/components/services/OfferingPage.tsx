@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ServiceGraphic, getServiceGraphics } from "@/components/services/ServiceGraphic";
 import { ServiceStickyBar } from "@/components/services/ServiceStickyBar";
 import { serviceFontClasses } from "@/components/services/service-fonts";
+import { bookCallUrl } from "@/lib/navigation";
 import type { OfferingPageData } from "@/lib/offering-pages";
 import "./offering-page.css";
 
@@ -36,7 +37,7 @@ function Heading({ text }: { text: string }) {
 
 function BookCall({ className = "" }: { className?: string }) {
   return (
-    <a className={`svc-btn ${className}`} href="#contact">
+    <a className={`svc-btn ${className}`} href={bookCallUrl} target="_blank" rel="noopener noreferrer">
       Book a call <span aria-hidden="true">→</span>
     </a>
   );

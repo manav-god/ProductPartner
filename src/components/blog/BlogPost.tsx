@@ -12,7 +12,6 @@ import {
 import {
   AuthorCard,
   ContentsNav,
-  ListenButton,
   ReadingProgress,
   ShareButton,
   ViewCount,
@@ -277,9 +276,6 @@ export function BlogPostView({
                 <BookIcon />
               </span>
               <span>{readMinutes} min. Read</span>
-            </li>
-            <li>
-              <ListenButton targetId={articleId} />
             </li>
             <li>
               <ShareButton url={url} title={title} />

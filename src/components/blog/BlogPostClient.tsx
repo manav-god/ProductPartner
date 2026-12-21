@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState, useSyncExternalStore, type MouseEvent as ReactMouseEvent, type ReactNode } from "react";
+import { useEffect, useRef, useState, type MouseEvent as ReactMouseEvent, type ReactNode } from "react";
 import type { ContentsItem } from "@/lib/blog-headings";
 
 /** The thin bar under the header that fills as the reader moves through the article. */
@@ -170,65 +170,6 @@ export function AuthorCard({
         </div>
       ) : null}
     </div>
-  );
-}
-
-const noSubscribe = () => () => {};
-
-/** Reads the article aloud with the browser's own voice. Hidden where the browser has no speech. */
-export function ListenButton({ targetId }: { targetId: string }) {
-  const supported = useSyncExternalStore(
-    noSubscribe,
-    () => "speechSynthesis" in window,
-    () => false,
-  );
-  const [state, setState] = useState<"idle" | "playing" | "paused">("idle");
-
-  useEffect(() => {
-    return () => {
-      if ("speechSynthesis" in window) window.speechSynthesis.cancel();
-    };
-  }, []);
-
-  if (!supported) return null;
-
-  const toggle = () => {
-    const synth = window.speechSynthesis;
-    if (state === "playing") {
-      synth.pause();
-      setState("paused");
-      return;
-    }
-    if (state === "paused") {
-      synth.resume();
-      setState("playing");
-      return;
-    }
-    const text = document.getElementById(targetId)?.innerText.trim();
-    if (!text) return;
-    synth.cancel();
-    const utterance = new SpeechSynthesisUtterance(text);
-    utterance.lang = "en-US";
-    utterance.onend = () => setState("idle");
-    utterance.onerror = () => setState("idle");
-    synth.speak(utterance);
-    setState("playing");
-  };
-
-  const label = state === "playing" ? "Pause reading" : state === "paused" ? "Resume reading" : "Listen to this article";
-
-  return (
-    <button type="button" className="bp-meta-icon bp-meta-button" onClick={toggle} aria-label={label} title={label}>
-      {state === "playing" ? (
-        <svg viewBox="0 0 16 16" aria-hidden="true">
-          <path d="M5.5 4v8M10.5 4v8" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
-        </svg>
-      ) : (
-        <svg viewBox="0 0 16 16" aria-hidden="true">
-          <path d="M5.5 3.8v8.4L12 8z" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinejoin="round" />
-        </svg>
-      )}
-    </button>
   );
 }
 

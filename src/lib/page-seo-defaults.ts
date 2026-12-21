@@ -85,4 +85,12 @@ export const pageSeoDefaults: PageSeoEntry[] = [
       "Terms governing use of the Product Partner website and engagement with our product partnership services.",
     faqs: [],
   },
+  {
+    label: "Sitemap",
+    path: "/sitemap",
+    metaTitle: "Sitemap | Product Partner",
+    metaDescription:
+      "Every page on the Product Partner website: services, solutions, industries, case studies, blog posts and company pages.",
+    faqs: [],
+  },
 ];

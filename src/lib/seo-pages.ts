@@ -13,6 +13,7 @@ export const seoPages: SeoPage[] = [
   { path: "/contact", label: "Contact" },
   { path: "/privacy", label: "Privacy" },
   { path: "/terms", label: "Terms" },
+  { path: "/sitemap", label: "Sitemap" },
   { path: "/ai-development", label: "AI development" },
   { path: "/cloud-engineering", label: "Cloud engineering" },
   { path: "/custom-software-development", label: "Custom software development" },

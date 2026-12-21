@@ -1014,6 +1014,12 @@
 /* ---------- Below desktop: stack (not in the design; tokens reused) ---------- */
 
 @media (max-width: 1179px) {
+  /* Bigger tap area for the breadcrumb links on touch screens, without moving anything. */
+  .svc-crumb a {
+    padding: 13px 0;
+    margin: -13px 0;
+  }
+
   .svc-hero {
     padding: 86px 20px 120px;
   }

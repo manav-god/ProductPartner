@@ -21,9 +21,12 @@
   --mono: var(--font-jetbrains-mono), ui-monospace, monospace;
   /* Section rhythm */
   --section-pad-y: 104px;
-  --section-pad-x: 48px;
-  --wrap: 1160px;
-  --wrap-wide: 1240px;
+  --section-pad-x: 50px;
+  /* Content width: the site's own (max 1400px with 50px padding, content 70-1370 at 1440;
+     20px padding on phones), so these pages line up with every other page. */
+  --wrap: 1400px;
+  --wrap-wide: 1400px;
+  --header-wide: 1240px; /* the floating header pill and the scroll bar */
   /* Gaps */
   --gap-head: 64px;
   --gap-head-lg: 72px;
@@ -226,13 +229,13 @@
 
 .svc-hero {
   background: var(--white);
-  padding: 86px 32px 150px; /* 20 above the header + 66 header, as in the design */
+  padding: 86px 0 150px; /* 20 above the header + 66 header, as in the design */
 }
 
 .svc-hero-row {
   max-width: var(--wrap-wide);
   margin: 0 auto;
-  padding: 88px 40px 0;
+  padding: 88px var(--section-pad-x) 0;
   display: flex;
   gap: 72px;
   align-items: flex-start; /* never centre: keeps the start point fixed */
@@ -301,7 +304,7 @@
 .svc-stats-outer {
   max-width: var(--wrap-wide);
   margin: -72px auto 0;
-  padding: 0 88px;
+  padding: 0 var(--section-pad-x);
   position: relative;
 }
 
@@ -1021,12 +1024,12 @@
   }
 
   .svc-hero {
-    padding: 86px 20px 120px;
+    padding: 86px 0 120px;
   }
 
   .svc-hero-row {
     flex-direction: column;
-    padding: 48px 0 0;
+    padding: 48px var(--section-pad-x) 0;
     gap: 48px;
   }
 
@@ -1041,7 +1044,7 @@
   }
 
   .svc-stats-outer {
-    padding: 0 20px;
+    padding: 0 var(--section-pad-x);
   }
 
   .svc-stats {
@@ -1118,7 +1121,7 @@
 
 @media (max-width: 767px) {
   .svc-wrap {
-    padding: 64px 20px;
+    padding: 64px var(--section-pad-x);
   }
 
   .svc-col,
@@ -1236,6 +1239,13 @@
   }
 }
 
+/* Phones: 20px side padding, as on the rest of the site (below 640px). */
+@media (max-width: 639px) {
+  .svc-page {
+    --section-pad-x: 20px;
+  }
+}
+
 /* ---------- Bar that follows the scroll (design board "MvpStickyBar") ---------- */
 
 .svc-bar {
@@ -1249,7 +1259,7 @@
 }
 
 .svc-bar-pill {
-  max-width: var(--wrap-wide);
+  max-width: var(--header-wide);
   margin: 0 auto;
   background: var(--white);
   border: 1px solid rgba(14, 14, 14, 0.08);

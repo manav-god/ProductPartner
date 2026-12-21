@@ -26,7 +26,6 @@
      20px padding on phones), so these pages line up with every other page. */
   --wrap: 1400px;
   --wrap-wide: 1400px;
-  --header-wide: 1240px; /* the floating header pill and the scroll bar */
   /* Gaps */
   --gap-head: 64px;
   --gap-head-lg: 72px;
@@ -1251,16 +1250,17 @@
 .svc-bar {
   position: fixed;
   top: 20px;
-  left: 32px;
-  right: 32px;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  max-width: 1500px; /* same box as the header pill and the footer */
+  padding: 0 48px;
   z-index: 45; /* under the site header (50), so the phone menu covers it */
   display: none;
   pointer-events: none;
 }
 
 .svc-bar-pill {
-  max-width: var(--header-wide);
-  margin: 0 auto;
   background: var(--white);
   border: 1px solid rgba(14, 14, 14, 0.08);
   border-radius: var(--r-pill);

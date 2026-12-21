@@ -215,9 +215,11 @@ export function Header() {
   }
 
   return (
-    <header className="site-header pointer-events-none fixed inset-x-0 top-0 z-50 px-4 pt-3 text-[#0e0e0e] sm:px-8 sm:pt-5">
+    <header className="site-header pointer-events-none fixed inset-x-0 top-0 z-50 pt-3 text-[#0e0e0e] sm:pt-5">
+      {/* Same width as the footer: max 1500px, 20 / 32 / 48px side padding. */}
+      <div className="mx-auto w-full max-w-[1500px] px-5 sm:px-8 lg:px-12">
       <div
-        className="svc-header site-header-pill pointer-events-auto relative z-50 mx-auto flex h-[66px] w-full max-w-[1240px] items-center justify-between gap-3 rounded-full border border-[rgba(14,14,14,0.08)] bg-white py-[10px] pr-[10px] pl-5 shadow-[0_10px_30px_rgba(20,16,12,0.08)] sm:pl-7"
+        className="svc-header site-header-pill pointer-events-auto relative z-50 flex h-[66px] w-full items-center justify-between gap-3 rounded-full border border-[rgba(14,14,14,0.08)] bg-white py-[10px] pr-[10px] pl-5 shadow-[0_10px_30px_rgba(20,16,12,0.08)] sm:pl-7"
         inert={mobileOpen}
       >
         <SiteLogo withWordmark tone="ink" compact />
@@ -260,6 +262,7 @@ export function Header() {
         >
           <MenuToggleIcon open={mobileOpen} />
         </button>
+      </div>
       </div>
 
       <div

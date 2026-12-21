@@ -3,6 +3,8 @@
 import { Inter } from "next/font/google";
 import { usePathname } from "next/navigation";
 import { ContactForm } from "@/components/ContactForm";
+import { serviceFontClasses } from "@/components/services/service-fonts";
+import "@/components/services/offering-page.css";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -98,8 +100,33 @@ export function FooterContact() {
     );
   }
 
+  if (offeringPaths.has(pathname)) {
+    // The nine service pages: section 14 of the Dec 21, 2026 service-page design.
+    return (
+      <section
+        id="contact"
+        className={`svc-page svc-dark svc-contact scroll-mt-[120px] ${serviceFontClasses}`}
+        aria-labelledby="footer-contact-heading"
+      >
+        <div className="svc-wrap svc-contact-grid">
+          <div className="svc-contact-text">
+            <h2 id="footer-contact-heading">
+              Get in touch to discuss your product vision with our team
+            </h2>
+            <p>
+              Tell us what you&apos;re building. We&apos;ll help you shape the
+              roadmap, team, and delivery plan.
+            </p>
+          </div>
+          <div className="svc-contact-panel">
+            <ContactForm tone="light" />
+          </div>
+        </div>
+      </section>
+    );
+  }
+
   const caseStudyPage = pathname.startsWith("/work/");
-  const offeringPage = offeringPaths.has(pathname);
 
   return (
     <section
@@ -109,7 +136,7 @@ export function FooterContact() {
     >
       <div
         className={
-          caseStudyPage || offeringPage
+          caseStudyPage
             ? "mx-auto grid max-w-[1500px] gap-8 px-5 py-[50px] sm:gap-10 sm:p-[50px] lg:grid-cols-[0.9fr_1.1fr] lg:gap-16"
             : "mx-auto grid max-w-[1500px] gap-8 px-5 py-[50px] sm:gap-10 sm:p-[50px] lg:grid-cols-[0.9fr_1.1fr] lg:gap-16"
         }

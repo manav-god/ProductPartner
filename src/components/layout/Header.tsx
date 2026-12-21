@@ -29,9 +29,36 @@ function GetInTouchButton({
   );
 }
 
+const servicePaths = [
+  "/product-development",
+  "/product-management",
+  "/product-marketing",
+  "/ai-development",
+  "/cloud-engineering",
+  "/custom-software-development",
+  "/data-engineering",
+  "/mobile-app-development",
+  "/mvp-app-development",
+  "/saas-platform-development",
+  "/sports-mvp-app-development",
+  "/web-application-development",
+];
+const industryPaths = ["/sports-tech", "/healthcare-technology", "/logistics-transportation-technology", "/ecommerce"];
+
+/** The top-level menu item the current page sits under (shown in semibold). */
+function currentSection(pathname: string): string | null {
+  const under = (base: string) => pathname === base || pathname.startsWith(`${base}/`);
+  if (servicePaths.some(under)) return "Services";
+  if (industryPaths.some(under)) return "Industries";
+  if (under("/work")) return "Our work";
+  if (under("/blog")) return "Blogs";
+  return null;
+}
+
 function DesktopDropdown({ item }: { item: NavItem }) {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
+  const current = currentSection(pathname) === item.label;
 
   useEffect(() => {
     setOpen(false);
@@ -45,7 +72,9 @@ function DesktopDropdown({ item }: { item: NavItem }) {
     >
       <button
         type="button"
-        className="inline-flex h-11 items-center gap-1.5 text-[15px] font-medium text-inherit transition-colors hover:opacity-60"
+        className={`inline-flex h-11 items-center gap-1.5 text-[15px] text-inherit transition-colors hover:opacity-60 ${
+          current ? "font-semibold" : "font-medium"
+        }`}
         aria-haspopup="true"
         aria-expanded={open}
         onClick={() => setOpen((value) => !value)}
@@ -186,9 +215,11 @@ export function Header() {
   }
 
   return (
-    <header className="fixed inset-x-0 top-0 z-50 border-b border-[rgba(14,14,14,0.08)] bg-white text-[#0e0e0e]">
+    <header className="site-header pointer-events-none fixed inset-x-0 top-0 z-50 pt-3 text-[#0e0e0e] sm:pt-5">
+      {/* Same width as the footer: max 1500px, 20 / 32 / 48px side padding. */}
+      <div className="mx-auto w-full max-w-[1500px] px-5 sm:px-8 lg:px-12">
       <div
-        className="relative z-50 mx-auto flex h-[72px] w-full max-w-[1500px] items-center justify-between gap-3 px-5 sm:px-8 lg:px-12"
+        className="svc-header site-header-pill pointer-events-auto relative z-50 flex h-[66px] w-full items-center justify-between gap-3 rounded-full border border-[rgba(14,14,14,0.08)] bg-white py-[10px] pr-[10px] pl-5 shadow-[0_10px_30px_rgba(20,16,12,0.08)] sm:pl-7"
         inert={mobileOpen}
       >
         <SiteLogo withWordmark tone="ink" compact />
@@ -202,7 +233,10 @@ export function Header() {
                 <Link
                   key={item.label}
                   href={item.href || "/"}
-                  className="inline-flex items-center text-[15px] font-medium transition-colors hover:text-[#0e0e0e]/60"
+                  aria-current={pathname === item.href ? "page" : undefined}
+                  className={`inline-flex h-11 items-center text-[15px] transition-colors hover:text-[#0e0e0e]/60 ${
+                    currentSection(pathname) === item.label ? "font-semibold" : "font-medium"
+                  }`}
                 >
                   {item.label}
                 </Link>
@@ -229,10 +263,11 @@ export function Header() {
           <MenuToggleIcon open={mobileOpen} />
         </button>
       </div>
+      </div>
 
       <div
         id={panelId}
-        className={`nav-drawer fixed inset-0 z-[60] flex flex-col overflow-y-auto overscroll-contain bg-white lg:hidden ${
+        className={`nav-drawer pointer-events-auto fixed inset-0 z-[60] flex flex-col overflow-y-auto overscroll-contain bg-white lg:hidden ${
           mobileOpen ? "translate-x-0" : "pointer-events-none translate-x-full"
         }`}
         aria-hidden={!mobileOpen}

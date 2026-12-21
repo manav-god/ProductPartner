@@ -588,6 +588,58 @@ html.has-custom-cursor * {
 }
 
 /* Mobile and tablet navigation drawer */
+/* Site header: a floating pill (x 100, y 20, 1240 x 66 at a 1440px window).
+   Each page's first block takes over the 72px the old full-width bar used, with its own
+   background showing behind the pill (a transparent top border is painted by the block's
+   background), so the content of every page stays where it was. The service pages place
+   their hero under the pill themselves (.svc-page). */
+.site-main > :nth-child(1 of :not(script, style, link, noscript, template)):not(.svc-page) {
+  border-top: 72px solid transparent;
+}
+
+/* Pages whose dotted hero sits inside a white wrapper (industry and service pages): continue the
+   hero's dots behind the header, on the same 22px grid (72 = 3 x 22 + 6). */
+.site-main
+  > :nth-child(1 of :not(script, style, link, noscript, template)):not(.svc-page):has(
+    > .canvas-dots:nth-child(1 of :not(script, style))
+  ) {
+  position: relative;
+}
+
+.site-main
+  > :nth-child(1 of :not(script, style, link, noscript, template)):not(.svc-page):has(
+    > .canvas-dots:nth-child(1 of :not(script, style))
+  )::before {
+  content: "";
+  position: absolute;
+  top: -72px;
+  left: 0;
+  right: 0;
+  height: 72px;
+  background-color: #f4f3ef;
+  background-image: radial-gradient(rgba(14, 14, 14, 0.13) 1px, transparent 1.3px);
+  background-size: 22px 22px;
+  background-position: 0 6px;
+  pointer-events: none;
+}
+
+.site-header-pill {
+  transition: transform 0.35s ease, opacity 0.35s ease;
+}
+
+/* While the service pages' scroll bar is showing, it takes the header's place. */
+html[data-svc-bar] .site-header-pill {
+  transform: translateY(-140%);
+  opacity: 0;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-header-pill {
+    transition: none;
+  }
+}
+
 .nav-drawer {
   box-shadow: -28px 0 56px rgba(14, 14, 14, 0.08);
   transition-property: translate, transform;

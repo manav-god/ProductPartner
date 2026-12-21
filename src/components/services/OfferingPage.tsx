@@ -1,379 +1,427 @@
-import { Inter, JetBrains_Mono } from "next/font/google";
+import Image from "next/image";
 import Link from "next/link";
-import { FillButton } from "@/components/FillButton";
-import { FaqList } from "@/components/services/SmoothFaq";
+import { ServiceGraphic, getServiceGraphics } from "@/components/services/ServiceGraphic";
+import { ServiceStickyBar } from "@/components/services/ServiceStickyBar";
+import { serviceFontClasses } from "@/components/services/service-fonts";
 import type { OfferingPageData } from "@/lib/offering-pages";
+import "./offering-page.css";
 
-const inter = Inter({
-  subsets: ["latin"],
-  weight: ["400", "600"],
-});
-
-const jetbrains = JetBrains_Mono({
-  subsets: ["latin"],
-  weight: "400",
-});
+// The nine service pages under Product Development share this one template and its one
+// stylesheet (offering-page.css). Layout follows the Dec 21, 2026 spacing handout; every word
+// comes from the page data, unchanged.
 
 const afterLinks = ["/product-development", "/product-management", "/product-marketing"];
 
-function BookCall() {
+type Faq = { question: string; answer: string };
+
+/** Split the H1: the page name in black, the rest in grey (at " Built ", else after the first comma). */
+function splitHeading(heading: string): [string, string] {
+  const built = heading.indexOf(" Built ");
+  if (built > 0) return [heading.slice(0, built), heading.slice(built + 1)];
+  const comma = heading.indexOf(",");
+  if (comma > 0) return [heading.slice(0, comma + 1), heading.slice(comma + 1).trim()];
+  return [heading, ""];
+}
+
+/** A heading that ends with a full stop shows that full stop in orange. */
+function Heading({ text }: { text: string }) {
+  if (!text.endsWith(".")) return <>{text}</>;
   return (
-    <FillButton
-      href="/contact"
-      variant="orange-white"
-      className="h-auto min-h-11 max-w-full gap-2 rounded-full px-4 py-2.5 text-center text-[14px] whitespace-normal sm:min-h-14 sm:gap-2.5 sm:px-7 sm:py-0 sm:text-[16px]"
-    >
-      Book a call
-    </FillButton>
+    <>
+      {text.slice(0, -1)}
+      <span className="svc-dot">.</span>
+    </>
   );
 }
 
-export function OfferingPage({ page }: { page: OfferingPageData }) {
+function BookCall({ className = "" }: { className?: string }) {
   return (
-    <div className={`${inter.className} bg-white text-[#0e0e0e]`}>
-      <section className="canvas-dots flex min-h-[calc(100dvh-72px)] flex-col">
-        <div className="mx-auto mt-auto grid w-full max-w-[1400px] items-end gap-8 px-5 py-[50px] sm:gap-10 sm:p-[50px] xl:grid-cols-[minmax(0,680px)_458px] xl:justify-between">
-          <div>
-            <p className={`${jetbrains.className} text-[13px] text-[#6a6864]`}>
-              <Link href="/#services" className="hover:text-[#0e0e0e]">
-                Services
-              </Link>
-              <span className="px-2">/</span>
-              <Link href="/product-development" className="hover:text-[#0e0e0e]">
-                Product Development
-              </Link>
-              <span className="px-2">/</span>
-              {page.name}
-            </p>
-            <h1 className="mt-4 max-w-[16ch] text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.05] xl:text-[60px] xl:leading-[1.05]">
-              {page.heading}
+    <a className={`svc-btn ${className}`} href="#contact">
+      Book a call <span aria-hidden="true">→</span>
+    </a>
+  );
+}
+
+function Tick() {
+  return (
+    <span className="svc-tick">
+      <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true">
+        <path
+          d="M2 6.5l2.5 2.5L10 3.5"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="2"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
+      </svg>
+    </span>
+  );
+}
+
+export function OfferingPage({ page }: { page: OfferingPageData & { faqs: Faq[] } }) {
+  const g = getServiceGraphics(page.slug);
+  const [h1a, h1b] = splitHeading(page.heading);
+  const [featured, ...cards] = page.build.cards;
+  const linkOf = (card: (typeof page.build.cards)[number]) => {
+    const link = (card as { link?: { label: string; href: string } }).link;
+    return link && link.href !== `/${page.slug}` ? link : null;
+  };
+  const [problemFirst, ...problemRest] = page.pain.paragraphs;
+
+  return (
+    <div className={`svc-page ${serviceFontClasses}`}>
+      {/* 1. Hero */}
+      <section className="svc-hero">
+        <div className="svc-hero-row">
+          <div className="svc-hero-text">
+            <nav aria-label="Breadcrumb" className="svc-crumb">
+              <Link href="/#services">Services</Link>
+              <span aria-hidden="true">/</span>
+              <Link href="/product-development">Product Development</Link>
+              <span aria-hidden="true">/</span>
+              <span>{page.name}</span>
+            </nav>
+            <h1>
+              <span className="h1-a">{h1a}</span>
+              {h1b ? <span className="h1-b">{h1b}</span> : null}
             </h1>
-            <p className="mt-4 max-w-[540px] text-[16px] leading-6 text-[#45433f] sm:mt-6 sm:text-[20px] sm:leading-[33px]">
-              {page.lede}
-            </p>
-            <div className="mt-7">
-              <BookCall />
+            <p className="svc-hero-p">{page.lede}</p>
+            <BookCall className="svc-hero-btn" />
+          </div>
+          <Image
+            className="svc-hero-img"
+            src={page.image}
+            alt={page.name}
+            width={600}
+            height={650}
+            sizes="540px"
+            priority
+          />
+        </div>
+      </section>
+
+      {/* 1b. Stats + Quick answer */}
+      <div className="svc-stats-outer">
+        <div className="svc-stats-card">
+          <dl className="svc-stats">
+            {page.facts.map((fact) => (
+              <div key={fact.value}>
+                <dt>{fact.value}</dt>
+                <dd>{fact.label}</dd>
+              </div>
+            ))}
+          </dl>
+          <div className="svc-quick">
+            <span className="svc-eyebrow svc-quick-label">Quick answer</span>
+            <p>{page.quick}</p>
+          </div>
+        </div>
+      </div>
+
+      {/* 2. The problem */}
+      <section className="svc-problem">
+        <div className="svc-wrap svc-col">
+          <div className="svc-split">
+            <h2>
+              <Heading text={page.pain.heading} />
+            </h2>
+            <div className="svc-problem-text">
+              {problemFirst ? <p className="svc-problem-first">{problemFirst}</p> : null}
+              {problemRest.map((paragraph) => (
+                <p key={paragraph} className="svc-lead">
+                  {paragraph}
+                </p>
+              ))}
             </div>
           </div>
+          <ul className="svc-strip">
+            {page.pain.points.map((point, i) => (
+              <li key={point}>
+                <ServiceGraphic node={g?.problem[i]} />
+                <span className="svc-strip-text">{point}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
 
-          <div className="overflow-hidden rounded-[22px] bg-white shadow-[0_18px_20px_rgba(20,16,12,0.08)]">
-            <img
-              src={page.image}
-              alt=""
-              width={520}
-              height={349}
-              className="h-auto w-full"
-            />
-            <ul className="grid grid-cols-2 gap-px bg-[rgba(14,14,14,0.08)]">
-              {page.facts.map((fact) => (
-                <li key={fact.value} className="bg-white px-5 py-4">
-                  <p className="text-[15px] font-semibold">{fact.value}</p>
-                  <p className="mt-1 text-[13px] leading-5 text-[#6a6864]">{fact.label}</p>
+      {/* 3. Who we build for */}
+      <section className="svc-dark">
+        <div className="svc-wrap svc-col">
+          <h2>
+            <Heading text={page.who.heading} />
+          </h2>
+          <div className="svc-who">
+            {page.who.people.map((person) => (
+              <figure key={person.title}>
+                <figcaption>
+                  <h3>{person.title}</h3>
+                </figcaption>
+                <blockquote>{`“${person.quote}”`}</blockquote>
+              </figure>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 4. What we can build */}
+      <section className="svc-grey">
+        <div className="svc-wrap svc-col">
+          <div className="svc-split">
+            <h2>
+              <Heading text={page.build.heading} />
+            </h2>
+            <div className="svc-build-intro">
+              <p className="svc-lead">{page.build.intro}</p>
+            </div>
+          </div>
+          <div className="svc-build">
+            {featured ? (
+              <article className="svc-featured">
+                <h3>{featured.title}</h3>
+                <ServiceGraphic node={g?.featured} />
+                <div className="svc-featured-list">
+                  <ul className="svc-bullets">
+                    {featured.points.map((point) => (
+                      <li key={point}>{point}</li>
+                    ))}
+                  </ul>
+                  {linkOf(featured) ? (
+                    <Link className="svc-link" href={linkOf(featured)!.href}>
+                      {linkOf(featured)!.label} <span aria-hidden="true">→</span>
+                    </Link>
+                  ) : null}
+                </div>
+              </article>
+            ) : null}
+            <div className="svc-build-cards">
+              {cards.map((card, i) => {
+                const link = linkOf(card);
+                return (
+                  <article key={card.title} className="svc-build-card">
+                    <ServiceGraphic node={g?.cards[i]} />
+                    <h3>{card.title}</h3>
+                    <ul className="svc-bullets">
+                      {card.points.map((point) => (
+                        <li key={point}>{point}</li>
+                      ))}
+                    </ul>
+                    {link ? (
+                      <Link className="svc-link" href={link.href}>
+                        {link.label} <span aria-hidden="true">→</span>
+                      </Link>
+                    ) : null}
+                  </article>
+                );
+              })}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 5. What should be in it + "cut" card */}
+      <section>
+        <div className="svc-wrap svc-scope">
+          <div className="svc-scope-left">
+            <h2>
+              <Heading text={page.scope.heading} />
+            </h2>
+            <p className="svc-lead">{page.scope.intro}</p>
+            <ol className="svc-questions">
+              {page.scope.decisions.map((decision, i) => (
+                <li key={decision}>
+                  <span className="svc-questions-num">{String(i + 1).padStart(2, "0")}</span>
+                  <span className="svc-questions-text">{decision}</span>
                 </li>
               ))}
-            </ul>
+            </ol>
           </div>
-        </div>
-      </section>
-
-      <section className="bg-white">
-        <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
-          <div className="rounded-[22px] border-l-[3px] border-[#ff5a1f] bg-[#fff1ea] px-8 py-8 sm:px-10 sm:py-10">
-            <p className={`${jetbrains.className} text-[13px] text-[#ff5a1f]`}>Quick answer</p>
-            <p className="mt-4 text-[18px] leading-[1.7] text-[#1a1614]">{page.quick}</p>
-          </div>
-        </div>
-      </section>
-
-      <section className="bg-white">
-        <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
-          <h2 className="text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.08]">
-            {page.pain.heading}
-          </h2>
-          <div className="mt-8 grid gap-5">
-            {page.pain.paragraphs.map((paragraph) => (
-              <p key={paragraph} className="flex gap-4 text-[16px] leading-[1.7] text-[#45433f]">
-                <span className="mt-[2px] text-[18px] leading-none text-[#ff5a1f]" aria-hidden="true">
-                  →
-                </span>
-                <span className="min-w-0 flex-1">{paragraph}</span>
-              </p>
-            ))}
-          </div>
-          <ul className="mt-8 grid gap-3 sm:mt-12 sm:grid-cols-2 lg:mt-14 lg:grid-cols-3">
-            {page.pain.points.map((point) => (
-              <li key={point} className="rounded-[18px] bg-[#f6f5f2] px-6 py-5 text-[15px] leading-6">
-                {point}
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
-
-      <section className="bg-white">
-        <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
-          <h2 className="text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.08]">
-            {page.build.heading}
-          </h2>
-          <p className="mt-8 flex gap-4 text-[16px] leading-[1.7] text-[#45433f]">
-            <span className="mt-[2px] text-[18px] leading-none text-[#ff5a1f]" aria-hidden="true">
-              →
-            </span>
-            <span className="min-w-0 flex-1">{page.build.intro}</span>
-          </p>
-          <ul className="mt-8 grid gap-4 sm:mt-12 md:grid-cols-2 lg:grid-cols-3">
-            {page.build.cards.map((card) => (
-              <li key={card.title} className="flex flex-col rounded-[22px] bg-[#f6f5f2] px-5 py-6 sm:px-7 sm:py-7">
-                <h3 className="text-[22px] font-semibold tracking-[-0.03em]">{card.title}</h3>
-                <ul className="mt-4 grid gap-2">
-                  {card.points.map((point) => (
-                    <li key={point} className="text-[15px] leading-6 text-[#45433f]">
-                      {point}
-                    </li>
-                  ))}
-                </ul>
-                {card.link && card.link.href !== `/${page.slug}` ? (
-                  <Link
-                    href={card.link.href}
-                    className="mt-5 inline-flex items-center gap-2 text-[15px] font-semibold text-[#ff5a1f]"
-                  >
-                    {card.link.label}
-                    <span aria-hidden="true">→</span>
-                  </Link>
-                ) : null}
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
-
-      <section className="bg-[#f4f3ef]">
-        <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
-          <h2 className="text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.08]">
-            {page.scope.heading}
-          </h2>
-          <p className="mt-8 flex gap-4 text-[16px] leading-[1.7] text-[#45433f]">
-            <span className="mt-[2px] text-[18px] leading-none text-[#ff5a1f]" aria-hidden="true">
-              →
-            </span>
-            <span className="min-w-0 flex-1">{page.scope.intro}</span>
-          </p>
-          <ol className="mt-8 grid gap-3 sm:mt-12 lg:mt-14">
-            {page.scope.decisions.map((decision, index) => (
-              <li
-                key={decision}
-                className="flex items-start gap-5 rounded-[18px] bg-white px-6 py-5 sm:px-7"
-              >
-                <span className={`${jetbrains.className} mt-0.5 text-[13px] text-[#ff5a1f]`}>
-                  0{index + 1}
-                </span>
-                <span className="text-[16px] leading-[1.6]">{decision}</span>
-              </li>
-            ))}
-          </ol>
-          <article className="mt-3 flex flex-col gap-6 rounded-[22px] bg-white px-6 py-8 sm:px-8 lg:flex-row lg:items-center lg:justify-between">
-            <div className="min-w-0">
-              <h3 className="text-[24px] font-semibold tracking-[-0.03em] sm:text-[28px]">{page.scope.calloutTitle}</h3>
-              <p className="mt-3 text-[16px] leading-[1.6] text-[#45433f]">{page.scope.calloutBody}</p>
-            </div>
-            <div className="shrink-0">
+          <aside className="svc-cut svc-dots">
+            <ServiceGraphic node={g?.cut} />
+            <div className="svc-cut-text">
+              <h3>
+                <Heading text={page.scope.calloutTitle} />
+              </h3>
+              <p>{page.scope.calloutBody}</p>
               <BookCall />
             </div>
-          </article>
+          </aside>
         </div>
       </section>
 
-      <section className="bg-white">
-        <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
-          <h2 className="text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.08]">
-            {page.different.heading}
+      {/* 6. What you get */}
+      <section className="svc-dots">
+        <div className="svc-wrap svc-col">
+          <h2>
+            <Heading text={page.deliverables.heading} />
           </h2>
-          <p className="mt-8 flex gap-4 text-[16px] leading-[1.7] text-[#45433f]">
-            <span className="mt-[2px] text-[18px] leading-none text-[#ff5a1f]" aria-hidden="true">
-              →
-            </span>
-            <span className="min-w-0 flex-1">{page.different.intro}</span>
-          </p>
-          <ul className="mt-8 grid gap-4 sm:mt-12 md:grid-cols-2 lg:grid-cols-3">
-            {page.different.items.map((item) => (
-              <li key={item.title} className="rounded-[22px] bg-[#f6f5f2] px-5 py-6 sm:px-7 sm:py-7">
-                <h3 className="text-[20px] font-semibold tracking-[-0.03em]">{item.title}</h3>
-                <p className="mt-3 text-[15px] leading-[1.6] text-[#45433f]">{item.body}</p>
+          <dl className="svc-get">
+            {page.deliverables.rows.map((row) => (
+              <div key={row.item}>
+                <Tick />
+                <div className="svc-get-text">
+                  <dt>{row.item}</dt>
+                  <dd>{row.value}</dd>
+                </div>
+              </div>
+            ))}
+          </dl>
+        </div>
+      </section>
+
+      {/* 7. Why this is different */}
+      <section>
+        <div className="svc-wrap svc-col">
+          <div className="svc-split">
+            <h2>
+              <Heading text={page.different.heading} />
+            </h2>
+            <div>
+              <p className="svc-lead">{page.different.intro}</p>
+            </div>
+          </div>
+          <div className="svc-diff">
+            <aside className="svc-brief svc-dots" aria-hidden="true">
+              {g?.brief.map((node, i) => <ServiceGraphic key={i} node={node} />)}
+            </aside>
+            <ol className="svc-rows">
+              {page.different.items.map((item) => (
+                <li key={item.title}>
+                  <h3>{item.title}</h3>
+                  <p>{item.body}</p>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      {/* 8. Why founders choose */}
+      <section className="svc-grey">
+        <div className="svc-wrap svc-why">
+          <h2>
+            <Heading text={page.why.heading} />
+          </h2>
+          <ul>
+            {page.why.reasons.map((reason) => (
+              <li key={reason}>
+                <Tick />
+                <span>{reason}</span>
               </li>
             ))}
           </ul>
         </div>
       </section>
 
-      <section className="bg-white">
-        <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
-          <h2 className="text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.08]">
-            {page.who.heading}
-          </h2>
-          <ul className="mt-8 grid gap-4 sm:mt-12 sm:grid-cols-2 lg:grid-cols-3">
-            {page.who.people.map((person) => (
-              <li key={person.title} className="rounded-[22px] bg-[#f6f5f2] px-5 py-6 sm:px-7 sm:py-7">
-                <p className="text-[16px] leading-[1.55]">“{person.quote}”</p>
-                <p className="mt-5 text-[14px] font-semibold text-[#6a6864]">{person.title}</p>
-              </li>
+      {/* 9. The question most skip */}
+      <section className="svc-dark">
+        <div className="svc-wrap svc-col svc-col--lg">
+          <div className="svc-split">
+            <h2>
+              <Heading text={page.angle.heading} />
+            </h2>
+            <div>
+              <p className="svc-angle-intro">{page.angle.intro}</p>
+            </div>
+          </div>
+          <div className="svc-angle">
+            {page.angle.items.map((item, i) => (
+              <article key={item.title}>
+                <ServiceGraphic node={g?.angle[i]} />
+                <h3>{item.title}</h3>
+                <p>{item.body}</p>
+              </article>
             ))}
-          </ul>
+          </div>
         </div>
       </section>
 
-      <section className="bg-[#0e0e0e] text-[#f4f3ef]">
-        <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
-          <p className="text-[12px] font-semibold tracking-[0.14em] text-[#a3a19c] uppercase">
-            How it works
-          </p>
-          <h2 className="mt-3 text-[32px] leading-[1.12] font-semibold tracking-[-0.05em] sm:text-[40px] md:text-[48px] sm:leading-[1.1]">
-            {page.process.heading}
-            <span className="text-[#ff5a1f]">.</span>
-          </h2>
-          <ol className="mt-8 grid list-none gap-5 sm:mt-12 md:grid-cols-2 xl:grid-cols-4 [&:hover>li:not(:hover)]:border-transparent">
-            {page.process.steps.map((step, index) => (
-              <li
-                key={step.title}
-                className={`rounded-[22px] border-t-[3px] bg-[#1a1918] p-7 transition-[border-color] duration-300 ease-out hover:border-[#ff5a1f] ${
-                  index === 0 ? "border-[#ff5a1f]" : "border-transparent"
-                }`}
-              >
-                <p className={`${jetbrains.className} text-[12px] text-[#a3a19c]`}>Step {index + 1}</p>
-                <h3 className="mt-3 text-[22px] leading-[1.2] font-semibold tracking-[-0.03em]">
-                  {step.title}
-                </h3>
-                <p className="mt-3.5 text-[14.5px] leading-[1.7] text-[#b9b7b2]">{step.body}</p>
+      {/* 10. How it works */}
+      <section className="svc-dots">
+        <div className="svc-wrap svc-col svc-col--lg">
+          <div className="svc-heading-block">
+            <span className="svc-eyebrow">How it works</span>
+            <h2>
+              {page.process.heading}
+              <span className="svc-dot">.</span>
+            </h2>
+          </div>
+          <ol className="svc-steps">
+            {page.process.steps.map((step, i) => (
+              <li key={step.title}>
+                <span className="svc-step-marker" aria-hidden="true">
+                  <span className="svc-step-num">{i + 1}</span>
+                </span>
+                <span className="svc-step-label">{`Step ${i + 1}`}</span>
+                <h3>{step.title}</h3>
+                <p>{step.body}</p>
               </li>
             ))}
           </ol>
         </div>
       </section>
 
-      <section className="bg-white">
-        <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
-          <h2 className="text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.08]">
-            {page.deliverables.heading}
-          </h2>
-          <dl className="mt-8 divide-y divide-[rgba(14,14,14,0.1)] border-y border-[rgba(14,14,14,0.1)] sm:mt-10">
-            {page.deliverables.rows.map((row) => (
-              <div key={row.item} className="grid gap-2 py-5 sm:grid-cols-[minmax(0,280px)_1fr] sm:gap-8">
-                <dt className="font-semibold">{row.item}</dt>
-                <dd className="text-[16px] leading-7 text-[#45433f]">{row.value}</dd>
-              </div>
-            ))}
-          </dl>
-        </div>
-      </section>
-
-      <section className="bg-[#f4f3ef]">
-        <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
-          <h2 className="text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.08]">
-            {page.why.heading}
-          </h2>
-          <ul className="mt-8 grid gap-4 sm:mt-10 md:grid-cols-2">
-            {page.why.reasons.map((reason) => (
-              <li key={reason} className="rounded-[18px] bg-white px-6 py-5 text-[16px] leading-7">
-                {reason}
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
-
-      <section className="bg-white">
-        <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
-          <h2 className="text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.08]">
-            {page.angle.heading}
-          </h2>
-          <p className="mt-8 flex gap-4 text-[16px] leading-[1.7] text-[#45433f]">
-            <span className="mt-[2px] text-[18px] leading-none text-[#ff5a1f]" aria-hidden="true">
-              →
-            </span>
-            <span className="min-w-0 flex-1">{page.angle.intro}</span>
-          </p>
-          <ul className="mt-8 grid gap-4 sm:mt-12 md:grid-cols-2 lg:grid-cols-3">
-            {page.angle.items.map((item) => (
-              <li key={item.title} className="rounded-[22px] bg-[#f6f5f2] px-5 py-6 sm:px-7 sm:py-7">
-                <h3 className="text-[20px] font-semibold tracking-[-0.03em]">{item.title}</h3>
-                <p className="mt-3 text-[15px] leading-[1.6] text-[#45433f]">{item.body}</p>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
-
-      <section className="bg-white">
-        <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
-          <h2 className="text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.08]">
-            {page.after.heading}
-          </h2>
-          <ul className="mt-8 grid gap-4 sm:mt-12 md:grid-cols-2 lg:grid-cols-3">
-            {page.after.paths.map((path, index) => (
-              <li key={path.title} className="rounded-[22px] bg-[#f6f5f2] px-5 py-6 sm:px-7 sm:py-7">
-                <h3 className="text-[22px] font-semibold tracking-[-0.03em]">{path.title}</h3>
-                <p className="mt-3 text-[15px] leading-[1.6] text-[#45433f]">{path.body}</p>
-                <Link
-                  href={afterLinks[index] ?? "/contact"}
-                  className="mt-5 inline-flex items-center gap-2 text-[15px] font-semibold text-[#ff5a1f]"
-                >
-                  Learn more
-                  <span aria-hidden="true">→</span>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
-
-      <section className="bg-[#f4f3ef]">
-        <div className="mx-auto w-full max-w-[1400px] px-5 py-[50px] sm:p-[50px]">
-          <h2 className="text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.08]">
-            {page.snapshot.heading}
-          </h2>
-          <p className="mt-8 flex gap-4 text-[16px] leading-[1.7] text-[#45433f]">
-            <span className="mt-[2px] text-[18px] leading-none text-[#ff5a1f]" aria-hidden="true">
-              →
-            </span>
-            <span className="min-w-0 flex-1">{page.snapshot.definition}</span>
-          </p>
-          <dl className="mt-8 divide-y divide-[rgba(14,14,14,0.1)] border-y border-[rgba(14,14,14,0.1)] sm:mt-10">
-            {page.snapshot.rows.map((row) => (
-              <div key={row.item} className="grid gap-2 py-5 sm:grid-cols-[minmax(0,280px)_1fr] sm:gap-8">
-                <dt className="font-semibold">{row.item}</dt>
-                <dd className="text-[16px] leading-7 text-[#45433f]">{row.value}</dd>
-              </div>
-            ))}
-          </dl>
-        </div>
-      </section>
-
-      <section className="bg-white">
-        <div className="mx-auto grid w-full max-w-[1400px] gap-8 px-5 py-[50px] sm:gap-10 sm:p-[50px] xl:grid-cols-[minmax(0,420px)_minmax(0,594px)] xl:justify-between">
-          <h2 className="text-[32px] leading-[1.12] font-semibold tracking-[-0.045em] sm:text-[40px] md:text-[48px] sm:leading-[1.05]">
-            Questions founders ask.
-          </h2>
-          <div>
-            <FaqList
-              faqs={page.faqs}
-              answerClassName="mt-3 max-w-[58ch] text-[15px] leading-6 text-[#45433f]"
-            />
-          </div>
-        </div>
-      </section>
-
-      {/*
-      <section className="bg-white">
-        <div className="mx-auto flex w-full max-w-[1400px] flex-col gap-8 border-t border-[rgba(14,14,14,0.1)] px-5 py-[50px] sm:p-[50px] lg:flex-row lg:items-end lg:justify-between">
-          <div>
-            <h2 className="text-[36px] leading-[1.05] font-semibold tracking-[-0.05em] sm:text-[40px] md:text-[48px] lg:text-[56px]">
-              {page.close.heading}
+      {/* 11. At a glance */}
+      <section>
+        <div className="svc-wrap svc-glance">
+          <div className="svc-glance-left">
+            <h2>
+              <Heading text={page.snapshot.heading} />
             </h2>
-            <p className="mt-5 max-w-[52ch] text-[16px] leading-[1.7] text-[#45433f]">{page.close.body}</p>
+            <p className="svc-lead">{page.snapshot.definition}</p>
+            <BookCall />
           </div>
-          <BookCall />
+          <dl className="svc-table">
+            {page.snapshot.rows.map((row) => (
+              <div key={row.item}>
+                <dt>{row.item}</dt>
+                <dd>{row.value}</dd>
+              </div>
+            ))}
+          </dl>
         </div>
       </section>
-      */}
+
+      {/* 12. What happens after */}
+      <section className="svc-grey">
+        <div className="svc-wrap svc-col">
+          <h2>
+            <Heading text={page.after.heading} />
+          </h2>
+          <div className="svc-after">
+            {page.after.paths.map((path, i) => (
+              <Link key={path.title} href={afterLinks[i] ?? "/contact"}>
+                <ServiceGraphic node={g?.after[i]} />
+                <h3>{path.title}</h3>
+                <p>{path.body}</p>
+                <span className="svc-link">
+                  Learn more <span aria-hidden="true">→</span>
+                </span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 13. FAQ */}
+      <section>
+        <div className="svc-wrap svc-faq">
+          <h2>
+            <Heading text="Questions founders ask." />
+          </h2>
+          <div>
+            {page.faqs.map((faq, i) => (
+              <details key={faq.question} open={i === 0}>
+                <summary>{faq.question}</summary>
+                <p>{faq.answer}</p>
+              </details>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <ServiceStickyBar name={page.name} />
     </div>
   );
 }

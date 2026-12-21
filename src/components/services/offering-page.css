@@ -1,0 +1,1437 @@
+/* The nine service pages under Product Development: one template, one stylesheet.
+   Every value comes from "Service pages: spacing and layout handout for the developer" (Dec 21, 2026).
+   Desktop is exact at a 1440px window; below 1180px the layout stacks (the handout covers desktop only). */
+
+.svc-page {
+  /* Colours */
+  --ink: #0e0e0e;
+  --white: #ffffff;
+  --paper: #f4f3ef;
+  --card: #f6f5f2;
+  --dark-card: #1a1918;
+  --accent: #ff5a1f;
+  --muted: #45433f;
+  --muted-2: #5e5c58;
+  --muted-3: #6a6864;
+  --grey-h1: #8a8883;
+  --on-dark-body: #b9b7b2;
+  --line: rgba(14, 14, 14, 0.14);
+  /* Fonts (Inter Tight and JetBrains Mono come from next/font on the page) */
+  --font: var(--font-inter-tight), "Inter", system-ui, sans-serif;
+  --mono: var(--font-jetbrains-mono), ui-monospace, monospace;
+  /* Section rhythm */
+  --section-pad-y: 104px;
+  --section-pad-x: 48px;
+  --wrap: 1160px;
+  --wrap-wide: 1240px;
+  /* Gaps */
+  --gap-head: 64px;
+  --gap-head-lg: 72px;
+  --gap-cols: 72px;
+  --gap-cols-lg: 88px;
+  --gap-cards: 24px;
+  --gap-stack: 28px;
+  /* Radii */
+  --r-pill: 999px;
+  --r-panel: 32px;
+  --r-card-lg: 28px;
+  --r-card: 26px;
+  --r-card-sm: 22px;
+  --r-field: 14px;
+
+  background: var(--white);
+  color: var(--ink);
+  font-family: var(--font);
+  line-height: normal; /* as in the design; text that needs another line height sets its own */
+  overflow-x: clip;
+}
+
+.svc-page *,
+.svc-page *::before,
+.svc-page *::after {
+  box-sizing: border-box;
+}
+
+.svc-page h1,
+.svc-page h2,
+.svc-page h3,
+.svc-page h4 {
+  margin: 0;
+}
+
+/* Balanced line breaks on H1 and H2, as rendered in the design (card titles break normally there). */
+.svc-page h1,
+.svc-page h2 {
+  text-wrap: balance;
+}
+
+.svc-page p,
+.svc-page blockquote,
+.svc-page figure,
+.svc-page dl,
+.svc-page dd {
+  margin: 0;
+}
+
+.svc-page ul,
+.svc-page ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.svc-page a:focus-visible,
+.svc-page button:focus-visible,
+.svc-page summary:focus-visible,
+.svc-page input:focus-visible,
+.svc-page textarea:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.svc-page h2 {
+  font-size: 56px;
+  font-weight: 600;
+  line-height: 1.04;
+  letter-spacing: -0.045em;
+}
+
+.svc-page h3 {
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+}
+
+.svc-dot {
+  color: var(--accent);
+}
+
+.svc-lead {
+  font-size: 20px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.svc-eyebrow {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted-2);
+}
+
+.svc-dots {
+  background-color: var(--paper);
+  background-image: radial-gradient(rgba(14, 14, 14, 0.13) 1px, transparent 1.3px);
+  background-size: 22px 22px;
+}
+
+.svc-dark {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.svc-dark h2 {
+  color: var(--paper);
+}
+
+.svc-grey {
+  background: var(--card);
+}
+
+/* Button (one style everywhere) */
+.svc-btn {
+  background: var(--accent);
+  color: var(--ink);
+  font-size: 17px;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 0 28px;
+  min-height: 56px;
+  border-radius: var(--r-pill);
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  align-self: flex-start;
+  transition: background-color 0.2s ease;
+}
+
+.svc-btn:hover {
+  background: #ff6d38;
+}
+
+/* Text link with an orange arrow (cards) */
+.svc-link {
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--ink);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  align-self: flex-start;
+}
+
+.svc-link > span {
+  color: var(--accent);
+}
+
+/* Arrows: Inter Tight has no "→", so use the next fonts in the design's list rather than the
+   font loader's Arial fallback. */
+.svc-btn > span,
+.svc-link > span,
+.svc-bar-btn > span,
+.svc-bar-phone-btn > span,
+.svc-page [data-graphic] {
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+/* Tick circle (pattern B) */
+.svc-tick {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--ink);
+  color: var(--white);
+  display: grid;
+  place-items: center;
+}
+
+/* Small orange bullet (pattern C) */
+.svc-bullets {
+  display: flex;
+  flex-direction: column;
+}
+
+.svc-bullets li {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.svc-bullets li::before {
+  content: "";
+  flex: none;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+  margin-top: 9px;
+}
+
+/* ---------- 1. Hero (the site header pill floats over the top 86px) ---------- */
+
+.svc-hero {
+  background: var(--white);
+  padding: 86px 32px 150px; /* 20 above the header + 66 header, as in the design */
+}
+
+.svc-hero-row {
+  max-width: var(--wrap-wide);
+  margin: 0 auto;
+  padding: 88px 40px 0;
+  display: flex;
+  gap: 72px;
+  align-items: flex-start; /* never centre: keeps the start point fixed */
+}
+
+.svc-hero-text {
+  flex: 1 1 0;
+  min-width: 0;
+  padding-top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.svc-crumb {
+  font-family: var(--mono);
+  font-weight: 500;
+  font-size: 13px;
+  color: var(--muted-3);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.svc-crumb a {
+  color: var(--muted-3);
+  text-decoration: none;
+}
+
+.svc-crumb a:hover {
+  color: var(--ink);
+}
+
+.svc-page .svc-hero h1 {
+  font-size: 50px;
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.04em;
+  max-width: 14em;
+}
+
+.svc-hero h1 > span {
+  display: block;
+}
+
+.svc-hero h1 > .h1-b {
+  color: var(--grey-h1);
+}
+
+.svc-hero-p {
+  font-size: 19px;
+  line-height: 1.6;
+  color: var(--muted);
+  max-width: 46ch;
+}
+
+.svc-hero-img {
+  flex: 0 0 540px;
+  width: 540px;
+  height: auto;
+  display: block;
+}
+
+/* ---------- 1b. Stats + Quick answer card ---------- */
+
+.svc-stats-outer {
+  max-width: var(--wrap-wide);
+  margin: -72px auto 0;
+  padding: 0 88px;
+  position: relative;
+}
+
+.svc-stats-card {
+  background: var(--white);
+  border-radius: var(--r-card-lg);
+  border: 1px solid rgba(14, 14, 14, 0.06);
+  box-shadow: 0 20px 50px rgba(20, 16, 12, 0.1);
+  overflow: hidden;
+}
+
+.svc-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.svc-stats > div {
+  padding: 40px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.svc-stats > div:not(:last-child) {
+  border-right: 1px solid rgba(14, 14, 14, 0.1);
+}
+
+.svc-stats dt {
+  font-size: 30px;
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+}
+
+.svc-stats dd {
+  font-size: 15px;
+  line-height: 1.4;
+  color: var(--muted-2);
+}
+
+.svc-quick {
+  border-top: 1px solid rgba(14, 14, 14, 0.1);
+  background: #fbfaf8;
+  padding: 40px 36px;
+  display: flex;
+  gap: 48px;
+  align-items: flex-start;
+}
+
+.svc-quick-label {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 30px;
+}
+
+.svc-quick-label::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.svc-quick p {
+  flex: 1;
+  font-size: 19px;
+  line-height: 1.6;
+  color: #2e2c2a;
+}
+
+/* ---------- Sections ---------- */
+
+.svc-wrap {
+  max-width: var(--wrap);
+  margin: 0 auto;
+  padding: var(--section-pad-y) var(--section-pad-x);
+}
+
+.svc-col {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-head);
+}
+
+.svc-col--lg {
+  gap: var(--gap-head-lg);
+}
+
+/* Pattern A: heading left, intro text right */
+.svc-split {
+  display: flex;
+  gap: var(--gap-cols);
+  align-items: flex-end;
+}
+
+.svc-split > * {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+/* 2. The problem */
+.svc-page .svc-problem h2 {
+  font-size: 60px;
+  line-height: 1.02;
+}
+
+.svc-problem-text {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.svc-problem-first {
+  font-size: 22px;
+  line-height: 1.45;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+
+.svc-strip {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  border-top: 1px solid rgba(14, 14, 14, 0.16);
+  border-bottom: 1px solid rgba(14, 14, 14, 0.16);
+}
+
+.svc-strip > li {
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  border-left: 1px solid rgba(14, 14, 14, 0.12);
+}
+
+.svc-strip > li:first-child {
+  padding: 32px 24px 32px 0;
+  border-left: 0;
+}
+
+.svc-strip-text {
+  font-size: 17px;
+  line-height: 1.45;
+  font-weight: 500;
+}
+
+/* 3. Who we build for */
+.svc-who {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--gap-cards);
+}
+
+.svc-who figure {
+  background: var(--dark-card);
+  border-radius: var(--r-card);
+  padding: 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.svc-who figcaption {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.svc-who figcaption::before {
+  content: "";
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  margin-top: 9px;
+}
+
+.svc-page .svc-who h3 {
+  font-size: 21px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  color: var(--paper);
+}
+
+.svc-who blockquote {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--on-dark-body);
+}
+
+/* 4. What we can build */
+.svc-build-intro {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.svc-build {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: var(--gap-cards);
+}
+
+.svc-featured {
+  background: var(--ink);
+  color: var(--paper);
+  border-radius: var(--r-card);
+  padding: 44px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 48px;
+}
+
+.svc-page .svc-featured h3 {
+  font-size: 40px;
+  letter-spacing: -0.04em;
+  line-height: 1.02;
+  color: var(--paper);
+}
+
+.svc-featured-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.svc-featured-list ul {
+  gap: 10px;
+}
+
+.svc-featured-list li {
+  font-size: 18px;
+  line-height: 1.45;
+  color: #d9d7d2;
+}
+
+.svc-featured .svc-link {
+  color: var(--paper);
+}
+
+.svc-build-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--gap-cards);
+}
+
+.svc-build-card {
+  background: var(--white);
+  border-radius: var(--r-card);
+  padding: 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.svc-build-card ul {
+  gap: 6px;
+  flex: 1;
+}
+
+.svc-build-card li {
+  font-size: 16px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+/* 5. Scope questions + "cut" card */
+.svc-scope {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: var(--gap-cols-lg);
+  align-items: stretch;
+}
+
+.svc-scope-left {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-stack);
+}
+
+.svc-questions {
+  margin-top: 8px !important;
+  border-bottom: 1px solid var(--line);
+}
+
+.svc-questions li {
+  display: flex;
+  gap: 24px;
+  align-items: baseline;
+  padding: 28px 0;
+  border-top: 1px solid var(--line);
+}
+
+.svc-questions-num {
+  flex: none;
+  font-family: var(--mono);
+  font-weight: 500;
+  font-size: 14px;
+  color: var(--accent);
+}
+
+.svc-questions-text {
+  font-size: 24px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+
+.svc-cut {
+  border-radius: var(--r-panel);
+  padding: 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--gap-stack);
+}
+
+.svc-cut-text {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.svc-page .svc-cut-text h3 {
+  font-size: 34px;
+  letter-spacing: -0.035em;
+  line-height: 1.05;
+}
+
+.svc-cut-text p {
+  font-size: 18px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.svc-cut-text .svc-btn {
+  margin-top: 8px;
+}
+
+/* 6. What you get */
+.svc-get {
+  background: var(--white);
+  border-radius: var(--r-card);
+  border: 1px solid rgba(14, 14, 14, 0.08);
+  box-shadow: 0 16px 40px rgba(20, 16, 12, 0.06);
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.svc-get > div {
+  padding: 44px 36px;
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+}
+
+.svc-get > div:not(:nth-child(3n)) {
+  border-right: 1px solid rgba(14, 14, 14, 0.12);
+}
+
+.svc-get > div:nth-child(-n + 3) {
+  border-bottom: 1px solid rgba(14, 14, 14, 0.12);
+}
+
+.svc-get .svc-tick {
+  margin-top: 2px;
+}
+
+.svc-get-text {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.svc-get dt {
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.svc-get dd {
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+/* 7. Why this is different */
+.svc-diff {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: var(--gap-cols-lg);
+  align-items: start;
+}
+
+.svc-brief {
+  border-radius: var(--r-panel);
+  padding: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+}
+
+.svc-rows {
+  border-bottom: 1px solid var(--line);
+}
+
+.svc-rows li {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 30px 0;
+  border-top: 1px solid var(--line);
+}
+
+.svc-page .svc-rows h3 {
+  font-size: 26px;
+  letter-spacing: -0.03em;
+}
+
+.svc-rows p {
+  font-size: 18px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+/* 8. Why founders choose */
+.svc-why {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: var(--gap-cols);
+  align-items: start;
+}
+
+.svc-why ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--gap-cards);
+}
+
+.svc-why li {
+  background: var(--white);
+  border-radius: var(--r-card-sm);
+  padding: 28px;
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  font-size: 20px;
+  line-height: 1.4;
+  font-weight: 500;
+}
+
+.svc-why .svc-tick {
+  margin-top: 3px;
+}
+
+/* 9. The question most skip */
+.svc-angle-intro {
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--on-dark-body);
+}
+
+.svc-angle {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 48px;
+}
+
+.svc-angle article {
+  border-top: 2px solid #3a3936;
+  padding-top: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.svc-page .svc-angle h3 {
+  font-size: 30px;
+  letter-spacing: -0.03em;
+  line-height: 1.12;
+  color: var(--paper);
+}
+
+.svc-angle p {
+  font-size: 17px;
+  line-height: 1.55;
+  color: var(--on-dark-body);
+}
+
+/* 10. How it works */
+.svc-heading-block {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.svc-steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.svc-steps li {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding-right: 36px;
+}
+
+.svc-step-marker {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.svc-step-num {
+  flex: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 15px;
+  font-weight: 600;
+  background: var(--ink);
+  color: var(--white);
+}
+
+.svc-steps li:first-child .svc-step-num {
+  background: var(--accent);
+  color: var(--ink);
+}
+
+.svc-step-marker::after {
+  content: "";
+  flex: 1;
+  height: 2px;
+  background: rgba(14, 14, 14, 0.18);
+}
+
+.svc-steps li:last-child .svc-step-marker::after {
+  display: none;
+}
+
+.svc-step-label {
+  font-family: var(--mono);
+  font-weight: 500;
+  font-size: 13px;
+  color: var(--muted-3);
+}
+
+.svc-page .svc-steps h3 {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.svc-steps p {
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+/* 11. At a glance */
+.svc-glance {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: var(--gap-cols-lg);
+  align-items: start;
+}
+
+.svc-glance-left {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-stack);
+}
+
+.svc-glance-left .svc-btn {
+  margin-top: 8px;
+}
+
+.svc-table {
+  background: var(--card);
+  border-radius: var(--r-card-lg);
+  padding: 16px 0;
+}
+
+.svc-table > div {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 24px;
+  padding: 26px 36px;
+}
+
+.svc-table > div + div {
+  border-top: 1px solid rgba(14, 14, 14, 0.1);
+}
+
+.svc-table dt {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.svc-table dd {
+  font-size: 18px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+/* 12. What happens after */
+.svc-after {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--gap-cards);
+}
+
+.svc-after > a {
+  text-decoration: none;
+  color: var(--ink);
+  background: var(--white);
+  border-radius: var(--r-card);
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-height: 300px;
+}
+
+.svc-page .svc-after h3 {
+  font-size: 30px;
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+}
+
+.svc-after p {
+  font-size: 18px;
+  line-height: 1.55;
+  color: var(--muted);
+  flex: 1;
+}
+
+/* 13. FAQ */
+.svc-faq {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  gap: var(--gap-cols);
+  align-items: start;
+}
+
+.svc-faq details {
+  border-top: 1px solid var(--line);
+}
+
+.svc-faq details:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.svc-faq summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  align-items: center;
+  padding: 26px 0;
+  font-size: 21px;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+.svc-faq summary::-webkit-details-marker {
+  display: none;
+}
+
+.svc-faq summary::after {
+  content: "+";
+  flex: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid rgba(14, 14, 14, 0.2);
+  display: grid;
+  place-items: center;
+  font-weight: 500;
+  font-size: 18px;
+  box-sizing: content-box; /* as rendered in the design: the 1px border sits outside the 32px */
+}
+
+.svc-faq details[open] summary::after {
+  content: "\2013";
+  background: var(--ink);
+  color: var(--white);
+  border-color: var(--ink);
+}
+
+.svc-faq details p {
+  padding: 0 72px 28px 0;
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+/* ---------- Below desktop: stack (not in the design; tokens reused) ---------- */
+
+@media (max-width: 1179px) {
+  .svc-hero {
+    padding: 86px 20px 120px;
+  }
+
+  .svc-hero-row {
+    flex-direction: column;
+    padding: 48px 0 0;
+    gap: 48px;
+  }
+
+  .svc-hero-text {
+    padding-top: 0;
+    width: 100%;
+  }
+
+  .svc-hero-img {
+    flex: none;
+    width: min(540px, 100%);
+  }
+
+  .svc-stats-outer {
+    padding: 0 20px;
+  }
+
+  .svc-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .svc-stats > div:nth-child(2) {
+    border-right: 0;
+  }
+
+  .svc-stats > div:nth-child(-n + 2) {
+    border-bottom: 1px solid rgba(14, 14, 14, 0.1);
+  }
+
+  .svc-split,
+  .svc-quick {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 24px;
+  }
+
+  .svc-build,
+  .svc-scope,
+  .svc-diff,
+  .svc-why,
+  .svc-glance,
+  .svc-faq {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+  }
+
+  .svc-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    border-bottom: 0;
+  }
+
+  .svc-strip > li,
+  .svc-strip > li:first-child {
+    padding: 28px 20px 28px 0;
+    border-left: 0;
+    border-bottom: 1px solid rgba(14, 14, 14, 0.16);
+  }
+
+  .svc-who,
+  .svc-angle,
+  .svc-after,
+  .svc-get {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .svc-get > div,
+  .svc-get > div:nth-child(-n + 3) {
+    border-right: 0;
+    border-bottom: 1px solid rgba(14, 14, 14, 0.12);
+  }
+
+  .svc-get > div:nth-child(odd) {
+    border-right: 1px solid rgba(14, 14, 14, 0.12);
+  }
+
+  .svc-get > div:nth-last-child(-n + 2) {
+    border-bottom: 0;
+  }
+
+  .svc-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 40px;
+  }
+
+  .svc-steps .svc-step-marker::after {
+    display: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .svc-wrap {
+    padding: 64px 20px;
+  }
+
+  .svc-col,
+  .svc-col--lg {
+    gap: 40px;
+  }
+
+  .svc-page h2,
+  .svc-page .svc-problem h2 {
+    font-size: 36px;
+    line-height: 1.08;
+  }
+
+  .svc-page .svc-hero h1 {
+    font-size: 36px;
+  }
+
+  .svc-hero-p,
+  .svc-quick p,
+  .svc-lead {
+    font-size: 17px;
+  }
+
+  .svc-stats > div {
+    padding: 24px 20px;
+  }
+
+  .svc-stats dt {
+    font-size: 24px;
+  }
+
+  .svc-quick {
+    padding: 28px 20px;
+  }
+
+  .svc-strip,
+  .svc-who,
+  .svc-angle,
+  .svc-after,
+  .svc-get,
+  .svc-why ul,
+  .svc-build-cards,
+  .svc-steps {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .svc-strip > li,
+  .svc-strip > li:first-child {
+    padding: 22px 0;
+  }
+
+  .svc-get > div,
+  .svc-get > div:nth-child(odd) {
+    border-right: 0;
+    border-bottom: 1px solid rgba(14, 14, 14, 0.12);
+    padding: 28px 24px;
+  }
+
+  .svc-get > div:last-child {
+    border-bottom: 0;
+  }
+
+  .svc-featured,
+  .svc-build-card,
+  .svc-who figure,
+  .svc-cut,
+  .svc-brief,
+  .svc-after > a {
+    padding: 28px;
+  }
+
+  .svc-page .svc-featured h3,
+  .svc-page .svc-cut-text h3 {
+    font-size: 30px;
+  }
+
+  .svc-questions-text {
+    font-size: 19px;
+  }
+
+  .svc-page .svc-rows h3,
+  .svc-page .svc-angle h3,
+  .svc-page .svc-after h3 {
+    font-size: 24px;
+  }
+
+  .svc-why li {
+    font-size: 18px;
+    padding: 22px;
+  }
+
+  .svc-table > div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 6px;
+    padding: 20px 24px;
+  }
+
+  .svc-after > a {
+    min-height: 0;
+  }
+
+  .svc-faq summary {
+    font-size: 18px;
+  }
+
+  .svc-faq details p {
+    padding: 0 0 24px;
+    font-size: 16px;
+  }
+
+  .svc-cut [aria-hidden="true"],
+  .svc-brief [aria-hidden="true"] {
+    max-width: 100%;
+    overflow: hidden;
+  }
+}
+
+/* ---------- Bar that follows the scroll (design board "MvpStickyBar") ---------- */
+
+.svc-bar {
+  position: fixed;
+  top: 20px;
+  left: 32px;
+  right: 32px;
+  z-index: 45; /* under the site header (50), so the phone menu covers it */
+  display: none;
+  pointer-events: none;
+}
+
+.svc-bar-pill {
+  max-width: var(--wrap-wide);
+  margin: 0 auto;
+  background: var(--white);
+  border: 1px solid rgba(14, 14, 14, 0.08);
+  border-radius: var(--r-pill);
+  box-shadow: 0 10px 30px rgba(20, 16, 12, 0.08);
+  padding: 8px 8px 8px 24px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  overflow: hidden;
+  transform: translateY(-140%);
+  opacity: 0;
+  transition: transform 0.35s ease, opacity 0.35s ease;
+}
+
+.svc-bar[data-shown] .svc-bar-pill {
+  transform: none;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.svc-bar-name {
+  text-decoration: none;
+  color: var(--ink);
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+
+.svc-bar-name img {
+  width: 32px;
+  height: 22px;
+  display: block;
+}
+
+.svc-bar-track {
+  flex: 1;
+  height: 4px;
+  border-radius: var(--r-pill);
+  background: rgba(14, 14, 14, 0.08);
+  position: relative;
+  overflow: hidden;
+}
+
+.svc-bar-line {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--r-pill);
+  background: var(--accent);
+  transform: scaleX(0);
+  transform-origin: left center;
+}
+
+.svc-bar-btn,
+.svc-bar-phone-btn {
+  font-weight: 600;
+  text-decoration: none;
+  background: var(--accent);
+  color: var(--ink);
+  border-radius: var(--r-pill);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.svc-bar-btn {
+  font-size: 15px;
+  padding: 0 22px;
+  min-height: 44px;
+  white-space: nowrap;
+}
+
+.svc-bar-phone {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 45; /* under the site header (50), so the phone menu covers it */
+  padding: 12px 14px 16px;
+  padding-bottom: max(16px, env(safe-area-inset-bottom));
+  background: rgba(255, 255, 255, 0.94);
+  border-top: 1px solid rgba(14, 14, 14, 0.08);
+  transform: translateY(110%);
+  transition: transform 0.35s ease;
+}
+
+.svc-bar-phone[data-shown] {
+  transform: none;
+}
+
+.svc-bar-phone-btn {
+  font-size: 16px;
+  min-height: 52px;
+  justify-content: center;
+  width: 100%;
+}
+
+@media (min-width: 1024px) {
+  .svc-bar {
+    display: block;
+  }
+
+  .svc-bar-phone {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .svc-bar-pill,
+  .svc-bar-phone {
+    transition: none;
+  }
+}
+
+/* ---------- 14. Contact form (rendered by FooterContact on the nine pages) ---------- */
+
+.svc-contact {
+  overflow: visible;
+}
+
+.svc-contact-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: var(--gap-cols-lg);
+  align-items: start;
+}
+
+.svc-contact-text {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.svc-contact-text p {
+  font-size: 19px;
+  line-height: 1.55;
+  color: var(--on-dark-body);
+}
+
+.svc-contact-panel {
+  background: var(--card);
+  border-radius: var(--r-panel);
+  padding: 48px;
+  color: var(--ink);
+}
+
+.svc-contact-panel form {
+  gap: 24px;
+}
+
+.svc-contact-panel label > span:first-child {
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.svc-contact-panel input,
+.svc-contact-panel textarea {
+  font-family: inherit;
+  font-size: 16px;
+  border-color: rgba(14, 14, 14, 0.16);
+  border-radius: var(--r-field);
+}
+
+.svc-contact-panel input {
+  min-height: 52px;
+}
+
+.svc-contact-panel textarea {
+  display: block;
+  min-height: 140px;
+  padding: 14px 16px;
+}
+
+@media (max-width: 1179px) {
+  .svc-contact-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+  }
+}
+
+@media (max-width: 767px) {
+  .svc-contact-panel {
+    padding: 24px;
+  }
+}

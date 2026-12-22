@@ -10,7 +10,7 @@ export type BlogCard = {
   id: number | string;
   slug: string;
   title: string;
-  excerpt?: string | null;
+  description?: string | null;
   cover?: { url?: string | null; alt?: string | null; width?: number | null; height?: number | null } | null;
   category?: BlogCategoryOption | null;
 };
@@ -37,7 +37,7 @@ export function BlogCards({ posts }: { posts: BlogCard[] }) {
           <div className="blog-card-body">
             {post.category ? <span className="blog-card-category">{post.category.name}</span> : null}
             <h2>{post.title}</h2>
-            {post.excerpt ? <p>{post.excerpt}</p> : null}
+            {post.description ? <p>{post.description}</p> : null}
             <span className="blog-card-more">
               Read article
               <ArrowRight className="h-3.5 w-3.5" />

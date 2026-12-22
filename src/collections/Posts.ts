@@ -42,8 +42,35 @@ export const Posts: CollectionConfig = {
       type: "textarea",
       admin: {
         description:
-          "Two or three sentences on what the post covers. Shown in the Summary box at the start of the post's second section (before its second main heading) and on the post's card on the blog page. Google uses it too when the Meta description is empty.",
+          "Two or three sentences on what the post covers. Shown in the Summary box at the start of the post's second section (before its second main heading). The post's card on the blog page uses it when the Card description is empty, and Google uses it when the Meta description is empty.",
       },
+    },
+    {
+      type: "collapsible",
+      label: "Blog card",
+      admin: {
+        description:
+          "The text on this post's card on the blog page. It does not change the post itself or what Google shows.",
+      },
+      fields: [
+        {
+          name: "cardTitle",
+          label: "Card title",
+          type: "text",
+          admin: {
+            description: "The heading on the card. Leave empty to use the post title.",
+          },
+        },
+        {
+          name: "cardDescription",
+          label: "Card description",
+          type: "textarea",
+          admin: {
+            description:
+              "The text under the card's heading. One or two short sentences work best. Leave empty to use the Summary.",
+          },
+        },
+      ],
     },
     {
       name: "keyTakeaways",

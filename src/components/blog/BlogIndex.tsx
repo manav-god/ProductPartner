@@ -19,6 +19,8 @@ type PostDoc = {
   slug: string;
   title: string;
   excerpt?: string | null;
+  cardTitle?: string | null;
+  cardDescription?: string | null;
   cover?: Cover | number | null;
   category?: { name?: string | null; slug?: string | null } | number | null;
 };
@@ -32,8 +34,9 @@ function toCard(post: PostDoc): BlogCard {
   return {
     id: post.id,
     slug: post.slug,
-    title: post.title,
-    excerpt: post.excerpt,
+    // The card's own text from the admin; the post title and Summary fill in when it is empty.
+    title: post.cardTitle?.trim() || post.title,
+    description: post.cardDescription?.trim() || post.excerpt?.trim() || null,
     cover: cover ? { url: cover.url, alt: cover.alt, width: cover.width, height: cover.height } : null,
     category,
   };

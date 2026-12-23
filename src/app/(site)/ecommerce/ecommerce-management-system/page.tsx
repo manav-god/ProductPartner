@@ -1,10 +1,8 @@
 import type { Metadata } from "next";
 import { withPageSeoOverride } from "@/lib/page-seo";
-import { EcommerceManagementPage } from "@/components/solutions/EcommerceManagementPage";
-import { JsonLd } from "@/components/seo/JsonLd";
+import { ConnectedLandingPage } from "@/components/pages/ConnectedLandingPage";
+import content from "@/content/pages/ecommerce-management-system.json";
 import { ecommerceManagementFaqs } from "@/lib/faq-catalog";
-import { resolvePageFaqs } from "@/lib/resolve-faqs";
-import { faqPageGraph } from "@/lib/schema";
 
 const title = "Custom Ecommerce Management System for Growing Businesses | Product Partner";
 const description =
@@ -18,16 +16,8 @@ const baseMetadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
-export default async function Page() {
-  const faqs = await resolvePageFaqs("/ecommerce/ecommerce-management-system", ecommerceManagementFaqs);
-  const schema = faqPageGraph("/ecommerce/ecommerce-management-system", faqs);
-
-  return (
-    <>
-      {schema ? <JsonLd data={schema} /> : null}
-      <EcommerceManagementPage faqs={faqs} />
-    </>
-  );
+export default function Page() {
+  return <ConnectedLandingPage content={content} path="/ecommerce/ecommerce-management-system" faqs={ecommerceManagementFaqs} />;
 }
 
 export async function generateMetadata(): Promise<Metadata> {

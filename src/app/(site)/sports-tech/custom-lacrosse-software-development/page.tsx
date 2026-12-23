@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { withPageSeoOverride } from "@/lib/page-seo";
-import { ConnectedIndustryPage } from "@/components/industries/ConnectedIndustryPage";
+import { ConnectedLandingPage } from "@/components/pages/ConnectedLandingPage";
+import content from "@/content/pages/custom-lacrosse-software-development.json";
 import { lacrosseSoftwareDevelopment } from "@/lib/industries/lacrosse-software-development";
 
 const baseMetadata: Metadata = {
@@ -13,7 +14,7 @@ const baseMetadata: Metadata = {
 export const revalidate = 60;
 
 export default function CustomLacrosseSoftwareDevelopmentPage() {
-  return <ConnectedIndustryPage page={lacrosseSoftwareDevelopment} path="/sports-tech/custom-lacrosse-software-development" />;
+  return <ConnectedLandingPage content={content} path="/sports-tech/custom-lacrosse-software-development" faqs={lacrosseSoftwareDevelopment.faqs.items} />;
 }
 
 export async function generateMetadata(): Promise<Metadata> {

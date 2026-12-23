@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { withPageSeoOverride } from "@/lib/page-seo";
-import { ConnectedIndustryPage } from "@/components/industries/ConnectedIndustryPage";
+import { ConnectedLandingPage } from "@/components/pages/ConnectedLandingPage";
+import content from "@/content/pages/mental-health-app-development.json";
 import { mentalHealthApp } from "@/lib/industries/mental-health-app";
 
 const baseMetadata: Metadata = {
@@ -13,7 +14,7 @@ const baseMetadata: Metadata = {
 export const revalidate = 60;
 
 export default function MentalHealthAppPage() {
-  return <ConnectedIndustryPage page={mentalHealthApp} path="/healthcare-technology/mental-health-app-development" />;
+  return <ConnectedLandingPage content={content} path="/healthcare-technology/mental-health-app-development" faqs={mentalHealthApp.faqs.items} />;
 }
 
 export async function generateMetadata(): Promise<Metadata> {

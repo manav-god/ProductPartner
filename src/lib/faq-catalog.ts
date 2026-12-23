@@ -44,7 +44,7 @@ const serviceFaqs = {
     },
     {
       question: "How long does an MVP take?",
-      answer: "A focused MVP is usually a few months. The scope sets the timeline.",
+      answer: "A focused MVP usually takes 3 to 4 weeks. The scope sets the timeline.",
     },
     {
       question: "What do you build with?",

@@ -1,0 +1,466 @@
+{
+  "path": "/logistics-transportation-technology/transportation-management-system-development",
+  "template": "sub",
+  "hero": {
+    "eyebrow": "Every Shipment Needs a Plan. Every Carrier Needs Coordination.",
+    "title": [
+      "Transportation Management System Development",
+      "for Smarter Freight Operations"
+    ],
+    "paras": [
+      "Develop a custom Transportation Management System (TMS) that brings freight planning, carrier management, dispatch, shipment tracking, and transportation reporting into one connected platform.",
+      "Product Partner builds transportation management software around your freight workflows, business rules, and integration requirements."
+    ],
+    "button": "Book a TMS Discovery Call",
+    "image": {
+      "src": "/images/pages/transportation-management-system-development-hero.webp",
+      "alt": "Software for shipments, carriers and freight visibility."
+    }
+  },
+  "chips": {
+    "label": "Transportation management",
+    "caption": "Software for shipments, carriers and freight visibility.",
+    "items": [
+      "Freight planning",
+      "Carrier management",
+      "Shipment tracking",
+      "Transportation analytics"
+    ]
+  },
+  "sections": [
+    {
+      "tone": "grey",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "How Much Time Does Your Team Spend Coordinating Freight Instead of Managing It?",
+          "paras": [
+            {
+              "text": "A shipment needs to move. Someone has to select a carrier, compare rates, plan the load, arrange dispatch, track its progress, and follow up when something changes.",
+              "lead": true
+            },
+            {
+              "text": "Now multiply that across hundreds of shipments, different carriers, and multiple transportation modes."
+            },
+            {
+              "text": "If these activities rely on separate tools and manual updates, your team can spend more time coordinating information than making transportation decisions."
+            },
+            {
+              "text": "A custom TMS can bring those workflows together."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Freight planning and load management",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Organize transportation orders, shipment consolidation, load assignments, and scheduling."
+                }
+              ]
+            },
+            {
+              "title": "Carrier selection and rate management",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Manage carrier profiles, rates, tendering, and transportation agreements."
+                }
+              ]
+            },
+            {
+              "title": "Shipment execution and visibility",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Track milestones, carrier updates, delivery information, and operational exceptions."
+                }
+              ]
+            },
+            {
+              "title": "Freight auditing and reporting",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Bring transportation costs, freight invoices, payment workflows, and carrier performance into clearer view."
+                }
+              ]
+            },
+            {
+              "title": "Connected transportation systems",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Support integrations with ERP, WMS, EDI networks, GPS providers, and carrier APIs."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Whether you're a shipper, freight broker, carrier, or 3PL provider, your transportation management software should reflect how your freight actually moves."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "What is transportation management system development?",
+          "align": "start",
+          "paras": [
+            {
+              "text": "Transportation management system development involves building digital platforms that help businesses plan, execute, monitor and optimize the movement of goods.",
+              "lead": true,
+              "arrow": true
+            },
+            {
+              "text": "A Transportation Management System (TMS) can connect transportation activities such as order intake, shipment planning, carrier selection, freight tendering, dispatch, shipment tracking, freight auditing and payment.",
+              "arrow": true
+            },
+            {
+              "text": "Depending on the business model, a TMS may support road, rail, air, ocean or multimodal transportation. It can also integrate with ERP, WMS, fleet tracking, carrier networks and customer portals.",
+              "arrow": true
+            },
+            {
+              "text": "For shippers, a TMS helps coordinate inbound and outbound freight. For freight brokers and 3PL providers, it can support load management, carrier coordination, customer communication and freight operations.",
+              "arrow": true
+            },
+            {
+              "text": "The objective is to bring transportation workflows into a connected system, improve visibility and give teams better control over freight decisions.",
+              "arrow": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our transportation management software development services",
+          "paras": [
+            {
+              "text": "We develop custom TMS applications around business requirements, transportation workflows and integration needs.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Custom Transportation Management System Development",
+              "graphic": "g02",
+              "parts": [
+                {
+                  "p": "Build tailored TMS platforms to manage transportation orders, shipments, users, business rules and operational workflows."
+                }
+              ]
+            },
+            {
+              "title": "Freight Planning and Route Optimization Software",
+              "graphic": "g01",
+              "parts": [
+                {
+                  "p": "Develop tools for load planning, shipment consolidation, route selection, capacity planning and transportation scheduling."
+                }
+              ]
+            },
+            {
+              "title": "Carrier and Freight Management Software",
+              "graphic": "g04",
+              "parts": [
+                {
+                  "p": "Build applications for carrier onboarding, rate management, carrier selection, freight tendering, load assignment and partner coordination."
+                }
+              ]
+            },
+            {
+              "title": "Shipment Tracking and Transportation Visibility",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "Develop shipment tracking platforms with status updates, milestone monitoring, estimated delivery information, exception management and customer notifications."
+                }
+              ]
+            },
+            {
+              "title": "Transportation Workflow Automation and Integrations",
+              "graphic": "g08",
+              "parts": [
+                {
+                  "p": "Connect TMS platforms with ERP, WMS, EDI networks, GPS providers, carrier APIs and other logistics systems."
+                }
+              ]
+            },
+            {
+              "title": "Transportation Analytics and Reporting Software",
+              "graphic": "g05",
+              "parts": [
+                {
+                  "p": "Build dashboards to monitor freight costs, carrier performance, delivery timelines, shipment volumes, transportation utilization and operational trends."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Types of transportation management applications we develop",
+          "paras": [
+            {
+              "text": "Different transportation businesses require different software capabilities.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Shipper TMS platforms",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Manage inbound and outbound freight, carrier selection, shipment planning and transportation costs."
+                }
+              ]
+            },
+            {
+              "title": "Freight broker TMS software",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Support load creation, carrier sourcing, rate management, dispatch, customer updates and freight settlements."
+                }
+              ]
+            },
+            {
+              "title": "3PL transportation platforms",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Coordinate shipments, customer accounts, carrier networks, billing and multi-client operations."
+                }
+              ]
+            },
+            {
+              "title": "Carrier management systems",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Manage transportation orders, fleet assignments, driver coordination and delivery execution."
+                }
+              ]
+            },
+            {
+              "title": "Multimodal transportation platforms",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Coordinate road, rail, air and ocean freight activities through connected workflows."
+                }
+              ]
+            },
+            {
+              "title": "Transportation visibility platforms",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Consolidate shipment events, tracking updates, delivery milestones and exception alerts."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "eyebrow": "How it works",
+          "title": "Our development process",
+          "paras": [
+            {
+              "text": "We follow a structured approach to building transportation technology products.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Workshop",
+              "body": [
+                "Understand your transportation model, users, operational challenges and product requirements."
+              ]
+            },
+            {
+              "title": "Scope",
+              "body": [
+                "Define features, integrations, technical architecture and development milestones."
+              ]
+            },
+            {
+              "title": "Build",
+              "body": [
+                "Develop in short cycles, with every module reviewed before it ships."
+              ]
+            },
+            {
+              "title": "Launch",
+              "body": [
+                "Deploy the application, complete the code and account handover, and support the next stage of development."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "eyebrow": "Why choose Product Partner",
+          "title": "A TMS Should Help Your Team Make Better Freight Decisions, Not Add More Administration.",
+          "paras": [
+            {
+              "text": "Transportation management software sits between orders, carriers, shipments, and financial workflows. Product Partner considers these relationships when developing custom TMS platforms.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 2,
+          "items": [
+            {
+              "title": "We Understand Different Transportation Models",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Inbound freight, outbound distribution, full truckload, less-than-truckload, and multimodal transportation all bring different requirements. We consider your operating model when defining the TMS functionality."
+                }
+              ]
+            },
+            {
+              "title": "Carrier Management Is More Than a Contact List",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Carrier onboarding, rate agreements, capacity, tendering, load assignments, and performance records need to work together. We consider these commercial and operational relationships."
+                }
+              ]
+            },
+            {
+              "title": "Planning Logic That Reflects Real Constraints",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Shipment consolidation, vehicle capacity, service requirements, delivery windows, and transportation costs can influence planning decisions. We consider these constraints when shaping TMS workflows."
+                }
+              ]
+            },
+            {
+              "title": "Built Around Your Existing Transportation Ecosystem",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "We plan for relevant ERP, WMS, EDI, GPS, carrier, and customer portal integrations, based on supported interfaces and available data."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "lead": "Let's Build a TMS Around the Way You Move Freight.",
+          "button": "Plan My TMS Platform"
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "How much does transportation management system development cost?",
+          "paras": [
+            {
+              "text": "The cost of transportation management system development depends on platform complexity, transportation modes, user roles, integrations and automation requirements.",
+              "lead": true,
+              "arrow": true
+            },
+            {
+              "text": "A basic freight coordination application has a different scope from an enterprise TMS with carrier connectivity, automated planning, shipment visibility, freight auditing and multimodal operations.",
+              "arrow": true
+            },
+            {
+              "text": "Key cost factors include:"
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "Transportation order and shipment management."
+            ],
+            [
+              "Freight rates, carrier selection and tendering workflows."
+            ],
+            [
+              "Route planning, load optimization and scheduling."
+            ],
+            [
+              "GPS, EDI, ERP, WMS and carrier API integrations."
+            ],
+            [
+              "Shipment tracking, customer portals and notifications."
+            ],
+            [
+              "Analytics, security, data migration and deployment."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "A clearly defined scope helps establish a realistic budget, development timeline and product roadmap.",
+              "arrow": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "faqTitle": "Frequently Asked Questions"
+}

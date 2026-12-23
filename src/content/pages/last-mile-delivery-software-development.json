@@ -1,0 +1,471 @@
+{
+  "path": "/logistics-transportation-technology/last-mile-delivery-software-development",
+  "template": "sub",
+  "hero": {
+    "eyebrow": "The Final Delivery Is Where the Customer Experience Happens.",
+    "title": [
+      "Last-Mile Delivery Software Development",
+      "for Smarter Delivery Operations"
+    ],
+    "paras": [
+      "Coordinate dispatch, drivers, delivery routes, customer notifications, and proof of delivery through custom last-mile delivery software.",
+      "Product Partner develops delivery management platforms, dispatcher dashboards, and driver applications designed around your delivery model and customer experience."
+    ],
+    "button": "Book a Delivery Software Discovery Call",
+    "image": {
+      "src": "/images/pages/last-mile-delivery-software-development-hero.webp",
+      "alt": "Software for drivers, routes and customer delivery visibility."
+    }
+  },
+  "chips": {
+    "label": "Last-mile delivery",
+    "caption": "Software for drivers, routes and customer delivery visibility.",
+    "items": [
+      "Dispatch",
+      "Route optimization",
+      "Driver applications",
+      "Delivery tracking"
+    ]
+  },
+  "sections": [
+    {
+      "tone": "grey",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "The Order Has Left the Warehouse. Now Comes the Hardest Part.",
+          "paras": [
+            {
+              "text": "A driver is running late. A customer wants an updated arrival time. Another delivery needs to be reassigned. A recipient isn't available, and your dispatcher needs to know what happens next.",
+              "lead": true
+            },
+            {
+              "text": "For courier companies, retailers, distributors, and delivery businesses, the final delivery stage can involve dozens of small decisions throughout the day."
+            },
+            {
+              "text": "When those decisions happen across disconnected tools, coordinating deliveries becomes harder than it needs to be."
+            },
+            {
+              "text": "Your last-mile delivery software should connect dispatchers, drivers, and customers."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Dispatch without the confusion",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Assign orders, allocate drivers, manage delivery priorities, and update tasks."
+                }
+              ]
+            },
+            {
+              "title": "Routes that reflect delivery requirements",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Support multi-stop routing, time windows, vehicle capacity, and delivery scheduling."
+                }
+              ]
+            },
+            {
+              "title": "Drivers with the right information",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Provide mobile access to assigned deliveries, navigation details, customer instructions, and status updates."
+                }
+              ]
+            },
+            {
+              "title": "Customers who know what's happening",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Support tracking pages, estimated arrival times, notifications, and delivery rescheduling."
+                }
+              ]
+            },
+            {
+              "title": "Clear delivery confirmation",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Capture proof of delivery through photos, signatures, barcode scans, and delivery notes."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Whether you're handling parcel deliveries, grocery orders, retail fulfilment, or B2B distribution, the right platform should make the final delivery stage easier to coordinate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "What is last-mile delivery software development?",
+          "align": "start",
+          "paras": [
+            {
+              "text": "Last-mile delivery software development involves building digital platforms that help businesses manage the final stage of delivering goods from a distribution center, warehouse, store or local hub to the customer.",
+              "lead": true,
+              "arrow": true
+            },
+            {
+              "text": "A last-mile delivery platform can connect order allocation, route planning, driver assignment, dispatch, GPS tracking, customer notifications, delivery confirmation and exception management.",
+              "arrow": true
+            },
+            {
+              "text": "Depending on the operating model, it may include a dispatcher dashboard, driver mobile application, customer tracking portal and integrations with e-commerce, order management, warehouse and transportation systems.",
+              "arrow": true
+            },
+            {
+              "text": "For retailers, it helps coordinate store-to-door deliveries. For courier companies, it supports multi-stop routes and delivery execution. For distributors, it can manage scheduled deliveries, proof of delivery and customer communication.",
+              "arrow": true
+            },
+            {
+              "text": "The objective is to improve delivery visibility, coordinate resources and make the final delivery experience easier to manage.",
+              "arrow": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our last-mile delivery software development services",
+          "paras": [
+            {
+              "text": "We develop custom delivery applications around business requirements, delivery models and operational workflows.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Custom Last-Mile Delivery Software",
+              "graphic": "g02",
+              "parts": [
+                {
+                  "p": "Build centralized platforms to manage delivery orders, dispatch operations, drivers, customers, delivery status and business workflows."
+                }
+              ]
+            },
+            {
+              "title": "Route Optimization and Delivery Planning Software",
+              "graphic": "g01",
+              "parts": [
+                {
+                  "p": "Develop tools for multi-stop route planning, delivery scheduling, time-window management, route adjustments and driver allocation based on operational constraints."
+                }
+              ]
+            },
+            {
+              "title": "Driver and Dispatch Management Applications",
+              "graphic": "g04",
+              "parts": [
+                {
+                  "p": "Build dispatcher dashboards and driver mobile applications for task assignments, navigation, delivery instructions, status updates and communication."
+                }
+              ]
+            },
+            {
+              "title": "Real-Time Delivery Tracking Software",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "Develop tracking platforms with GPS visibility, estimated arrival times, delivery milestones, customer notifications and exception alerts."
+                }
+              ]
+            },
+            {
+              "title": "Proof of Delivery and Customer Experience Platforms",
+              "graphic": "g08",
+              "parts": [
+                {
+                  "p": "Build digital proof-of-delivery workflows using photos, signatures, barcode scans, delivery notes and recipient confirmation. Develop customer portals for tracking and rescheduling."
+                }
+              ]
+            },
+            {
+              "title": "Delivery Analytics and System Integrations",
+              "graphic": "g05",
+              "parts": [
+                {
+                  "p": "Connect delivery platforms with OMS, WMS, TMS, e-commerce, GPS and carrier APIs. Develop dashboards to monitor delivery performance, route efficiency, failed attempts and driver utilization."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Types of last-mile delivery applications we develop",
+          "paras": [
+            {
+              "text": "Different delivery businesses require different software capabilities.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Courier and parcel delivery platforms",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Manage delivery orders, driver assignments, multi-stop routes, tracking and proof of delivery."
+                }
+              ]
+            },
+            {
+              "title": "E-commerce delivery applications",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Connect online orders with fulfillment, dispatch, customer tracking and delivery notifications."
+                }
+              ]
+            },
+            {
+              "title": "Retail and grocery delivery software",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Support scheduled and on-demand deliveries, time windows, substitutions and customer communication."
+                }
+              ]
+            },
+            {
+              "title": "Furniture and appliance delivery platforms",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Manage appointment scheduling, vehicle capacity, delivery instructions, installation services and delivery confirmation."
+                }
+              ]
+            },
+            {
+              "title": "B2B distribution delivery systems",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Coordinate recurring routes, customer locations, delivery documents and business-to-business handoffs."
+                }
+              ]
+            },
+            {
+              "title": "Multi-carrier delivery management platforms",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Coordinate company-owned fleets, contracted drivers and third-party delivery partners through shared operational workflows."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "eyebrow": "How it works",
+          "title": "Our development process",
+          "paras": [
+            {
+              "text": "We follow a structured approach to building delivery technology products.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Workshop",
+              "body": [
+                "Understand your delivery model, users, operational challenges and product requirements."
+              ]
+            },
+            {
+              "title": "Scope",
+              "body": [
+                "Define features, integrations, technical architecture and development milestones."
+              ]
+            },
+            {
+              "title": "Build",
+              "body": [
+                "Develop in short cycles, with every module reviewed before it ships."
+              ]
+            },
+            {
+              "title": "Launch",
+              "body": [
+                "Deploy the application, complete the code and account handover, and support the next stage of development."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "eyebrow": "Why choose Product Partner",
+          "title": "Last-Mile Delivery Is a Live Operation. Your Software Needs to Keep Up With It.",
+          "paras": [
+            {
+              "text": "Last-mile delivery is different from planning a shipment several days in advance. Routes change, drivers encounter exceptions, customers need updates, and dispatchers have to respond while deliveries are already in progress.",
+              "lead": true,
+              "arrow": true
+            },
+            {
+              "text": "Product Partner considers these real-time operational needs when developing last-mile delivery platforms.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 2,
+          "items": [
+            {
+              "title": "Dispatcher and Driver Experiences Need to Work Together",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "We consider how dispatch teams assign jobs, monitor progress, communicate changes, and handle exceptions while drivers use mobile applications to complete their deliveries."
+                }
+              ]
+            },
+            {
+              "title": "Delivery Exceptions Deserve Their Own Workflows",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Failed attempts, unavailable recipients, address issues, cancellations, and rescheduling all need clear handling. We consider these scenarios rather than designing only for successful deliveries."
+                }
+              ]
+            },
+            {
+              "title": "Customer Visibility Is Part of the Product",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Tracking pages, ETA updates, delivery notifications, and proof-of-delivery records can shape the customer experience. We consider how these features connect with the operational platform."
+                }
+              ]
+            },
+            {
+              "title": "Built for Different Delivery Models",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Courier services, ecommerce retailers, grocery delivery businesses, furniture distributors, and multi-carrier operators have different requirements. We consider your delivery model before shaping the application."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "lead": "Let's Make the Last Mile Easier to Manage.",
+          "button": "Plan My Delivery Platform"
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "How much does last-mile delivery software development cost?",
+          "paras": [
+            {
+              "text": "The cost of last-mile delivery software development depends on the number of users, delivery volume, routing complexity, tracking requirements and integrations.",
+              "lead": true,
+              "arrow": true
+            },
+            {
+              "text": "A basic driver dispatch application has a different development scope from a multi-carrier delivery platform with dynamic route optimization, customer portals, live GPS tracking and automated proof of delivery.",
+              "arrow": true
+            },
+            {
+              "text": "Key cost factors include:"
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "Order allocation and dispatch workflows."
+            ],
+            [
+              "Route planning and delivery scheduling."
+            ],
+            [
+              "Driver mobile applications and GPS tracking."
+            ],
+            [
+              "Customer notifications, live tracking and delivery confirmation."
+            ],
+            [
+              "Carrier, OMS, WMS and e-commerce integrations."
+            ],
+            [
+              "Analytics, security, data migration and deployment."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "A clearly defined scope helps establish a realistic development budget, timeline and product roadmap.",
+              "arrow": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "faqTitle": "Frequently Asked Questions"
+}

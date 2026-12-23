@@ -1,0 +1,462 @@
+{
+  "path": "/healthcare-technology/patient-engagement-software-development",
+  "template": "sub",
+  "hero": {
+    "eyebrow": "The Patient Experience Doesn't End at the Appointment.",
+    "title": [
+      "Patient Engagement Software Development",
+      "for Connected Healthcare Experiences"
+    ],
+    "paras": [
+      "Build patient engagement software that makes it easier for people to connect with healthcare providers, access relevant information, and stay involved in their care journey.",
+      "Product Partner develops custom patient portals, healthcare mobile apps, appointment management systems, and secure communication platforms around the needs of patients and care teams."
+    ],
+    "button": "Book a Patient Engagement Discovery Call",
+    "image": {
+      "src": "/images/pages/patient-engagement-software-development-hero.webp",
+      "alt": "Digital experiences that connect patients with their healthcare providers."
+    }
+  },
+  "chips": {
+    "label": "Patient engagement",
+    "caption": "Digital experiences that connect patients with their healthcare providers.",
+    "items": [
+      "Patient portals",
+      "Mobile applications",
+      "Appointment management",
+      "Secure communication"
+    ]
+  },
+  "sections": [
+    {
+      "tone": "grey",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "How Easy Is It for Patients to Stay Connected With Your Healthcare Team?",
+          "paras": [
+            {
+              "text": "Think about the patient journey. Someone needs to book an appointment, complete an intake form, receive a reminder, access information, ask a question, and follow up after a visit.",
+              "lead": true
+            },
+            {
+              "text": "If every interaction requires a separate phone call or disconnected system, the experience can become frustrating for patients and administrative teams alike."
+            },
+            {
+              "text": "Patient engagement software can bring these touchpoints into a more connected experience."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Appointments without unnecessary back-and-forth",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Support scheduling, rescheduling, reminders, and appointment information."
+                }
+              ]
+            },
+            {
+              "title": "A clearer place for patient information",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Provide access to relevant records, forms, instructions, and health information through patient portals."
+                }
+              ]
+            },
+            {
+              "title": "Communication that continues beyond the visit",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Support secure messaging, notifications, follow-ups, and patient education."
+                }
+              ]
+            },
+            {
+              "title": "Digital experiences that work across devices",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Build patient engagement web platforms and mobile applications around different user needs."
+                }
+              ]
+            },
+            {
+              "title": "Better visibility into engagement",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Provide reporting on platform usage, communication activity, and patient interaction patterns."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "The aim is to make healthcare interactions easier to navigate while giving care teams a more organised way to manage patient communication."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "What is patient engagement software development?",
+          "align": "start",
+          "paras": [
+            {
+              "text": "Patient engagement software development involves building digital platforms that help patients interact with healthcare providers, access health information and participate in their care journey.",
+              "lead": true,
+              "arrow": true
+            },
+            {
+              "text": "These applications can support appointment scheduling, digital registration, secure messaging, patient education, care reminders, payments and post-visit follow-ups.",
+              "arrow": true
+            },
+            {
+              "text": "A patient engagement platform may operate as a standalone application or integrate with an Electronic Health Record (EHR) or practice management system to connect patient-facing experiences with healthcare operations.",
+              "arrow": true
+            },
+            {
+              "text": "The goal is to make healthcare interactions more accessible, convenient and coordinated for both patients and providers.",
+              "arrow": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our patient engagement software development services",
+          "paras": [
+            {
+              "text": "We build custom healthcare applications around patient needs, organizational workflows and integration requirements.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Custom Patient Engagement Software",
+              "graphic": "g02",
+              "parts": [
+                {
+                  "p": "Develop web-based platforms that bring patient communication, access and engagement features together in one place."
+                }
+              ]
+            },
+            {
+              "title": "Patient Portal Development",
+              "graphic": "g01",
+              "parts": [
+                {
+                  "p": "Build secure patient portals that allow users to access relevant health information, manage appointments and interact with healthcare providers."
+                }
+              ]
+            },
+            {
+              "title": "Patient Engagement Mobile App Development",
+              "graphic": "g04",
+              "parts": [
+                {
+                  "p": "Create mobile applications for appointment management, health information access, notifications and ongoing patient interactions."
+                }
+              ]
+            },
+            {
+              "title": "Patient Communication and Messaging Platforms",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "Develop secure communication tools for appointment reminders, follow-ups, patient notifications and two-way messaging."
+                }
+              ]
+            },
+            {
+              "title": "Healthcare System and EHR Integration",
+              "graphic": "g08",
+              "parts": [
+                {
+                  "p": "Connect patient engagement platforms with EHRs, practice management systems and healthcare APIs using suitable interoperability standards such as HL7 FHIR."
+                }
+              ]
+            },
+            {
+              "title": "Patient Data and Engagement Analytics",
+              "graphic": "g05",
+              "parts": [
+                {
+                  "p": "Build dashboards and reporting tools to help healthcare organizations understand platform adoption, communication activity and patient engagement patterns."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Types of patient engagement applications we develop",
+          "paras": [
+            {
+              "text": "Depending on the organization’s requirements, patient engagement software can include:",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Patient portal applications",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Give patients digital access to appointments, health information and selected services."
+                }
+              ]
+            },
+            {
+              "title": "Appointment scheduling platforms",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Support online booking, cancellations, rescheduling and appointment reminders."
+                }
+              ]
+            },
+            {
+              "title": "Patient communication apps",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Enable secure messaging, notifications and follow-up communication."
+                }
+              ]
+            },
+            {
+              "title": "Digital patient intake systems",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Allow patients to complete registration, consent and health history forms online."
+                }
+              ]
+            },
+            {
+              "title": "Patient education platforms",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Deliver relevant educational resources and care instructions."
+                }
+              ]
+            },
+            {
+              "title": "Chronic care engagement applications",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Support ongoing communication, care reminders and patient-reported information for chronic care programs."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "eyebrow": "How it works",
+          "title": "Our development process",
+          "paras": [
+            {
+              "text": "We follow a structured approach to building digital healthcare products.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Workshop",
+              "body": [
+                "Understand the product idea, intended users, patient journey and business requirements."
+              ]
+            },
+            {
+              "title": "Scope",
+              "body": [
+                "Define features, integrations, technical architecture and development milestones."
+              ]
+            },
+            {
+              "title": "Build",
+              "body": [
+                "Develop in short cycles, reviewing each module before it ships."
+              ]
+            },
+            {
+              "title": "Launch",
+              "body": [
+                "Deploy the product, complete the code and account handover, and support the next stage of development."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "eyebrow": "Why choose Product Partner",
+          "title": "A Good Patient App Should Feel Simple for Patients and Practical for Care Teams.",
+          "paras": [
+            {
+              "text": "Patients want clear information and convenient access. Healthcare providers need communication tools that fit their workflows. Product Partner considers both sides when developing patient engagement software.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 2,
+          "items": [
+            {
+              "title": "We Design Around the Complete Patient Journey",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "From registration and appointment booking to reminders, digital forms, follow-ups, and patient education, we consider how each interaction connects rather than treating every feature as a separate tool."
+                }
+              ]
+            },
+            {
+              "title": "Patient Portals That Connect With Healthcare Operations",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "A patient-facing application often needs to exchange relevant information with EHR and practice management systems. We consider FHIR APIs, available interfaces, and the data workflows required to support that experience."
+                }
+              ]
+            },
+            {
+              "title": "Different Patients Need Different Experiences",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Accessibility, clear navigation, mobile usability, and straightforward interactions all matter. We consider the intended patient audience and the needs of the care team when shaping the product."
+                }
+              ]
+            },
+            {
+              "title": "Communication Features With Appropriate Privacy Considerations",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Secure messaging, account permissions, notifications, and patient information access need to be considered within the application's data and privacy requirements."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "Let's Make the Patient Journey More Connected.",
+          "paras": [
+            "Planning a patient portal, healthcare mobile app, or custom patient engagement platform? Let's discuss the experience you want to create."
+          ],
+          "button": "Shape My Patient Experience Platform"
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "How much does patient engagement software development cost?",
+          "paras": [
+            {
+              "text": "The cost of patient engagement software development depends on the number of features, user roles, integrations and technical requirements.",
+              "lead": true,
+              "arrow": true
+            },
+            {
+              "text": "A focused appointment and messaging application will have a different scope from an enterprise patient engagement platform with patient portals, EHR integration, analytics and multiple communication channels.",
+              "arrow": true
+            },
+            {
+              "text": "Key cost factors include:"
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "Web and mobile application requirements."
+            ],
+            [
+              "Appointment scheduling and patient portal functionality."
+            ],
+            [
+              "EHR, FHIR and third-party API integrations."
+            ],
+            [
+              "Secure messaging, notifications and user permissions."
+            ],
+            [
+              "Data storage, privacy and security requirements."
+            ],
+            [
+              "Analytics, reporting and administrative dashboards."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "A clearly defined scope helps establish a realistic development budget and delivery timeline.",
+              "arrow": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "faqTitle": "Frequently Asked Questions"
+}

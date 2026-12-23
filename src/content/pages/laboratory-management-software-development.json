@@ -1,0 +1,466 @@
+{
+  "path": "/healthcare-technology/laboratory-management-software-development",
+  "template": "sub",
+  "hero": {
+    "eyebrow": "Every Sample Has a Journey. Keep Every Step Connected.",
+    "title": [
+      "Laboratory Management Software Development",
+      "for Diagnostic and Research Laboratories"
+    ],
+    "paras": [
+      "Manage sample tracking, test workflows, laboratory data, results, and reporting through custom laboratory management software.",
+      "Product Partner develops tailored LIMS, LIS, and laboratory applications that help diagnostic centres, clinical laboratories, research facilities, and testing organisations coordinate their operations."
+    ],
+    "button": "Book a Laboratory Software Discovery Call",
+    "image": {
+      "src": "/images/pages/laboratory-management-software-development-hero.webp",
+      "alt": "Software for samples, testing processes and laboratory data."
+    }
+  },
+  "chips": {
+    "label": "Laboratory management",
+    "caption": "Software for samples, testing processes and laboratory data.",
+    "items": [
+      "Sample workflows",
+      "LIMS platforms",
+      "Clinical laboratory apps",
+      "Research tools"
+    ]
+  },
+  "sections": [
+    {
+      "tone": "grey",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "From Sample Collection to Final Results, How Much of Your Lab Workflow Is Still Manual?",
+          "paras": [
+            {
+              "text": "A sample arrives. It needs to be registered, labelled, assigned for testing, processed, reviewed, and reported. Along the way, staff need to track its status, manage equipment, record results, and maintain the relevant documentation.",
+              "lead": true
+            },
+            {
+              "text": "When these activities depend on separate spreadsheets, manual updates, and disconnected systems, it becomes harder to maintain visibility across the sample lifecycle."
+            },
+            {
+              "text": "Laboratory management software can help bring these steps into a more organised digital workflow."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Sample registration and tracking",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Manage accessioning, barcode identification, sample assignment, and status tracking."
+                }
+              ]
+            },
+            {
+              "title": "Testing and result workflows",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Organise test requests, work allocation, result entry, review, approval, and reporting."
+                }
+              ]
+            },
+            {
+              "title": "Instrument and system connectivity",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Consider integrations with laboratory analysers, diagnostic equipment, middleware, and connected healthcare platforms."
+                }
+              ]
+            },
+            {
+              "title": "Quality and documentation workflows",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Support quality control records, audit trails, electronic documentation, and relevant approval processes."
+                }
+              ]
+            },
+            {
+              "title": "Laboratory operations and reporting",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Manage inventory, equipment, workload visibility, and operational reports."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Whether you're operating a diagnostic laboratory or building a specialised LIMS product, the software should reflect how samples and information move through your facility."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "What is laboratory management software development?",
+          "align": "start",
+          "paras": [
+            {
+              "text": "Laboratory management software development involves building digital systems that help laboratories manage samples, testing workflows, equipment, results, inventory, documentation and operational activities.",
+              "lead": true,
+              "arrow": true
+            },
+            {
+              "text": "A laboratory management platform can support the complete sample lifecycle, including sample registration, accessioning, assignment, testing, result entry, review, approval and reporting.",
+              "arrow": true
+            },
+            {
+              "text": "Depending on the laboratory’s requirements, the software may also include instrument integrations, quality control, electronic laboratory notebooks, customer portals, inventory management and analytics.",
+              "arrow": true
+            },
+            {
+              "text": "Different laboratories use different systems. A Laboratory Information Management System (LIMS) generally focuses on samples, workflows and laboratory data, while a Laboratory Information System (LIS) is commonly used in clinical and diagnostic laboratory environments to manage patient-related testing and results.",
+              "arrow": true
+            },
+            {
+              "text": "The objective is to build a connected system that improves visibility, supports reliable data handling and makes laboratory operations easier to manage.",
+              "arrow": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our laboratory management software development services",
+          "paras": [
+            {
+              "text": "We develop custom laboratory applications around the workflows, users and technical requirements of each organization.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Custom Laboratory Management Software",
+              "graphic": "g02",
+              "parts": [
+                {
+                  "p": "Build tailored platforms to manage laboratory operations, sample records, testing activities, documentation and administrative workflows."
+                }
+              ]
+            },
+            {
+              "title": "LIMS and LIS Development",
+              "graphic": "g01",
+              "parts": [
+                {
+                  "p": "Develop laboratory information management systems and clinical laboratory applications for sample tracking, test management, result processing and reporting."
+                }
+              ]
+            },
+            {
+              "title": "Laboratory Workflow Automation",
+              "graphic": "g04",
+              "parts": [
+                {
+                  "p": "Digitize laboratory processes, task assignments, approvals, test scheduling and procedural workflows to reduce manual coordination."
+                }
+              ]
+            },
+            {
+              "title": "Laboratory Inventory and Equipment Management",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "Build tools to manage reagents, consumables, equipment records, stock levels, calibration schedules and maintenance activities."
+                }
+              ]
+            },
+            {
+              "title": "Laboratory System and Instrument Integration",
+              "graphic": "g08",
+              "parts": [
+                {
+                  "p": "Connect laboratory applications with diagnostic instruments, analyzers, existing information systems, databases and external platforms through supported interfaces."
+                }
+              ]
+            },
+            {
+              "title": "Laboratory Analytics and Reporting Software",
+              "graphic": "g05",
+              "parts": [
+                {
+                  "p": "Develop dashboards and reporting tools to monitor sample volumes, turnaround times, test results, equipment utilization, quality indicators and operational performance."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Types of laboratory applications we develop",
+          "paras": [
+            {
+              "text": "Different laboratory environments require different software capabilities.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Clinical laboratory software",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Supports patient-related testing workflows, specimen management, result processing and reporting."
+                }
+              ]
+            },
+            {
+              "title": "Research laboratory management systems",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Organize experiments, samples, protocols, inventory and research records."
+                }
+              ]
+            },
+            {
+              "title": "Pharmaceutical laboratory software",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Supports quality control, stability studies, testing workflows and regulated laboratory documentation."
+                }
+              ]
+            },
+            {
+              "title": "Biotechnology and life sciences platforms",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Manage biological samples, research data, laboratory workflows and scientific collaboration."
+                }
+              ]
+            },
+            {
+              "title": "Environmental testing laboratory software",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Supports sample collection, chain of custody, analytical testing and reporting."
+                }
+              ]
+            },
+            {
+              "title": "Contract testing laboratory platforms",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Manage customer requests, sample intake, test assignments, results, approvals and customer reporting."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "eyebrow": "How it works",
+          "title": "Our development process",
+          "paras": [
+            {
+              "text": "We follow a structured approach to building laboratory technology products.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Workshop",
+              "body": [
+                "Understand your laboratory model, users, workflows and product requirements."
+              ]
+            },
+            {
+              "title": "Scope",
+              "body": [
+                "Define features, integrations, technical architecture and development milestones."
+              ]
+            },
+            {
+              "title": "Build",
+              "body": [
+                "Develop in short cycles, with each module reviewed before it ships."
+              ]
+            },
+            {
+              "title": "Launch",
+              "body": [
+                "Deploy the application, complete the code and account handover, and support the next stage of development."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "eyebrow": "Why choose Product Partner",
+          "title": "In a Laboratory, Every Result Depends on the Workflow Behind It.",
+          "paras": [
+            {
+              "text": "Laboratory software needs to account for sample identity, test assignments, equipment, results, approvals, and reporting. Product Partner considers these dependencies when developing custom laboratory management systems.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 2,
+          "items": [
+            {
+              "title": "We Think in Terms of the Complete Sample Lifecycle",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "From registration and accessioning to testing, result review, approval, and reporting, we consider how each stage connects and what information needs to move between them."
+                }
+              ]
+            },
+            {
+              "title": "LIMS and LIS Have Different Contexts",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Research and industrial laboratories may need LIMS functionality for samples, workflows, and scientific data. Clinical and diagnostic laboratories may need LIS capabilities centred on patient information, test orders, and results. We consider the intended laboratory environment when defining the product."
+                }
+              ]
+            },
+            {
+              "title": "Instrument Integration Needs Practical Planning",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Laboratory analysers and equipment may use different interfaces and data formats. We consider available protocols, middleware, APIs, and validation requirements before defining integration functionality."
+                }
+              ]
+            },
+            {
+              "title": "Traceability and Quality Workflows Matter",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Sample history, user permissions, approval steps, audit trails, and quality records can be important parts of laboratory software. We consider these requirements in the product's information architecture and workflows."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "Let's Build a Laboratory Platform Around Your Testing Workflows.",
+          "paras": [
+            "Planning a LIMS, LIS, or custom laboratory management application? Let's discuss your laboratory processes and technical requirements."
+          ],
+          "button": "Discuss My Laboratory Platform"
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "How much does laboratory management software development cost?",
+          "paras": [
+            {
+              "text": "The cost of laboratory management software development depends on the laboratory type, workflow complexity, number of users, integrations and regulatory requirements.",
+              "lead": true,
+              "arrow": true
+            },
+            {
+              "text": "A basic sample tracking application will have a different scope from an enterprise LIMS with instrument connectivity, electronic signatures, advanced reporting and multiple laboratory locations.",
+              "arrow": true
+            },
+            {
+              "text": "Key cost factors include:"
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "Sample registration and lifecycle management."
+            ],
+            [
+              "Test assignment, result entry and approval workflows."
+            ],
+            [
+              "Instrument and third-party system integrations."
+            ],
+            [
+              "Inventory, equipment and quality management."
+            ],
+            [
+              "Data migration, access controls and audit trails."
+            ],
+            [
+              "Reporting, analytics and deployment requirements."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "A defined scope helps establish a realistic budget, development timeline and product roadmap.",
+              "arrow": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "faqTitle": "Frequently Asked Questions"
+}

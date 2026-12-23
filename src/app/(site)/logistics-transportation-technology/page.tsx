@@ -1,11 +1,8 @@
 import type { Metadata } from "next";
 import { withPageSeoOverride } from "@/lib/page-seo";
-import { JsonLd } from "@/components/seo/JsonLd";
-import { LogisticsTechPage } from "@/components/industries/LogisticsTechPage";
+import { ConnectedLandingPage } from "@/components/pages/ConnectedLandingPage";
+import content from "@/content/pages/logistics-transportation-technology.json";
 import { logisticsTechFaqs } from "@/lib/faq-catalog";
-import { resolvePageFaqs } from "@/lib/resolve-faqs";
-import { faqPageGraph } from "@/lib/schema";
-import { serviceSchema } from "@/lib/service-schema";
 
 const title = "Logistics & Transportation Technology Solutions | Product Partner";
 const description =
@@ -19,17 +16,8 @@ const baseMetadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
-export default async function Page() {
-  const faqs = await resolvePageFaqs("/logistics-transportation-technology", logisticsTechFaqs);
-  const schema = faqPageGraph("/logistics-transportation-technology", faqs);
-
-  return (
-    <>
-      <JsonLd data={serviceSchema("/logistics-transportation-technology")} />
-      {schema ? <JsonLd data={schema} /> : null}
-      <LogisticsTechPage faqs={faqs} />
-    </>
-  );
+export default function Page() {
+  return <ConnectedLandingPage content={content} path="/logistics-transportation-technology" faqs={logisticsTechFaqs} />;
 }
 
 export async function generateMetadata(): Promise<Metadata> {

@@ -1,11 +1,8 @@
 import type { Metadata } from "next";
 import { withPageSeoOverride } from "@/lib/page-seo";
-import { JsonLd } from "@/components/seo/JsonLd";
-import { HealthcareTechPage } from "@/components/industries/HealthcareTechPage";
+import { ConnectedLandingPage } from "@/components/pages/ConnectedLandingPage";
+import content from "@/content/pages/healthcare-technology.json";
 import { healthcareTechFaqs } from "@/lib/faq-catalog";
-import { resolvePageFaqs } from "@/lib/resolve-faqs";
-import { faqPageGraph } from "@/lib/schema";
-import { serviceSchema } from "@/lib/service-schema";
 
 const title = "Healthcare Technology Solutions | Product Partner";
 const description =
@@ -19,17 +16,8 @@ const baseMetadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
-export default async function Page() {
-  const faqs = await resolvePageFaqs("/healthcare-technology", healthcareTechFaqs);
-  const schema = faqPageGraph("/healthcare-technology", faqs);
-
-  return (
-    <>
-      <JsonLd data={serviceSchema("/healthcare-technology")} />
-      {schema ? <JsonLd data={schema} /> : null}
-      <HealthcareTechPage faqs={faqs} />
-    </>
-  );
+export default function Page() {
+  return <ConnectedLandingPage content={content} path="/healthcare-technology" faqs={healthcareTechFaqs} />;
 }
 
 export async function generateMetadata(): Promise<Metadata> {

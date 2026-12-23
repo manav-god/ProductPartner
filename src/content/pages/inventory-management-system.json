@@ -1,0 +1,307 @@
+{
+  "path": "/ecommerce/inventory-management-system",
+  "template": "solution",
+  "hero": {
+    "eyebrow": "Inventory Management Software",
+    "title": [
+      "Inventory Management System Development",
+      "for Growing Ecommerce & Retail Businesses"
+    ],
+    "paras": [
+      "A custom inventory management system built around how your stock actually moves — real-time tracking, replenishment, multi-location visibility, and integrations in one platform."
+    ],
+    "button": "Build Your Inventory Management System",
+    "note": "For ecommerce brands, retailers, wholesalers, manufacturers, and warehouse operations building or replacing an inventory system in the U.S.",
+    "image": {
+      "src": "/images/pages/inventory-management-system-hero.webp",
+      "alt": "For ecommerce brands, retailers, wholesalers, manufacturers, and warehouse operations building or replacing an inventory system in the U.S."
+    }
+  },
+  "sections": [
+    {
+      "tone": "white",
+      "image": {
+        "src": "/images/pages/inventory-management-system-section-1.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "What Is an Inventory Management System?"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "An inventory management system is software that tracks stock levels, locations, and movement in real time, so a business always knows what it has, where it is, and when to reorder. It typically covers stock tracking, replenishment and demand forecasting, multi-location visibility, barcode or RFID scanning, and reporting across every sales channel.",
+              "lead": true
+            },
+            {
+              "text": "Off-the-shelf inventory tools cover the basics. A custom-built system is designed around your product mix, warehouse layout, and the platforms you already run — instead of asking the business to work around a template."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/inventory-management-system-section-2.webp",
+        "side": "left"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Why Businesses Outgrow Spreadsheets and Basic Stock Tools"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Most businesses start with a spreadsheet or a store platform's built-in stock counter. That works until inventory data goes stale, stockouts and overstocking start costing money, a second location or sales channel needs its own count, or reordering still depends on someone remembering to check. At that point, inaccurate inventory becomes a limit on the business itself."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Core Capabilities of an Inventory Management System",
+          "paras": [
+            {
+              "text": "The features that determine whether stock data stays accurate — and scale — without constant manual correction."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Real-Time Inventory Tracking",
+              "graphic": "g01",
+              "parts": [
+                {
+                  "p": "Live visibility into stock levels, locations, and movement as items are received, sold, or transferred."
+                }
+              ]
+            },
+            {
+              "title": "Replenishment & Demand Forecasting",
+              "graphic": "g02",
+              "parts": [
+                {
+                  "p": "Low-stock alerts and forecast-driven purchase orders that keep reordering ahead of demand, not behind it."
+                }
+              ]
+            },
+            {
+              "title": "Multi-Location & Multi-Warehouse Management",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "One accurate stock count across stores, warehouses, and fulfillment centers instead of separate, disconnected counts."
+                }
+              ]
+            },
+            {
+              "title": "Barcode, QR & RFID Automation",
+              "graphic": "g04",
+              "parts": [
+                {
+                  "p": "Scan-based receiving, counting, and transfers that replace manual data entry and cut inventory errors."
+                }
+              ]
+            },
+            {
+              "title": "Ecommerce, ERP & Marketplace Integrations",
+              "graphic": "g05",
+              "parts": [
+                {
+                  "p": "Connect your storefront, marketplaces, ERP, and accounting systems through APIs so stock stays in sync everywhere."
+                }
+              ]
+            },
+            {
+              "title": "Inventory Analytics & Reporting",
+              "graphic": "g06",
+              "parts": [
+                {
+                  "p": "Stock accuracy, sell-through, and slow-moving inventory reporting in one dashboard to guide purchasing decisions."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "How an Inventory Management System Works"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Stock Is Recorded",
+              "body": [
+                "Every unit received, stored, or transferred is logged against a SKU and location as it enters the system."
+              ]
+            },
+            {
+              "title": "Levels Update in Real Time",
+              "body": [
+                "Stock counts adjust automatically as sales, returns, and transfers happen across every channel and location."
+              ]
+            },
+            {
+              "title": "Replenishment Triggers",
+              "body": [
+                "Low-stock alerts and demand forecasts generate purchase orders before items run out."
+              ]
+            },
+            {
+              "title": "You Scale",
+              "body": [
+                "Add locations, channels, and SKUs without losing visibility or accuracy."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Built for Different Inventory Operations"
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 2,
+          "items": [
+            {
+              "title": "Ecommerce & D2C Brands",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Synced stock across a storefront and marketplaces to stop overselling."
+                }
+              ]
+            },
+            {
+              "title": "Retail & Multi-Location Chains",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "One inventory view across stores, warehouses, and fulfillment centers."
+                }
+              ]
+            },
+            {
+              "title": "Wholesale & B2B Distributors",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Purchase order tracking, supplier management, and bulk stock movement."
+                }
+              ]
+            },
+            {
+              "title": "Manufacturing & Warehousing",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Raw material, work-in-progress, and finished-goods tracking in one system."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Why Build a Custom Inventory Management System",
+          "paras": [
+            {
+              "text": "We build the inventory system around your product mix, locations, and workflows, not the other way around — your SKU complexity, replenishment rules, and the systems you already run on."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Product-First Discovery",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "We start with your SKUs, locations, and sales channels — not a fixed feature list."
+                }
+              ]
+            },
+            {
+              "title": "Built to Integrate",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Designed to connect with the ecommerce, ERP, and accounting systems you already use."
+                }
+              ]
+            },
+            {
+              "title": "Engineered to Scale",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "A foundation that supports more SKUs, locations, and order volume over time."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/inventory-management-system-section-3.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Have Inventory Operations to Build or Improve?"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Tell us how your stock, locations, and sales channels need to work. We'll help you scope an inventory management system built around your business — not a template."
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "text": "Discuss Your Inventory Requirements"
+        }
+      ]
+    }
+  ],
+  "faqTitle": "Frequently Asked Questions"
+}

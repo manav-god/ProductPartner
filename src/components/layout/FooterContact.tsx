@@ -11,7 +11,10 @@ const inter = Inter({
   weight: ["400", "600"],
 });
 
-const offeringPaths = new Set([
+const servicePaths = new Set([
+  "/product-development",
+  "/product-management",
+  "/product-marketing",
   "/ai-development",
   "/cloud-engineering",
   "/custom-software-development",
@@ -23,17 +26,25 @@ const offeringPaths = new Set([
   "/web-application-development",
 ]);
 
+const industryPaths = [
+  "/sports-tech",
+  "/healthcare-technology",
+  "/logistics-transportation-technology",
+  "/ecommerce",
+];
+
+/** Service pages, and the industry pages with everything under them. */
+function hasServiceDesign(pathname: string) {
+  return (
+    servicePaths.has(pathname) ||
+    industryPaths.some((path) => pathname === path || pathname.startsWith(`${path}/`))
+  );
+}
+
 export function FooterContact() {
   const pathname = usePathname();
 
-  if (
-    pathname === "/contact" ||
-    pathname === "/product-development" ||
-    pathname === "/product-marketing" ||
-    pathname === "/product-management"
-  ) {
-    return null;
-  }
+  if (pathname === "/contact") return null;
 
   if (
     pathname === "/work" ||
@@ -100,8 +111,7 @@ export function FooterContact() {
     );
   }
 
-  if (offeringPaths.has(pathname)) {
-    // The nine service pages: section 14 of the Dec 21, 2026 service-page design.
+  if (hasServiceDesign(pathname)) {
     return (
       <section
         id="contact"

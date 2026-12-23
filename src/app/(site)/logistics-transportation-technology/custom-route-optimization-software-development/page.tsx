@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { withPageSeoOverride } from "@/lib/page-seo";
-import { ConnectedIndustryPage } from "@/components/industries/ConnectedIndustryPage";
+import { ConnectedLandingPage } from "@/components/pages/ConnectedLandingPage";
+import content from "@/content/pages/custom-route-optimization-software-development.json";
 import { routeOptimization } from "@/lib/industries/route-optimization";
 
 const baseMetadata: Metadata = {
@@ -13,7 +14,7 @@ const baseMetadata: Metadata = {
 export const revalidate = 60;
 
 export default function RouteOptimizationPage() {
-  return <ConnectedIndustryPage page={routeOptimization} path="/logistics-transportation-technology/custom-route-optimization-software-development" />;
+  return <ConnectedLandingPage content={content} path="/logistics-transportation-technology/custom-route-optimization-software-development" faqs={routeOptimization.faqs.items} />;
 }
 
 export async function generateMetadata(): Promise<Metadata> {

@@ -1,7 +1,9 @@
 import { pageUrl } from "@/lib/schema";
+import pages from "@/lib/service-schema-pages.json";
 import { SITE_URL } from "@/lib/site-url";
 
-// Service structured data for the main service and industry pages, as supplied by the SEO team.
+// Service structured data. The main service and industry pages are listed here, as supplied by the
+// SEO team; the pages under them are in service-schema-pages.json.
 type ServiceDetails = {
   name: string;
   description: string;
@@ -10,6 +12,7 @@ type ServiceDetails = {
 };
 
 const services = {
+  ...pages,
   "/product-development": {
     name: "Product Development Services",
     description:

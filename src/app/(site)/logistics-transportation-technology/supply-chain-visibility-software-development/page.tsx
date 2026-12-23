@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { withPageSeoOverride } from "@/lib/page-seo";
-import { ConnectedIndustryPage } from "@/components/industries/ConnectedIndustryPage";
+import { ConnectedLandingPage } from "@/components/pages/ConnectedLandingPage";
+import content from "@/content/pages/supply-chain-visibility-software-development.json";
 import { supplyChainVisibility } from "@/lib/industries/supply-chain-visibility";
 
 const baseMetadata: Metadata = {
@@ -13,7 +14,7 @@ const baseMetadata: Metadata = {
 export const revalidate = 60;
 
 export default function SupplyChainVisibilityPage() {
-  return <ConnectedIndustryPage page={supplyChainVisibility} path="/logistics-transportation-technology/supply-chain-visibility-software-development" />;
+  return <ConnectedLandingPage content={content} path="/logistics-transportation-technology/supply-chain-visibility-software-development" faqs={supplyChainVisibility.faqs.items} />;
 }
 
 export async function generateMetadata(): Promise<Metadata> {

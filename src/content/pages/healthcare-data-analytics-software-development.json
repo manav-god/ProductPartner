@@ -1,0 +1,465 @@
+{
+  "path": "/healthcare-technology/healthcare-data-analytics-software-development",
+  "template": "sub",
+  "hero": {
+    "eyebrow": "Your Healthcare Data Holds Answers. Bring It Into View.",
+    "title": [
+      "Healthcare Data Analytics Software Development",
+      "for Better Business Visibility"
+    ],
+    "paras": [
+      "Turn fragmented healthcare information into structured reports, interactive dashboards, and useful analytical insights.",
+      "Product Partner develops custom healthcare data analytics software that connects relevant data sources and helps healthcare organisations understand clinical, financial, and operational information."
+    ],
+    "button": "Book a Healthcare Analytics Discovery Call",
+    "image": {
+      "src": "/images/pages/healthcare-data-analytics-software-development-hero.webp",
+      "alt": "Software that organizes healthcare information and surfaces useful insights."
+    }
+  },
+  "chips": {
+    "label": "Healthcare analytics",
+    "caption": "Software that organizes healthcare information and surfaces useful insights.",
+    "items": [
+      "Dashboards",
+      "Reporting applications",
+      "Connected data platforms",
+      "Analytics tools"
+    ]
+  },
+  "sections": [
+    {
+      "tone": "grey",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "You Have the Data. But Can Your Team Actually Use It?",
+          "paras": [
+            {
+              "text": "Patient information is in one system. Claims and billing records are somewhere else. Laboratory results, appointments, and operational reports are stored separately.",
+              "lead": true
+            },
+            {
+              "text": "When healthcare data is scattered across different platforms, answering even basic business questions can take time."
+            },
+            {
+              "text": "How are resources being used? Which operational areas need attention? How are financial workflows performing? Are there patterns worth investigating?"
+            },
+            {
+              "text": "Healthcare analytics software can help bring relevant information into one clearer view."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Bring information together",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Connect relevant EHR, claims, laboratory, financial, and operational data sources."
+                }
+              ]
+            },
+            {
+              "title": "Make reporting easier to understand",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Build dashboards and visualisations around the metrics your organisation needs to monitor."
+                }
+              ]
+            },
+            {
+              "title": "Understand operational performance",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Review appointment activity, resource utilisation, capacity, and administrative indicators."
+                }
+              ]
+            },
+            {
+              "title": "Explore financial and claims information",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Organise billing, reimbursement, claims, and revenue-related reporting."
+                }
+              ]
+            },
+            {
+              "title": "Support deeper analysis",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Use appropriate analytical and predictive models to investigate trends and patterns, with suitable validation."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Good healthcare analytics isn't about displaying more charts. It's about helping the right people understand the information relevant to their responsibilities."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "What is healthcare data analytics software development?",
+          "align": "start",
+          "paras": [
+            {
+              "text": "Healthcare data analytics software development involves building digital platforms that collect, organize, process and analyze healthcare information to support clinical, operational and financial decision-making.",
+              "lead": true,
+              "arrow": true
+            },
+            {
+              "text": "Healthcare organizations generate data across multiple systems, including Electronic Health Records (EHRs), laboratory systems, billing platforms, insurance claims, patient applications and administrative tools. Analytics software brings relevant information together and presents it through reports, dashboards, visualizations and analytical models.",
+              "arrow": true
+            },
+            {
+              "text": "Depending on the use case, these platforms can help organizations monitor operational performance, identify care gaps, understand utilization patterns, analyze financial performance and evaluate population health trends.",
+              "arrow": true
+            },
+            {
+              "text": "The objective is to turn fragmented healthcare information into structured, accessible and useful insights while maintaining appropriate data governance and security.",
+              "arrow": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our healthcare data analytics software development services",
+          "paras": [
+            {
+              "text": "We build custom healthcare analytics applications around specific organizational goals, data sources and reporting requirements.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Custom Healthcare Analytics Software",
+              "graphic": "g02",
+              "parts": [
+                {
+                  "p": "Develop tailored analytics platforms that organize healthcare data and provide relevant insights through configurable dashboards and reporting tools."
+                }
+              ]
+            },
+            {
+              "title": "Healthcare Dashboard Development",
+              "graphic": "g01",
+              "parts": [
+                {
+                  "p": "Build interactive dashboards that visualize clinical, financial and operational indicators, helping teams monitor performance and identify trends."
+                }
+              ]
+            },
+            {
+              "title": "Healthcare Data Integration and ETL",
+              "graphic": "g04",
+              "parts": [
+                {
+                  "p": "Develop data pipelines that collect, transform and organize information from EHRs, claims systems, databases and other healthcare applications."
+                }
+              ]
+            },
+            {
+              "title": "Clinical and Operational Analytics",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "Build applications that help healthcare teams analyze clinical indicators, resource utilization, service performance and operational workflows."
+                }
+              ]
+            },
+            {
+              "title": "Predictive Analytics and AI-Powered Applications",
+              "graphic": "g08",
+              "parts": [
+                {
+                  "p": "Develop analytics capabilities that use statistical models or AI/ML techniques to identify patterns, estimate risks and support data-driven planning. Model performance and intended use should be evaluated before operational deployment."
+                }
+              ]
+            },
+            {
+              "title": "Healthcare Reporting and Business Intelligence",
+              "graphic": "g05",
+              "parts": [
+                {
+                  "p": "Create reporting applications and business intelligence tools that help administrators, analysts and healthcare leaders understand organizational performance."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Types of healthcare data analytics applications we develop",
+          "paras": [
+            {
+              "text": "Depending on the organization’s requirements, healthcare analytics software can support several use cases:",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Clinical analytics platforms",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Organize clinical information and monitor selected care quality and performance indicators."
+                }
+              ]
+            },
+            {
+              "title": "Population health analytics",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Analyze patient populations, identify care gaps and support risk stratification and care management."
+                }
+              ]
+            },
+            {
+              "title": "Healthcare financial analytics",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Monitor revenue, expenses, claims trends and financial performance."
+                }
+              ]
+            },
+            {
+              "title": "Operational analytics dashboards",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Track appointments, resource utilization, capacity and administrative performance."
+                }
+              ]
+            },
+            {
+              "title": "Claims analytics software",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Organize claims information to support utilization analysis, payment monitoring and reporting."
+                }
+              ]
+            },
+            {
+              "title": "Predictive healthcare analytics",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Apply validated analytical models to identify patterns and estimate potential risks or future trends."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "eyebrow": "How it works",
+          "title": "Our development process",
+          "paras": [
+            {
+              "text": "We follow a structured approach to building healthcare technology products.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Workshop",
+              "body": [
+                "Understand the product idea, users, data requirements and business objectives."
+              ]
+            },
+            {
+              "title": "Scope",
+              "body": [
+                "Define the features, integrations, data architecture and development milestones."
+              ]
+            },
+            {
+              "title": "Build",
+              "body": [
+                "Develop in short cycles, reviewing every module before it ships."
+              ]
+            },
+            {
+              "title": "Launch",
+              "body": [
+                "Deploy the application, complete the code and account handover, and support the next stage of development."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "eyebrow": "Why choose Product Partner",
+          "title": "Healthcare Analytics Should Answer Real Questions, Not Just Fill a Dashboard.",
+          "paras": [
+            {
+              "text": "A healthcare analytics platform is only as useful as the data behind it and the questions it is designed to answer. Product Partner approaches analytics development by considering the entire journey from source data to usable information.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 2,
+          "items": [
+            {
+              "title": "We Start With the Questions Your Business Needs Answered",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Clinical, financial, and operational teams look at different indicators. We consider the intended users and decisions before shaping dashboards, reports, and analytical functionality."
+                }
+              ]
+            },
+            {
+              "title": "We Think About the Data Behind Every Visualisation",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "EHRs, claims platforms, laboratory systems, and administrative applications may structure information differently. We consider data pipelines, ETL, transformation, validation, and normalization when planning the analytics architecture."
+                }
+              ]
+            },
+            {
+              "title": "Dashboards Designed Around Different Responsibilities",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Executives may need high-level performance views, while operational teams need detailed reports. We consider role-specific dashboards and permissions rather than creating one interface for everyone."
+                }
+              ]
+            },
+            {
+              "title": "Room for More Advanced Analytics",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "As your product develops, you may need trend analysis, population health reporting, or predictive healthcare analytics. We consider how analytical models can fit the product, with appropriate data quality, evaluation, and oversight."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "Let's Turn Your Healthcare Data Into a More Useful Resource.",
+          "paras": [
+            "Planning a healthcare analytics platform, reporting dashboard, or connected data solution? Let's discuss your data sources and business objectives."
+          ],
+          "button": "Explore My Analytics Platform"
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "How much does healthcare data analytics software development cost?",
+          "paras": [
+            {
+              "text": "The cost of healthcare data analytics software development depends on the number of data sources, integration requirements, analytics complexity and platform functionality.",
+              "lead": true,
+              "arrow": true
+            },
+            {
+              "text": "A basic reporting dashboard has a different development scope from an enterprise analytics platform that combines EHR, claims, financial and operational data with advanced predictive models.",
+              "arrow": true
+            },
+            {
+              "text": "Key cost factors include:"
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "Number and type of healthcare data sources."
+            ],
+            [
+              "EHR, HL7, FHIR and third-party API integrations."
+            ],
+            [
+              "Data pipelines, ETL and data normalization."
+            ],
+            [
+              "Dashboard complexity and reporting requirements."
+            ],
+            [
+              "AI/ML model development and evaluation."
+            ],
+            [
+              "Security, access controls, hosting and audit requirements."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "A clearly defined product scope helps establish realistic development costs, timelines and technical priorities.",
+              "arrow": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "faqTitle": "Frequently Asked Questions"
+}

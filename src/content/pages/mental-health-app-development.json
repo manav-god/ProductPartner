@@ -1,0 +1,462 @@
+{
+  "path": "/healthcare-technology/mental-health-app-development",
+  "template": "sub",
+  "hero": {
+    "eyebrow": "Digital Mental Health Experiences Should Feel Human.",
+    "title": [
+      "Mental Health App Development",
+      "for Wellness and Behavioral Healthcare"
+    ],
+    "paras": [
+      "Build thoughtful digital mental health experiences that connect users with relevant resources, support services, and behavioural healthcare professionals.",
+      "Product Partner develops custom mental health apps, therapy platforms, wellness applications, and provider-facing tools with attention to user experience, privacy, and appropriate support boundaries."
+    ],
+    "button": "Book a Mental Health App Discovery Call",
+    "image": {
+      "src": "/images/pages/mental-health-app-development-hero.webp",
+      "alt": "Digital experiences designed around behavioral health workflows and user needs."
+    }
+  },
+  "chips": {
+    "label": "Mental health application",
+    "caption": "Digital experiences designed around behavioral health workflows and user needs.",
+    "items": [
+      "Wellness apps",
+      "Therapy platforms",
+      "AI-enabled support",
+      "Provider tools"
+    ]
+  },
+  "sections": [
+    {
+      "tone": "grey",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Building a Mental Health App? The Experience Needs More Thought Than Just Features.",
+          "paras": [
+            {
+              "text": "Someone opening a mental wellness app may be looking for a moment of reflection. Another person may need to schedule a therapy session or communicate with a provider. A mental health professional may need a practical way to manage appointments and follow-ups.",
+              "lead": true
+            },
+            {
+              "text": "These are very different experiences—and the technology needs to respect those differences."
+            },
+            {
+              "text": "A mental health app should be approachable, easy to navigate, and clear about the type of support it provides."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 3,
+          "items": [
+            {
+              "title": "For wellness-focused products",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Support mood tracking, journaling, mindfulness activities, guided exercises, and relevant resources."
+                }
+              ]
+            },
+            {
+              "title": "For therapy platforms",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Enable provider discovery, appointment scheduling, virtual consultations, and secure communication."
+                }
+              ]
+            },
+            {
+              "title": "For behavioural health providers",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Organise patient onboarding, provider dashboards, session management, and follow-up workflows."
+                }
+              ]
+            },
+            {
+              "title": "For ongoing engagement",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Support progress tracking, reminders, and personalised content within the product's intended scope."
+                }
+              ]
+            },
+            {
+              "title": "For AI-enabled experiences",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Build clearly bounded conversational or guided support features with appropriate safeguards and escalation pathways."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Whether you're developing a mental wellness app or a platform for professional therapy services, the experience should be designed around the people who will rely on it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "What is mental health app development?",
+          "align": "start",
+          "paras": [
+            {
+              "text": "Mental health app development involves building digital applications that help people access mental wellness resources, connect with behavioral healthcare providers and engage with structured support experiences.",
+              "lead": true,
+              "arrow": true
+            },
+            {
+              "text": "Depending on the intended purpose, these applications may include mood tracking, self-guided exercises, therapy scheduling, secure messaging, virtual consultations, progress tracking and personalized content.",
+              "arrow": true
+            },
+            {
+              "text": "Some applications focus on general emotional wellness, while others support clinical services such as therapy and behavioral health treatment. Their features, intended use and regulatory requirements can differ significantly.",
+              "arrow": true
+            },
+            {
+              "text": "A well-designed mental health platform should prioritize usability, privacy, accessibility and appropriate human support, particularly when users may be experiencing emotional distress.",
+              "arrow": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our mental health app development services",
+          "paras": [
+            {
+              "text": "We build custom digital behavioral health products around specific users, service models and business requirements.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Custom Mental Health App Development",
+              "graphic": "g02",
+              "parts": [
+                {
+                  "p": "Develop tailored web and mobile applications for mental wellness organizations, behavioral health providers and digital health startups."
+                }
+              ]
+            },
+            {
+              "title": "Therapy and Counseling App Development",
+              "graphic": "g01",
+              "parts": [
+                {
+                  "p": "Build platforms that support therapist discovery, appointment scheduling, virtual consultations, messaging and ongoing provider communication."
+                }
+              ]
+            },
+            {
+              "title": "Mental Wellness App Development",
+              "graphic": "g04",
+              "parts": [
+                {
+                  "p": "Create applications with mood tracking, journaling, guided exercises, wellness resources and personalized engagement experiences."
+                }
+              ]
+            },
+            {
+              "title": "AI-Powered Mental Health Applications",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "Develop AI-enabled features such as guided interactions, conversational interfaces and personalized content workflows, with clearly defined safety boundaries and appropriate human oversight."
+                }
+              ]
+            },
+            {
+              "title": "Behavioral Health Platform Integration",
+              "graphic": "g08",
+              "parts": [
+                {
+                  "p": "Connect mental health applications with relevant healthcare systems, provider workflows, scheduling tools and third-party APIs."
+                }
+              ]
+            },
+            {
+              "title": "Mental Health Analytics and Progress Tracking",
+              "graphic": "g05",
+              "parts": [
+                {
+                  "p": "Build dashboards and reporting tools that help organizations understand application usage, engagement patterns and user-reported progress."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Types of mental health applications we develop",
+          "paras": [
+            {
+              "text": "Depending on the product’s intended purpose, mental health software can support different experiences:",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Mental wellness applications",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Provide self-guided exercises, journaling, mindfulness resources and stress-management tools."
+                }
+              ]
+            },
+            {
+              "title": "Online therapy platforms",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Connect users with qualified therapists through scheduling, messaging and virtual sessions."
+                }
+              ]
+            },
+            {
+              "title": "Mood tracking applications",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Allow users to record moods, reflect on patterns and review personal progress."
+                }
+              ]
+            },
+            {
+              "title": "AI mental wellness applications",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Provide structured conversational experiences and guided self-help tools within defined safety limits."
+                }
+              ]
+            },
+            {
+              "title": "Behavioral health management platforms",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Support provider workflows, user onboarding, care coordination and follow-up."
+                }
+              ]
+            },
+            {
+              "title": "Digital therapeutic applications",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Support software-based interventions intended for specific health conditions. These products may require additional clinical evidence and regulatory assessment depending on their intended use and functionality."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "eyebrow": "How it works",
+          "title": "Our development process",
+          "paras": [
+            {
+              "text": "We follow a structured approach to building digital health products.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Workshop",
+              "body": [
+                "Understand the product idea, intended users, behavioral health workflows and business requirements."
+              ]
+            },
+            {
+              "title": "Scope",
+              "body": [
+                "Define features, user journeys, integrations, technical architecture and development milestones."
+              ]
+            },
+            {
+              "title": "Build",
+              "body": [
+                "Develop in short cycles, reviewing each module before it ships."
+              ]
+            },
+            {
+              "title": "Launch",
+              "body": [
+                "Deploy the application, complete the code and account handover, and support the next stage of product development."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "eyebrow": "Why choose Product Partner",
+          "title": "Mental Health Products Need Technology That Understands Their Responsibility.",
+          "paras": [
+            {
+              "text": "Mental health applications can support very different purposes, from general wellness to professional behavioural healthcare. The distinction matters because it influences the product experience, data requirements, safeguards, and intended use.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 2,
+          "items": [
+            {
+              "title": "We Don't Treat Every Mental Health App the Same",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "A mood tracking app, therapy booking platform, and digital behavioural health service have different users and functionality. We consider your service model before shaping the product."
+                }
+              ]
+            },
+            {
+              "title": "User Experience Needs to Feel Thoughtful",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "We consider onboarding, accessibility, navigation, content presentation, and user interactions. The experience should feel clear and approachable, particularly when users may be experiencing emotional distress."
+                }
+              ]
+            },
+            {
+              "title": "Provider Tools Need to Support Real Workflows",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Therapists and behavioural health teams may need scheduling, communication, session management, and administrative dashboards. We consider these requirements alongside the patient-facing application."
+                }
+              ]
+            },
+            {
+              "title": "AI Features Need Clear Boundaries",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Conversational AI and personalised support features require carefully defined capabilities, limitations, privacy considerations, and escalation pathways. We don't position AI as a replacement for qualified mental health professionals."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "Build a Mental Health Product With the Right Foundations.",
+          "paras": [
+            "Planning a therapy app, mental wellness platform, or behavioural health application? Let's discuss your intended users, product scope, and technical requirements."
+          ],
+          "button": "Discuss My Mental Health App"
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "How much does mental health app development cost?",
+          "paras": [
+            {
+              "text": "The cost of mental health app development depends on the features, user roles, integrations and intended functionality.",
+              "lead": true,
+              "arrow": true
+            },
+            {
+              "text": "A basic mental wellness application with journaling and mood tracking has a different development scope from a therapy platform with provider management, video consultations, secure messaging and clinical workflows.",
+              "arrow": true
+            },
+            {
+              "text": "Key cost factors include:"
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "iOS, Android and web application requirements."
+            ],
+            [
+              "User onboarding, profiles and authentication."
+            ],
+            [
+              "Messaging, video consultations and scheduling."
+            ],
+            [
+              "AI features and safety mechanisms."
+            ],
+            [
+              "Provider dashboards and administrative tools."
+            ],
+            [
+              "Privacy, security, integrations and regulatory considerations."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "A clearly defined scope helps establish a realistic development budget, technical roadmap and delivery timeline.",
+              "arrow": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "faqTitle": "Frequently Asked Questions"
+}

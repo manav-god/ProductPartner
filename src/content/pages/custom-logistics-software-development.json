@@ -1,0 +1,450 @@
+{
+  "path": "/logistics-transportation-technology/custom-logistics-software-development",
+  "template": "sub",
+  "hero": {
+    "eyebrow": "Your Logistics Operation Has Many Moving Parts. Your Software Should Connect Them.",
+    "title": [
+      "Custom Logistics Software Development",
+      "for Connected Operations"
+    ],
+    "paras": [
+      "Build logistics software around the way your business actually moves goods, manages shipments, and coordinates operations.",
+      "Product Partner develops custom logistics management platforms, shipment tracking applications, and connected web and mobile solutions that help logistics businesses bring their workflows and systems together."
+    ],
+    "button": "Book a Logistics Software Discovery Call",
+    "image": {
+      "src": "/images/pages/custom-logistics-software-development-hero.webp",
+      "alt": "Software for shipments, warehouses and supply chain visibility."
+    }
+  },
+  "chips": {
+    "label": "Logistics software",
+    "caption": "Software for shipments, warehouses and supply chain visibility.",
+    "items": [
+      "Transportation management",
+      "Fleet applications",
+      "Shipment tracking",
+      "Logistics portals"
+    ]
+  },
+  "sections": [
+    {
+      "tone": "grey",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Still Switching Between Systems to Keep Your Logistics Operation Running?",
+          "paras": [
+            {
+              "text": "Orders are in one system. Shipment updates come from another. Warehouse teams have their own workflows, and dispatchers are trying to keep everything on schedule.",
+              "lead": true
+            },
+            {
+              "text": "When your operation depends on several disconnected tools, getting a clear picture of what's happening can become a job in itself."
+            },
+            {
+              "text": "Your logistics software should connect the work happening across your business."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 2,
+          "items": [
+            {
+              "title": "One place for shipment and order activity",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Organize order processing, shipment records, dispatch, and delivery information."
+                }
+              ]
+            },
+            {
+              "title": "Warehouse and transportation workflows that connect",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Bring inventory, warehouse operations, fleet activity, and transportation processes into a more coordinated system."
+                }
+              ]
+            },
+            {
+              "title": "Better visibility for your teams",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Give administrators, drivers, partners, and customers access to the information relevant to them."
+                }
+              ]
+            },
+            {
+              "title": "Integrations that fit your operation",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Connect relevant ERP, WMS, TMS, GPS, EDI, and third-party systems through supported interfaces."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Whether you're a freight business, distributor, 3PL provider, or logistics startup, custom logistics software should be shaped around your operating model—not the other way around."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "What is custom logistics software development?",
+          "align": "start",
+          "paras": [
+            {
+              "text": "Custom logistics software development is the process of building digital platforms that help businesses plan, manage and optimize the movement, storage and delivery of goods.",
+              "lead": true,
+              "arrow": true
+            },
+            {
+              "text": "A logistics management platform can connect activities such as order processing, carrier allocation, dispatch, route planning, shipment tracking, warehouse coordination, proof of delivery and freight billing.",
+              "arrow": true
+            },
+            {
+              "text": "Depending on business requirements, the platform may function as a Transportation Management System (TMS), Warehouse Management System (WMS), fleet management application or end-to-end supply chain platform.",
+              "arrow": true
+            },
+            {
+              "text": "The objective is to reduce disconnected workflows, improve operational visibility and give teams better control over logistics activities.",
+              "arrow": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our logistics software development services",
+          "paras": [
+            {
+              "text": "We develop custom logistics applications around your business model, operational workflows and integration requirements.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Custom Logistics Management Software",
+              "graphic": "g02",
+              "parts": [
+                {
+                  "p": "Build centralized platforms to manage orders, shipments, logistics operations, users, partners and business workflows."
+                }
+              ]
+            },
+            {
+              "title": "Transportation Management System (TMS) Development",
+              "graphic": "g01",
+              "parts": [
+                {
+                  "p": "Develop TMS platforms for shipment planning, carrier management, load assignment, dispatch, freight tracking, billing and transportation reporting."
+                }
+              ]
+            },
+            {
+              "title": "Warehouse Management Software Development",
+              "graphic": "g04",
+              "parts": [
+                {
+                  "p": "Build WMS applications for inventory visibility, receiving, putaway, picking, packing, order fulfillment and warehouse operations."
+                }
+              ]
+            },
+            {
+              "title": "Fleet and Driver Management Software",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "Develop fleet applications for vehicle tracking, driver coordination, dispatch management, trip records, maintenance scheduling and operational monitoring."
+                }
+              ]
+            },
+            {
+              "title": "Shipment Tracking and Delivery Management Software",
+              "graphic": "g08",
+              "parts": [
+                {
+                  "p": "Build shipment visibility tools, delivery applications, customer tracking portals, proof-of-delivery workflows and delivery notifications."
+                }
+              ]
+            },
+            {
+              "title": "Logistics Analytics and System Integrations",
+              "graphic": "g05",
+              "parts": [
+                {
+                  "p": "Connect logistics platforms with ERP, accounting, GPS, EDI, warehouse systems and third-party APIs. Develop dashboards for delivery performance, freight costs, fleet utilization and operational trends."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Types of logistics applications we develop",
+          "paras": [
+            {
+              "text": "Different logistics businesses require different software capabilities.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Transportation management platforms",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Manage shipment planning, carrier selection, dispatch, freight execution and transportation costs."
+                }
+              ]
+            },
+            {
+              "title": "Warehouse management systems",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Coordinate inventory, receiving, storage, picking, packing and fulfillment."
+                }
+              ]
+            },
+            {
+              "title": "Fleet management applications",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Support vehicle tracking, driver workflows, maintenance and fleet utilization."
+                }
+              ]
+            },
+            {
+              "title": "Freight brokerage software",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Manage load posting, carrier onboarding, shipment coordination, rate management and settlements."
+                }
+              ]
+            },
+            {
+              "title": "Last-mile delivery platforms",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Coordinate delivery assignments, route planning, driver applications, customer notifications and proof of delivery."
+                }
+              ]
+            },
+            {
+              "title": "Supply chain visibility platforms",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Bring shipment milestones, location updates, partner information and operational exceptions into a shared view."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "eyebrow": "How it works",
+          "title": "Our development process",
+          "paras": [
+            {
+              "text": "We follow a structured approach to building logistics technology products.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Workshop",
+              "body": [
+                "Understand your logistics model, users, operational challenges and product requirements."
+              ]
+            },
+            {
+              "title": "Scope",
+              "body": [
+                "Define features, integrations, technical architecture and development milestones."
+              ]
+            },
+            {
+              "title": "Build",
+              "body": [
+                "Develop in short cycles, with every module reviewed before it ships."
+              ]
+            },
+            {
+              "title": "Launch",
+              "body": [
+                "Deploy the application, complete the code and account handover, and support the next stage of development."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "eyebrow": "Why choose Product Partner",
+          "title": "Your Logistics Business Isn't a Template. Why Should Its Software Be?",
+          "paras": [
+            {
+              "text": "A logistics platform often connects several different business functions. Product Partner looks beyond individual features to understand how your orders, shipments, warehouses, partners, and users fit together.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 2,
+          "items": [
+            {
+              "title": "We Look at the Entire Logistics Operation",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "We consider how information moves from order intake and shipment planning to dispatch, tracking, fulfilment, and billing. This helps shape software around the complete operational picture."
+                }
+              ]
+            },
+            {
+              "title": "Custom Platforms, Not Just Individual Tools",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Your product may need a shipment management system, customer portal, warehouse application, or connected logistics platform. We consider how these components can work together."
+                }
+              ]
+            },
+            {
+              "title": "Integration Thinking From the Business Side",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "ERP, WMS, TMS, GPS, EDI, and accounting connections can influence the entire product architecture. We consider those dependencies when defining your software requirements."
+                }
+              ]
+            },
+            {
+              "title": "Technology That Reflects Your Business Model",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "A carrier, distributor, freight broker, and logistics startup have different priorities. We shape the product around the people, processes, and business rules that make your operation unique."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "lead": "Let's Connect the Moving Parts of Your Logistics Business.",
+          "button": "Discuss My Logistics Platform"
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "How much does custom logistics software development cost?",
+          "paras": [
+            {
+              "text": "The cost of custom logistics software development depends on the platform type, number of users, operational complexity, integrations and automation requirements.",
+              "lead": true,
+              "arrow": true
+            },
+            {
+              "text": "A shipment tracking application has a different development scope from an enterprise TMS connecting carriers, warehouses, ERP systems, GPS data and customer portals.",
+              "arrow": true
+            },
+            {
+              "text": "Key cost factors include:"
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "Transportation planning and dispatch workflows."
+            ],
+            [
+              "Warehouse, inventory and order management requirements."
+            ],
+            [
+              "Driver, fleet and vehicle tracking functionality."
+            ],
+            [
+              "GPS, mapping, EDI and third-party API integrations."
+            ],
+            [
+              "Customer portals, notifications and proof of delivery."
+            ],
+            [
+              "Analytics, security, data migration and deployment."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "A clearly defined scope helps establish a realistic budget, development timeline and product roadmap.",
+              "arrow": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "faqTitle": "Frequently Asked Questions"
+}

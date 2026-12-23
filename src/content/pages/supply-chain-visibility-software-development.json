@@ -1,0 +1,462 @@
+{
+  "path": "/logistics-transportation-technology/supply-chain-visibility-software-development",
+  "template": "sub",
+  "hero": {
+    "eyebrow": "Don't Just Track Shipments. Understand What's Happening Across Your Supply Chain.",
+    "title": [
+      "Supply Chain Visibility Software Development",
+      "for Connected Supply Chains"
+    ],
+    "paras": [
+      "Connect shipment updates, inventory information, supplier activity, and logistics data through custom supply chain visibility software.",
+      "Product Partner develops shipment tracking platforms, supply chain control towers, and visibility dashboards that help businesses understand operational status across multiple partners and systems."
+    ],
+    "button": "Book a Supply Chain Visibility Discovery Call",
+    "image": {
+      "src": "/images/pages/supply-chain-visibility-software-development-hero.webp",
+      "alt": "Software for shipments, inventory and logistics coordination."
+    }
+  },
+  "chips": {
+    "label": "Supply chain visibility",
+    "caption": "Software for shipments, inventory and logistics coordination.",
+    "items": [
+      "Shipment tracking",
+      "Inventory dashboards",
+      "Supplier monitoring",
+      "Control towers"
+    ]
+  },
+  "sections": [
+    {
+      "tone": "grey",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Your Shipment Is Delayed. But Does Anyone Know Where the Problem Started?",
+          "paras": [
+            {
+              "text": "A supplier misses a dispatch window. A carrier updates the shipment status. The warehouse is waiting for the incoming stock, while the planning team is trying to understand whether customer commitments will be affected.",
+              "lead": true
+            },
+            {
+              "text": "The information exists, but it's spread across emails, spreadsheets, carrier portals, and business systems."
+            },
+            {
+              "text": "That's the challenge supply chain visibility software needs to address."
+            },
+            {
+              "text": "You need more than a tracking screen. You need a connected view of what's happening across the supply chain."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Shipment milestones in one view",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Bring carrier updates, GPS information, location events, and estimated arrival times together."
+                }
+              ]
+            },
+            {
+              "title": "Inventory visibility across locations",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Understand stock movement, availability, and inbound inventory information."
+                }
+              ]
+            },
+            {
+              "title": "Supplier and partner updates",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Connect purchase orders, supplier activity, shipment commitments, and delivery information."
+                }
+              ]
+            },
+            {
+              "title": "Exceptions that are easier to identify",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Highlight delays, missing updates, deviations, and operational issues through configurable alerts."
+                }
+              ]
+            },
+            {
+              "title": "Control tower dashboards",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Bring key supply chain information, operational KPIs, and exceptions into a shared management view."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "For manufacturers, distributors, retailers, and supply chain businesses, better visibility starts with making information easier to connect and act on."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "What is supply chain visibility software development?",
+          "align": "start",
+          "paras": [
+            {
+              "text": "Supply chain visibility software development involves building digital platforms that collect, connect and present information about products, shipments, inventory and logistics activities across the supply chain.",
+              "lead": true,
+              "arrow": true
+            },
+            {
+              "text": "A visibility platform can bring together information from suppliers, manufacturers, carriers, warehouses, distribution centers and retailers. It helps teams understand where goods are, what stage an order has reached, whether a shipment is delayed and which operational issues need attention.",
+              "arrow": true
+            },
+            {
+              "text": "Depending on business requirements, the software may include real-time shipment tracking, inventory visibility, supplier monitoring, predictive ETAs, exception management, analytics and control tower dashboards.",
+              "arrow": true
+            },
+            {
+              "text": "Unlike a basic tracking application, an end-to-end visibility platform connects information across multiple systems and business partners. The objective is to reduce information gaps, improve coordination and help teams respond to disruptions with better information.",
+              "arrow": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our supply chain visibility software development services",
+          "paras": [
+            {
+              "text": "We develop custom visibility applications around business requirements, data sources and operational workflows.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Custom Supply Chain Visibility Software",
+              "graphic": "g02",
+              "parts": [
+                {
+                  "p": "Build centralized platforms to monitor shipments, inventory, suppliers, orders and logistics activities across multiple locations and partners."
+                }
+              ]
+            },
+            {
+              "title": "Real-Time Shipment Tracking Software",
+              "graphic": "g01",
+              "parts": [
+                {
+                  "p": "Develop shipment tracking applications that consolidate carrier updates, GPS information, transportation milestones, location data and estimated arrival times."
+                }
+              ]
+            },
+            {
+              "title": "Inventory and Supplier Visibility Platforms",
+              "graphic": "g04",
+              "parts": [
+                {
+                  "p": "Build dashboards that provide visibility into inventory availability, supplier activity, purchase orders, stock movements and inbound supply."
+                }
+              ]
+            },
+            {
+              "title": "Supply Chain Control Tower Development",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "Develop centralized control tower applications to bring together shipment status, operational KPIs, exceptions, alerts and business workflows."
+                }
+              ]
+            },
+            {
+              "title": "Predictive Analytics and Exception Management",
+              "graphic": "g08",
+              "parts": [
+                {
+                  "p": "Build analytics tools that identify potential delays, monitor deviations, highlight operational risks and help teams prioritize corrective action."
+                }
+              ]
+            },
+            {
+              "title": "Supply Chain Data Integration and Reporting",
+              "graphic": "g05",
+              "parts": [
+                {
+                  "p": "Connect platforms with ERP, TMS, WMS, carrier APIs, EDI networks, IoT devices and supplier systems. Develop dashboards for shipment performance, delivery reliability, inventory movement and supply chain trends."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Types of supply chain visibility applications we develop",
+          "paras": [
+            {
+              "text": "Different businesses need different levels of supply chain visibility.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Shipment visibility platforms",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Monitor freight movement, carrier updates, delivery milestones and estimated arrival times."
+                }
+              ]
+            },
+            {
+              "title": "Inventory visibility systems",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Provide consolidated information about stock levels, inventory movements and availability across locations."
+                }
+              ]
+            },
+            {
+              "title": "Supplier visibility platforms",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Track purchase orders, supplier updates, inbound shipments and delivery commitments."
+                }
+              ]
+            },
+            {
+              "title": "Supply chain control towers",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Bring operational information, KPIs, alerts and exceptions into a shared management interface."
+                }
+              ]
+            },
+            {
+              "title": "Multimodal tracking applications",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Connect road, ocean, air and rail shipment data for broader transportation visibility."
+                }
+              ]
+            },
+            {
+              "title": "Supply chain risk and analytics platforms",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Monitor disruptions, identify potential exposure and provide data to support operational decisions."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "eyebrow": "How it works",
+          "title": "Our development process",
+          "paras": [
+            {
+              "text": "We follow a structured approach to building supply chain technology products.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Workshop",
+              "body": [
+                "Understand your supply chain structure, data sources, users and visibility requirements."
+              ]
+            },
+            {
+              "title": "Scope",
+              "body": [
+                "Define features, integrations, technical architecture and development milestones."
+              ]
+            },
+            {
+              "title": "Build",
+              "body": [
+                "Develop in short cycles, with every module reviewed before it ships."
+              ]
+            },
+            {
+              "title": "Launch",
+              "body": [
+                "Deploy the application, complete the code and account handover, and support the next stage of development."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "eyebrow": "Why choose Product Partner",
+          "title": "Visibility Is Only Valuable When Your Teams Can Understand What to Do Next.",
+          "paras": [
+            {
+              "text": "A supply chain visibility platform needs to bring together information from different organisations, systems, transportation modes, and locations. Product Partner focuses on turning those separate data points into a product that supports operational decisions.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 2,
+          "items": [
+            {
+              "title": "We Think Beyond Individual Shipment Tracking",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "We consider how supplier updates, purchase orders, inventory movements, carrier milestones, and warehouse information connect across the supply chain."
+                }
+              ]
+            },
+            {
+              "title": "Different Data Sources Need a Common View",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "ERP, TMS, WMS, EDI networks, carrier APIs, and IoT devices may all provide different information. We consider data mapping, event processing, timestamps, and source reliability when shaping the platform."
+                }
+              ]
+            },
+            {
+              "title": "Control Towers Built Around Operational Questions",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "A useful control tower should help teams understand exceptions, shipment status, delivery commitments, and relevant KPIs—not simply display a collection of charts."
+                }
+              ]
+            },
+            {
+              "title": "Predictive Insights Need the Right Data Foundations",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "If your product needs predictive ETAs or risk indicators, we consider data quality, historical information, and analytical requirements before defining the functionality."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "lead": "Ready to See Your Supply Chain More Clearly?",
+          "button": "Explore My Visibility Platform"
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "How much does supply chain visibility software development cost?",
+          "paras": [
+            {
+              "text": "The cost of supply chain visibility software development depends on the number of data sources, transportation modes, integrations, users and analytics requirements.",
+              "lead": true,
+              "arrow": true
+            },
+            {
+              "text": "A basic shipment tracking dashboard has a different development scope from an enterprise control tower connecting suppliers, carriers, warehouses, inventory systems, IoT devices and predictive analytics.",
+              "arrow": true
+            },
+            {
+              "text": "Key cost factors include:"
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "Number of suppliers, carriers and business partners."
+            ],
+            [
+              "Shipment, inventory and supplier visibility requirements."
+            ],
+            [
+              "GPS, IoT, ERP, TMS and WMS integrations."
+            ],
+            [
+              "Data standardization and event processing."
+            ],
+            [
+              "Predictive analytics, alerts and control tower dashboards."
+            ],
+            [
+              "Data security, migration, reporting and deployment."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "A clearly defined scope helps establish a realistic development budget, timeline and product roadmap.",
+              "arrow": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "faqTitle": "Frequently Asked Questions"
+}

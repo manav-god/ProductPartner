@@ -1,0 +1,359 @@
+{
+  "path": "/sports-tech/sports-club-management-system",
+  "template": "solution",
+  "hero": {
+    "eyebrow": "Sports Club Management Software",
+    "title": [
+      "Custom Sports Club Management System",
+      "for Modern Sports Organizations"
+    ],
+    "paras": [
+      "Managing a sports club involves much more than organizing teams and training sessions. From member registrations and coach coordination to schedules, payments and club administration, sports organizations need technology that keeps their operations connected."
+    ],
+    "button": "Book a Free Discovery Call",
+    "note": "Build a connected digital platform for your sports club.",
+    "image": {
+      "src": "/images/pages/sports-club-management-system-hero.webp",
+      "alt": "Build a connected digital platform for your sports club."
+    }
+  },
+  "quick": {
+    "label": "Quick summary",
+    "paras": [
+      "Product Partner builds custom sports club management systems that help sports organizations centralize club operations, simplify administration and create better digital experiences for members, coaches, athletes and administrators.",
+      "Whether you operate a youth sports club, professional organization, community club or multi-sport academy, we build technology around the way your organization works."
+    ]
+  },
+  "sections": [
+    {
+      "tone": "white",
+      "image": {
+        "src": "/images/pages/sports-club-management-system-section-1.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "What Is a Sports Club Management System?"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "A sports club management system is a digital platform that helps sports organizations manage their members, teams, coaches, activities and administrative operations through one centralized environment.",
+              "lead": true
+            },
+            {
+              "text": "A modern sports club management software solution can include member registration, membership management, team administration, training schedules, payment management, communication tools and reporting dashboards."
+            },
+            {
+              "text": "Instead of managing club information across spreadsheets, emails and disconnected applications, administrators can coordinate their operations through a connected platform."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Essential Features of Sports Club Management Software",
+          "paras": [
+            {
+              "text": "A well-designed club management platform should support both daily operations and the long-term development of the organization."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Member Registration and Membership Management",
+              "graphic": "g01",
+              "span": "two",
+              "parts": [
+                {
+                  "p": "Simplify online registrations, member onboarding, profile management and membership records. Support different membership categories, renewal workflows and registration requirements."
+                }
+              ]
+            },
+            {
+              "title": "Team and Player Management",
+              "graphic": "g25",
+              "parts": [
+                {
+                  "p": "Organize athletes into teams, age groups, divisions and training programs. Maintain player profiles, team rosters and participation records through a centralized system."
+                }
+              ]
+            },
+            {
+              "title": "Coach and Staff Management",
+              "graphic": "g32",
+              "parts": [
+                {
+                  "p": "Manage coach profiles, staff assignments, team responsibilities and access permissions. Help administrators coordinate coaching activities across multiple teams and programs."
+                }
+              ]
+            },
+            {
+              "title": "Scheduling and Activity Management",
+              "graphic": "g33",
+              "parts": [
+                {
+                  "p": "Manage training sessions, practice schedules, club events and match calendars. Give members, coaches and administrators access to relevant schedules and updates."
+                }
+              ]
+            },
+            {
+              "title": "Payments and Financial Administration",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "Support membership fee collection, registration payments, invoices and payment records. Provide administrators with a clearer view of club-related financial activity."
+                }
+              ]
+            },
+            {
+              "title": "Club Website and Member Portal",
+              "graphic": "g06",
+              "parts": [
+                {
+                  "p": "Create a branded sports club website and connected member portal where users can access club information, schedules, announcements, registrations and relevant services."
+                }
+              ]
+            },
+            {
+              "title": "Mobile Applications and Communication",
+              "graphic": "g34",
+              "parts": [
+                {
+                  "p": "Connect club administrators, coaches, athletes and families through mobile applications. Support announcements, notifications, schedule updates and organization-wide communication."
+                }
+              ]
+            },
+            {
+              "title": "Reporting and Administration Dashboard",
+              "graphic": "g02",
+              "parts": [
+                {
+                  "p": "Give administrators centralized visibility into memberships, teams, registrations, activities and operational records through configurable dashboards and reports."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Why Choose Product Partner for Sports Club Management Software Development?",
+          "paras": [
+            {
+              "text": "Product Partner is a sports technology development partner specializing in building custom sports club management software tailored to the operational needs of sports organizations, clubs, academies, and facility operators.",
+              "lead": true
+            },
+            {
+              "text": "We combine product strategy, UI/UX design, and engineering expertise to develop connected digital platforms that simplify club administration, improve member experiences, and streamline sports facility operations."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Technology Built Around Your Sports Organization",
+              "graphic": "g07",
+              "span": "full",
+              "parts": [
+                {
+                  "p": "Every sports organization operates differently. We develop customized sports club management systems around your membership structures, administrative workflows, facility requirements, and business objectives."
+                }
+              ]
+            },
+            {
+              "title": "Simplified Membership and Club Administration",
+              "graphic": "g25",
+              "parts": [
+                {
+                  "p": "Centralize member registrations, subscriptions, renewals, player profiles, coach records, and administrative activities through one connected platform."
+                }
+              ]
+            },
+            {
+              "title": "Smarter Sports Facility and Booking Management",
+              "graphic": "g32",
+              "parts": [
+                {
+                  "p": "Streamline court reservations, facility scheduling, training sessions, event bookings, and resource allocation with tailored sports facility management solutions."
+                }
+              ]
+            },
+            {
+              "title": "Connected Payments and Financial Operations",
+              "graphic": "g33",
+              "parts": [
+                {
+                  "p": "Simplify membership fee collection, recurring subscriptions, invoicing, billing workflows, and payment tracking through integrated payment solutions."
+                }
+              ]
+            },
+            {
+              "title": "Data-Driven Management and Reporting",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "Gain better operational visibility through real-time dashboards, membership insights, booking reports, financial tracking, and customizable analytics."
+                }
+              ]
+            },
+            {
+              "title": "Scalable, Secure, and Integration-Ready Architecture",
+              "graphic": "g06",
+              "parts": [
+                {
+                  "p": "Build a flexible technology foundation with role-based access, secure data management, third-party integrations, and scalable architecture that supports your organization's growth."
+                }
+              ]
+            },
+            {
+              "title": "Continuous Technical Support and Product Evolution",
+              "graphic": "g34",
+              "parts": [
+                {
+                  "p": "Our development approach extends beyond launch. We provide ongoing technical support, maintenance, enhancements, and feature development as your sports management requirements evolve."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "title",
+          "text": "Build a Smarter Sports Management Experience with Product Partner."
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "From custom sports club management software to comprehensive sports club automation solutions, we help sports organizations transform complex operations into connected digital experiences."
+            },
+            {
+              "text": "Let's discuss your sports club management software requirements and build a platform around your vision."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/sports-club-management-system-section-2.webp",
+        "side": "left"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Build Your Sports Club Platform with Product Partner"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Product Partner combines product strategy, design and engineering to build digital products for sports organizations and founders.",
+              "lead": true
+            },
+            {
+              "text": "Our experience in sports technology includes a multi-tenant sports platform where leagues operate in their own digital environments, and a connected soccer platform covering a website, league application and administration console."
+            },
+            {
+              "text": "These projects reflect our approach to building connected sports technology ecosystems that bring different stakeholders and operational workflows together."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "How We Build Your Sports Club Management System",
+          "paras": [
+            {
+              "text": "Our development process follows four stages:"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Discovery",
+              "body": [
+                "Understand your club structure, stakeholders, challenges and operational requirements."
+              ]
+            },
+            {
+              "title": "Scope",
+              "body": [
+                "Define platform features, user roles, integrations and technical architecture."
+              ]
+            },
+            {
+              "title": "Build",
+              "body": [
+                "Develop and review the platform in structured cycles with regular module sign-offs."
+              ]
+            },
+            {
+              "title": "Launch",
+              "body": [
+                "Deploy your solution, hand over code and accounts, and offer continued product support."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/sports-club-management-system-section-3.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Let's Build Your Sports Club Management Platform"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Your sports organization deserves technology that supports its people, simplifies its operations and grows with its ambitions.",
+              "lead": true
+            },
+            {
+              "text": "Partner with Product Partner to plan, build and grow a custom sports club management system designed around your organization."
+            },
+            {
+              "text": "Have a sports club platform in mind? Let's turn your idea into a working product."
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "text": "Book Your Free 45-Minute Discovery Call"
+        }
+      ]
+    }
+  ],
+  "faqTitle": "Frequently Asked Questions"
+}

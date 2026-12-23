@@ -1,0 +1,110 @@
+{
+  "path": "/product-marketing",
+  "name": "Product Marketing & Positioning",
+  "title": [
+    "Get found",
+    "by the people you built it for."
+  ],
+  "lede": "Positioning, B2B content, and visibility in search and AI answers. For products that work, but aren’t being found or understood yet.",
+  "note": "B2B products only, for now",
+  "facts": [
+    {
+      "value": "B2B only",
+      "label": "We work with B2B products for now"
+    },
+    {
+      "value": "Search and AI",
+      "label": "Visible where your buyers look for answers"
+    },
+    {
+      "value": "Monthly review",
+      "label": "What’s working, what isn’t, and what we do next"
+    },
+    {
+      "value": "Within a month",
+      "label": "When the first inbound leads can show up"
+    }
+  ],
+  "signs": {
+    "eyebrow": "Is this for you?",
+    "title": "Usually, one of these sounds familiar.",
+    "workshop": {
+      "title": "Free 45-minute product workshop",
+      "body": "Got something you want to build? Let's talk it through. 45 minutes, on us."
+    },
+    "cols": 1,
+    "quotes": [
+      "“People who try it like it. Too few find it.”",
+      "“We struggle to explain what we do in one sentence.”",
+      "“Buyers ask AI assistants for recommendations, and we’re not in the answer.”",
+      "“We’ve tried content, but it never turned into leads.”"
+    ]
+  },
+  "cards": {
+    "eyebrow": "What’s included",
+    "title": "One clear story, everywhere buyers look.",
+    "items": [
+      {
+        "title": "Positioning",
+        "body": "Who it’s for, what it replaces and why it wins, in the words your buyers use.",
+        "graphic": "g38"
+      },
+      {
+        "title": "Messaging",
+        "body": "Homepage, pitch and sales copy that all say the same clear thing.",
+        "graphic": "g39"
+      },
+      {
+        "title": "B2B content",
+        "body": "Articles and pages that answer the questions your buyers already ask.",
+        "graphic": "g40"
+      },
+      {
+        "title": "SEO",
+        "body": "Technical foundations and pages that rank for the searches that matter.",
+        "graphic": "g41"
+      },
+      {
+        "title": "AI search visibility",
+        "body": "Clear, citable content so AI answers mention you when buyers ask (AEO / GEO).",
+        "graphic": "g42"
+      },
+      {
+        "title": "Monthly review",
+        "body": "What’s working, what isn’t, and what we do next.",
+        "graphic": "g06"
+      }
+    ]
+  },
+  "process": {
+    "eyebrow": "How it works",
+    "title": "Set up once, then keep it running.",
+    "steps": [
+      {
+        "label": "Step 1",
+        "title": "Understand",
+        "body": "Your customers, your competitors, and how buyers search for what you do."
+      },
+      {
+        "label": "Step 2",
+        "title": "Position",
+        "body": "One clear story about who it’s for and why it’s different."
+      },
+      {
+        "label": "Step 3",
+        "title": "Publish",
+        "body": "Pages and content built for search and AI answers."
+      },
+      {
+        "label": "Step 4",
+        "title": "Measure and grow",
+        "body": "Track what brings leads, and do more of it every month."
+      }
+    ]
+  },
+  "working": {
+    "eyebrow": "How we work together",
+    "title": "A setup phase, then a monthly engine.",
+    "body": "We start by getting the positioning and foundations right. Then content and visibility work runs every month, reviewed together."
+  }
+}

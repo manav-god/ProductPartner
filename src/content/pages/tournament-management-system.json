@@ -1,0 +1,376 @@
+{
+  "path": "/sports-tech/tournament-management-system",
+  "template": "solution",
+  "hero": {
+    "eyebrow": "Tournament Management Software",
+    "title": [
+      "Custom Tournament Management System",
+      "for Modern Sports Organizations"
+    ],
+    "paras": [
+      "Organizing a sports tournament involves more than creating match brackets. From team registrations and fixture scheduling to score updates, standings and participant communication, tournament organizers need a reliable system to keep every part of the competition connected."
+    ],
+    "button": "Book a Free Discovery Call",
+    "note": "Build a tournament platform that works the way your organization does.",
+    "image": {
+      "src": "/images/pages/tournament-management-system-hero.webp",
+      "alt": "Build a tournament platform that works the way your organization does."
+    }
+  },
+  "quick": {
+    "label": "Quick summary",
+    "paras": [
+      "Product Partner builds custom tournament management systems that help sports organizations simplify event operations, manage competitions and deliver better digital experiences for teams, players, coaches and fans.",
+      "Whether you organize youth sports tournaments, amateur competitions, professional events or multi-sport championships, we develop technology around your tournament's requirements."
+    ]
+  },
+  "sections": [
+    {
+      "tone": "white",
+      "image": {
+        "src": "/images/pages/tournament-management-system-section-1.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "What Is a Tournament Management System?"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "A tournament management system is a digital platform that helps sports organizations plan, organize and manage competitions from registration to final results.",
+              "lead": true
+            },
+            {
+              "text": "It centralizes essential tournament operations, including team enrollment, participant information, match scheduling, bracket generation, score tracking, standings and event communication."
+            },
+            {
+              "text": "A modern sports tournament management software solution connects organizers, teams, officials and participants through a shared digital environment, reducing manual administration and making tournament information easier to access."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Essential Features of Tournament Management Software",
+          "paras": [
+            {
+              "text": "A successful tournament platform should support the complete competition lifecycle, not just match scheduling."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Team and Player Registration",
+              "graphic": "g01",
+              "parts": [
+                {
+                  "p": "Manage online team registrations, individual participant enrollment, player profiles, team information and tournament divisions through structured registration workflows."
+                }
+              ]
+            },
+            {
+              "title": "Tournament Scheduling and Fixture Management",
+              "graphic": "g25",
+              "parts": [
+                {
+                  "p": "Create match schedules based on competition formats, team availability, venues and tournament requirements. Manage fixtures and accommodate schedule changes throughout the event."
+                }
+              ]
+            },
+            {
+              "title": "Bracket and Competition Management",
+              "graphic": "g32",
+              "parts": [
+                {
+                  "p": "Generate and manage single-elimination, double-elimination, round-robin and group-stage tournament formats. Track team progression and update competition brackets as results become available."
+                }
+              ]
+            },
+            {
+              "title": "Live Scores and Results Management",
+              "graphic": "g33",
+              "parts": [
+                {
+                  "p": "Record match scores, publish results and maintain tournament standings. Give teams and spectators access to updated competition information."
+                }
+              ]
+            },
+            {
+              "title": "Tournament Administration Dashboard",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "Manage registrations, teams, divisions, fixtures, match results and tournament operations through a centralized administrative interface with appropriate user permissions."
+                }
+              ]
+            },
+            {
+              "title": "Tournament Website and Mobile Applications",
+              "graphic": "g06",
+              "parts": [
+                {
+                  "p": "Provide a dedicated tournament website and connected mobile experiences where participants can explore schedules, follow results, view brackets and receive important event updates."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Why Choose Product Partner for Tournament Management Software Development?",
+          "paras": [
+            {
+              "text": "Product Partner is a sports technology development partner helping sports organizations, tournament organizers, clubs, and associations build custom tournament management software around their competition requirements.",
+              "lead": true
+            },
+            {
+              "text": "We combine product strategy, UI/UX design, and software engineering to develop digital platforms that simplify tournament administration, automate competition workflows, and connect organizers, teams, players, and spectators."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Tournament Workflows Designed Around Your Competition",
+              "graphic": "g07",
+              "span": "full",
+              "parts": [
+                {
+                  "p": "Every tournament has different rules, formats, divisions, and operational requirements. We develop customized tournament management systems that support your competition structure, registration processes, scheduling logic, and administrative workflows."
+                }
+              ]
+            },
+            {
+              "title": "Automated Brackets, Fixtures and Match Scheduling",
+              "graphic": "g25",
+              "parts": [
+                {
+                  "p": "Simplify tournament planning with configurable bracket generation, fixture management, and match scheduling. Support single-elimination, double-elimination, round-robin, and group-stage formats based on your competition requirements."
+                }
+              ]
+            },
+            {
+              "title": "Centralized Team and Participant Management",
+              "graphic": "g32",
+              "parts": [
+                {
+                  "p": "Manage team registrations, player profiles, participant information, tournament categories, and entry records through a centralized platform. Reduce manual administration and keep competition data organized."
+                }
+              ]
+            },
+            {
+              "title": "Connected Scores, Results and Leaderboards",
+              "graphic": "g33",
+              "parts": [
+                {
+                  "p": "Enable match result tracking, points table updates, competition standings, and performance reporting. Give organizers and participants a consistent view of tournament progress and outcomes."
+                }
+              ]
+            },
+            {
+              "title": "Better Coordination Across Tournament Operations",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "Connect organizers, referees, team managers, players, and spectators through role-based dashboards, event notifications, and centralized communication. Keep important tournament information accessible throughout the competition."
+                }
+              ]
+            },
+            {
+              "title": "Flexible Architecture for Growing Sports Events",
+              "graphic": "g06",
+              "parts": [
+                {
+                  "p": "Build scalable sports tournament management software with secure access controls, third-party integrations, configurable modules, and connected web and mobile experiences. Adapt the platform as your event formats, participation requirements, and operational needs evolve."
+                }
+              ]
+            },
+            {
+              "title": "End-to-End Product Development and Technical Support",
+              "graphic": "g34",
+              "parts": [
+                {
+                  "p": "From requirement discovery and product planning to development, deployment, maintenance, and future enhancements, Product Partner supports your tournament platform throughout its software development lifecycle."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "title",
+          "text": "Turn Complex Tournament Operations into Connected Digital Experiences."
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Whether you need online tournament management software, tournament registration and management software, or a comprehensive sports competition management platform, Product Partner helps translate your requirements into a practical technology solution."
+            },
+            {
+              "text": "Have a tournament platform in mind? Let's discuss your requirements and build the right solution together."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our Experience in Building Sports Competition Platforms",
+          "paras": [
+            {
+              "text": "Product Partner combines product strategy, technology and engineering to build digital products for sports organizations."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Club Duelz – Competitions Across Sports",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Club Duelz is an AI-native sports platform built around competitions, broadcasts and fan feeds across different sports. Product Partner works with the platform on product advisory and SEO and AI search visibility."
+                }
+              ]
+            },
+            {
+              "title": "Connected Sports Management",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "We partnered with a founder to build a multi-tenant platform where individual leagues operate in their own digital environments, supported by administrative tools and applications for clubs, coaches and players."
+                }
+              ]
+            },
+            {
+              "title": "Digital Soccer Competition Ecosystem",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "We worked with a league to streamline league operations through a dedicated website, league application and administration console covering fixtures, scoring and team onboarding."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "These projects reflect our experience in developing connected sports technology products."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "How We Build Your Tournament Management Platform",
+          "paras": [
+            {
+              "text": "Our process is structured around four stages:"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Discovery",
+              "body": [
+                "Understand your tournament formats, operational challenges, stakeholders and business objectives."
+              ]
+            },
+            {
+              "title": "Scope",
+              "body": [
+                "Define platform features, user roles, integrations, technical architecture and development requirements."
+              ]
+            },
+            {
+              "title": "Build",
+              "body": [
+                "Develop the platform in structured cycles, reviewing modules and functionality with you."
+              ]
+            },
+            {
+              "title": "Launch",
+              "body": [
+                "Deploy your solution, hand over code and accounts, and offer continued product support."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Every platform starts with understanding the competition it needs to support."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/tournament-management-system-section-2.webp",
+        "side": "left"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Build Your Tournament Management System with Product Partner"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Your tournament deserves more than disconnected spreadsheets, manual schedules and multiple communication tools.",
+              "lead": true
+            },
+            {
+              "text": "Product Partner works alongside founders and sports organizations to plan, build and grow digital products. From a custom tournament management system to complete sports websites and mobile applications, we bring product thinking and engineering together."
+            },
+            {
+              "text": "Have an idea for your tournament platform? Let's build it together."
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "text": "Book Your Free 45-Minute Discovery Call"
+        }
+      ]
+    }
+  ],
+  "faqTitle": "Frequently Asked Questions"
+}

@@ -1,0 +1,176 @@
+{
+  "path": "/product-development",
+  "name": "Product Development",
+  "title": [
+    "From idea to live product.",
+    "In weeks, not quarters."
+  ],
+  "lede": "MVPs, mobile apps, web platforms and custom software. We agree what the product has to prove first, then build it to scale.",
+  "secondary": {
+    "label": "Read a case study",
+    "href": "/work/fitness-app"
+  },
+  "facts": [
+    {
+      "value": "3–4 weeks",
+      "label": "To a first version real users can try"
+    },
+    {
+      "value": "Direct access",
+      "label": "You work with founders, not account managers"
+    },
+    {
+      "value": "Fixed scope",
+      "label": "Agreed price and timeline upfront"
+    },
+    {
+      "value": "100% yours",
+      "label": "Full code and IP ownership"
+    }
+  ],
+  "signs": {
+    "eyebrow": "Is this for you?",
+    "title": "Usually, one of these sounds familiar.",
+    "workshop": {
+      "title": "Free 45-minute product workshop",
+      "body": "Got something you want to build? Let's talk it through. 45 minutes, on us."
+    },
+    "cols": 1,
+    "quotes": [
+      "“We have the idea. We need a first version real users can try.”",
+      "“We got quotes for a build, but nobody asked what it needs to prove.”",
+      "“Our product can’t keep up with what users need.”",
+      "“We want builders who question the spec when it matters.”"
+    ]
+  },
+  "cards": {
+    "eyebrow": "What we build",
+    "title": "From first version to steady releases.",
+    "items": [
+      {
+        "title": "MVPs",
+        "body": "A focused first version that real users can try.",
+        "graphic": "g02",
+        "link": {
+          "label": "MVP App Development",
+          "href": "/mvp-app-development"
+        }
+      },
+      {
+        "title": "Mobile apps",
+        "body": "iOS and Android apps, native or cross-platform.",
+        "graphic": "g08",
+        "link": {
+          "label": "Mobile App Development",
+          "href": "/mobile-app-development"
+        }
+      },
+      {
+        "title": "Web platforms",
+        "body": "Web apps, dashboards and the sites around them.",
+        "graphic": "g01",
+        "link": {
+          "label": "Web Application Development",
+          "href": "/web-application-development"
+        }
+      },
+      {
+        "title": "Custom software",
+        "body": "Integrations, admin tools and internal systems.",
+        "graphic": "g04",
+        "link": {
+          "label": "Custom Software Development",
+          "href": "/custom-software-development"
+        }
+      },
+      {
+        "title": "SaaS platforms",
+        "body": "Products people come back to, not just sign up for.",
+        "graphic": "g05",
+        "link": {
+          "label": "SaaS Platform Development",
+          "href": "/saas-platform-development"
+        }
+      },
+      {
+        "title": "Sports MVPs",
+        "body": "A first sports product built to test the real fan or athlete workflow.",
+        "graphic": "g18",
+        "link": {
+          "label": "Sports MVP App Development",
+          "href": "/sports-mvp-app-development"
+        }
+      },
+      {
+        "title": "Data engineering",
+        "body": "Pipelines and models you can trust before you scale them.",
+        "graphic": "g03",
+        "link": {
+          "label": "Data Engineering",
+          "href": "/data-engineering"
+        }
+      },
+      {
+        "title": "Cloud engineering",
+        "body": "Infrastructure sized for the product you have, not a generic enterprise stack.",
+        "graphic": "g20",
+        "link": {
+          "label": "Cloud Engineering",
+          "href": "/cloud-engineering"
+        }
+      },
+      {
+        "title": "AI development",
+        "body": "AI features tied to a result you can measure, not a demo.",
+        "graphic": "g19",
+        "link": {
+          "label": "AI Development",
+          "href": "/ai-development"
+        }
+      }
+    ]
+  },
+  "process": {
+    "eyebrow": "How it works",
+    "title": "Questions first. Then code.",
+    "steps": [
+      {
+        "label": "Step 1",
+        "title": "Discover",
+        "body": "Who it’s for, what it has to prove, and what can wait."
+      },
+      {
+        "label": "Step 2",
+        "title": "Scope",
+        "body": "A clear plan, timeline and price before you commit."
+      },
+      {
+        "label": "Step 3",
+        "title": "Build",
+        "body": "Short cycles, with working software to review along the way."
+      },
+      {
+        "label": "Step 4",
+        "title": "Launch and keep shipping",
+        "body": "Get it live, then keep improving it with feature releases."
+      }
+    ]
+  },
+  "ways": {
+    "eyebrow": "Two ways to build with us",
+    "title": "Pick the one that fits where you are.",
+    "items": [
+      {
+        "label": "Build",
+        "title": "Fixed scope, fixed price",
+        "body": "A clear scope and timeline agreed upfront. You own 100% of the code and IP."
+      },
+      {
+        "label": "Partner",
+        "title": "Cash plus equity",
+        "body": "For a small number of startups each year, we build as a partner, for a mix of cash and equity."
+      }
+    ]
+  },
+  "faqTitle": "Questions founders ask."
+}

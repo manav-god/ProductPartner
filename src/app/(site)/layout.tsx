@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import Script from "next/script";
 import { SmoothScroll } from "@/components/SmoothScroll";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
@@ -77,6 +78,16 @@ export default function SiteLayout({ children }: LayoutProps<"/">) {
         <Header />
         <main className="site-main flex-1">{children}</main>
         <Footer />
+        {/* Microsoft Clarity. Skipped in local dev so our own visits aren't recorded. */}
+        {process.env.NODE_ENV === "production" && (
+          <Script id="microsoft-clarity" strategy="afterInteractive">
+            {`(function(c,l,a,r,i,t,y){
+              c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+              t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+              y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+            })(window, document, "clarity", "script", "ypgkexpcld");`}
+          </Script>
+        )}
       </body>
     </html>
   );

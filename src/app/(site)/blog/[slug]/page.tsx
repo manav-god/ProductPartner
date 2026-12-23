@@ -151,7 +151,7 @@ export default async function BlogPostPage({ params }: Args) {
           "@id": `${url}#author`,
           name: links.author.name,
           ...(links.author.role ? { jobTitle: links.author.role } : {}),
-          ...(links.author.bio ? { description: links.author.bio } : {}),
+          ...(links.author.bio ? { description: links.author.bio.replace(/\s+/g, " ") } : {}),
           ...(links.author.photoUrl ? { image: links.author.photoUrl } : {}),
           ...(links.author.linkedinUrl
             ? { url: links.author.linkedinUrl, sameAs: [links.author.linkedinUrl] }

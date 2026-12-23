@@ -1517,10 +1517,67 @@
   }
 }
 
-/* The hero panel is drawn at 540 x 480; on small screens it shrinks as one piece. */
+/* The hero panel is drawn at 540 x 480; on small screens it shrinks as one piece. The steps are
+   for browsers that can't divide lengths in calc(); the others get the exact size. */
 @media (max-width: 639px) {
   .ms-panel {
     flex: none;
-    zoom: calc((100vw - 40px) / 540px);
+    zoom: 0.518;
+  }
+}
+
+@media (min-width: 360px) and (max-width: 639px) {
+  .ms-panel {
+    zoom: 0.59;
+  }
+}
+
+@media (min-width: 375px) and (max-width: 639px) {
+  .ms-panel {
+    zoom: 0.62;
+  }
+}
+
+@media (min-width: 390px) and (max-width: 639px) {
+  .ms-panel {
+    zoom: 0.648;
+  }
+}
+
+@media (min-width: 412px) and (max-width: 639px) {
+  .ms-panel {
+    zoom: 0.688;
+  }
+}
+
+@media (min-width: 430px) and (max-width: 639px) {
+  .ms-panel {
+    zoom: 0.722;
+  }
+}
+
+@media (min-width: 480px) and (max-width: 639px) {
+  .ms-panel {
+    zoom: 0.814;
+  }
+}
+
+@media (min-width: 540px) and (max-width: 639px) {
+  .ms-panel {
+    zoom: 0.925;
+  }
+}
+
+@media (min-width: 580px) and (max-width: 639px) {
+  .ms-panel {
+    zoom: 1;
+  }
+}
+
+@supports (zoom: calc(1px / 1px)) {
+  @media (max-width: 639px) {
+    .ms-panel {
+      zoom: min(1, calc((100vw - 40px) / 540px));
+    }
   }
 }

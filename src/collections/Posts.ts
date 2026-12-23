@@ -4,6 +4,7 @@ import {
   lexicalEditor,
 } from "@payloadcms/richtext-lexical";
 import type { CollectionConfig } from "payload";
+import { parsePersonSchema } from "@/lib/person-schema";
 import { BlogButtonBlock, BlogCtaBlock, BlogImageBlock } from "./blog-blocks";
 
 export const Posts: CollectionConfig = {
@@ -170,6 +171,25 @@ export const Posts: CollectionConfig = {
             description:
               "The sentence under that link, also shown under the heading at the top of the post. Include the focus keyword once, in a normal sentence.",
           },
+        },
+        {
+          name: "personSchema",
+          label: "Person schema",
+          type: "textarea",
+          admin: {
+            rows: 12,
+            description:
+              "Optional. Paste the Person schema (JSON-LD) of this post's author. Leave empty to build it from the Author: name, job title, photo and LinkedIn link. What you paste here replaces that for this post only.",
+            placeholder: `{
+  "@type": "Person",
+  "name": "Full name",
+  "jobTitle": "Job title",
+  "url": "https://...",
+  "sameAs": ["https://www.linkedin.com/in/..."]
+}`,
+          },
+          validate: (value: string | null | undefined) =>
+            value?.trim() ? (parsePersonSchema(value).error ?? true) : true,
         },
       ],
     },

@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { BlogPostView, type BlogAuthor } from "@/components/blog/BlogPost";
 import { blogStructure } from "@/lib/blog-structure";
 import { focusKeywords } from "@/lib/focus-keywords";
+import { personSchemaOf } from "@/lib/person-schema";
 import { getPublishedPost } from "@/lib/posts";
 import { faqEntities, pageUrl } from "@/lib/schema";
 import "../blog.css";
@@ -140,6 +141,25 @@ export default async function BlogPostPage({ params }: Args) {
   const content = (post.content as SerializedEditorState | null) ?? null;
   const { faqs, words, readMinutes } = blogStructure(content);
 
+  // The Person schema pasted on the post wins; otherwise it is built from the post's author.
+  const ownPerson = personSchemaOf((post as { personSchema?: string | null }).personSchema);
+  const person = ownPerson
+    ? { "@id": `${url}#author`, ...ownPerson }
+    : links.author
+      ? {
+          "@type": "Person",
+          "@id": `${url}#author`,
+          name: links.author.name,
+          ...(links.author.role ? { jobTitle: links.author.role } : {}),
+          ...(links.author.bio ? { description: links.author.bio } : {}),
+          ...(links.author.photoUrl ? { image: links.author.photoUrl } : {}),
+          ...(links.author.linkedinUrl
+            ? { url: links.author.linkedinUrl, sameAs: [links.author.linkedinUrl] }
+            : {}),
+          worksFor: { "@id": "https://www.productpartner.net/#organization" },
+        }
+      : null;
+
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -162,19 +182,8 @@ export default async function BlogPostPage({ params }: Args) {
         ...(words > 0 ? { wordCount: words } : {}),
         timeRequired: `PT${readMinutes}M`,
         ...(links.category ? { articleSection: links.category } : {}),
-        author: links.author
-          ? {
-              "@type": "Person",
-              name: links.author.name,
-              ...(links.author.role ? { jobTitle: links.author.role } : {}),
-              ...(links.author.photoUrl
-                ? { image: links.author.photoUrl }
-                : {}),
-              ...(links.author.linkedinUrl
-                ? { sameAs: [links.author.linkedinUrl] }
-                : {}),
-              worksFor: { "@id": "https://www.productpartner.net/#organization" },
-            }
+        author: person
+          ? { "@type": "Person", "@id": person["@id"], name: person.name }
           : {
               "@type": "Organization",
               name: "Product Partner",
@@ -184,6 +193,7 @@ export default async function BlogPostPage({ params }: Args) {
         mainEntityOfPage: { "@id": `${url}#webpage` },
         isPartOf: { "@id": "https://www.productpartner.net/#website" },
       },
+      ...(person ? [person] : []),
       {
         "@type": "WebPage",
         "@id": `${url}#webpage`,

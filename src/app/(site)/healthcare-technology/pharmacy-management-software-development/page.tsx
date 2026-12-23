@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { withPageSeoOverride } from "@/lib/page-seo";
-import { ConnectedIndustryPage } from "@/components/industries/ConnectedIndustryPage";
+import { ConnectedLandingPage } from "@/components/pages/ConnectedLandingPage";
+import content from "@/content/pages/pharmacy-management-software-development.json";
 import { pharmacyManagement } from "@/lib/industries/pharmacy-management";
 
 const baseMetadata: Metadata = {
@@ -13,7 +14,7 @@ const baseMetadata: Metadata = {
 export const revalidate = 60;
 
 export default function PharmacyManagementPage() {
-  return <ConnectedIndustryPage page={pharmacyManagement} path="/healthcare-technology/pharmacy-management-software-development" />;
+  return <ConnectedLandingPage content={content} path="/healthcare-technology/pharmacy-management-software-development" faqs={pharmacyManagement.faqs.items} />;
 }
 
 export async function generateMetadata(): Promise<Metadata> {

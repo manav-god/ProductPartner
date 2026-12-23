@@ -1,0 +1,613 @@
+{
+  "path": "/sports-tech/custom-golf-app-development",
+  "template": "sub",
+  "hero": {
+    "eyebrow": "A Better Golf Experience Starts Before the First Tee.",
+    "title": [
+      "Custom Golf App Development",
+      "for Golf Courses, Clubs & Sports Businesses"
+    ],
+    "paras": [
+      "Golf technology should make it easier to enjoy the course and manage everything around it. Product Partner develops custom golf apps for golfers, clubs, course operators, and golf businesses.",
+      "From tee-time booking and digital scorecards to tournament management and golf course platforms, we turn golf product ideas into connected digital experiences."
+    ],
+    "button": "Book a Golf App Discovery Call",
+    "image": {
+      "src": "/images/pages/custom-golf-app-development-hero.webp",
+      "alt": "Custom golf software across mobile and desktop, for golfers, courses and clubs."
+    }
+  },
+  "chips": {
+    "label": "Golf application",
+    "caption": "Custom golf software across mobile and desktop, for golfers, courses and clubs.",
+    "items": [
+      "Golfer-facing apps",
+      "Course management",
+      "Tournament systems",
+      "Connected products"
+    ]
+  },
+  "sections": [
+    {
+      "tone": "grey",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Still Juggling Tee-Time Bookings, Member Information, and Tournament Updates?",
+          "paras": [
+            {
+              "text": "A golf course has more happening than what's visible on the fairway.",
+              "lead": true
+            },
+            {
+              "text": "Players want to find available tee times. Club members need updates. Course staff manage reservations and operations. Tournament organizers coordinate participants, pairings, scores, and leaderboards."
+            },
+            {
+              "text": "When these activities are spread across different tools, the experience becomes harder for everyone."
+            },
+            {
+              "text": "A custom golf app can help connect the golfer experience with the systems behind the course."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 2,
+          "items": [
+            {
+              "title": "For golfers",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Access course information, digital scorecards, round history, and relevant player statistics."
+                }
+              ]
+            },
+            {
+              "title": "For golf clubs",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Manage memberships, events, communication, and member information."
+                }
+              ]
+            },
+            {
+              "title": "For course operators",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Support tee-time reservations, booking workflows, staff activities, and operational reporting."
+                }
+              ]
+            },
+            {
+              "title": "For tournament organizers",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Coordinate registrations, pairings, scoring, results, and leaderboards."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "The best golf application isn't necessarily the one with the most features. It's the one that makes the right parts of the golf experience work better."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "What is custom golf app development?",
+          "paras": [
+            {
+              "text": "Custom golf app development is the process of designing and building software around the needs of golfers, golf courses, clubs, leagues, tournament organizers and golf technology businesses.",
+              "lead": true,
+              "arrow": true
+            },
+            {
+              "text": "Unlike a ready-made application with fixed features, a custom golf platform is planned around your specific users, business model and workflows. It can combine mobile applications, web portals, administrative dashboards and third-party integrations into one connected product.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "panel",
+          "blocks": [
+            {
+              "type": "title",
+              "text": "Depending on the product’s purpose, a golf app may include:"
+            },
+            {
+              "type": "ticks",
+              "cols": 2,
+              "items": [
+                "Golfer profiles, memberships and account management.",
+                "Tee-time reservations and course information.",
+                "Digital scorecards, round history and golf statistics.",
+                "Tournament registration, pairings and live leaderboards.",
+                "Golf league scheduling and standings.",
+                "Coaching, training and performance tracking.",
+                "Course administration and reporting.",
+                "Payments, notifications and third-party integrations."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "The right feature set depends on the problem the product is solving. A golf club operating platform, for example, has different requirements from a consumer golf GPS app or a tournament management product.",
+              "arrow": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our golf app development services",
+          "paras": [
+            {
+              "text": "We develop custom golf software around the needs of your business, users and operating model.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Golf Course Management Software",
+              "graphic": "g27",
+              "parts": [
+                {
+                  "p": "Build a digital platform that helps golf courses manage daily operations and improve the experience for members and visitors."
+                },
+                {
+                  "p": "Potential capabilities include:"
+                },
+                {
+                  "list": [
+                    "Tee sheet and reservation management.",
+                    "Course and hole information.",
+                    "Member and guest profiles.",
+                    "Staff and operational dashboards.",
+                    "Golf cart and facility workflows.",
+                    "Payments and booking notifications.",
+                    "Reports and operational analytics."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Golf Club Management App Development",
+              "graphic": "g01",
+              "parts": [
+                {
+                  "p": "Create connected experiences for golf clubs, members, administrators and staff."
+                },
+                {
+                  "p": "Features can include:"
+                },
+                {
+                  "list": [
+                    "Member registration and profile management.",
+                    "Membership plans and renewals.",
+                    "Club announcements and notifications.",
+                    "Event and competition calendars.",
+                    "Member directories and communication.",
+                    "Club activity and participation reports."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Golf Tournament Management Software",
+              "graphic": "g18",
+              "parts": [
+                {
+                  "p": "Develop tournament platforms that simplify competition setup, participant management and scoring workflows."
+                },
+                {
+                  "p": "Possible modules include:"
+                },
+                {
+                  "list": [
+                    "Tournament creation and registration.",
+                    "Player and team enrollment.",
+                    "Tee-time scheduling and pairings.",
+                    "Competition formats and scoring rules.",
+                    "Live leaderboards and results.",
+                    "Tournament administration dashboards.",
+                    "Notifications and event updates."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Golf League Management Software",
+              "graphic": "g04",
+              "parts": [
+                {
+                  "p": "Build a platform for golf leagues that need to manage recurring competitions, players, teams and season-long activity."
+                },
+                {
+                  "p": "Features may include:"
+                },
+                {
+                  "list": [
+                    "League and season creation.",
+                    "Player and team registration.",
+                    "Weekly scheduling and fixtures.",
+                    "Match results and standings.",
+                    "Points and ranking systems.",
+                    "Handicap-aware competition workflows.",
+                    "League communication and reporting."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Golf Player, GPS & Performance Apps",
+              "graphic": "g08",
+              "parts": [
+                {
+                  "p": "Create mobile experiences that help golfers record rounds, understand their performance and access relevant course information."
+                },
+                {
+                  "p": "Depending on available data and integrations, these applications may include:"
+                },
+                {
+                  "list": [
+                    "Digital scorecards and round history.",
+                    "GPS distances and course maps.",
+                    "Shot and statistics tracking.",
+                    "Club-distance records.",
+                    "Performance dashboards.",
+                    "Goals and progress tracking.",
+                    "Coach and player communication.",
+                    "Wearable or sensor integrations."
+                  ]
+                },
+                {
+                  "p": "GPS accuracy, course coverage and automated tracking depend on the mapping, device and data providers selected for the product."
+                }
+              ]
+            },
+            {
+              "title": "Custom Golf Web & Mobile Application Development",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "Have a specific golf technology idea that does not fit into an existing software category?"
+                },
+                {
+                  "p": "We build custom web platforms, iOS and Android applications, admin dashboards and backend systems for golf startups and established businesses."
+                },
+                {
+                  "p": "From a focused MVP to a multi-user platform, we help define the right product scope and build an architecture that can support future development."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Types of golf apps and platforms we can build",
+          "paras": [
+            {
+              "text": "Golf technology covers more than one type of application. We help define and build products based on the audience, business model and problem being addressed.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Golf course apps",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Course details, bookings, visitor information and member services."
+                }
+              ]
+            },
+            {
+              "title": "Golf club management apps",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Memberships, events, communication and administration."
+                }
+              ]
+            },
+            {
+              "title": "Golf tournament apps",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Registration, pairings, scoring and leaderboards."
+                }
+              ]
+            },
+            {
+              "title": "Golf league platforms",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Seasons, teams, scheduling, results and standings."
+                }
+              ]
+            },
+            {
+              "title": "Golf GPS apps",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Course maps, yardages and hole information."
+                }
+              ]
+            },
+            {
+              "title": "Digital scorecard apps",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Scores, round history and player statistics."
+                }
+              ]
+            },
+            {
+              "title": "Golf coaching apps",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Training plans, lesson records and player-coach communication."
+                }
+              ]
+            },
+            {
+              "title": "Golf performance apps",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Shot tracking, club distances and performance analytics."
+                }
+              ]
+            },
+            {
+              "title": "Golf booking platforms",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Tee-time discovery, reservations and payment workflows."
+                }
+              ]
+            },
+            {
+              "title": "Multi-course SaaS platforms",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Separate workspaces for multiple golf courses, clubs or operators."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "A platform can also combine multiple use cases. For example, a golf organization may need a golfer-facing mobile app, a club administration portal and a central dashboard for managing multiple locations."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "eyebrow": "How it works",
+          "title": "Our golf app development process",
+          "paras": [
+            {
+              "text": "We follow a clear four-step process to move from an early product idea to a launched application.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Workshop",
+              "body": [
+                "A free 45-minute call to understand your golf business, target users, product idea and current challenges. We identify the problem worth solving and the most important product requirements."
+              ]
+            },
+            {
+              "title": "Scope",
+              "body": [
+                "We translate the discussion into a plain-language scope of work with the proposed features, deliverables and fixed timeline. No unnecessary 80-page specification."
+              ]
+            },
+            {
+              "title": "Build",
+              "body": [
+                "We develop the product in short cycles. You review each module before it ships, keeping product decisions visible throughout development."
+              ]
+            },
+            {
+              "title": "Launch",
+              "body": [
+                "We take the product live and provide a full handover of code and accounts, with the option to continue working together after launch."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "eyebrow": "Why choose Product Partner",
+          "title": "Golf Is a Different Kind of Game. Its Technology Needs a Different Approach.",
+          "paras": [
+            {
+              "text": "Golf combines individual player experiences with course operations, memberships, reservations, and competition management. Product Partner considers these different requirements when developing custom golf applications.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 2,
+          "items": [
+            {
+              "title": "We Look Beyond the Digital Scorecard",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "A golf app can involve GPS course maps, yardages, scorecards, round history, and performance insights. We consider the technical requirements behind these experiences, not just their visual design."
+                }
+              ]
+            },
+            {
+              "title": "The Course and the Golfer Need Connected Experiences",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "We think about both sides of the product: the golfer-facing mobile application and the administrative systems that support course operations, bookings, and memberships."
+                }
+              ]
+            },
+            {
+              "title": "Your Golf Business May Have More Than One Location",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Planning to support several courses, clubs, or operators? We consider multi-location and multi-tenant architecture, user permissions, and separate management environments."
+                }
+              ]
+            },
+            {
+              "title": "Integrations Need to Fit the Golf Experience",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Mapping, GPS, payments, course data, handicap services, and wearables may all play a role. We assess the available integration options against your product requirements."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "lead": "Have a Golf Technology Idea? Let's Put It on the Course.",
+          "button": "Explore My Golf App Idea"
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "How much does golf app development cost?",
+          "paras": [
+            {
+              "text": "The cost of developing a golf app depends on the product’s scope, feature complexity, integrations, user roles and long-term requirements.",
+              "lead": true,
+              "arrow": true
+            },
+            {
+              "text": "A basic golf scorecard app will require a different level of effort from a multi-course management platform with tee-time reservations, tournament scoring, payment workflows and third-party integrations.",
+              "arrow": true
+            },
+            {
+              "text": "The main factors that influence development cost include:"
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "Application type",
+              "Golfer-facing app, club platform, course management system or tournament product."
+            ],
+            [
+              "Feature scope",
+              "Profiles, booking, scoring, leaderboards, memberships, analytics and notifications."
+            ],
+            [
+              "Platforms",
+              "iOS, Android, web application or a combination."
+            ],
+            [
+              "User roles",
+              "Golfers, members, coaches, staff, administrators and course operators."
+            ],
+            [
+              "Third-party integrations",
+              "Mapping, GPS, payments, course data, handicap services and wearables."
+            ],
+            [
+              "Backend architecture",
+              "Data models, security, APIs, multi-tenant support and reporting."
+            ],
+            [
+              "Design requirements",
+              "Custom user journeys, dashboards, accessibility and branded interfaces."
+            ],
+            [
+              "Ongoing operations",
+              "Hosting, maintenance, monitoring, support and future feature development."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "The best starting point is to define the first release clearly. We help identify which features are essential for launch, which can follow later and what technical foundations should be planned from the beginning.",
+              "arrow": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "faqTitle": "Frequently Asked Questions"
+}

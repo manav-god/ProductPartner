@@ -1,0 +1,294 @@
+{
+  "path": "/sports-tech/athlete-management-system",
+  "template": "solution",
+  "hero": {
+    "eyebrow": "Athlete Management Software",
+    "title": [
+      "Custom Athlete Management System",
+      "for Modern Sports Organizations"
+    ],
+    "paras": [
+      "Managing athletes involves more than maintaining player profiles or tracking training sessions. Sports organizations need a connected system to manage athlete information, monitor development, coordinate coaching activities and maintain visibility across their programs."
+    ],
+    "button": "Book a Free Discovery Call",
+    "note": "Build a smarter digital ecosystem for your athletes.",
+    "image": {
+      "src": "/images/pages/athlete-management-system-hero.webp",
+      "alt": "Build a smarter digital ecosystem for your athletes."
+    }
+  },
+  "quick": {
+    "label": "Quick summary",
+    "paras": [
+      "Product Partner builds custom athlete management systems that help sports organizations bring athlete data, training activities, performance information and development workflows into one connected digital platform.",
+      "Whether you manage a sports academy, professional team, training organization or multi-sport program, we build technology around your athletes, staff and operational requirements."
+    ]
+  },
+  "sections": [
+    {
+      "tone": "white",
+      "image": {
+        "src": "/images/pages/athlete-management-system-section-1.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "What Is an Athlete Management System?"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "An athlete management system (AMS) is a digital platform that helps sports organizations manage athlete information, training activities, performance data and development processes through a centralized environment.",
+              "lead": true
+            },
+            {
+              "text": "It connects athletes, coaches, trainers and administrators, allowing them to access relevant information, monitor progress and coordinate activities."
+            },
+            {
+              "text": "A modern athlete management software solution can include athlete profiles, training records, performance tracking, wellness monitoring, assessment results, development plans and communication tools."
+            },
+            {
+              "text": "Instead of maintaining information across spreadsheets and disconnected applications, organizations can create a more structured approach to athlete management."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Essential Features of Athlete Management Software",
+          "paras": [
+            {
+              "text": "An effective athlete management system should support the athlete journey while providing relevant information to coaches and administrators."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Athlete Profiles and Data Management",
+              "graphic": "g07",
+              "span": "full",
+              "parts": [
+                {
+                  "p": "Maintain centralized athlete profiles containing personal information, team assignments, participation records, assessment history and development information. Configure access based on user roles."
+                }
+              ]
+            },
+            {
+              "title": "Training and Activity Management",
+              "graphic": "g25",
+              "parts": [
+                {
+                  "p": "Organize training schedules, assign activities, record participation and maintain training histories. Give coaches and athletes a shared view of relevant training information."
+                }
+              ]
+            },
+            {
+              "title": "Performance Tracking and Analytics",
+              "graphic": "g32",
+              "parts": [
+                {
+                  "p": "Record performance assessments, fitness tests, progress indicators and sport-specific metrics. Use dashboards and reports to understand individual and group development over time."
+                }
+              ]
+            },
+            {
+              "title": "Wellness and Recovery Monitoring",
+              "graphic": "g33",
+              "parts": [
+                {
+                  "p": "Build workflows for collecting athlete feedback related to wellness, recovery, fatigue and training readiness. Help authorized staff review submitted information and identify areas requiring attention."
+                }
+              ]
+            },
+            {
+              "title": "Athlete Development Plans",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "Create structured development plans with individual goals, assessment milestones and progress records. Help coaches maintain visibility into athlete development across training cycles."
+                }
+              ]
+            },
+            {
+              "title": "Coach and Administrator Dashboards",
+              "graphic": "g06",
+              "parts": [
+                {
+                  "p": "Provide coaches, trainers and administrators with role-specific dashboards to manage athletes, review information, coordinate activities and access relevant reports."
+                }
+              ]
+            },
+            {
+              "title": "Mobile Applications and Notifications",
+              "graphic": "g34",
+              "parts": [
+                {
+                  "p": "Give athletes and staff access to important information through connected mobile applications. Support reminders, training updates, announcements and relevant activity notifications."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "image": {
+        "src": "/images/pages/athlete-management-system-section-2.webp",
+        "side": "left"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Why Choose Custom Athlete Management Software?"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Off-the-shelf platforms can support standard athlete monitoring requirements. However, sports organizations with specific training methodologies, assessment frameworks, multiple teams or unique operational workflows may need a more flexible solution.",
+              "lead": true
+            },
+            {
+              "text": "Custom athlete management software allows you to:"
+            }
+          ]
+        },
+        {
+          "type": "ticks",
+          "cols": 1,
+          "items": [
+            "Design athlete workflows around your organization's requirements.",
+            "Create dedicated experiences for athletes, coaches and administrators.",
+            "Centralize athlete profiles and development information.",
+            "Integrate external performance tools and data sources.",
+            "Build customized dashboards and reporting systems.",
+            "Expand functionality as your sports organization grows."
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "The goal is to build a connected platform that supports athlete development while simplifying how your organization operates."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/athlete-management-system-section-3.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Build Your Athlete Management Platform with Product Partner"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Product Partner combines product strategy, design and engineering to develop digital products for sports organizations and founders.",
+              "lead": true
+            },
+            {
+              "text": "We approach athlete management as a product development challenge: understanding the users, defining the workflows and building technology that connects the different stakeholders involved in an athlete's journey."
+            },
+            {
+              "text": "From a custom athlete management system to connected web platforms and mobile applications, we help turn your product requirements into a working digital solution."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our Development Process",
+          "paras": [
+            {
+              "text": "We follow four structured stages:"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Discovery",
+              "body": [
+                "Understand your organization, athlete journey, user groups and operational challenges."
+              ]
+            },
+            {
+              "title": "Scope",
+              "body": [
+                "Define features, workflows, platform architecture and technical requirements."
+              ]
+            },
+            {
+              "title": "Build",
+              "body": [
+                "Develop and review the platform in structured cycles, with regular module sign-offs."
+              ]
+            },
+            {
+              "title": "Launch",
+              "body": [
+                "Deploy the solution, hand over code and accounts, and provide the option for continued product support."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/athlete-management-system-section-4.webp",
+        "side": "left"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Let's Build Your Athlete Management System"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Your athletes deserve a platform designed around their development, and your organization deserves technology that simplifies its operations.",
+              "lead": true
+            },
+            {
+              "text": "Partner with Product Partner to plan, build and grow a custom sports technology platform."
+            },
+            {
+              "text": "Have an athlete management platform in mind? Let's discuss your idea."
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "text": "Book Your Free 45-Minute Discovery Call"
+        }
+      ]
+    }
+  ],
+  "faqTitle": "Frequently Asked Questions"
+}

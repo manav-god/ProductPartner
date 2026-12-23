@@ -1,0 +1,583 @@
+{
+  "path": "/sports-tech/soccer-app-development",
+  "template": "sub",
+  "hero": {
+    "eyebrow": "Bring Every Part of the Beautiful Game Closer Together.",
+    "title": [
+      "Soccer App Development",
+      "for Clubs, Leagues, Teams & Sports Startups"
+    ],
+    "paras": [
+      "Players, coaches, clubs, leagues, and fans all interact with soccer differently. Product Partner develops custom soccer apps that connect these experiences through practical web and mobile solutions.",
+      "From soccer club management applications to league platforms, tournament systems, and fan engagement products, we build around your users and your vision."
+    ],
+    "button": "Book a Soccer App Discovery Call",
+    "image": {
+      "src": "/images/pages/soccer-app-development-hero.webp",
+      "alt": "A soccer application across mobile and desktop, for players, coaches and league staff."
+    }
+  },
+  "chips": {
+    "label": "Soccer application",
+    "caption": "A soccer application across mobile and desktop, for players, coaches and league staff.",
+    "items": [
+      "Player profile",
+      "Coach dashboard",
+      "Match fixtures",
+      "League administration"
+    ]
+  },
+  "sections": [
+    {
+      "tone": "grey",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Still Managing Your Soccer Club Through Spreadsheets, Messages, and Separate Tools?",
+          "paras": [
+            {
+              "text": "Registrations come in. Training schedules change. Players need updates. Coaches need team information. And when match day arrives, everyone wants the latest fixtures and results.",
+              "lead": true
+            },
+            {
+              "text": "For soccer clubs, academies, and leagues, these everyday activities can quickly become difficult to coordinate."
+            },
+            {
+              "text": "A well-planned soccer app can bring the experience together."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 2,
+          "items": [
+            {
+              "title": "For clubs and academies",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Manage player enrollment, team rosters, coaching schedules, attendance, and memberships."
+                }
+              ]
+            },
+            {
+              "title": "For coaches and players",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Share training information, match schedules, player profiles, and performance records."
+                }
+              ]
+            },
+            {
+              "title": "For leagues and organizers",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Coordinate teams, fixtures, match results, standings, and tournament activities."
+                }
+              ]
+            },
+            {
+              "title": "For fans and communities",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Create digital experiences around match updates, scores, team information, and engagement."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Instead of making people search across different channels for information, give them a more connected way to stay involved in the game."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "What Is Soccer App Development?",
+          "paras": [
+            {
+              "text": "Soccer app development is the process of designing and building digital applications that support different activities within the soccer ecosystem.",
+              "lead": true,
+              "arrow": true
+            },
+            {
+              "text": "These applications can help clubs manage their operations, allow coaches to coordinate teams, give players access to their information, help leagues organize competitions and connect fans with their favorite teams.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "panel",
+          "blocks": [
+            {
+              "type": "title",
+              "text": "A custom soccer application can include:"
+            },
+            {
+              "type": "ticks",
+              "cols": 3,
+              "items": [
+                "Player and team profiles.",
+                "Club and league management.",
+                "Player registration and onboarding.",
+                "Match fixtures and scheduling.",
+                "Scores, results and league standings.",
+                "Training and coaching management.",
+                "Performance tracking and analytics.",
+                "Fan engagement and communication.",
+                "Administrative dashboards."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "The requirements depend on the intended audience and business model.",
+              "arrow": true
+            },
+            {
+              "text": "For example, a soccer club may need a platform for managing registrations, coaches, teams and training schedules, while a soccer league may prioritize competition management, fixtures, scoring and standings.",
+              "arrow": true
+            },
+            {
+              "text": "A startup building a soccer technology product may require a completely different application, such as a player performance platform, coaching application or fan engagement product.",
+              "arrow": true
+            },
+            {
+              "text": "The objective is to build an application that solves a specific problem within the soccer ecosystem while providing a connected and intuitive experience for its users.",
+              "arrow": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our Soccer App Development Services",
+          "paras": [
+            {
+              "text": "We develop custom soccer applications and digital platforms across web and mobile, combining product strategy, user experience and engineering.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Soccer Club Management App Development",
+              "graphic": "g25",
+              "parts": [
+                {
+                  "p": "Build applications that help soccer clubs manage their day-to-day operations through a centralized digital platform."
+                },
+                {
+                  "p": "Depending on the requirements, functionality can include player registration, team administration, coach management, memberships, schedules, training sessions and club-wide communication."
+                }
+              ]
+            },
+            {
+              "title": "Soccer League Management App Development",
+              "graphic": "g01",
+              "parts": [
+                {
+                  "p": "Develop digital platforms that simplify how soccer leagues organize and manage their competitions."
+                },
+                {
+                  "p": "Features can include league creation, team onboarding, divisions, fixtures, match results, standings, tournament administration and administrative dashboards."
+                }
+              ]
+            },
+            {
+              "title": "Soccer Team and Player Management Apps",
+              "graphic": "g18",
+              "parts": [
+                {
+                  "p": "Create applications that connect players, coaches and team managers through dedicated digital experiences."
+                },
+                {
+                  "p": "Potential features include player profiles, team rosters, attendance, availability, training schedules, match information, communication and performance records."
+                }
+              ]
+            },
+            {
+              "title": "Soccer Tournament App Development",
+              "graphic": "g04",
+              "parts": [
+                {
+                  "p": "Build custom applications for soccer tournaments, competitions and event organizers."
+                },
+                {
+                  "p": "Depending on the competition format, features can include team registrations, tournament creation, group stages, knockout brackets, fixtures, match reporting, scores and results."
+                }
+              ]
+            },
+            {
+              "title": "Soccer Coaching and Performance Applications",
+              "graphic": "g08",
+              "parts": [
+                {
+                  "p": "Develop digital tools that support coaches and athletes in training and player development."
+                },
+                {
+                  "p": "Applications can include training plans, coaching resources, player evaluations, performance dashboards, video analysis and athlete progress records."
+                },
+                {
+                  "p": "Advanced capabilities such as AI-assisted performance insights can be considered where suitable data and product requirements exist."
+                }
+              ]
+            },
+            {
+              "title": "Custom Soccer Web and Mobile Applications",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "Develop connected soccer products that bring different stakeholders and workflows into one digital ecosystem."
+                },
+                {
+                  "p": "This can include iOS and Android applications, web-based management systems, administrator portals, coach dashboards and multi-tenant soccer SaaS platforms."
+                },
+                {
+                  "p": "We plan the architecture around your target users, product requirements and business model."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "What Types of Soccer Apps Can You Build?",
+          "paras": [
+            {
+              "text": "Different participants in the soccer ecosystem need different digital experiences. The application should be designed around the people who will actually use it.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Soccer club applications",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Platforms that help soccer clubs manage players, teams, registrations, coaches, training activities and administrative operations."
+                }
+              ]
+            },
+            {
+              "title": "Soccer league applications",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Applications for league organizers to manage participating clubs, divisions, fixtures, match results, standings and competition information."
+                }
+              ]
+            },
+            {
+              "title": "Soccer academy applications",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Digital platforms for soccer academies to manage player enrollment, training schedules, coach assignments, attendance, player evaluations and development records."
+                }
+              ]
+            },
+            {
+              "title": "Soccer tournament applications",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Applications for tournament organizers to manage participating teams, registrations, group stages, knockout rounds, fixtures, scores and tournament results."
+                }
+              ]
+            },
+            {
+              "title": "Soccer coaching applications",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Digital tools for coaches to create training plans, organize drills, manage player availability, review performance and communicate with their teams."
+                }
+              ]
+            },
+            {
+              "title": "Soccer player applications",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Applications that give players access to profiles, team information, training schedules, match information, performance records and development progress."
+                }
+              ]
+            },
+            {
+              "title": "Soccer fan engagement applications",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Platforms that connect fans with clubs, teams and competitions through match updates, live scores, content, community features and notifications."
+                }
+              ]
+            },
+            {
+              "title": "Soccer analytics and performance applications",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Products that use player data, match statistics, video analysis and performance information to help coaches, athletes and organizations understand the game."
+                }
+              ]
+            },
+            {
+              "title": "Multi-tenant soccer SaaS platforms",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Applications that allow multiple soccer clubs or leagues to operate within separate environments using one centralized software architecture."
+                },
+                {
+                  "p": "Each organization can have its own administrators, teams, players, data and workflows while sharing the underlying platform infrastructure."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "The right application begins with a clear understanding of the audience, problem and business model, not with a predefined list of features."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "eyebrow": "How it works",
+          "title": "Our Soccer App Development Process",
+          "paras": [
+            {
+              "text": "Building a successful soccer application starts with understanding the product and its users before deciding how to develop it.",
+              "lead": true,
+              "arrow": true
+            },
+            {
+              "text": "We follow a four-step process to keep the scope clear and involve you throughout development.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Workshop – Understand the product",
+              "body": [
+                "We begin with a free 45-minute workshop to understand your soccer business, target users, product idea and the problem you want to solve.",
+                "We identify the primary stakeholders, discuss the intended application and understand what the first version needs to achieve."
+              ]
+            },
+            {
+              "title": "Scope – Define what needs to be built",
+              "body": [
+                "We translate the discussion into a clear scope of work, defining the modules, user journeys, essential features and proposed timeline.",
+                "This helps prioritize what players, coaches, clubs, leagues or administrators need from the first version of the product."
+              ]
+            },
+            {
+              "title": "Build – Develop and review",
+              "body": [
+                "We develop the application in short cycles, allowing you to review modules and share feedback throughout the process.",
+                "Whether we are building player profiles, league dashboards, tournament workflows or mobile applications, each module is reviewed as it progresses."
+              ]
+            },
+            {
+              "title": "Launch – Release and hand over",
+              "body": [
+                "We prepare the application for launch and provide a full handover of code and accounts.",
+                "You can also continue working with us as your soccer product evolves and requires new features, integrations or additional development."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "eyebrow": "Why choose Product Partner",
+          "title": "A Soccer App Should Bring the Whole Soccer Community Into Play.",
+          "paras": [
+            {
+              "text": "A soccer platform isn't just an app for players. It can become the digital connection between clubs, coaches, league administrators, parents, and fans. Product Partner considers how these audiences interact before shaping the technology.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 2,
+          "items": [
+            {
+              "title": "Designed Around the Soccer Ecosystem",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "We understand the different needs of soccer clubs, academies, leagues, tournament organizers, and sports startups. Your app's functionality should reflect its intended audience."
+                }
+              ]
+            },
+            {
+              "title": "Competition Features That Make Sense",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "From group stages and knockout brackets to fixtures, scoring, and standings, we consider the competition logic that makes soccer applications useful."
+                }
+              ]
+            },
+            {
+              "title": "Separate Experiences, One Connected Product",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "A coach dashboard, player mobile app, league administration portal, and fan-facing experience can work together without making every user navigate the same interface."
+                }
+              ]
+            },
+            {
+              "title": "Room for Your Soccer Product to Evolve",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Whether you're starting with a club app or developing a multi-tenant soccer SaaS platform, we consider how the product can accommodate future users, features, and organizations."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "lead": "Ready to Take Your Soccer Idea Beyond the Pitch?",
+          "button": "Build My Soccer App"
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "How Much Does It Cost to Develop a Soccer App?",
+          "paras": [
+            {
+              "text": "The cost of soccer app development depends on the application’s features, user roles, design requirements, platforms, integrations and technical complexity.",
+              "lead": true,
+              "arrow": true
+            },
+            {
+              "text": "A basic soccer team application will have different development requirements from a comprehensive league management platform or a multi-tenant soccer SaaS product.",
+              "arrow": true
+            },
+            {
+              "text": "The main factors that influence development costs include:"
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "Application functionality",
+              "Player profiles, registration, schedules, scores, team management and dashboards."
+            ],
+            [
+              "User roles",
+              "Players, coaches, administrators, parents, referees and fans."
+            ],
+            [
+              "Platforms",
+              "Web application, iOS, Android or a combination."
+            ],
+            [
+              "Design requirements",
+              "Custom interfaces, dashboards and role-specific experiences."
+            ],
+            [
+              "Integrations",
+              "Payment gateways, sports data providers, notifications, video services and external registration systems."
+            ],
+            [
+              "Architecture",
+              "Single-organization applications versus multi-tenant platforms."
+            ],
+            [
+              "Advanced functionality",
+              "AI-powered insights, video analysis, GPS tracking and performance analytics."
+            ]
+          ]
+        },
+        {
+          "type": "panel",
+          "blocks": [
+            {
+              "type": "ticks",
+              "cols": 1,
+              "items": [
+                "For soccer organizations in the USA, integration requirements may also depend on existing player registration, eligibility and competition management processes."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "We recommend defining the essential features and product scope before estimating development costs. This makes it easier to understand the initial investment and identify which capabilities can be introduced in future releases.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "button": "Discuss Your Soccer App Requirements."
+        }
+      ]
+    }
+  ],
+  "faqTitle": "Frequently Asked Questions"
+}

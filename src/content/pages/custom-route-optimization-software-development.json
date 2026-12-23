@@ -1,0 +1,475 @@
+{
+  "path": "/logistics-transportation-technology/custom-route-optimization-software-development",
+  "template": "sub",
+  "hero": {
+    "eyebrow": "The Shortest Route Isn't Always the Right Route.",
+    "title": [
+      "Custom Route Optimization Software Development",
+      "for Multi-Vehicle Operations"
+    ],
+    "paras": [
+      "Build route optimization software that considers delivery windows, vehicle capacity, driver schedules, stop priorities, and real-world operating constraints.",
+      "Product Partner develops custom route planning platforms, multi-vehicle routing applications, and dispatch tools designed around your business rules and transportation requirements."
+    ],
+    "button": "Book a Route Optimization Discovery Call",
+    "image": {
+      "src": "/images/pages/custom-route-optimization-software-development-hero.webp",
+      "alt": "Software for deliveries, field visits and vehicle routes."
+    }
+  },
+  "chips": {
+    "label": "Route optimization",
+    "caption": "Software for deliveries, field visits and vehicle routes.",
+    "items": [
+      "Route planning",
+      "Scheduling",
+      "Dispatch",
+      "Multi-vehicle routing"
+    ]
+  },
+  "sections": [
+    {
+      "tone": "grey",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Your Team Has the Stops. Your Drivers Have the Vehicles. But What's the Best Way to Assign Every Route?",
+          "paras": [
+            {
+              "text": "One vehicle has too many deliveries. Another is travelling across the same area twice. A customer has a strict delivery window, and a new order arrives after routes have already been assigned.",
+              "lead": true
+            },
+            {
+              "text": "This is why route optimization is more complicated than finding the shortest distance between locations."
+            },
+            {
+              "text": "Your routing software needs to consider the actual conditions your business works with."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Multi-stop route planning",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Organize delivery sequences across multiple locations and service areas."
+                }
+              ]
+            },
+            {
+              "title": "Vehicle and driver assignment",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Allocate jobs based on vehicle capacity, driver availability, and operational requirements."
+                }
+              ]
+            },
+            {
+              "title": "Time-window scheduling",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Consider customer delivery windows, appointment times, service duration, and priority stops."
+                }
+              ]
+            },
+            {
+              "title": "Dynamic route changes",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Support route updates when orders change, deliveries are cancelled, or new jobs arrive."
+                }
+              ]
+            },
+            {
+              "title": "Routing insights",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Compare planned routes with actual travel distance, completion times, and operational costs."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Whether you're managing last-mile deliveries, distribution routes, field service visits, or pickup and delivery operations, the right route optimization software should reflect the constraints your teams face every day."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "What is route optimization software development?",
+          "align": "start",
+          "paras": [
+            {
+              "text": "Route optimization software development is the process of building digital systems that calculate efficient routes for one or more vehicles while considering business objectives and real-world constraints.",
+              "lead": true,
+              "arrow": true
+            },
+            {
+              "text": "Unlike basic route planners that simply arrange stops, route optimization systems can account for factors such as travel time, distance, delivery windows, vehicle capacity, driver schedules, service duration and pickup or delivery requirements.",
+              "arrow": true
+            },
+            {
+              "text": "For example, a delivery business with 50 orders and 5 vehicles may need software that assigns orders to suitable vehicles, sequences each driver’s stops and estimates arrival times while respecting customer delivery windows.",
+              "arrow": true
+            },
+            {
+              "text": "This type of software can support logistics companies, last-mile delivery providers, field service businesses, distributors and on-demand delivery operations.",
+              "arrow": true
+            },
+            {
+              "text": "The objective is not simply to find the shortest route. It is to create a workable route plan that balances operational cost, service commitments and available resources.",
+              "arrow": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our route optimization software development services",
+          "paras": [
+            {
+              "text": "We develop custom route optimization platforms around your business model, users and operational requirements.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Custom Route Optimization Software",
+              "graphic": "g02",
+              "parts": [
+                {
+                  "p": "Build a route planning platform that processes delivery locations, service tasks, vehicle availability and business rules. Support single-vehicle and multi-vehicle route planning through a centralized system."
+                }
+              ]
+            },
+            {
+              "title": "Multi-Stop and Multi-Vehicle Route Planning",
+              "graphic": "g01",
+              "parts": [
+                {
+                  "p": "Develop route sequencing and vehicle assignment workflows for businesses managing multiple stops, drivers and locations. Account for vehicle capacity, delivery priorities, time windows and route limits."
+                }
+              ]
+            },
+            {
+              "title": "Dynamic Route Optimization and Re-Routing",
+              "graphic": "g04",
+              "parts": [
+                {
+                  "p": "Build workflows that allow dispatch teams to update routes when new orders arrive, deliveries are cancelled or schedules change. Recalculate unvisited stops based on updated operational information and supported routing data."
+                }
+              ]
+            },
+            {
+              "title": "Delivery Scheduling and Dispatch Software",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "Create dispatch dashboards for assigning jobs, managing driver schedules, reviewing planned routes and monitoring delivery progress. Support scheduled, recurring and on-demand operational workflows."
+                }
+              ]
+            },
+            {
+              "title": "Driver and Mobile Route Management Applications",
+              "graphic": "g08",
+              "parts": [
+                {
+                  "p": "Develop mobile experiences that help drivers access assigned routes, view stop details, update task status, submit proof of delivery and communicate progress with dispatch teams."
+                }
+              ]
+            },
+            {
+              "title": "Route Analytics and API Integrations",
+              "graphic": "g05",
+              "parts": [
+                {
+                  "p": "Build reporting dashboards for distance, travel time, route completion, planned-versus-actual performance and operational costs. Integrate suitable mapping, geocoding, traffic and optimization services based on your product requirements."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Types of route optimization platforms we build",
+          "paras": [
+            {
+              "text": "Different industries require different routing logic, workflows and operational constraints.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Last-mile delivery route optimization",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Plan delivery sequences, assign orders to drivers and manage customer delivery windows."
+                }
+              ]
+            },
+            {
+              "title": "Fleet route optimization platforms",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Coordinate multiple vehicles, driver schedules, vehicle availability and route performance."
+                }
+              ]
+            },
+            {
+              "title": "Field service route scheduling",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Assign technicians to appointments based on location, availability, service duration and skills."
+                }
+              ]
+            },
+            {
+              "title": "Multi-stop route planning software",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Optimize stop sequences for sales teams, service providers and businesses with repeated daily visits."
+                }
+              ]
+            },
+            {
+              "title": "Pickup and delivery route optimization",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Coordinate collections and drop-offs, including pickup-delivery dependencies and vehicle capacity."
+                }
+              ]
+            },
+            {
+              "title": "Distribution route planning",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Plan delivery schedules for distributors and businesses operating across multiple service areas."
+                }
+              ]
+            },
+            {
+              "title": "On-demand routing platforms",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Support new orders and changing task requirements by updating existing route plans."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "eyebrow": "How it works",
+          "title": "Our route optimization software development process",
+          "paras": [
+            {
+              "text": "We follow a four-step process to move from your initial idea to a working software product.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Workshop",
+              "body": [
+                "A free 45-minute call to understand your business model, routing challenges, users and product goals."
+              ]
+            },
+            {
+              "title": "Scope",
+              "body": [
+                "We define the core modules, routing requirements, integrations, priorities and delivery timeline in a clear scope of work."
+              ]
+            },
+            {
+              "title": "Build",
+              "body": [
+                "We develop in short cycles, sharing progress and reviewing modules with you before they ship."
+              ]
+            },
+            {
+              "title": "Launch",
+              "body": [
+                "We support go-live and provide a full handover of code and accounts, with the option to continue working together."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "eyebrow": "Why choose Product Partner",
+          "title": "Good Route Optimization Starts With Understanding Your Constraints.",
+          "paras": [
+            {
+              "text": "A routing engine is only useful when its decisions reflect the way your business operates. Product Partner approaches custom route optimization software by considering the routing logic, data inputs, and operational rules behind every route.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 2,
+          "items": [
+            {
+              "title": "We Look Beyond Stop Sequencing",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "The best route may not always be the shortest one. We consider travel time, delivery priorities, vehicle capacity, time windows, driver schedules, service duration, and pickup-delivery dependencies."
+                }
+              ]
+            },
+            {
+              "title": "Multi-Vehicle Planning Needs the Right Logic",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Assigning stops across several vehicles involves more than dividing locations between drivers. We consider vehicle availability, capacity constraints, route limits, and business rules when shaping multi-vehicle routing functionality."
+                }
+              ]
+            },
+            {
+              "title": "Dynamic Routing Should Reflect Operational Changes",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "New orders, cancelled tasks, traffic information, and schedule changes can affect planned routes. We consider how dispatchers can update routes and recalculate remaining stops using available data and supported routing services."
+                }
+              ]
+            },
+            {
+              "title": "We Consider the Technology Behind the Routing Experience",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Mapping, geocoding, traffic data, navigation, and optimization APIs all influence routing functionality. We consider the appropriate technical integrations and how the resulting plans are presented to dispatchers and drivers."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "lead": "Have a Routing Challenge Worth Solving? Let's Map It Out.",
+          "button": "Discuss My Routing Platform"
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "How much does custom route optimization software cost?",
+          "paras": [
+            {
+              "text": "The cost of developing route optimization software depends on the complexity of the routing engine, number of vehicles, operational constraints, integrations and user applications.",
+              "lead": true,
+              "arrow": true
+            },
+            {
+              "text": "A basic route planning product may focus on address input, stop sequencing and route visualization. A more advanced platform may include multi-vehicle optimization, live traffic data, dynamic re-routing, driver applications, dispatch automation and analytics.",
+              "arrow": true
+            },
+            {
+              "text": "Key cost factors include:"
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "Number of vehicles, stops and routes supported."
+            ],
+            [
+              "Complexity of route optimization algorithms and constraints."
+            ],
+            [
+              "Mapping, geocoding, traffic and navigation API usage."
+            ],
+            [
+              "Web dashboards and mobile application requirements."
+            ],
+            [
+              "Real-time data processing and route recalculation."
+            ],
+            [
+              "Integration with order management, fleet or ERP systems."
+            ],
+            [
+              "User permissions, security, testing and ongoing maintenance."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "The best approach is to identify the core routing problem first, then define an MVP around the most important workflows. This avoids investing in complex optimization capabilities before they are needed.",
+              "arrow": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "faqTitle": "Frequently Asked Questions"
+}

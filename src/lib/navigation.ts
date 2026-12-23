@@ -122,6 +122,5 @@ export const footerCompany = [
 
 export const socialLinks = [
   { label: "LinkedIn", href: "https://www.linkedin.com/in/manavvshah/" },
-  { label: "X", href: "https://x.com" },
   { label: "Instagram", href: "https://www.instagram.com" },
 ];

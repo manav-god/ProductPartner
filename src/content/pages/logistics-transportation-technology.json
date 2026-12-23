@@ -1,0 +1,383 @@
+{
+  "path": "/logistics-transportation-technology",
+  "template": "hub",
+  "hero": {
+    "eyebrow": "Logistics & transportation technology",
+    "title": [
+      "Your Business Moves Fast.",
+      "Your Technology Should Keep Up."
+    ],
+    "paras": [
+      "Managing shipments, fleets, deliveries, and supply chains shouldn't mean juggling disconnected systems. We build custom logistics software that connects your operations, improves visibility, and helps your business move forward.",
+      "From transportation management systems to fleet and delivery applications, Product Partner turns complex logistics requirements into practical digital products."
+    ],
+    "button": "Map Your Logistics Roadmap",
+    "image": {
+      "src": "/images/pages/logistics-transportation-technology-hero.webp",
+      "alt": "A delivery warehouse, a route, and a phone showing an arrival time"
+    }
+  },
+  "sections": [
+    {
+      "tone": "grey",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Too Many Moving Parts? Your Logistics Software Should Bring Them Together.",
+          "paras": [
+            {
+              "text": "Running a logistics business means keeping shipments, drivers, vehicles, warehouses, and customers moving in sync. But when everything runs on disconnected tools and manual updates, even a routine delivery can become complicated."
+            }
+          ]
+        },
+        {
+          "type": "pains",
+          "items": [
+            {
+              "text": "Your operations team is constantly chasing shipment updates across different platforms.",
+              "graphic": "g10",
+              "arrow": true
+            },
+            {
+              "text": "Dispatchers spend valuable time coordinating drivers, vehicles, and delivery schedules manually.",
+              "graphic": "g17",
+              "arrow": true
+            },
+            {
+              "text": "Limited shipment visibility makes it harder to respond when delays or unexpected changes occur.",
+              "graphic": "g21",
+              "arrow": true
+            },
+            {
+              "text": "As orders, customers, and delivery locations increase, managing everything becomes more complicated.",
+              "graphic": "g22",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "blocks": [
+            {
+              "type": "title",
+              "text": "Your Logistics Operations Deserve a Better-Connected System."
+            },
+            {
+              "type": "cards",
+              "kind": "small",
+              "cols": 4,
+              "items": [
+                {
+                  "title": "One View of Your Operations",
+                  "marker": "tick",
+                  "parts": [
+                    {
+                      "p": "Bring shipments, fleet activity, dispatch, and delivery information into a more connected platform."
+                    }
+                  ]
+                },
+                {
+                  "title": "Smarter Fleet and Dispatch Management",
+                  "marker": "tick",
+                  "parts": [
+                    {
+                      "p": "Simplify driver coordination, vehicle tracking, route planning, and daily dispatch workflows."
+                    }
+                  ]
+                },
+                {
+                  "title": "Visibility Beyond the Warehouse",
+                  "marker": "tick",
+                  "parts": [
+                    {
+                      "p": "Connect shipment milestones, carrier updates, and delivery information to help teams understand what's happening."
+                    }
+                  ]
+                },
+                {
+                  "title": "Built Around Your Business Model",
+                  "marker": "tick",
+                  "parts": [
+                    {
+                      "p": "Develop custom logistics software that fits your workflows, integrations, and operational requirements."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Custom Software Development for Logistics and Transportation Businesses",
+          "align": "start",
+          "paras": [
+            {
+              "text": "Logistics operations involve multiple teams, partners, systems, vehicles, shipments, and delivery stages. When these processes rely on disconnected applications or manual coordination, businesses can face limited shipment visibility, inefficient dispatching, operational delays, and difficulty scaling.",
+              "lead": true,
+              "arrow": true
+            },
+            {
+              "text": "Custom logistics software can help connect these workflows in a platform designed around your operating model.",
+              "arrow": true
+            },
+            {
+              "text": "Whether you are a freight broker, 3PL provider, carrier, distributor, fleet operator, or technology startup, your software should support your processes, connect with your existing systems, and adapt as your operations grow.",
+              "arrow": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our Logistics & Transportation Software Development Solutions",
+          "paras": [
+            {
+              "text": "Explore our custom logistics and supply chain software development services.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "link",
+          "cols": 2,
+          "items": [
+            {
+              "title": "Custom Logistics Software Development",
+              "graphic": "g08",
+              "parts": [
+                {
+                  "p": "Build a logistics platform around your business model, workflows, and operational requirements. From shipment management and dispatch to customer portals and reporting, develop software that connects the moving parts of your logistics operation."
+                }
+              ],
+              "more": "Read More",
+              "href": "/logistics-transportation-technology/custom-logistics-software-development"
+            },
+            {
+              "title": "Transportation Management System (TMS) Development",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "Plan, execute, and monitor freight movements with a custom transportation management system. Support load planning, carrier selection, shipment tracking, dispatch, freight documentation, and transportation reporting."
+                }
+              ],
+              "more": "Read More",
+              "href": "/logistics-transportation-technology/transportation-management-system-development"
+            },
+            {
+              "title": "3PL Management Software Development",
+              "graphic": "g05",
+              "parts": [
+                {
+                  "p": "Manage third-party logistics operations with software designed for client accounts, orders, warehouse workflows, shipments, billing, and operational reporting. Build a platform that supports the way your 3PL business serves multiple customers."
+                }
+              ],
+              "more": "Read More",
+              "href": "/logistics-transportation-technology/3pl-management-software-development"
+            },
+            {
+              "title": "Last-Mile Delivery Software Development",
+              "graphic": "g19",
+              "parts": [
+                {
+                  "p": "Improve the final stage of order fulfilment with delivery management software for dispatchers, drivers, and customers. Support route assignments, delivery tracking, estimated arrival times, notifications, and proof of delivery."
+                }
+              ],
+              "more": "Read More",
+              "href": "/logistics-transportation-technology/last-mile-delivery-software-development"
+            },
+            {
+              "title": "Supply Chain Visibility Software Development",
+              "graphic": "g20",
+              "parts": [
+                {
+                  "p": "Bring shipment and supply chain information into a more connected view. Develop visibility platforms that consolidate tracking events, carrier updates, shipment milestones, and operational exceptions to help teams understand what is happening across their supply chain."
+                }
+              ],
+              "more": "Read More",
+              "href": "/logistics-transportation-technology/supply-chain-visibility-software-development"
+            },
+            {
+              "title": "Freight Brokerage Software Development",
+              "graphic": "g02",
+              "parts": [
+                {
+                  "p": "Build digital tools for freight brokers to manage loads, carriers, quotes, rate confirmations, dispatch, and customer communication. Connect brokerage workflows in a platform designed around your business operations."
+                }
+              ],
+              "more": "Read More",
+              "href": "/logistics-transportation-technology/freight-brokerage-software-development"
+            },
+            {
+              "title": "Custom Fleet Management Software Development",
+              "graphic": "g01",
+              "parts": [
+                {
+                  "p": "Manage vehicles, drivers, fleet activity, and maintenance through custom fleet management software. Build operational dashboards and connected applications that support GPS tracking, vehicle status, driver workflows, and fleet reporting."
+                }
+              ],
+              "more": "Read More",
+              "href": "/logistics-transportation-technology/custom-fleet-management-software-development"
+            },
+            {
+              "title": "Custom Route Optimization Software Development",
+              "graphic": "g18",
+              "parts": [
+                {
+                  "p": "Plan more efficient delivery and transportation routes using software that considers stops, vehicle capacity, delivery windows, and operational constraints. Build route planning tools that help dispatchers coordinate daily movements more effectively."
+                }
+              ],
+              "more": "Read More",
+              "href": "/logistics-transportation-technology/custom-route-optimization-software-development"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "eyebrow": "How it works",
+          "title": "Our Logistics Software Development Process",
+          "paras": [
+            {
+              "text": "Building logistics software requires a clear understanding of operational workflows, business rules, system dependencies, and the people using the platform.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Discover",
+              "body": [
+                "We learn about your logistics model, operational challenges, users, existing systems, and desired outcomes."
+              ]
+            },
+            {
+              "title": "Define and Scope",
+              "body": [
+                "We translate requirements into a practical product scope, prioritising workflows, integrations, user roles, and technical dependencies."
+              ]
+            },
+            {
+              "title": "Design and Build",
+              "body": [
+                "We design and develop the solution in focused cycles, allowing you to review working modules as the product takes shape."
+              ]
+            },
+            {
+              "title": "Test and Launch",
+              "body": [
+                "We validate the agreed workflows, integrations, permissions, and product behaviour before deployment."
+              ]
+            },
+            {
+              "title": "Handover and Evolve",
+              "body": [
+                "We provide the agreed code and account handover, with the option to continue improving the product as your operations grow."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "eyebrow": "Why choose Product Partner",
+          "title": "Because We Know Logistics Doesn't Wait for Technology to Catch Up.",
+          "align": "start",
+          "paras": [
+            {
+              "text": "A delayed update, a missed handover, or a disconnected system can affect an entire operation.",
+              "lead": true
+            },
+            {
+              "text": "When you're managing vehicles, drivers, shipments, warehouses, carriers, and delivery schedules, even a small gap in information can create more work for your team."
+            },
+            {
+              "text": "You need more than logistics software developers. You need a partner who understands how these moving parts depend on each other and can help turn operational complexity into practical technology."
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "blocks": [
+            {
+              "type": "title",
+              "text": "What Makes Product Partner a Strong Partner for Logistics Software Development?"
+            },
+            {
+              "type": "cards",
+              "kind": "side",
+              "cols": 2,
+              "items": [
+                {
+                  "title": "We understand that every logistics operation is different.",
+                  "marker": "tick",
+                  "parts": [
+                    {
+                      "p": "A freight business doesn't operate like a fleet management company or a last-mile delivery provider. We consider your business model, operational structure, and workflows before recommending the right software solution."
+                    }
+                  ]
+                },
+                {
+                  "title": "We think about the entire journey, not just one screen.",
+                  "marker": "tick",
+                  "parts": [
+                    {
+                      "p": "From order allocation and dispatch to shipment tracking and proof of delivery, logistics software needs to support connected activities. We consider how information moves between teams, systems, and operational stages."
+                    }
+                  ]
+                },
+                {
+                  "title": "We take existing technology into account.",
+                  "marker": "tick",
+                  "parts": [
+                    {
+                      "p": "Your business may already use GPS tools, ERP software, warehouse systems, or carrier platforms. We consider the available integration options and technical dependencies rather than treating your new product as an isolated system."
+                    }
+                  ]
+                },
+                {
+                  "title": "We build for the way operations change.",
+                  "marker": "tick",
+                  "parts": [
+                    {
+                      "p": "New delivery routes, additional vehicles, more shipments, and changing customer requirements can introduce new software needs. We consider flexibility and future functionality so your platform can evolve with your operations."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "Let's Get Your Logistics Technology Moving in the Right Direction.",
+          "paras": [
+            "Planning a fleet management platform, transportation management system, or custom logistics application? Let's discuss the challenges your team faces and what better technology could look like."
+          ],
+          "button": "Let's Talk Logistics Tech"
+        }
+      ]
+    }
+  ],
+  "faqTitle": "Frequently Asked Questions"
+}

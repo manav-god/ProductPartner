@@ -1,10 +1,8 @@
 import type { Metadata } from "next";
 import { withPageSeoOverride } from "@/lib/page-seo";
-import { MultiVendorPage } from "@/components/solutions/MultiVendorPage";
-import { JsonLd } from "@/components/seo/JsonLd";
+import { ConnectedLandingPage } from "@/components/pages/ConnectedLandingPage";
+import content from "@/content/pages/multi-vendor-management-system.json";
 import { multiVendorFaqs } from "@/lib/faq-catalog";
-import { resolvePageFaqs } from "@/lib/resolve-faqs";
-import { faqPageGraph } from "@/lib/schema";
 
 const title = "Multi Vendor Management System Development | Custom Marketplace Software";
 const description =
@@ -18,16 +16,8 @@ const baseMetadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
-export default async function Page() {
-  const faqs = await resolvePageFaqs("/ecommerce/multi-vendor-management-system", multiVendorFaqs);
-  const schema = faqPageGraph("/ecommerce/multi-vendor-management-system", faqs);
-
-  return (
-    <>
-      {schema ? <JsonLd data={schema} /> : null}
-      <MultiVendorPage faqs={faqs} />
-    </>
-  );
+export default function Page() {
+  return <ConnectedLandingPage content={content} path="/ecommerce/multi-vendor-management-system" faqs={multiVendorFaqs} />;
 }
 
 export async function generateMetadata(): Promise<Metadata> {

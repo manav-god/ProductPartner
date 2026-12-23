@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { withPageSeoOverride } from "@/lib/page-seo";
-import { ConnectedIndustryPage } from "@/components/industries/ConnectedIndustryPage";
+import { ConnectedLandingPage } from "@/components/pages/ConnectedLandingPage";
+import content from "@/content/pages/last-mile-delivery-software-development.json";
 import { lastMileDelivery } from "@/lib/industries/last-mile-delivery";
 
 const baseMetadata: Metadata = {
@@ -13,7 +14,7 @@ const baseMetadata: Metadata = {
 export const revalidate = 60;
 
 export default function LastMileDeliveryPage() {
-  return <ConnectedIndustryPage page={lastMileDelivery} path="/logistics-transportation-technology/last-mile-delivery-software-development" />;
+  return <ConnectedLandingPage content={content} path="/logistics-transportation-technology/last-mile-delivery-software-development" faqs={lastMileDelivery.faqs.items} />;
 }
 
 export async function generateMetadata(): Promise<Metadata> {

@@ -1,0 +1,358 @@
+{
+  "path": "/ecommerce",
+  "template": "hub",
+  "hero": {
+    "eyebrow": "Ecommerce technology development",
+    "title": [
+      "Your Store Is Growing.",
+      "Is Your Technology Keeping Up?"
+    ],
+    "paras": [
+      "More customers, more orders, more moving parts. We build custom ecommerce websites, platforms, and applications that help businesses simplify operations, create better shopping experiences, and grow without technology getting in the way.",
+      "From custom ecommerce development to connected digital commerce platforms, Product Partner helps turn your business requirements into scalable products."
+    ],
+    "button": "Map Your Ecommerce Roadmap",
+    "image": {
+      "src": "/images/pages/ecommerce-hero.webp",
+      "alt": "Shopping boxes, a discount, and a phone with an add-to-cart screen"
+    }
+  },
+  "sections": [
+    {
+      "tone": "grey",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "More Orders Should Mean More Growth. Not More Complexity.",
+          "paras": [
+            {
+              "text": "Running an ecommerce business is about more than listing products and accepting payments. Behind every successful order are inventory updates, customer interactions, fulfilment, payments, and countless operational decisions."
+            },
+            {
+              "text": "But as your business grows, things can get complicated."
+            }
+          ]
+        },
+        {
+          "type": "pains",
+          "items": [
+            {
+              "text": "Customers leave their carts before completing a purchase, and the reasons aren't always clear.",
+              "graphic": "g09",
+              "arrow": true
+            },
+            {
+              "text": "Inventory, orders, and customer information live across different systems.",
+              "graphic": "g10",
+              "arrow": true
+            },
+            {
+              "text": "Your team spends too much time handling repetitive tasks that could be better connected.",
+              "graphic": "g11",
+              "arrow": true
+            },
+            {
+              "text": "Your existing ecommerce platform struggles to support new features, business models, or growing customer demands.",
+              "graphic": "g12",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "blocks": [
+            {
+              "type": "title",
+              "text": "Your Ecommerce Technology Should Work as Hard as Your Business Does."
+            },
+            {
+              "type": "cards",
+              "kind": "small",
+              "cols": 4,
+              "items": [
+                {
+                  "title": "Shopping Experiences That Feel Effortless",
+                  "marker": "tick",
+                  "parts": [
+                    {
+                      "p": "Create intuitive storefronts that help customers discover products, navigate easily, and complete purchases."
+                    }
+                  ]
+                },
+                {
+                  "title": "Operations That Stay Connected",
+                  "marker": "tick",
+                  "parts": [
+                    {
+                      "p": "Connect inventory, orders, payments, customer information, and fulfilment workflows."
+                    }
+                  ]
+                },
+                {
+                  "title": "Built Around Your Business Model",
+                  "marker": "tick",
+                  "parts": [
+                    {
+                      "p": "Develop custom functionality for your products, customers, marketplace requirements, and internal processes."
+                    }
+                  ]
+                },
+                {
+                  "title": "Ready for Your Next Stage of Growth",
+                  "marker": "tick",
+                  "parts": [
+                    {
+                      "p": "Build flexible ecommerce platforms that can evolve with new products, customers, integrations, and business opportunities."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Ecommerce Solutions Designed for the Way Your Business Works",
+          "paras": [
+            {
+              "text": "Every ecommerce business operates differently. Your technology should reflect that.",
+              "arrow": true
+            },
+            {
+              "text": "As an ecommerce development company, we focus on understanding your business model, customer journey and operational requirements before recommending a solution.",
+              "arrow": true
+            },
+            {
+              "text": "Our ecommerce development capabilities include:",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 2,
+          "items": [
+            {
+              "title": "Custom Ecommerce Website Development",
+              "graphic": "g13",
+              "parts": [
+                {
+                  "p": "Build an online storefront that reflects your brand, supports product discovery and delivers a seamless shopping experience across devices."
+                }
+              ]
+            },
+            {
+              "title": "Custom Ecommerce Platform Development",
+              "graphic": "g14",
+              "parts": [
+                {
+                  "p": "Develop tailored platforms with business-specific workflows, customer accounts, product catalogues, dashboards and administrative capabilities."
+                }
+              ]
+            },
+            {
+              "title": "Ecommerce Web and Mobile Applications",
+              "graphic": "g15",
+              "parts": [
+                {
+                  "p": "Create connected digital experiences that make it easier for customers to browse, interact and transact while helping teams manage business operations."
+                }
+              ]
+            },
+            {
+              "title": "Platform Enhancements and Redesign",
+              "graphic": "g16",
+              "parts": [
+                {
+                  "p": "Improve existing ecommerce experiences with better interfaces, new functionality and scalable architecture without treating every problem as a complete rebuild."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Why Ecommerce Businesses Need More Than a Website",
+          "align": "start",
+          "paras": [
+            {
+              "text": "The US ecommerce market continues to evolve.",
+              "lead": true,
+              "arrow": true
+            },
+            {
+              "text": "According to the US Census Bureau, ecommerce accounted for 17.9% of total US retail sales in Q3 2026 on a seasonally adjusted basis.",
+              "arrow": true
+            },
+            {
+              "text": "As businesses grow, their technology requirements change too.",
+              "arrow": true
+            },
+            {
+              "text": "A growing ecommerce operation may need more than product listings and checkout functionality. It may require custom inventory workflows, integrated business systems, multiple customer experiences, advanced dashboards or marketplace capabilities.",
+              "arrow": true
+            },
+            {
+              "text": "This is where custom ecommerce development becomes valuable.",
+              "arrow": true
+            },
+            {
+              "text": "Instead of forcing your business into predefined functionality, we help identify what needs to be built, what can be integrated and what should remain simple.",
+              "arrow": true
+            },
+            {
+              "text": "Our approach prioritises product thinking, usability and engineering decisions that support long-term development.",
+              "arrow": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our Approach: From Product Thinking to Launch",
+          "paras": [
+            {
+              "text": "We follow a straightforward four-step process.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Workshop",
+              "body": [
+                "We begin with a free 45-minute conversation to understand your business, product vision, users and existing challenges."
+              ]
+            },
+            {
+              "title": "Scope",
+              "body": [
+                "We define the solution, key functionalities, deliverables and project timeline in a clear, understandable scope."
+              ]
+            },
+            {
+              "title": "Build",
+              "body": [
+                "Our team develops your product in short cycles, reviewing individual modules with you before they are delivered."
+              ]
+            },
+            {
+              "title": "Launch",
+              "body": [
+                "We take your product live, provide a full handover of code and accounts, and remain available for continued development if required."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "eyebrow": "Why choose Product Partner",
+          "title": "Because Your Ecommerce Business Deserves More Than Just Another Online Store.",
+          "align": "start",
+          "paras": [
+            {
+              "text": "Getting a store online is one thing. Building a commerce experience that works for your customers and your business is another.",
+              "lead": true
+            },
+            {
+              "text": "As an ecommerce business grows, so do the moving parts. More products, more orders, inventory management, payment workflows, customer expectations, fulfilment, and integrations can quickly make things complicated."
+            },
+            {
+              "text": "You need an ecommerce development partner who looks beyond the storefront and understands the business behind every transaction."
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "blocks": [
+            {
+              "type": "title",
+              "text": "Why Work With Product Partner for Custom Ecommerce Development?"
+            },
+            {
+              "type": "cards",
+              "kind": "side",
+              "cols": 2,
+              "items": [
+                {
+                  "title": "We think about your customers and your operations together.",
+                  "marker": "tick",
+                  "parts": [
+                    {
+                      "p": "A great shopping experience shouldn't come at the cost of complicated backend operations. We consider the customer journey alongside inventory, orders, payments, and fulfilment when shaping your ecommerce product."
+                    }
+                  ]
+                },
+                {
+                  "title": "Your business model should shape your platform.",
+                  "marker": "tick",
+                  "parts": [
+                    {
+                      "p": "Whether you're building a D2C store, B2B ecommerce platform, or multi-vendor marketplace, your product needs to support the way you sell. We focus on custom functionality that fits your business requirements instead of forcing you into a predefined setup."
+                    }
+                  ]
+                },
+                {
+                  "title": "We don't assume every problem needs a complete rebuild.",
+                  "marker": "tick",
+                  "parts": [
+                    {
+                      "p": "Sometimes you need a new ecommerce platform. Sometimes the right answer is improving your existing website, adding integrations, or developing a specific feature. We consider the practical options before recommending a direction."
+                    }
+                  ]
+                },
+                {
+                  "title": "We build with your next stage in mind.",
+                  "marker": "tick",
+                  "parts": [
+                    {
+                      "p": "Your ecommerce needs today may look very different as your catalogue, customer base, and order volume change. We consider flexibility, maintainability, and future functionality when developing custom ecommerce solutions."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "flush": true,
+      "blocks": [
+        {
+          "type": "cta",
+          "title": "Let's Build an Ecommerce Experience That Works Beyond the Storefront.",
+          "paras": [
+            "Thinking about launching an online store, developing a custom ecommerce platform, or improving an existing shopping experience? Let's discuss your business goals and the technology that can support them.",
+            "Product Partner – A studio built for partners, by partners."
+          ],
+          "button": "Let's Talk Ecommerce"
+        }
+      ]
+    }
+  ],
+  "faqTitle": "Frequently Asked Questions"
+}

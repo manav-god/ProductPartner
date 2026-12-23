@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { withPageSeoOverride } from "@/lib/page-seo";
-import { ConnectedIndustryPage } from "@/components/industries/ConnectedIndustryPage";
+import { ConnectedLandingPage } from "@/components/pages/ConnectedLandingPage";
+import content from "@/content/pages/custom-flag-football-app-development.json";
 import { flagFootballAppDevelopment } from "@/lib/industries/flag-football-app-development";
 
 const baseMetadata: Metadata = {
@@ -13,7 +14,7 @@ const baseMetadata: Metadata = {
 export const revalidate = 60;
 
 export default function CustomFlagFootballAppDevelopmentPage() {
-  return <ConnectedIndustryPage page={flagFootballAppDevelopment} path="/sports-tech/custom-flag-football-app-development" />;
+  return <ConnectedLandingPage content={content} path="/sports-tech/custom-flag-football-app-development" faqs={flagFootballAppDevelopment.faqs.items} />;
 }
 
 export async function generateMetadata(): Promise<Metadata> {

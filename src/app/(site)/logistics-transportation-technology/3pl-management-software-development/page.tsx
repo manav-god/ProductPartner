@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { withPageSeoOverride } from "@/lib/page-seo";
-import { ConnectedIndustryPage } from "@/components/industries/ConnectedIndustryPage";
+import { ConnectedLandingPage } from "@/components/pages/ConnectedLandingPage";
+import content from "@/content/pages/3pl-management-software-development.json";
 import { threePlManagement } from "@/lib/industries/3pl-management";
 
 const baseMetadata: Metadata = {
@@ -13,7 +14,7 @@ const baseMetadata: Metadata = {
 export const revalidate = 60;
 
 export default function ThreePlManagementPage() {
-  return <ConnectedIndustryPage page={threePlManagement} path="/logistics-transportation-technology/3pl-management-software-development" />;
+  return <ConnectedLandingPage content={content} path="/logistics-transportation-technology/3pl-management-software-development" faqs={threePlManagement.faqs.items} />;
 }
 
 export async function generateMetadata(): Promise<Metadata> {

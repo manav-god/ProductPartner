@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { withPageSeoOverride } from "@/lib/page-seo";
-import { ConnectedIndustryPage } from "@/components/industries/ConnectedIndustryPage";
+import { ConnectedLandingPage } from "@/components/pages/ConnectedLandingPage";
+import content from "@/content/pages/custom-pickleball-app-development.json";
 import { pickleballAppDevelopment } from "@/lib/industries/pickleball-app-development";
 
 const baseMetadata: Metadata = {
@@ -13,7 +14,7 @@ const baseMetadata: Metadata = {
 export const revalidate = 60;
 
 export default function CustomPickleballAppDevelopmentPage() {
-  return <ConnectedIndustryPage page={pickleballAppDevelopment} path="/sports-tech/custom-pickleball-app-development" />;
+  return <ConnectedLandingPage content={content} path="/sports-tech/custom-pickleball-app-development" faqs={pickleballAppDevelopment.faqs.items} />;
 }
 
 export async function generateMetadata(): Promise<Metadata> {

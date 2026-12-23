@@ -1,0 +1,462 @@
+{
+  "path": "/healthcare-technology/clinical-decision-support-software-development",
+  "template": "sub",
+  "hero": {
+    "eyebrow": "The Right Clinical Information Matters at the Right Moment.",
+    "title": [
+      "Clinical Decision Support Software Development",
+      "for Healthcare Organizations"
+    ],
+    "paras": [
+      "Build clinical decision support software that brings relevant patient information, clinical guidelines, configurable alerts, and decision-support tools into healthcare workflows.",
+      "Product Partner develops custom CDS applications and EHR-integrated platforms designed to support informed clinical decisions while keeping healthcare professionals at the centre of care."
+    ],
+    "button": "Book a Clinical Software Discovery Call",
+    "image": {
+      "src": "/images/pages/clinical-decision-support-software-development-hero.webp",
+      "alt": "Decision-support software designed around clinical workflows and patient information."
+    }
+  },
+  "chips": {
+    "label": "Clinical decision support",
+    "caption": "Decision-support software designed around clinical workflows and patient information.",
+    "items": [
+      "Medication safety",
+      "Clinical alerts",
+      "Risk assessments",
+      "EHR integration"
+    ]
+  },
+  "sections": [
+    {
+      "tone": "grey",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Important Clinical Information Shouldn't Be Buried Across Multiple Screens.",
+          "paras": [
+            {
+              "text": "Healthcare professionals work with patient records, medication histories, clinical guidelines, test results, and other information when making decisions.",
+              "lead": true
+            },
+            {
+              "text": "But finding relevant information at the right time isn't always straightforward. Important details may be spread across systems, alerts may lack context, and clinical teams need information presented in a way that fits their workflow."
+            },
+            {
+              "text": "A well-designed clinical decision support system should help make relevant information easier to access and understand."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Relevant clinical alerts",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Support configurable reminders, warnings, and notifications based on defined rules and available patient information."
+                }
+              ]
+            },
+            {
+              "title": "Medication safety workflows",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Organize medication checks, interaction information, contraindication alerts, and relevant review processes."
+                }
+              ]
+            },
+            {
+              "title": "Clinical guidelines and recommendations",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Present evidence-based reference information within the appropriate clinical workflow."
+                }
+              ]
+            },
+            {
+              "title": "Risk assessment tools",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Support defined risk indicators through configurable rules or appropriately evaluated analytical models."
+                }
+              ]
+            },
+            {
+              "title": "EHR-connected decision support",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Bring relevant information into compatible healthcare systems using suitable APIs and interoperability standards."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "The purpose is to support clinical professionals with useful information—not to replace their training, experience, or judgement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "What is clinical decision support software development?",
+          "align": "start",
+          "paras": [
+            {
+              "text": "Clinical decision support software development involves building digital systems that help healthcare professionals make informed clinical decisions using patient information, medical knowledge, clinical guidelines and relevant data.",
+              "lead": true,
+              "arrow": true
+            },
+            {
+              "text": "These systems can support activities such as medication safety checks, preventive care reminders, clinical alerts, risk assessments and evidence-based recommendations.",
+              "arrow": true
+            },
+            {
+              "text": "A clinical decision support system can operate independently or integrate with an Electronic Health Record (EHR), allowing relevant information to appear within existing clinical workflows.",
+              "arrow": true
+            },
+            {
+              "text": "The objective is to provide useful, timely and understandable information while keeping healthcare professionals responsible for clinical decisions.",
+              "arrow": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our clinical decision support software development services",
+          "paras": [
+            {
+              "text": "We build custom healthcare products around specific clinical requirements, workflows and integration needs.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Custom Clinical Decision Support Software",
+              "graphic": "g02",
+              "parts": [
+                {
+                  "p": "Develop tailored CDS platforms that organize clinical information and deliver relevant decision-support capabilities."
+                }
+              ]
+            },
+            {
+              "title": "AI-Powered Clinical Decision Support",
+              "graphic": "g01",
+              "parts": [
+                {
+                  "p": "Build AI-enabled applications that analyze relevant information and assist with clinical workflows, with appropriate validation and human oversight."
+                }
+              ]
+            },
+            {
+              "title": "Clinical Workflow Automation",
+              "graphic": "g04",
+              "parts": [
+                {
+                  "p": "Develop clinical alerts, reminders, decision pathways and workflow tools to support day-to-day healthcare operations."
+                }
+              ]
+            },
+            {
+              "title": "EHR and Healthcare System Integration",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "Connect decision-support applications with healthcare systems using suitable APIs and interoperability standards, including FHIR and HL7."
+                }
+              ]
+            },
+            {
+              "title": "Medication and Clinical Rule Management",
+              "graphic": "g08",
+              "parts": [
+                {
+                  "p": "Build configurable systems for medication checks, clinical rules, contraindication alerts and evidence-based workflows."
+                }
+              ]
+            },
+            {
+              "title": "Healthcare Data and Analytics Platforms",
+              "graphic": "g05",
+              "parts": [
+                {
+                  "p": "Develop applications that organize clinical data, support reporting and surface relevant insights for healthcare teams."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Types of clinical decision support applications we develop",
+          "paras": [
+            {
+              "text": "Depending on the product requirements, a clinical decision support platform may include:",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Medication decision support systems",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Support drug interaction checks, dosage-related workflows and medication safety alerts."
+                }
+              ]
+            },
+            {
+              "title": "Clinical alert and reminder systems",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Surface preventive care reminders, relevant patient information and clinical notifications."
+                }
+              ]
+            },
+            {
+              "title": "Diagnostic decision support applications",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Organize patient information and clinical reference material to support diagnostic workflows."
+                }
+              ]
+            },
+            {
+              "title": "Clinical risk assessment software",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Help healthcare teams evaluate defined risk indicators using configured rules or validated models."
+                }
+              ]
+            },
+            {
+              "title": "Evidence-based recommendation platforms",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Present relevant clinical guidelines and recommendations within healthcare workflows."
+                }
+              ]
+            },
+            {
+              "title": "EHR-integrated CDS applications",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Deliver decision-support functionality through connected electronic health record systems."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "eyebrow": "How it works",
+          "title": "Our development process",
+          "paras": [
+            {
+              "text": "We follow a structured approach to building healthcare products.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Workshop",
+              "body": [
+                "Understand the product idea, users, clinical workflows and business requirements."
+              ]
+            },
+            {
+              "title": "Scope",
+              "body": [
+                "Define the features, integrations, technical architecture and development milestones."
+              ]
+            },
+            {
+              "title": "Build",
+              "body": [
+                "Develop the product in short cycles, reviewing each module before release."
+              ]
+            },
+            {
+              "title": "Launch",
+              "body": [
+                "Deploy the application, complete the handover and support the next stage of product development."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "eyebrow": "Why choose Product Partner",
+          "title": "Clinical Decision Support Needs Careful Product Thinking, Not Just More Alerts.",
+          "paras": [
+            {
+              "text": "A clinical decision support platform can influence how information is presented during important healthcare workflows. The product needs to be understandable, appropriately designed, and aligned with its intended clinical use.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 2,
+          "items": [
+            {
+              "title": "We Consider Where Decisions Actually Happen",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "A standalone dashboard may not be the right experience for every clinical team. We consider how decision support can fit into existing workflows, including compatible EHR environments and relevant clinical applications."
+                }
+              ]
+            },
+            {
+              "title": "Configurable Rules With Clear Context",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Clinical alerts and medication checks need defined logic, appropriate source information, and understandable explanations. We consider rule configuration, alert prioritization, and the context users need to review a recommendation."
+                }
+              ]
+            },
+            {
+              "title": "Technical Foundations for Clinical Data",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "We consider patient data structures, FHIR and HL7 integrations, clinical terminology, and relevant data sources when planning custom CDS applications."
+                }
+              ]
+            },
+            {
+              "title": "AI With Appropriate Boundaries",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "AI-enabled clinical decision support requires careful evaluation, validation, transparency, and human oversight. We consider the intended use and safety requirements rather than treating AI recommendations as a substitute for professional judgement."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "Let's Discuss the Clinical Product You're Planning.",
+          "paras": [
+            "Building a rules-based decision support system, an EHR-integrated CDS platform, or an AI-enabled healthcare application? Let's explore the requirements together."
+          ],
+          "button": "Discuss My CDS Product"
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "How much does clinical decision support software development cost?",
+          "paras": [
+            {
+              "text": "The cost of clinical decision support software development depends on the product’s complexity, feature requirements, integrations and validation needs.",
+              "lead": true,
+              "arrow": true
+            },
+            {
+              "text": "A basic rules-based application will have different development requirements from an advanced platform involving EHR integration, clinical data processing, AI models and multiple user roles.",
+              "arrow": true
+            },
+            {
+              "text": "Key cost factors include:"
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "Number and complexity of clinical workflows."
+            ],
+            [
+              "FHIR, HL7 and EHR integration requirements."
+            ],
+            [
+              "Data security, access controls and audit logging."
+            ],
+            [
+              "Clinical rule configuration and validation."
+            ],
+            [
+              "AI model development and evaluation."
+            ],
+            [
+              "Web, mobile and administrative interfaces."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "A clear product scope helps establish a realistic timeline, development budget and delivery plan.",
+              "arrow": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "faqTitle": "Frequently Asked Questions"
+}

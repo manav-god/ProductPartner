@@ -1,10 +1,8 @@
 import type { Metadata } from "next";
 import { withPageSeoOverride } from "@/lib/page-seo";
-import { InventoryManagementPage } from "@/components/solutions/InventoryManagementPage";
-import { JsonLd } from "@/components/seo/JsonLd";
+import { ConnectedLandingPage } from "@/components/pages/ConnectedLandingPage";
+import content from "@/content/pages/inventory-management-system.json";
 import { inventoryManagementFaqs } from "@/lib/faq-catalog";
-import { resolvePageFaqs } from "@/lib/resolve-faqs";
-import { faqPageGraph } from "@/lib/schema";
 
 const title = "Inventory Management System Development | Custom Inventory Software";
 const description =
@@ -18,16 +16,8 @@ const baseMetadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
-export default async function Page() {
-  const faqs = await resolvePageFaqs("/ecommerce/inventory-management-system", inventoryManagementFaqs);
-  const schema = faqPageGraph("/ecommerce/inventory-management-system", faqs);
-
-  return (
-    <>
-      {schema ? <JsonLd data={schema} /> : null}
-      <InventoryManagementPage faqs={faqs} />
-    </>
-  );
+export default function Page() {
+  return <ConnectedLandingPage content={content} path="/ecommerce/inventory-management-system" faqs={inventoryManagementFaqs} />;
 }
 
 export async function generateMetadata(): Promise<Metadata> {

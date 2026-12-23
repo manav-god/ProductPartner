@@ -1,0 +1,839 @@
+{
+  "path": "/healthcare-technology/custom-medical-billing-software-development",
+  "template": "sub",
+  "hero": {
+    "eyebrow": "Medical Billing Has Enough Moving Parts. Your Software Should Bring Them Together.",
+    "title": [
+      "Custom Medical Billing Software Development",
+      "for Healthcare Providers and RCM Companies"
+    ],
+    "paras": [
+      "Build medical billing software that connects claims, payments, eligibility checks, and revenue cycle workflows in one purpose-built platform.",
+      "Product Partner develops custom medical billing applications around your billing operations, payer requirements, and business model—whether you're modernizing an existing system or building a new healthcare billing product."
+    ],
+    "button": "Book a Medical Billing Discovery Call",
+    "image": {
+      "src": "/images/pages/custom-medical-billing-software-development-hero.webp",
+      "alt": "A purpose-built billing platform for claims, payments and revenue cycle workflows."
+    }
+  },
+  "chips": {
+    "label": "Medical billing software",
+    "caption": "A purpose-built billing platform for claims, payments and revenue cycle workflows.",
+    "items": [
+      "Claims processing",
+      "Eligibility verification",
+      "Payment posting",
+      "Denial management",
+      "Financial reporting"
+    ]
+  },
+  "sections": [
+    {
+      "tone": "grey",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Still Chasing Claim Updates Across Different Systems?",
+          "paras": [
+            {
+              "text": "A claim gets submitted. Then comes the eligibility check, payer response, payment posting, possible rejection, and follow-up. Meanwhile, your billing team is managing patient balances, documentation, and outstanding accounts.",
+              "lead": true
+            },
+            {
+              "text": "When these activities sit across disconnected systems, even routine billing work can become difficult to track."
+            },
+            {
+              "text": "Your medical billing software should help your team see what's happening at every stage."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 2,
+          "items": [
+            {
+              "title": "Claims that are easier to manage",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Organize claim creation, validation, submission, status tracking, corrections, and resubmissions."
+                }
+              ]
+            },
+            {
+              "title": "Fewer gaps in eligibility workflows",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Bring coverage checks, benefit information, and prior authorization tracking into the billing process."
+                }
+              ]
+            },
+            {
+              "title": "Clearer payment and denial visibility",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Manage remittance information, payment posting, denial categories, appeals, and outstanding balances."
+                }
+              ]
+            },
+            {
+              "title": "Reporting that helps your team stay informed",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Monitor accounts receivable, reimbursement trends, collections, and billing activity through relevant dashboards."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Whether you're a healthcare provider, medical billing company, or RCM business, the right platform should reflect how your billing operation actually works—not force your team into a generic invoicing system."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "What Is Medical Billing Software Development?",
+          "paras": [
+            {
+              "text": "Medical billing software development is the process of designing and building applications that help healthcare organizations manage patient billing, insurance claims, payments and revenue cycle workflows.",
+              "lead": true,
+              "arrow": true
+            },
+            {
+              "text": "A custom medical billing platform can connect the administrative and financial processes involved in getting healthcare services billed and reimbursed. It may include claim creation, coding workflows, insurance eligibility checks, electronic claim submission, remittance processing, denial management and accounts receivable reporting.",
+              "arrow": true
+            },
+            {
+              "text": "Unlike a generic accounting or invoicing application, medical billing software must account for healthcare-specific data, payer requirements, coding systems and standardized electronic transactions.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "panel",
+          "blocks": [
+            {
+              "type": "title",
+              "text": "A medical billing platform may bring together:"
+            },
+            {
+              "type": "ticks",
+              "cols": 2,
+              "items": [
+                "Patient and insurance information: Patient demographics, coverage details, subscriber information and payer records.",
+                "Charge capture and coding: Service details, diagnosis codes, procedure codes, modifiers and charge entry workflows.",
+                "Claims management: Claim creation, validation, submission, acknowledgements and status tracking.",
+                "Eligibility verification: Insurance coverage and benefit checks before services are billed.",
+                "Payment posting: ERA processing, payment reconciliation, adjustments and patient responsibility.",
+                "Denial management: Rejection queues, denial categorization, correction workflows and appeal tracking.",
+                "Patient billing: Statements, balances, payment collection and payment history.",
+                "Financial reporting: Accounts receivable, collections, reimbursement trends and billing performance."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "A practice may need a focused billing application, while a medical billing company may require a multi-client platform with different customer accounts, staff permissions, payer workflows and consolidated reporting.",
+              "arrow": true
+            },
+            {
+              "text": "The objective is to build a reliable billing product around the organization’s financial workflows—not simply automate invoice generation.",
+              "arrow": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our Custom Medical Billing Software Development Services",
+          "paras": [
+            {
+              "text": "We develop healthcare billing software around your operational requirements, data workflows and long-term product goals.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Medical Claims Management Software",
+              "graphic": "g02",
+              "parts": [
+                {
+                  "p": "Manage the lifecycle of medical insurance claims through a connected application."
+                },
+                {
+                  "p": "We can develop custom claims management software that supports:"
+                },
+                {
+                  "list": [
+                    "Patient and insurance information management",
+                    "Claim creation and data validation",
+                    "Professional and institutional claim workflows",
+                    "Claim status tracking",
+                    "Rejection and error queues",
+                    "Claim correction and resubmission workflows",
+                    "Payer-specific validation rules",
+                    "Claim history and audit trails",
+                    "Administrative dashboards"
+                  ]
+                },
+                {
+                  "p": "The platform can be designed around the organization’s claim types, payer relationships, billing teams and submission processes."
+                }
+              ]
+            },
+            {
+              "title": "Medical Billing and Revenue Cycle Management Software",
+              "graphic": "g01",
+              "parts": [
+                {
+                  "p": "Connect the financial workflows that support the healthcare revenue cycle."
+                },
+                {
+                  "p": "Potential capabilities include:"
+                },
+                {
+                  "list": [
+                    "Charge capture and billing workflows",
+                    "Fee schedule management",
+                    "Insurance and patient responsibility tracking",
+                    "Claim submission and follow-up",
+                    "Payment posting and reconciliation",
+                    "Denial and appeal management",
+                    "Accounts receivable tracking",
+                    "Patient balance management",
+                    "Collection and reimbursement reporting"
+                  ]
+                },
+                {
+                  "p": "The exact scope can cover selected parts of the revenue cycle or a broader end-to-end platform, depending on the organization’s operating model."
+                }
+              ]
+            },
+            {
+              "title": "Insurance Eligibility and Prior Authorization Software",
+              "graphic": "g04",
+              "parts": [
+                {
+                  "p": "Develop workflows that help billing teams access insurance and authorization information."
+                },
+                {
+                  "p": "A custom application may support:"
+                },
+                {
+                  "list": [
+                    "Insurance eligibility inquiries",
+                    "Benefit verification workflows",
+                    "Coverage and policy information",
+                    "Copay, deductible and coinsurance details",
+                    "Prior authorization request tracking",
+                    "Referral and authorization records",
+                    "Authorization status updates",
+                    "Documentation management",
+                    "Expiration and follow-up notifications"
+                  ]
+                },
+                {
+                  "p": "Eligibility and authorization functionality should be designed around the applicable payer interfaces, transaction standards and API access. A software workflow cannot guarantee coverage or authorization approval."
+                }
+              ]
+            },
+            {
+              "title": "Medical Billing Automation and Denial Management Software",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "Reduce repetitive administrative work and give billing teams better visibility into claim issues."
+                },
+                {
+                  "p": "We can build workflows for:"
+                },
+                {
+                  "list": [
+                    "Claim data validation",
+                    "Configurable claim-scrubbing rules",
+                    "Missing information alerts",
+                    "Rejection categorization",
+                    "Denial reason tracking",
+                    "Work queues and task assignments",
+                    "Correction and resubmission workflows",
+                    "Appeal documentation and status",
+                    "Underpayment and payment variance review",
+                    "Billing team performance reports"
+                  ]
+                },
+                {
+                  "p": "Automation can help identify issues and organize work. Clinical coding decisions, payer policy interpretation and claim approval should remain subject to appropriate human review and organizational controls."
+                }
+              ]
+            },
+            {
+              "title": "Medical Billing Payment and Financial Reporting Software",
+              "graphic": "g08",
+              "parts": [
+                {
+                  "p": "Make payments, adjustments and financial performance easier to monitor."
+                },
+                {
+                  "p": "Potential features include:"
+                },
+                {
+                  "list": [
+                    "Electronic remittance advice processing",
+                    "Payment posting workflows",
+                    "Electronic funds transfer reconciliation",
+                    "Patient payment collection",
+                    "Outstanding balance tracking",
+                    "Insurance payment reconciliation",
+                    "Adjustment and write-off management",
+                    "Aging accounts receivable",
+                    "Collection reports",
+                    "Revenue and reimbursement dashboards"
+                  ]
+                },
+                {
+                  "p": "The system can provide reporting by provider, practice, payer, service line, location or billing period, depending on the available data and business requirements."
+                }
+              ]
+            },
+            {
+              "title": "Custom Healthcare Billing Web and Mobile App Development",
+              "graphic": "g05",
+              "parts": [
+                {
+                  "p": "Build a connected digital product for your healthcare business or technology company."
+                },
+                {
+                  "p": "Product Partner can develop:"
+                },
+                {
+                  "list": [
+                    "Web-based medical billing applications",
+                    "Billing company management portals",
+                    "Provider and practice dashboards",
+                    "Patient payment portals",
+                    "Administrative applications",
+                    "Multi-client billing platforms",
+                    "Backend systems and APIs",
+                    "EHR and practice management integrations",
+                    "Clearinghouse and payment integrations"
+                  ]
+                },
+                {
+                  "p": "The architecture is planned around the product’s users, data requirements, transaction workflows, security needs and expected scale."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Types of Medical Billing Software and Platforms We Can Develop",
+          "paras": [
+            {
+              "text": "Different healthcare organizations need different billing products. We define the platform around the business model, billing workflow and people who will use it.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 2,
+          "items": [
+            {
+              "title": "Medical billing software",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Primary users: Healthcare providers and billing staff."
+                },
+                {
+                  "p": "Main purpose: Manage charges, claims, payments and billing records."
+                }
+              ]
+            },
+            {
+              "title": "Medical claims management platform",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Primary users: Billing teams and RCM specialists."
+                },
+                {
+                  "p": "Main purpose: Create, submit, track and manage insurance claims."
+                }
+              ]
+            },
+            {
+              "title": "Revenue cycle management software",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Primary users: Practice managers and finance teams."
+                },
+                {
+                  "p": "Main purpose: Manage financial workflows from registration to collections."
+                }
+              ]
+            },
+            {
+              "title": "Medical billing company software",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Primary users: Billing service providers."
+                },
+                {
+                  "p": "Main purpose: Manage multiple healthcare clients, claims and billing teams."
+                }
+              ]
+            },
+            {
+              "title": "Insurance eligibility verification software",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Primary users: Front-office and billing teams."
+                },
+                {
+                  "p": "Main purpose: Check coverage and benefit information."
+                }
+              ]
+            },
+            {
+              "title": "Denial management platform",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Primary users: Billing and revenue cycle teams."
+                },
+                {
+                  "p": "Main purpose: Track denials, corrections, appeals and follow-ups."
+                }
+              ]
+            },
+            {
+              "title": "Medical payment and reconciliation software",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Primary users: Finance and billing teams."
+                },
+                {
+                  "p": "Main purpose: Manage remittances, payments, adjustments and balances."
+                }
+              ]
+            },
+            {
+              "title": "Multi-specialty billing platform",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Primary users: Medical groups and healthcare networks."
+                },
+                {
+                  "p": "Main purpose: Support multiple specialties, providers and locations."
+                }
+              ]
+            },
+            {
+              "title": "Build for different healthcare business models",
+              "marker": "dot",
+              "parts": [
+                {
+                  "rows": [
+                    [
+                      "Independent practices and clinics",
+                      "Support patient billing, insurance claims, charge capture, eligibility checks and payment workflows."
+                    ],
+                    [
+                      "Medical billing and RCM companies",
+                      "Manage multiple clients, billing teams, claim queues, payer workflows and consolidated financial reporting."
+                    ],
+                    [
+                      "Hospitals and healthcare networks",
+                      "Support more complex billing operations across providers, departments, facilities and institutional claim workflows."
+                    ],
+                    [
+                      "Healthcare technology startups",
+                      "Build a differentiated billing product, API-enabled platform or specialized healthcare financial application."
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Understanding the US medical billing transaction ecosystem",
+              "marker": "dot",
+              "span": "full",
+              "parts": [
+                {
+                  "p": "A US medical billing product may need to work with standardized healthcare transactions. The relevant standards depend on the workflow, trading partners and payer requirements.",
+                  "arrow": true
+                },
+                {
+                  "table": {
+                    "head": [
+                      "Transaction",
+                      "Typical purpose"
+                    ],
+                    "rows": [
+                      [
+                        "837",
+                        "Submit professional, institutional or dental healthcare claims."
+                      ],
+                      [
+                        "835",
+                        "Receive electronic remittance advice and payment information."
+                      ],
+                      [
+                        "270/271",
+                        "Request and receive eligibility and benefit information."
+                      ],
+                      [
+                        "276/277",
+                        "Request and receive claim status information."
+                      ],
+                      [
+                        "278",
+                        "Exchange healthcare service review, referral and prior authorization information."
+                      ],
+                      [
+                        "999",
+                        "Receive implementation acknowledgement for an EDI transaction."
+                      ]
+                    ]
+                  }
+                },
+                {
+                  "p": "CMS identifies these as part of the adopted HIPAA transaction standards and documents their use in Medicare EDI workflows.",
+                  "arrow": true
+                },
+                {
+                  "p": "A custom platform can be designed to support the relevant transactions through an appropriate clearinghouse or trading partner. Actual connectivity depends on enrollment, testing, certification or approval requirements where applicable, and the agreements established with each provider.",
+                  "arrow": true
+                }
+              ]
+            },
+            {
+              "title": "One platform, multiple user experiences",
+              "marker": "dot",
+              "span": "full",
+              "parts": [
+                {
+                  "p": "A medical billing product often serves multiple roles. The system can provide separate interfaces and permissions for:",
+                  "arrow": true
+                },
+                {
+                  "rows": [
+                    [
+                      "Billing specialists",
+                      "Create claims, review errors, submit transactions and follow up on outstanding claims."
+                    ],
+                    [
+                      "Medical coders",
+                      "Review coding information, modifiers and documentation according to organizational workflows."
+                    ],
+                    [
+                      "Providers and clinicians",
+                      "Review charge-related information and billing status where the workflow requires it."
+                    ],
+                    [
+                      "Practice administrators",
+                      "Manage provider records, locations, billing settings and operational reports."
+                    ],
+                    [
+                      "RCM managers",
+                      "Monitor claims, denials, A/R, collections and team performance."
+                    ],
+                    [
+                      "Patients",
+                      "Access statements, balances and payment options through a suitable patient-facing portal."
+                    ],
+                    [
+                      "Finance teams",
+                      "Review payment posting, reconciliation, adjustments and financial reports."
+                    ]
+                  ]
+                },
+                {
+                  "p": "This structure helps protect sensitive information while giving each user access to the functionality relevant to their role.",
+                  "arrow": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "eyebrow": "How it works",
+          "title": "Our Medical Billing Software Development Process",
+          "paras": [
+            {
+              "text": "We follow a practical four-step process that keeps product decisions clear and development collaborative.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Workshop",
+              "body": [
+                "We begin with a free 45-minute call to understand your healthcare business, billing workflows, users and product goals. We discuss your existing systems, transaction requirements and operational challenges to identify what the first version should achieve."
+              ]
+            },
+            {
+              "title": "Scope",
+              "body": [
+                "We turn the discussion into a clear scope of work covering features, user roles, billing workflows, integration requirements, data considerations and delivery timeline. You receive a plain-language plan with a defined scope—not an unnecessarily complicated specification."
+              ]
+            },
+            {
+              "title": "Build",
+              "body": [
+                "We develop the product in short cycles. You review modules as they progress, provide feedback and stay involved in important product decisions before features are shipped. Testing should include transaction validation, role permissions, error handling and integration scenarios relevant to the agreed scope."
+              ]
+            },
+            {
+              "title": "Launch",
+              "body": [
+                "We prepare the product for launch and provide a full handover of code and accounts. After launch, you can continue working with Product Partner as your product evolves."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Our approach: Build with a clear purpose, define the billing workflows carefully and keep the product team and business stakeholders aligned throughout development.",
+              "arrow": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "eyebrow": "Why choose Product Partner",
+          "title": "Medical Billing Is a Business-Critical Operation. We Build With That in Mind.",
+          "paras": [
+            {
+              "text": "A medical billing platform needs to account for much more than invoices and payment records. Claims, payer rules, transaction standards, and financial workflows all influence how the product should work.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 2,
+          "items": [
+            {
+              "title": "We Understand the Revenue Cycle Behind the Software",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "We consider how charge capture, claim submission, eligibility, payment posting, denials, and accounts receivable connect. This helps shape a platform around your actual revenue cycle requirements."
+                }
+              ]
+            },
+            {
+              "title": "Technical Thinking for Healthcare Transactions",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Medical billing products may require EDI workflows such as 837 claims, 835 remittance advice, and 270/271 eligibility transactions. We consider relevant transaction standards, validation, acknowledgements, and integration dependencies."
+                }
+              ]
+            },
+            {
+              "title": "Designed for Different Billing Business Models",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "An independent practice, hospital, and third-party billing company don't have identical requirements. We consider multi-client environments, provider records, payer workflows, staff permissions, and reporting needs."
+                }
+              ]
+            },
+            {
+              "title": "Clear Thinking Around Sensitive Financial and Patient Data",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "We consider access permissions, audit trails, data handling, and applicable security requirements as part of the product architecture. Compliance depends on the wider organisation, safeguards, and operating practices—not software alone."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "Let's Make Your Billing Workflows Easier to Manage.",
+          "paras": [
+            "Building a medical billing platform or looking to modernize an existing RCM system? Let's discuss your product requirements."
+          ],
+          "button": "Discuss My Billing Software"
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "How Much Does It Cost to Develop Medical Billing Software?",
+          "paras": [
+            {
+              "text": "The cost of developing custom medical billing software depends on the product’s scope, transaction requirements, integrations, user roles, security needs and complexity of the revenue cycle workflows.",
+              "lead": true,
+              "arrow": true
+            },
+            {
+              "text": "A focused claims tracking application has a different development scope from an end-to-end RCM platform with EDI connectivity, eligibility checks, payment posting, denial management, patient billing and financial reporting.",
+              "arrow": true
+            },
+            {
+              "text": "Instead of applying one fixed price to every project, we define the cost after understanding the product requirements.",
+              "arrow": true
+            },
+            {
+              "text": "Key factors that influence development cost"
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "1. Product scope and revenue cycle coverage",
+              "A platform focused on claim creation and tracking requires a different scope from a complete revenue cycle product that covers eligibility, charge capture, payment posting, denials and collections."
+            ],
+            [
+              "2. EDI and clearinghouse integrations",
+              "Supporting transactions such as 837, 835, 270/271 and 276/277 requires transaction mapping, validation, acknowledgements, error handling and testing with relevant trading partners."
+            ],
+            [
+              "3. Coding and payer-specific business rules",
+              "The platform may need to support ICD-10-CM, CPT, HCPCS, modifiers, payer-specific edits, fee schedules and claim validation logic. Licensing and maintenance of proprietary code-set content, such as CPT, should be considered separately."
+            ],
+            [
+              "4. Number of applications and user roles",
+              "A single billing web application has a different cost from a connected system with provider portals, billing specialist workspaces, patient payment interfaces and administrative dashboards."
+            ],
+            [
+              "5. EHR and practice management integrations",
+              "Integrating patient, encounter, provider, charge and insurance data with external systems can increase complexity. Available APIs, data formats, permissions and vendor agreements influence the scope."
+            ],
+            [
+              "6. Security, privacy and audit requirements",
+              "Access controls, audit logs, identity management, encryption, backups, monitoring and risk management need to be considered as part of the architecture and delivery plan."
+            ],
+            [
+              "7. Testing, maintenance and ongoing support",
+              "Healthcare billing workflows need careful testing for transaction accuracy, payer responses, edge cases, data integrity and operational recovery. Ongoing support is also important as integrations and standards evolve."
+            ]
+          ]
+        },
+        {
+          "type": "panel",
+          "blocks": [
+            {
+              "type": "title",
+              "text": "Start with the right MVP"
+            },
+            {
+              "type": "text",
+              "paras": [
+                {
+                  "text": "For many healthcare technology businesses, the most practical approach is to launch a focused first version, validate workflows and expand based on operational requirements.",
+                  "arrow": true
+                }
+              ]
+            },
+            {
+              "type": "ticks",
+              "cols": 2,
+              "items": [
+                "User and role management",
+                "Patient and payer information workflows",
+                "Charge and claim data entry",
+                "Basic claim validation",
+                "Claim status tracking",
+                "Billing team dashboard",
+                "Initial reporting"
+              ]
+            },
+            {
+              "type": "text",
+              "paras": [
+                {
+                  "text": "EDI connectivity, payment posting, automated denial workflows, patient portals and deeper EHR integrations can be introduced in later phases when the core product and integration requirements are clear.",
+                  "arrow": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Want to understand the scope and cost of your medical billing software?"
+            },
+            {
+              "text": "Book a free 45-minute workshop with Product Partner. We will discuss your product, identify the essential workflows and help define a practical starting point.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "button": "Book a Free 45-Minute Workshop"
+        }
+      ]
+    }
+  ],
+  "faqTitle": "Frequently Asked Questions"
+}

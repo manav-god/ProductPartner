@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { withPageSeoOverride } from "@/lib/page-seo";
-import { ConnectedIndustryPage } from "@/components/industries/ConnectedIndustryPage";
+import { ConnectedLandingPage } from "@/components/pages/ConnectedLandingPage";
+import content from "@/content/pages/custom-healthcare-interoperability-software-development.json";
 import { healthcareInteroperability } from "@/lib/industries/healthcare-interoperability";
 
 const baseMetadata: Metadata = {
@@ -13,7 +14,7 @@ const baseMetadata: Metadata = {
 export const revalidate = 60;
 
 export default function CustomHealthcareInteroperabilityPage() {
-  return <ConnectedIndustryPage page={healthcareInteroperability} path="/healthcare-technology/custom-healthcare-interoperability-software-development" />;
+  return <ConnectedLandingPage content={content} path="/healthcare-technology/custom-healthcare-interoperability-software-development" faqs={healthcareInteroperability.faqs.items} />;
 }
 
 export async function generateMetadata(): Promise<Metadata> {

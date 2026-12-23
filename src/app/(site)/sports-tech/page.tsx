@@ -1,11 +1,8 @@
 import type { Metadata } from "next";
 import { withPageSeoOverride } from "@/lib/page-seo";
-import { JsonLd } from "@/components/seo/JsonLd";
-import { SportsTechPage } from "@/components/industries/SportsTechPage";
+import { ConnectedLandingPage } from "@/components/pages/ConnectedLandingPage";
+import content from "@/content/pages/sports-tech.json";
 import { sportsTechFaqs } from "@/lib/faq-catalog";
-import { resolvePageFaqs } from "@/lib/resolve-faqs";
-import { faqPageGraph } from "@/lib/schema";
-import { serviceSchema } from "@/lib/service-schema";
 
 const title = "Sports Tech Solutions for Every Sport | Product Partner";
 const description =
@@ -19,17 +16,8 @@ const baseMetadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
-export default async function Page() {
-  const faqs = await resolvePageFaqs("/sports-tech", sportsTechFaqs);
-  const schema = faqPageGraph("/sports-tech", faqs);
-
-  return (
-    <>
-      <JsonLd data={serviceSchema("/sports-tech")} />
-      {schema ? <JsonLd data={schema} /> : null}
-      <SportsTechPage faqs={faqs} />
-    </>
-  );
+export default function Page() {
+  return <ConnectedLandingPage content={content} path="/sports-tech" faqs={sportsTechFaqs} />;
 }
 
 export async function generateMetadata(): Promise<Metadata> {

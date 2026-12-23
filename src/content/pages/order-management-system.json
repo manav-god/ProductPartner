@@ -1,0 +1,307 @@
+{
+  "path": "/ecommerce/order-management-system",
+  "template": "solution",
+  "hero": {
+    "eyebrow": "Order Management Software",
+    "title": [
+      "Order Management System Development",
+      "for Growing Ecommerce & Retail Businesses"
+    ],
+    "paras": [
+      "A custom order management system built around how your business actually ships — order processing, inventory sync, fulfillment, returns, and reporting in one platform."
+    ],
+    "button": "Build Your Order Management System",
+    "note": "For ecommerce brands, retailers, marketplaces, and B2B/B2C businesses building or replacing an order management system in the U.S.",
+    "image": {
+      "src": "/images/pages/order-management-system-hero.webp",
+      "alt": "For ecommerce brands, retailers, marketplaces, and B2B/B2C businesses building or replacing an order management system in the U.S."
+    }
+  },
+  "sections": [
+    {
+      "tone": "white",
+      "image": {
+        "src": "/images/pages/order-management-system-section-1.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "What Is an Order Management System?"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "An order management system (OMS) is software that lets a business manage every order from one platform. It typically covers order processing and tracking, inventory synchronization, shipping and fulfillment, returns and refunds, and reporting across every sales channel — website, marketplaces, retail, and B2B.",
+              "lead": true
+            },
+            {
+              "text": "Off-the-shelf order tools cover the basics. A custom-built system is designed around your fulfillment network, order rules, and the systems you already run — instead of asking the business to work around a template."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/order-management-system-section-2.webp",
+        "side": "left"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Why Businesses Outgrow Off-the-Shelf Order Tools"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Most businesses start with a store platform's built-in order screen or a basic order app. That works until orders start arriving from more channels, inventory needs to stay accurate across locations, fulfillment rules get more specific, or a new marketplace needs to plug in. At that point, the limits of a templated system become a limit on the business itself."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Core Capabilities of an Order Management System",
+          "paras": [
+            {
+              "text": "The features that determine whether order fulfillment can run itself — and scale — without constant manual work."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Order Processing & Tracking",
+              "graphic": "g01",
+              "parts": [
+                {
+                  "p": "Capture, validate, and track orders in real time from checkout through delivery, with automated status updates."
+                }
+              ]
+            },
+            {
+              "title": "Inventory Synchronization",
+              "graphic": "g02",
+              "parts": [
+                {
+                  "p": "Keep stock levels accurate across warehouses, stores, and channels to prevent overselling and stockouts."
+                }
+              ]
+            },
+            {
+              "title": "Shipping & Fulfillment Automation",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "Route orders to the right fulfillment node, connect carriers, and automate label and shipment workflows."
+                }
+              ]
+            },
+            {
+              "title": "Returns & Refund Management",
+              "graphic": "g04",
+              "parts": [
+                {
+                  "p": "Handle returns, exchanges, and refunds with clear workflows that reconcile inventory automatically."
+                }
+              ]
+            },
+            {
+              "title": "Omnichannel & Marketplace Integrations",
+              "graphic": "g05",
+              "parts": [
+                {
+                  "p": "Connect your storefront, marketplaces, ERP, CRM, and 3PLs through APIs so order data stays in sync everywhere."
+                }
+              ]
+            },
+            {
+              "title": "Order Analytics & Reporting",
+              "graphic": "g06",
+              "parts": [
+                {
+                  "p": "See fulfillment performance, order trends, and exceptions in one dashboard to guide operational decisions."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "How an Order Management System Works"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Orders Arrive",
+              "body": [
+                "Customer orders come in from every channel — website, marketplaces, retail, and B2B — and are captured in one system."
+              ]
+            },
+            {
+              "title": "Inventory Checks & Routes",
+              "body": [
+                "The system checks real-time stock across locations and routes each order to the right fulfillment node."
+              ]
+            },
+            {
+              "title": "Fulfillment Executes",
+              "body": [
+                "Warehouse and carrier workflows pick, pack, ship, and update order status automatically."
+              ]
+            },
+            {
+              "title": "You Scale",
+              "body": [
+                "Add channels, warehouses, and order volume without rebuilding the system underneath them."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Built for Different Business Models"
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 2,
+          "items": [
+            {
+              "title": "D2C & Ecommerce Brands",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Centralize orders from your storefront and marketplaces into one fulfillment workflow."
+                }
+              ]
+            },
+            {
+              "title": "Multi-Vendor Marketplaces",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Coordinate orders, inventory, and routing across many sellers from a single system."
+                }
+              ]
+            },
+            {
+              "title": "B2B & Wholesale Businesses",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Manage purchase orders, contract pricing, and account-based order rules at scale."
+                }
+              ]
+            },
+            {
+              "title": "Retail & Omnichannel Chains",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Unify online and in-store orders with BOPIS, ship-from-store, and real-time stock visibility."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Why Build a Custom Order Management System",
+          "paras": [
+            {
+              "text": "We build the order management system around your business rules, not the other way around — your fulfillment network, order routing logic, and the systems you already run on."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Product-First Discovery",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "We start with your orders, channels, and operations — not a fixed feature list."
+                }
+              ]
+            },
+            {
+              "title": "Built to Integrate",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Designed to connect with the ERP, CRM, WMS, and shipping systems you already use."
+                }
+              ]
+            },
+            {
+              "title": "Engineered to Scale",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "A foundation that supports more channels, warehouses, and order volume over time."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/order-management-system-section-3.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Have an Order Management System to Build or Improve?"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Tell us how your orders, inventory, and fulfillment need to work. We'll help you scope an order management system built around your business — not a template."
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "text": "Discuss Your Order Management Needs"
+        }
+      ]
+    }
+  ],
+  "faqTitle": "Frequently Asked Questions"
+}

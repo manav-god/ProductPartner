@@ -1,0 +1,462 @@
+{
+  "path": "/healthcare-technology/pharmacy-management-software-development",
+  "template": "sub",
+  "hero": {
+    "eyebrow": "Every Prescription, Product, and Refill Needs to Stay in Sync.",
+    "title": [
+      "Pharmacy Management Software Development",
+      "for Modern Pharmacy Operations"
+    ],
+    "paras": [
+      "Manage prescriptions, medication inventory, dispensing workflows, billing, and pharmacy operations through custom pharmacy management software.",
+      "Product Partner develops tailored pharmacy platforms for retail, specialty, hospital, and multi-location pharmacy businesses, with functionality shaped around their operational and integration requirements."
+    ],
+    "button": "Book a Pharmacy Software Discovery Call",
+    "image": {
+      "src": "/images/pages/pharmacy-management-software-development-hero.webp",
+      "alt": "Software for retail, specialty and multi-location pharmacy businesses."
+    }
+  },
+  "chips": {
+    "label": "Pharmacy management",
+    "caption": "Software for retail, specialty and multi-location pharmacy businesses.",
+    "items": [
+      "Prescription workflows",
+      "Inventory",
+      "Pharmacy operations",
+      "Patient experiences"
+    ]
+  },
+  "sections": [
+    {
+      "tone": "grey",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Running a Pharmacy Means Keeping Track of More Than What's on the Shelves.",
+          "paras": [
+            {
+              "text": "A prescription arrives. The team checks the details. Medication availability needs to be confirmed. A refill request comes in. Stock needs to be reordered. Billing and insurance workflows need attention.",
+              "lead": true
+            },
+            {
+              "text": "When prescription management, inventory, purchasing, and patient information are handled through disconnected tools, the daily workload can become difficult to coordinate."
+            },
+            {
+              "text": "Your pharmacy management software should bring the important operational details together."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Prescription workflows",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Organise prescription intake, processing, refill requests, medication records, and dispensing-related information."
+                }
+              ]
+            },
+            {
+              "title": "Inventory that is easier to monitor",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Track stock levels, expiry dates, suppliers, purchase orders, and location-specific inventory."
+                }
+              ]
+            },
+            {
+              "title": "Connected billing operations",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Support payment records, insurance claim workflows, and financial reporting."
+                }
+              ]
+            },
+            {
+              "title": "Patient-facing digital services",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Build features for refill requests, notifications, relevant communication, and other patient interactions."
+                }
+              ]
+            },
+            {
+              "title": "Multi-location visibility",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Help pharmacy groups manage products, locations, users, and operational information through connected systems."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "A retail pharmacy, specialty pharmacy, and hospital pharmacy won't need exactly the same system. The right software should reflect the way your pharmacy operates."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "What is pharmacy management software development?",
+          "align": "start",
+          "paras": [
+            {
+              "text": "Pharmacy management software development involves building digital systems that help pharmacies manage prescription processing, medication dispensing workflows, inventory, billing, patient records and day-to-day operations.",
+              "lead": true,
+              "arrow": true
+            },
+            {
+              "text": "A pharmacy management system can connect different activities, including prescription intake, prescription verification, drug utilization review (DUR), insurance claim processing, refill management, inventory tracking and reporting.",
+              "arrow": true
+            },
+            {
+              "text": "Depending on the business model, the platform may also support electronic prescriptions, point-of-sale transactions, patient communication, delivery management and multiple pharmacy locations.",
+              "arrow": true
+            },
+            {
+              "text": "The objective is to create a reliable, connected system that helps pharmacy teams manage operational processes, access relevant information and serve patients efficiently.",
+              "arrow": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our pharmacy management software development services",
+          "paras": [
+            {
+              "text": "We build custom pharmacy applications around business requirements, pharmacy workflows and integration needs.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Custom Pharmacy Management Software",
+              "graphic": "g02",
+              "parts": [
+                {
+                  "p": "Develop tailored pharmacy platforms that bring prescription workflows, patient information, inventory and operational tools together."
+                }
+              ]
+            },
+            {
+              "title": "Prescription and Medication Management Software",
+              "graphic": "g01",
+              "parts": [
+                {
+                  "p": "Build applications to manage prescription intake, processing workflows, refill requests, medication records and dispensing-related information."
+                }
+              ]
+            },
+            {
+              "title": "Pharmacy Inventory Management Software",
+              "graphic": "g04",
+              "parts": [
+                {
+                  "p": "Develop inventory tools for stock tracking, product catalogues, purchase orders, expiry monitoring, supplier management and multi-location stock visibility."
+                }
+              ]
+            },
+            {
+              "title": "Pharmacy Billing and Claims Management",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "Build applications that support billing workflows, payment records, insurance claim processing integrations and financial reporting."
+                }
+              ]
+            },
+            {
+              "title": "Pharmacy Workflow Automation and Integrations",
+              "graphic": "g08",
+              "parts": [
+                {
+                  "p": "Connect pharmacy applications with suitable e-prescribing services, third-party systems, wholesalers, point-of-sale platforms and healthcare APIs."
+                }
+              ]
+            },
+            {
+              "title": "Pharmacy Analytics and Reporting Software",
+              "graphic": "g05",
+              "parts": [
+                {
+                  "p": "Develop dashboards that help pharmacy owners and administrators monitor prescription activity, inventory performance, sales, operational metrics and business trends."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Types of pharmacy management applications we develop",
+          "paras": [
+            {
+              "text": "Different pharmacy businesses require different workflows and software capabilities.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Retail pharmacy management systems",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Support prescription processing, point of sale, inventory, refills and patient communication."
+                }
+              ]
+            },
+            {
+              "title": "Specialty pharmacy software",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Support complex medication workflows, patient coordination, prior authorization processes and specialized reporting."
+                }
+              ]
+            },
+            {
+              "title": "Compounding pharmacy software",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Manage formulation records, ingredient inventory, compounding workflows, batch information and documentation."
+                }
+              ]
+            },
+            {
+              "title": "Hospital pharmacy management systems",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Support medication inventory, dispensing workflows and integration with hospital information systems."
+                }
+              ]
+            },
+            {
+              "title": "Long-term care pharmacy software",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Support medication management and operational workflows for facilities serving residents."
+                }
+              ]
+            },
+            {
+              "title": "Multi-location pharmacy management platforms",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Provide centralized administration, inventory visibility, reporting and operational oversight across multiple stores."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "eyebrow": "How it works",
+          "title": "Our development process",
+          "paras": [
+            {
+              "text": "We follow a structured approach to building pharmacy technology products.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Workshop",
+              "body": [
+                "Understand the product idea, pharmacy model, users and operational requirements."
+              ]
+            },
+            {
+              "title": "Scope",
+              "body": [
+                "Define features, integrations, technical architecture and development milestones."
+              ]
+            },
+            {
+              "title": "Build",
+              "body": [
+                "Develop in short cycles, reviewing each module before it ships."
+              ]
+            },
+            {
+              "title": "Launch",
+              "body": [
+                "Deploy the application, complete the code and account handover, and support the next stage of product development."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "eyebrow": "Why choose Product Partner",
+          "title": "Pharmacy Software Needs to Keep the Prescription and the Business in Balance.",
+          "paras": [
+            {
+              "text": "Pharmacy operations bring together medication information, dispensing-related workflows, stock management, billing, and patient services. Product Partner considers how these activities connect when developing custom pharmacy management software.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 2,
+          "items": [
+            {
+              "title": "We Understand the Workflow Beyond Prescription Entry",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Prescription intake, verification, refill handling, medication records, and dispensing-related processes need to fit together. We consider these connected workflows when shaping the platform."
+                }
+              ]
+            },
+            {
+              "title": "Inventory Management With Pharmacy-Specific Detail",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Stock levels alone don't tell the full story. We consider expiry tracking, batch information, supplier records, purchase orders, and stock visibility across pharmacy locations."
+                }
+              ]
+            },
+            {
+              "title": "Integration Planning for Connected Pharmacy Services",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "E-prescribing services, insurance systems, point-of-sale platforms, wholesalers, and healthcare APIs may all be relevant. We assess the supported interfaces and integration requirements for your product."
+                }
+              ]
+            },
+            {
+              "title": "Built Around Your Pharmacy Model",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "A retail pharmacy, specialty pharmacy, hospital department, and multi-location chain have different operational needs. We consider the user roles, permissions, and functionality required for each model."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "Let's Build Software That Supports Your Pharmacy Operations.",
+          "paras": [
+            "Planning a pharmacy management system or upgrading existing pharmacy software? Let's discuss your workflows and product requirements."
+          ],
+          "button": "Plan My Pharmacy Software"
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "How much does pharmacy management software development cost?",
+          "paras": [
+            {
+              "text": "The cost of pharmacy management software development depends on the pharmacy model, feature requirements, integrations and technical complexity.",
+              "lead": true,
+              "arrow": true
+            },
+            {
+              "text": "A basic inventory and prescription workflow application has a different development scope from a multi-location pharmacy platform with claims processing, EPCS-related workflows, patient applications and third-party integrations.",
+              "arrow": true
+            },
+            {
+              "text": "Key cost factors include:"
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "Number of pharmacy locations and user roles."
+            ],
+            [
+              "Prescription and medication management functionality."
+            ],
+            [
+              "Inventory, supplier and purchase order workflows."
+            ],
+            [
+              "Billing and insurance claim integrations."
+            ],
+            [
+              "E-prescribing and controlled substance requirements."
+            ],
+            [
+              "Security, audit logs, reporting and data migration."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "A clearly defined scope helps establish a realistic development budget, technical roadmap and delivery timeline.",
+              "arrow": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "faqTitle": "Frequently Asked Questions"
+}

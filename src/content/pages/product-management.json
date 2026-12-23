@@ -1,0 +1,115 @@
+{
+  "path": "/product-management",
+  "name": "Fractional Product Leadership",
+  "title": [
+    "Fractional product leadership,",
+    "inside your team."
+  ],
+  "lede": "I work alongside your founders and engineers on what to build next, and why.",
+  "secondary": {
+    "label": "See the work",
+    "href": "/work"
+  },
+  "facts": [
+    {
+      "value": "Week one",
+      "label": "Inside your team from the start"
+    },
+    {
+      "value": "Your engineers",
+      "label": "I work with the team you already have"
+    },
+    {
+      "value": "Start small",
+      "label": "The roadmap and the next few releases first"
+    },
+    {
+      "value": "Cash plus equity",
+      "label": "For the right early-stage startups"
+    }
+  ],
+  "signs": {
+    "eyebrow": "Is this for you?",
+    "title": "Usually, one of these sounds familiar.",
+    "workshop": {
+      "title": "Free 45-minute product workshop",
+      "body": "Got something you want to build? Let's talk it through. 45 minutes, on us."
+    },
+    "cols": 2,
+    "quotes": [
+      "“We have engineers, but nobody owning the product.”",
+      "“The roadmap is a wishlist, and everything feels urgent.”",
+      "“Users sign up, then drop off, and we’re not sure why.”",
+      "“We need product leadership, but not a full-time hire yet.”",
+      "“We need a product person to set up the team and manage our resources.”",
+      "“We need help finding good developers we can actually afford.”"
+    ]
+  },
+  "cards": {
+    "eyebrow": "What’s included",
+    "title": "What I take care of.",
+    "items": [
+      {
+        "title": "Roadmap and priorities",
+        "body": "A roadmap tied to what the business needs next, not a wishlist.",
+        "graphic": "g35"
+      },
+      {
+        "title": "Retention and drop-off",
+        "body": "Find where users leave, and fix the parts that matter most.",
+        "graphic": "g36"
+      },
+      {
+        "title": "Feature growth",
+        "body": "Decide which features earn their place, and shape them before they’re built.",
+        "graphic": "g32"
+      },
+      {
+        "title": "Working with your CTO",
+        "body": "Product and engineering decisions made together, side by side.",
+        "graphic": "g34"
+      },
+      {
+        "title": "UX and product quality",
+        "body": "Flows, edge cases and the details users actually notice.",
+        "graphic": "g37"
+      },
+      {
+        "title": "Delivery rhythm",
+        "body": "Planning, releases and reviews your team can keep running.",
+        "graphic": "g33"
+      }
+    ]
+  },
+  "process": {
+    "eyebrow": "How it works",
+    "title": "Inside your team, from week one.",
+    "steps": [
+      {
+        "label": "Step 1",
+        "title": "Diagnose",
+        "body": "I look at the product, the data, the team and the roadmap as they are today."
+      },
+      {
+        "label": "Step 2",
+        "title": "Set the direction",
+        "body": "Agree priorities and a roadmap the whole team believes in."
+      },
+      {
+        "label": "Step 3",
+        "title": "Run it with you",
+        "body": "A weekly rhythm of planning, reviews and releases."
+      },
+      {
+        "label": "Step 4",
+        "title": "Grow it",
+        "body": "New features, and hands-on product marketing so the right people find it."
+      }
+    ]
+  },
+  "working": {
+    "eyebrow": "Working together",
+    "title": "Ongoing, and shaped around you.",
+    "body": "Scaled to what your product needs right now. For the right early-stage startups, I can work for a mix of cash and equity, agreed case by case."
+  }
+}

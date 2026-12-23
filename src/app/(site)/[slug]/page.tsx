@@ -7,6 +7,7 @@ import { OfferingPage } from "@/components/services/OfferingPage";
 import { getOffering, offeringPages } from "@/lib/offering-pages";
 import { resolvePageFaqs } from "@/lib/resolve-faqs";
 import { faqPageGraph } from "@/lib/schema";
+import { serviceNode, type ServicePath } from "@/lib/service-schema";
 
 export const revalidate = 60;
 
@@ -93,6 +94,7 @@ export default async function OfferingRoute({ params }: PageProps) {
                 },
               ],
             },
+            serviceNode(path as ServicePath),
             ...(faqSchema ? faqSchema["@graph"] : []),
           ],
         }}

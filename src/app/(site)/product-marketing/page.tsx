@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { ProductMarketingContent } from "@/components/services/ProductMarketingContent";
+import { AiAnswerPanel, MainServicePage } from "@/components/pages/MainServicePage";
+import content from "@/content/pages/product-marketing.json";
 import { faqPageByPath } from "@/lib/faq-catalog";
 import { resolvePageSeo, withAdminSeo } from "@/lib/page-seo";
 import { resolvePageFaqs } from "@/lib/resolve-faqs";
@@ -270,7 +271,7 @@ export default async function ProductMarketingPage() {
   return (
     <>
       <JsonLd data={data} />
-      <ProductMarketingContent faqs={faqs} />
+      <MainServicePage content={content} faqs={faqs} panel={<AiAnswerPanel />} />
     </>
   );
 }

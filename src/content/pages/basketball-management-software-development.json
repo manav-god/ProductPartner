@@ -1,0 +1,584 @@
+{
+  "path": "/sports-tech/basketball-management-software-development",
+  "template": "sub",
+  "hero": {
+    "eyebrow": "Every Possession Counts. So Does Every Detail Behind the Game.",
+    "title": [
+      "Basketball Management Software Development",
+      "for Clubs, Teams & Leagues"
+    ],
+    "paras": [
+      "From player registrations and team rosters to tournament brackets, game schedules, and statistics, basketball organizations manage a lot beyond the court.",
+      "Product Partner builds custom basketball management software that helps clubs, leagues, academies, and tournament organizers bring their operations together through connected digital platforms."
+    ],
+    "button": "Book a Basketball Tech Discovery Call",
+    "image": {
+      "src": "/images/pages/basketball-management-software-development-hero.webp",
+      "alt": "A basketball management dashboard across desktop and mobile."
+    }
+  },
+  "chips": {
+    "label": "Basketball management",
+    "caption": "A basketball management dashboard across desktop and mobile.",
+    "items": [
+      "Team rosters",
+      "Player profiles",
+      "Tournament brackets",
+      "Game schedules",
+      "League standings"
+    ]
+  },
+  "sections": [
+    {
+      "tone": "grey",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Running a Basketball League? The Work Doesn't Stop When the Final Buzzer Sounds.",
+          "paras": [
+            {
+              "text": "There's a lot happening between games. Teams need to be registered, age divisions organized, rosters updated, courts scheduled, scores recorded, and standings maintained.",
+              "lead": true
+            },
+            {
+              "text": "For AAU programs, youth basketball leagues, academies, and tournament organizers, keeping all these details accurate can become a challenge."
+            },
+            {
+              "text": "Your basketball management platform should help you spend less time coordinating and more time supporting the game."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 2,
+          "items": [
+            {
+              "title": "Team and roster management",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Keep player registrations, team assignments, profiles, and availability organized."
+                }
+              ]
+            },
+            {
+              "title": "Tournament coordination",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Manage pools, brackets, seeding, game schedules, and competition progression."
+                }
+              ]
+            },
+            {
+              "title": "Game information and statistics",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Bring scorekeeping, box scores, results, and player statistics into organized workflows."
+                }
+              ]
+            },
+            {
+              "title": "Communication with families and teams",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Make schedules, updates, and relevant information easier for players, coaches, and parents to access."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Whether you're managing one basketball program or multiple competitions, your software should make the season easier to run."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "What Is Basketball Management Software Development?",
+          "paras": [
+            {
+              "text": "Basketball management software development is the process of designing and building digital platforms that help basketball organizations manage their teams, players, leagues, tournaments and day-to-day operations.",
+              "lead": true,
+              "arrow": true
+            },
+            {
+              "text": "These platforms can serve basketball clubs, youth organizations, AAU programs, academies, leagues, tournament organizers and professional basketball organizations.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "panel",
+          "blocks": [
+            {
+              "type": "title",
+              "text": "Depending on the organization’s requirements, basketball management software can include:"
+            },
+            {
+              "type": "ticks",
+              "cols": 3,
+              "items": [
+                "Player registration and onboarding.",
+                "Team rosters and player profiles.",
+                "League and tournament administration.",
+                "Game schedules and fixture management.",
+                "Tournament brackets, pools and standings.",
+                "Scores, box scores and game statistics.",
+                "Coach and administrator dashboards.",
+                "Training schedules and player evaluations.",
+                "Communication between teams, players and parents."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "For a youth basketball league, the platform may prioritize player registrations, age divisions, team creation, schedules and parent communication.",
+              "arrow": true
+            },
+            {
+              "text": "For a basketball tournament organizer, it may focus on team registrations, pool assignments, brackets, game scheduling, scorekeeping and standings.",
+              "arrow": true
+            },
+            {
+              "text": "A basketball startup may require a more specialized application, such as a player performance platform, coaching application or multi-organization SaaS product.",
+              "arrow": true
+            },
+            {
+              "text": "The objective is to bring important basketball workflows into one connected digital environment, making it easier for organizations to manage operations and provide better experiences for their users.",
+              "arrow": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our Basketball Management Software Development Services",
+          "paras": [
+            {
+              "text": "We develop custom basketball applications and management platforms across web and mobile, combining product strategy, user experience and engineering.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Basketball Club Management Software",
+              "graphic": "g26",
+              "parts": [
+                {
+                  "p": "Build centralized software to manage the day-to-day operations of basketball clubs and organizations."
+                },
+                {
+                  "p": "Depending on the organization’s structure, functionality can include player registration, team creation, roster management, coach assignments, memberships, training schedules, payments and administrative dashboards."
+                }
+              ]
+            },
+            {
+              "title": "Basketball League Management Software",
+              "graphic": "g01",
+              "parts": [
+                {
+                  "p": "Develop platforms that help basketball leagues organize competitions and coordinate participating teams."
+                },
+                {
+                  "p": "Features can include league creation, divisions, team onboarding, game schedules, standings, results, player eligibility and league administration."
+                }
+              ]
+            },
+            {
+              "title": "Basketball Team and Player Management Software",
+              "graphic": "g18",
+              "parts": [
+                {
+                  "p": "Create connected applications for coaches, team managers and players."
+                },
+                {
+                  "p": "Potential features include player profiles, team rosters, attendance, availability, training schedules, team communication, player evaluations and performance records."
+                }
+              ]
+            },
+            {
+              "title": "Basketball Tournament Management Software",
+              "graphic": "g04",
+              "parts": [
+                {
+                  "p": "Develop custom platforms for basketball tournament organizers and event operators."
+                },
+                {
+                  "p": "Depending on the competition format, functionality can include team registration, tournament creation, pool assignments, seeding, knockout brackets, game schedules, scorekeeping, results and tournament standings."
+                }
+              ]
+            },
+            {
+              "title": "Basketball Coaching and Performance Management Applications",
+              "graphic": "g08",
+              "parts": [
+                {
+                  "p": "Build digital tools that support coaches and athletes in training, evaluation and player development."
+                },
+                {
+                  "p": "Applications can include practice plans, basketball drills, player assessments, training records, performance dashboards and video-based analysis."
+                },
+                {
+                  "p": "Advanced capabilities such as AI-assisted performance insights can be considered based on the product’s data requirements and intended use."
+                }
+              ]
+            },
+            {
+              "title": "Custom Basketball Web and Mobile Applications",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "Develop connected digital products for basketball organizations that need more than an off-the-shelf management system."
+                },
+                {
+                  "p": "This can include web-based administration portals, iOS and Android applications, coach dashboards, player-facing applications and multi-tenant basketball SaaS platforms."
+                },
+                {
+                  "p": "We plan the architecture around the organization’s users, business model and operational requirements."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "What Types of Basketball Management Software Can You Build?",
+          "paras": [
+            {
+              "text": "Different basketball organizations have different operational requirements. The right software should be designed around the people who use it and the competitions they manage.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Basketball club management platforms",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Applications that help basketball clubs manage players, teams, coaches, registrations, memberships, training sessions and administrative activities."
+                }
+              ]
+            },
+            {
+              "title": "Youth basketball management applications",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Platforms for youth basketball organizations to manage player enrollment, age divisions, teams, parents, coaches, schedules and participation records."
+                }
+              ]
+            },
+            {
+              "title": "AAU basketball management software",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Custom applications for Amateur Athletic Union (AAU) basketball programs to manage teams, player profiles, registrations, tournament participation, schedules and organization-wide operations."
+                }
+              ]
+            },
+            {
+              "title": "Basketball league management systems",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Digital platforms for league organizers to manage divisions, participating teams, fixtures, standings, scores, game schedules and competition administration."
+                }
+              ]
+            },
+            {
+              "title": "Basketball tournament management platforms",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Applications that help organizers coordinate team registrations, tournament formats, pool play, brackets, game assignments, venues and results."
+                }
+              ]
+            },
+            {
+              "title": "Basketball coaching applications",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Digital tools for coaches to organize practice sessions, manage drills, create training plans, track player development and communicate with teams."
+                }
+              ]
+            },
+            {
+              "title": "Basketball player performance applications",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Platforms that collect and organize player statistics, performance records, evaluations and training information to support development and coaching decisions."
+                }
+              ]
+            },
+            {
+              "title": "Basketball fan engagement applications",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Digital experiences that connect fans with teams and competitions through match updates, live scores, statistics, highlights, notifications and community features."
+                }
+              ]
+            },
+            {
+              "title": "Multi-tenant basketball SaaS platforms",
+              "marker": "dot",
+              "parts": [
+                {
+                  "p": "Applications that allow multiple basketball clubs, leagues or organizations to operate within separate environments using one centralized software infrastructure."
+                },
+                {
+                  "p": "Each organization can have its own administrators, teams, players, schedules and permissions while sharing the same underlying platform."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "The right product begins with understanding the organization’s business model and operational challenges, rather than starting with an oversized feature list."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "eyebrow": "How it works",
+          "title": "Our Basketball Management Software Development Process",
+          "paras": [
+            {
+              "text": "Building effective basketball management software requires an understanding of the organization’s structure, competition formats and user requirements.",
+              "lead": true,
+              "arrow": true
+            },
+            {
+              "text": "We follow a four-step development process to keep the scope clear and involve you throughout delivery.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Workshop – Understand the organization",
+              "body": [
+                "We begin with a free 45-minute workshop to understand your basketball business, target users, product idea and operational challenges.",
+                "We discuss the organization, whether it is a club, league, AAU program, academy or tournament business, and identify the most important workflows that need to be digitized."
+              ]
+            },
+            {
+              "title": "Scope – Define the platform",
+              "body": [
+                "We translate the discussion into a clear scope of work, defining the modules, user journeys, essential features and proposed timeline.",
+                "We identify what administrators, coaches, players, parents, team managers and tournament organizers need from the platform."
+              ]
+            },
+            {
+              "title": "Build – Develop and review",
+              "body": [
+                "We develop the platform in short cycles, allowing you to review modules and share feedback throughout the process.",
+                "Whether we are developing registration workflows, tournament brackets, team dashboards, player profiles or mobile applications, each module is reviewed as it progresses."
+              ]
+            },
+            {
+              "title": "Launch – Release and hand over",
+              "body": [
+                "We prepare the software for launch and provide a full handover of code and accounts.",
+                "You can continue working with us as your basketball management platform evolves and requires additional modules, integrations or product improvements."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "eyebrow": "Why choose Product Partner",
+          "title": "From Tip-Off to Tournament Finals, We Think About the Details That Keep Basketball Moving.",
+          "paras": [
+            {
+              "text": "Basketball has its own competition structures, game-day requirements, and organizational challenges. We build with these details in mind so your basketball management software supports the way your program actually runs.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 2,
+          "items": [
+            {
+              "title": "Competition Logic That Fits Your Format",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Pool play, knockout brackets, age divisions, seeding, and league standings all have their own rules. We consider these requirements when shaping your tournament and league platform."
+                }
+              ]
+            },
+            {
+              "title": "More Than Basic Team Management",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "A basketball platform may need to connect player registrations, rosters, schedules, scorekeeping, statistics, and tournament administration. We think about how these features work together."
+                }
+              ]
+            },
+            {
+              "title": "Useful Experiences for Coaches and Families",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "From coach dashboards to parent-facing information, we consider who needs access to what, particularly for youth basketball programs and organized academies."
+                }
+              ]
+            },
+            {
+              "title": "A Platform That Can Support Different Programs",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Whether you're developing an AAU management application, a youth basketball league platform, or a tournament SaaS product, we consider the architecture and user roles needed to support your model."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "lead": "Let's Get Your Basketball Platform Into the Right Formation.",
+          "button": "Plan My Basketball Platform"
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "How Much Does Basketball Management Software Development Cost?",
+          "paras": [
+            {
+              "text": "The cost of developing basketball management software depends on the organization’s requirements, number of users, features, platforms, integrations and technical complexity.",
+              "lead": true,
+              "arrow": true
+            },
+            {
+              "text": "A basic basketball team management application will have different development requirements from a tournament management platform or a multi-tenant league management system.",
+              "arrow": true
+            },
+            {
+              "text": "The main factors influencing development costs include:"
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "Product functionality",
+              "Player registrations, rosters, scheduling, scores, statistics, tournament brackets and dashboards."
+            ],
+            [
+              "Number of user roles",
+              "Administrators, coaches, players, parents, officials and tournament organizers."
+            ],
+            [
+              "Platform requirements",
+              "Web applications, iOS, Android or a combination."
+            ],
+            [
+              "Competition complexity",
+              "Multiple divisions, pool play, knockout brackets, seeding and scheduling rules."
+            ],
+            [
+              "Integrations",
+              "Payment gateways, communication services, sports data APIs, live scoring and third-party platforms."
+            ],
+            [
+              "Architecture",
+              "Single-organization software versus multi-tenant SaaS infrastructure."
+            ],
+            [
+              "Advanced capabilities",
+              "Video analysis, performance analytics, automated scheduling and AI-assisted insights."
+            ]
+          ]
+        },
+        {
+          "type": "panel",
+          "blocks": [
+            {
+              "type": "ticks",
+              "cols": 1,
+              "items": [
+                "For youth basketball organizations, age-based divisions, eligibility records, parent or guardian access and participant safety requirements may also influence the product scope."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "We recommend defining the essential modules and workflows before estimating the development budget. This makes it easier to understand the initial investment, identify priorities and plan future releases.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "button": "Discuss Your Basketball Management Software Requirements."
+        }
+      ]
+    }
+  ],
+  "faqTitle": "Frequently Asked Questions"
+}

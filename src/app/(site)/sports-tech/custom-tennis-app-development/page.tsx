@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { withPageSeoOverride } from "@/lib/page-seo";
-import { ConnectedIndustryPage } from "@/components/industries/ConnectedIndustryPage";
+import { ConnectedLandingPage } from "@/components/pages/ConnectedLandingPage";
+import content from "@/content/pages/custom-tennis-app-development.json";
 import { tennisAppDevelopment } from "@/lib/industries/tennis-app-development";
 
 const baseMetadata: Metadata = {
@@ -13,7 +14,7 @@ const baseMetadata: Metadata = {
 export const revalidate = 60;
 
 export default function CustomTennisAppDevelopmentPage() {
-  return <ConnectedIndustryPage page={tennisAppDevelopment} path="/sports-tech/custom-tennis-app-development" />;
+  return <ConnectedLandingPage content={content} path="/sports-tech/custom-tennis-app-development" faqs={tennisAppDevelopment.faqs.items} />;
 }
 
 export async function generateMetadata(): Promise<Metadata> {

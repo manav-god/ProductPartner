@@ -1,10 +1,8 @@
 import type { Metadata } from "next";
 import { withPageSeoOverride } from "@/lib/page-seo";
-import { TournamentManagementPage } from "@/components/solutions/TournamentManagementPage";
-import { JsonLd } from "@/components/seo/JsonLd";
+import { ConnectedLandingPage } from "@/components/pages/ConnectedLandingPage";
+import content from "@/content/pages/tournament-management-system.json";
 import { tournamentManagementFaqs } from "@/lib/faq-catalog";
-import { resolvePageFaqs } from "@/lib/resolve-faqs";
-import { faqPageGraph } from "@/lib/schema";
 
 const title = "Custom Tournament Management System for Modern Sports Organizations | Product Partner";
 const description =
@@ -18,16 +16,8 @@ const baseMetadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
-export default async function Page() {
-  const faqs = await resolvePageFaqs("/sports-tech/tournament-management-system", tournamentManagementFaqs);
-  const schema = faqPageGraph("/sports-tech/tournament-management-system", faqs);
-
-  return (
-    <>
-      {schema ? <JsonLd data={schema} /> : null}
-      <TournamentManagementPage faqs={faqs} />
-    </>
-  );
+export default function Page() {
+  return <ConnectedLandingPage content={content} path="/sports-tech/tournament-management-system" faqs={tournamentManagementFaqs} />;
 }
 
 export async function generateMetadata(): Promise<Metadata> {

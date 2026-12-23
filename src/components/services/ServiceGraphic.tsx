@@ -47,6 +47,7 @@ function renderNode(node: GraphicNode | string, key: number, root = false): Reac
   for (const [name, value] of Object.entries(node.a ?? {})) {
     if (name === "style") props.style = parseStyle(value);
     else if (name === "viewbox") props.viewBox = value;
+    else if (name === "preserveaspectratio") props.preserveAspectRatio = value;
     else props[camel(name)] = value;
   }
   const Tag = node.t as "div";

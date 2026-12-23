@@ -1,0 +1,307 @@
+{
+  "path": "/ecommerce/warehouse-management-system",
+  "template": "solution",
+  "hero": {
+    "eyebrow": "Warehouse Management Software",
+    "title": [
+      "Warehouse Management System Development",
+      "for Modern Operations"
+    ],
+    "paras": [
+      "A custom warehouse management system built around how your warehouse actually runs — inventory tracking, receiving, picking, packing, shipping, and automation in one platform."
+    ],
+    "button": "Build Your Warehouse Management System",
+    "note": "For e-commerce, 3PL, distribution, and manufacturing businesses building or upgrading a WMS in the U.S.",
+    "image": {
+      "src": "/images/pages/warehouse-management-system-hero.webp",
+      "alt": "For e-commerce, 3PL, distribution, and manufacturing businesses building or upgrading a WMS in the U.S."
+    }
+  },
+  "sections": [
+    {
+      "tone": "white",
+      "image": {
+        "src": "/images/pages/warehouse-management-system-section-1.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "What Is a Warehouse Management System?"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "A warehouse management system (WMS) is software that controls and tracks the movement of inventory through a warehouse — from receiving and putaway to picking, packing, and shipping. It gives warehouse teams real-time visibility into stock levels, locations, and order status across one or multiple facilities.",
+              "lead": true
+            },
+            {
+              "text": "Off-the-shelf WMS platforms cover standard retail workflows. A custom-built system is designed around your warehouse layout, order volume, and the ERP, ecommerce, and logistics systems you already run — instead of forcing operations to work around a generic template."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/warehouse-management-system-section-2.webp",
+        "side": "left"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Why Businesses Need Warehouse Management Software"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Spreadsheets and manual processes work for a small warehouse. They break down as order volume grows, SKU counts multiply, or operations expand to a second location. Poor inventory visibility, picking errors, and fulfillment delays start costing real money — and they get harder to fix the longer a warehouse runs without a system built to prevent them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Core Capabilities of a Warehouse Management System",
+          "paras": [
+            {
+              "text": "The features that determine whether a warehouse can run accurately — and scale — without constant manual correction."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Real-Time Inventory Tracking",
+              "graphic": "g01",
+              "parts": [
+                {
+                  "p": "Live visibility into stock levels, locations, and movement across every bin, aisle, and warehouse."
+                }
+              ]
+            },
+            {
+              "title": "Receiving & Putaway",
+              "graphic": "g02",
+              "parts": [
+                {
+                  "p": "Structured workflows for goods receiving, inspection, and directed putaway to the right location."
+                }
+              ]
+            },
+            {
+              "title": "Picking & Packing",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "Optimized pick paths, batch picking, and packing verification to reduce errors and fulfillment time."
+                }
+              ]
+            },
+            {
+              "title": "Shipping & Dispatch",
+              "graphic": "g04",
+              "parts": [
+                {
+                  "p": "Carrier integration, label generation, and dispatch tracking from pack station to delivery."
+                }
+              ]
+            },
+            {
+              "title": "Barcode, QR & RFID Automation",
+              "graphic": "g05",
+              "parts": [
+                {
+                  "p": "Scan-based workflows that replace manual data entry and cut inventory errors."
+                }
+              ]
+            },
+            {
+              "title": "Multi-Warehouse & ERP Integration",
+              "graphic": "g06",
+              "parts": [
+                {
+                  "p": "Centralized inventory management across locations, synced with your ERP, ecommerce, and logistics systems."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "How a Warehouse Management System Works"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Goods Arrive",
+              "body": [
+                "Inbound shipments are received, inspected, and directed to a putaway location."
+              ]
+            },
+            {
+              "title": "Inventory Updates",
+              "body": [
+                "Stock levels update in real time as items move through the warehouse."
+              ]
+            },
+            {
+              "title": "Orders Get Picked & Packed",
+              "body": [
+                "The system generates optimized pick paths and verifies packing accuracy."
+              ]
+            },
+            {
+              "title": "Orders Ship",
+              "body": [
+                "Carrier labels generate automatically and tracking syncs back to your ecommerce or ERP system."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Built for Different Warehouse Operations"
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 2,
+          "items": [
+            {
+              "title": "E-Commerce & D2C Brands",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "High order volume, fast fulfillment, and direct ecommerce integrations."
+                }
+              ]
+            },
+            {
+              "title": "3PL & Logistics Providers",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Multi-client inventory separation and client-facing reporting."
+                }
+              ]
+            },
+            {
+              "title": "Manufacturing & Distribution",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Raw material tracking, work-in-progress visibility, and finished goods dispatch."
+                }
+              ]
+            },
+            {
+              "title": "Multi-Location Retail",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Centralized inventory across stores, warehouses, and fulfillment centers."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Why Build a Custom Warehouse Management System",
+          "paras": [
+            {
+              "text": "We build the warehouse management system around your layout, workflows, and existing systems — not the other way around. Your SKU complexity, warehouse floor plan, and the ERP or ecommerce platforms you already depend on shape the build from day one."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Built Around Your Warehouse",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "We start with your floor plan, SKU mix, and order volume — not a fixed feature list."
+                }
+              ]
+            },
+            {
+              "title": "Integrates With What You Run",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Connects to the ERP, ecommerce, and shipping systems already in place."
+                }
+              ]
+            },
+            {
+              "title": "Scales With Operations",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "A foundation that supports more locations, SKUs, and order volume over time."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/warehouse-management-system-section-3.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Have a Warehouse Operation to Modernize?"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Tell us how your inventory, orders, and fulfillment need to work. We'll help you scope a warehouse management system built around your operation — not a template."
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "text": "Discuss Your WMS Requirements"
+        }
+      ]
+    }
+  ],
+  "faqTitle": "Frequently Asked Questions"
+}

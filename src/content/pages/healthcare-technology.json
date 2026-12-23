@@ -1,0 +1,391 @@
+{
+  "path": "/healthcare-technology",
+  "template": "hub",
+  "hero": {
+    "eyebrow": "Healthcare technology development",
+    "title": [
+      "Healthcare Is About People.",
+      "Your Technology Should Work for Them."
+    ],
+    "paras": [
+      "Managing patient care, clinical workflows, and healthcare operations shouldn't mean struggling with disconnected systems. We build custom healthcare software that helps hospitals, clinics, and digital health businesses create better-connected experiences.",
+      "From healthcare management platforms to patient-facing applications, Product Partner turns complex healthcare requirements into practical digital solutions."
+    ],
+    "button": "Discuss Your Healthcare Roadmap",
+    "image": {
+      "src": "/images/pages/healthcare-technology-hero.webp",
+      "alt": "A clinic, a heart-rate reading, and a phone showing a patient pulse"
+    }
+  },
+  "sections": [
+    {
+      "tone": "grey",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Your Healthcare Team Has Enough to Manage. Your Technology Should Make It Easier.",
+          "paras": [
+            {
+              "text": "Behind every patient interaction are appointments, medical records, billing, prescriptions, reports, and countless operational tasks. When these processes rely on disconnected systems, even simple workflows become complicated."
+            }
+          ]
+        },
+        {
+          "type": "pains",
+          "items": [
+            {
+              "text": "Your team spends more time managing paperwork and repetitive tasks than improving operational efficiency.",
+              "graphic": "g11",
+              "arrow": true
+            },
+            {
+              "text": "Patient information is spread across different systems, making coordination more difficult.",
+              "graphic": "g10",
+              "arrow": true
+            },
+            {
+              "text": "Manual billing, appointment management, and reporting slow down everyday operations.",
+              "graphic": "g17",
+              "arrow": true
+            },
+            {
+              "text": "Existing software doesn't always match the way your healthcare organisation works.",
+              "graphic": "g12",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "blocks": [
+            {
+              "type": "title",
+              "text": "Healthcare Technology Should Bring Everything Closer Together."
+            },
+            {
+              "type": "cards",
+              "kind": "small",
+              "cols": 4,
+              "items": [
+                {
+                  "title": "Connected Healthcare Workflows",
+                  "marker": "tick",
+                  "parts": [
+                    {
+                      "p": "Bring patient information, administrative processes, and operational systems together through integrated digital solutions."
+                    }
+                  ]
+                },
+                {
+                  "title": "Better Patient Experiences",
+                  "marker": "tick",
+                  "parts": [
+                    {
+                      "p": "Create intuitive applications and portals that make appointments, communication, and access to relevant health information easier."
+                    }
+                  ]
+                },
+                {
+                  "title": "Software That Fits Your Organisation",
+                  "marker": "tick",
+                  "parts": [
+                    {
+                      "p": "Build custom healthcare applications around your clinical workflows, business requirements, and existing systems."
+                    }
+                  ]
+                },
+                {
+                  "title": "Technology Ready to Evolve",
+                  "marker": "tick",
+                  "parts": [
+                    {
+                      "p": "Develop flexible healthcare platforms that can adapt as your services, teams, and operational requirements grow."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Healthcare Software Development for a Connected Healthcare Ecosystem",
+          "align": "start",
+          "paras": [
+            {
+              "text": "Healthcare organisations rely on multiple systems to manage patient information, clinical operations, billing, communication, and reporting. When these systems operate in silos, teams face fragmented data, manual processes, delayed decisions, and inconsistent patient experiences.",
+              "lead": true,
+              "arrow": true
+            },
+            {
+              "text": "Custom healthcare software can help bring these workflows together.",
+              "arrow": true
+            },
+            {
+              "text": "Whether you are a hospital, clinic, medical billing company, pharmacy, diagnostic laboratory, or healthcare technology startup, the right software should fit your workflows, support secure information handling, and integrate with the systems your teams already use.",
+              "arrow": true
+            },
+            {
+              "text": "Product Partner approaches healthcare software development with product thinking first: understanding the problem, defining the right scope, and building software around real operational needs.",
+              "arrow": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our Healthcare Technology Solutions",
+          "paras": [
+            {
+              "text": "Explore our healthcare software development services, designed for different operational and patient-care requirements.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "link",
+          "cols": 2,
+          "items": [
+            {
+              "title": "Medical Billing Software Development",
+              "graphic": "g18",
+              "parts": [
+                {
+                  "p": "Simplify billing operations with custom medical billing software designed to support claims processing, payment workflows, patient billing, and revenue cycle operations. Build a system that helps billing teams reduce repetitive administrative work and gain better visibility into outstanding payments and claims."
+                }
+              ],
+              "more": "Read More",
+              "href": "/healthcare-technology/custom-medical-billing-software-development"
+            },
+            {
+              "title": "Healthcare Interoperability Software Development",
+              "graphic": "g04",
+              "parts": [
+                {
+                  "p": "Connect healthcare applications and information systems through healthcare interoperability solutions. We can help plan and build integrations that support data exchange between EHRs, EMRs, laboratories, pharmacies, payers, and other healthcare platforms using relevant standards and APIs."
+                }
+              ],
+              "more": "Read More",
+              "href": "/healthcare-technology/custom-healthcare-interoperability-software-development"
+            },
+            {
+              "title": "Clinical Decision Support Software Development",
+              "graphic": "g08",
+              "parts": [
+                {
+                  "p": "Give healthcare professionals better access to relevant clinical information within their workflows. Custom clinical decision support software can organise patient data, surface clinical guidelines, deliver configurable alerts, and support evidence-informed decisions without replacing professional judgement."
+                }
+              ],
+              "more": "Read More",
+              "href": "/healthcare-technology/clinical-decision-support-software-development"
+            },
+            {
+              "title": "Patient Engagement Software Development",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "Create more connected patient experiences with digital tools for appointment management, secure communication, patient education, reminders, forms, and access to relevant health information. Build patient portals and engagement applications around the needs of your care teams and patients."
+                }
+              ],
+              "more": "Read More",
+              "href": "/healthcare-technology/patient-engagement-software-development"
+            },
+            {
+              "title": "Healthcare Data Analytics Software Development",
+              "graphic": "g05",
+              "parts": [
+                {
+                  "p": "Turn healthcare data into information that supports operational planning and better visibility. Develop healthcare analytics dashboards and data platforms to bring together relevant information from clinical, administrative, financial, and operational systems."
+                }
+              ],
+              "more": "Read More",
+              "href": "/healthcare-technology/healthcare-data-analytics-software-development"
+            },
+            {
+              "title": "Mental Health App Development",
+              "graphic": "g19",
+              "parts": [
+                {
+                  "p": "Build digital mental health products that make it easier to access and manage behavioural health services. From therapy platforms and virtual care experiences to mood tracking, secure messaging, and provider dashboards, develop experiences around the needs of patients and mental health professionals."
+                }
+              ],
+              "more": "Read More",
+              "href": "/healthcare-technology/mental-health-app-development"
+            },
+            {
+              "title": "Pharmacy Management Software Development",
+              "graphic": "g20",
+              "parts": [
+                {
+                  "p": "Support pharmacy operations with custom pharmacy management software for prescription workflows, inventory visibility, dispensing operations, purchase management, and reporting. Design software that helps pharmacies coordinate day-to-day activities and connect with relevant healthcare systems."
+                }
+              ],
+              "more": "Read More",
+              "href": "/healthcare-technology/pharmacy-management-software-development"
+            },
+            {
+              "title": "Laboratory Management Software Development",
+              "graphic": "g02",
+              "parts": [
+                {
+                  "p": "Manage laboratory workflows with software designed for test orders, sample tracking, result management, quality processes, and reporting. Build laboratory information systems that help diagnostic centres and clinical laboratories coordinate work and exchange information with connected healthcare platforms."
+                }
+              ],
+              "more": "Read More",
+              "href": "/healthcare-technology/laboratory-management-software-development"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "eyebrow": "How it works",
+          "title": "Our Healthcare Software Development Process",
+          "paras": [
+            {
+              "text": "A healthcare product needs more than a list of features. It needs a clear understanding of users, workflows, integrations, data requirements, and the environment in which it will operate.",
+              "arrow": true
+            },
+            {
+              "text": "Our process keeps product decisions and engineering aligned.",
+              "arrow": true
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Discover",
+              "body": [
+                "We begin with a conversation about your organisation, users, operational challenges, existing systems, and desired outcomes."
+              ]
+            },
+            {
+              "title": "Define and Scope",
+              "body": [
+                "We translate requirements into a practical product scope, prioritising essential workflows, integrations, user roles, and technical considerations."
+              ]
+            },
+            {
+              "title": "Design and Build",
+              "body": [
+                "We design and develop the product in focused cycles. You review working modules as they take shape, helping keep decisions visible throughout development."
+              ]
+            },
+            {
+              "title": "Test and Launch",
+              "body": [
+                "We validate the agreed workflows, integrations, and product behaviour, then prepare the solution for deployment based on the project requirements."
+              ]
+            },
+            {
+              "title": "Handover and Evolve",
+              "body": [
+                "We provide the agreed code and account handover, with the option to continue improving the product as your needs evolve."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "eyebrow": "Why choose Product Partner",
+          "title": "Because Healthcare Technology Should Make Work Easier, Not More Complicated.",
+          "align": "start",
+          "paras": [
+            {
+              "text": "Your healthcare team already has enough to think about. Your software shouldn't add to the workload.",
+              "lead": true
+            },
+            {
+              "text": "From managing patient information and appointments to coordinating clinical teams, billing, and connected systems, healthcare operations involve many moving parts."
+            },
+            {
+              "text": "Choosing a healthcare software development company is about more than finding developers. It's about finding a partner who understands the importance of reliable workflows, thoughtful user experiences, and responsible technology decisions."
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "blocks": [
+            {
+              "type": "title",
+              "text": "Why Do Healthcare Businesses Choose a Product-Focused Development Partner?"
+            },
+            {
+              "type": "cards",
+              "kind": "side",
+              "cols": 2,
+              "items": [
+                {
+                  "title": "We look at the people behind the workflows.",
+                  "marker": "tick",
+                  "parts": [
+                    {
+                      "p": "A patient, doctor, administrator, and laboratory professional all interact with healthcare technology differently. We consider their needs when shaping healthcare software, portals, and applications."
+                    }
+                  ]
+                },
+                {
+                  "title": "We understand that disconnected systems create extra work.",
+                  "marker": "tick",
+                  "parts": [
+                    {
+                      "p": "Healthcare organisations often rely on multiple tools to manage their operations. We consider how your existing systems, data flows, and integration requirements fit together when planning connected healthcare solutions."
+                    }
+                  ]
+                },
+                {
+                  "title": "We take sensitive information seriously.",
+                  "marker": "tick",
+                  "parts": [
+                    {
+                      "p": "Healthcare products require careful consideration of data access, permissions, security, and applicable privacy obligations. These aren't details to leave until the end of development. They need to be considered as part of the product requirements."
+                    }
+                  ]
+                },
+                {
+                  "title": "We focus on useful technology, not unnecessary complexity.",
+                  "marker": "tick",
+                  "parts": [
+                    {
+                      "p": "Not every healthcare business needs an oversized platform. We help you think through the features, functionality, and user experience that actually support your operational goals."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "Let's Make Your Healthcare Product Work Better for the People Who Use It.",
+          "paras": [
+            "Whether you're planning a patient engagement app, healthcare management platform, or a connected digital health solution, let's discuss your idea and requirements."
+          ],
+          "button": "Let's Talk Healthcare Tech"
+        }
+      ]
+    }
+  ],
+  "faqTitle": "Frequently Asked Questions"
+}

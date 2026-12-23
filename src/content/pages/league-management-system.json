@@ -1,0 +1,357 @@
+{
+  "path": "/sports-tech/league-management-system",
+  "template": "solution",
+  "hero": {
+    "eyebrow": "League Management Software",
+    "title": [
+      "League Management System Built",
+      "for Modern Sports Leagues"
+    ],
+    "paras": [
+      "Running a sports league involves more than organizing matches. From team registrations and fixture scheduling to score management, standings and communication, league administrators need technology that keeps everything connected."
+    ],
+    "button": "Book a Free Consultation",
+    "note": "Let's build a league platform that grows with your organization.",
+    "image": {
+      "src": "/images/pages/league-management-system-hero.webp",
+      "alt": "Let's build a league platform that grows with your organization."
+    }
+  },
+  "quick": {
+    "label": "Quick summary",
+    "paras": [
+      "Product Partner builds custom league management systems that help sports organizations streamline operations, improve participant experiences and manage competitions through one connected digital platform.",
+      "Whether you operate a youth sports league, amateur competition, professional sports organization or multi-sport league, we build technology around the way your league works."
+    ]
+  },
+  "sections": [
+    {
+      "tone": "white",
+      "image": {
+        "src": "/images/pages/league-management-system-section-1.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "What Is a League Management System?"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "A league management system is a digital platform that helps sports organizations manage the administrative and operational activities of a sports league. It brings teams, players, coaches, administrators, schedules, match results and league information together in one centralized environment.",
+              "lead": true
+            },
+            {
+              "text": "A modern sports league management software solution can include team registration, player onboarding, fixture management, automated standings, score tracking, communication tools and dedicated league websites."
+            },
+            {
+              "text": "Instead of managing information across spreadsheets, emails and disconnected applications, league administrators can work through a centralized platform."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Essential Features of a Sports League Management System",
+          "paras": [
+            {
+              "text": "Every sports organization has different operational requirements. A well-designed league management software platform should support the following capabilities."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Team and Player Registration",
+              "graphic": "g01",
+              "parts": [
+                {
+                  "p": "Simplify team onboarding and player enrollment through digital registration forms, structured player profiles, team assignments and centralized participant records."
+                }
+              ]
+            },
+            {
+              "title": "League Scheduling and Fixture Management",
+              "graphic": "g25",
+              "parts": [
+                {
+                  "p": "Create and manage match fixtures across multiple teams, divisions, venues and seasons. Make schedule updates accessible to administrators, coaches and participants."
+                }
+              ]
+            },
+            {
+              "title": "Scores, Standings and Statistics",
+              "graphic": "g32",
+              "parts": [
+                {
+                  "p": "Record match results, maintain league tables and display competition standings. Support sport-specific scoring rules and statistics based on your league format."
+                }
+              ]
+            },
+            {
+              "title": "League Administration Dashboard",
+              "graphic": "g33",
+              "parts": [
+                {
+                  "p": "Give administrators a centralized dashboard to manage teams, competitions, registrations, fixtures, match results and league operations through role-based access."
+                }
+              ]
+            },
+            {
+              "title": "Club, Coach and Player Portals",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "Provide dedicated digital experiences for clubs, coaches and players. Allow stakeholders to access relevant schedules, team information, results and league updates."
+                }
+              ]
+            },
+            {
+              "title": "Custom League Website and Mobile Applications",
+              "graphic": "g06",
+              "parts": [
+                {
+                  "p": "Build a branded sports league website and connected mobile applications where participants can discover competitions, follow fixtures, view standings and stay informed."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Why Choose Product Partner for League Management Software Development?",
+          "paras": [
+            {
+              "text": "Product Partner is a sports technology development partner specializing in custom league management software for sports organizations, league operators, tournament organizers, and sports businesses.",
+              "lead": true
+            },
+            {
+              "text": "We combine product strategy, UI/UX design, and software engineering to build tailored sports league management systems that simplify administration, connect stakeholders, and streamline competition management."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Built Around Your League's Operations",
+              "graphic": "g01",
+              "parts": [
+                {
+                  "p": "Every sports league has unique competition formats, administrative workflows, and participant requirements. We develop custom league management software that aligns with your league structure, user roles, scheduling rules, and operational goals."
+                }
+              ]
+            },
+            {
+              "title": "Simplify Team and Player Management",
+              "graphic": "g25",
+              "parts": [
+                {
+                  "p": "Manage team registrations, player profiles, onboarding, team assignments, and participant records through a centralized platform. Reduce administrative complexity and keep league information organized."
+                }
+              ]
+            },
+            {
+              "title": "Smarter Scheduling and Competition Management",
+              "graphic": "g32",
+              "parts": [
+                {
+                  "p": "Simplify fixture creation, match scheduling, venue allocation, and competition coordination. Build flexible league scheduling software that supports multiple teams, divisions, seasons, and tournament formats."
+                }
+              ]
+            },
+            {
+              "title": "Connected Results, Standings and Performance Tracking",
+              "graphic": "g33",
+              "parts": [
+                {
+                  "p": "Manage match results, points tables, leaderboards, and performance statistics through structured dashboards. Give administrators, coaches, teams, and players convenient access to relevant competition information."
+                }
+              ]
+            },
+            {
+              "title": "Scalable Sports Technology Architecture",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "Build a flexible sports league management system with customized dashboards, role-based access, third-party integrations, and connected web and mobile experiences. Our development approach supports evolving operational requirements as your league grows."
+                }
+              ]
+            },
+            {
+              "title": "Development Support Beyond Launch",
+              "graphic": "g06",
+              "parts": [
+                {
+                  "p": "From product discovery and technical planning to development, deployment, maintenance, and enhancements, Product Partner supports the complete software development lifecycle."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "title",
+          "text": "Build a League Management Platform That Works Your Way."
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Whether you need custom league management software, sports tournament management software, or comprehensive sports league automation solutions, Product Partner helps turn your operational requirements into practical digital products."
+            },
+            {
+              "text": "Let's discuss your league management software requirements and plan your next sports technology product."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our Experience Building Sports League Platforms",
+          "paras": [
+            {
+              "text": "We understand that sports technology requires more than development. It requires an understanding of how leagues, clubs, coaches and players interact."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 2,
+          "items": [
+            {
+              "title": "Multi-Tenant League Management Platform",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "We partnered with a founder to create a multi-tenant sports platform where each league operates in its own digital environment, supported by administrative tools and applications for clubs, coaches and players. Our involvement covered product roadmapping, module sign-offs and onboarding the first league."
+                }
+              ]
+            },
+            {
+              "title": "Connected Soccer League Ecosystem",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "We partnered with a founder to streamline league operations through a dedicated website, league application and administrative console covering fixtures, scoring and team onboarding."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "These projects demonstrate our experience in building connected sports technology ecosystems rather than isolated digital tools."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "How We Build Your League Management Platform",
+          "paras": [
+            {
+              "text": "Our development process follows four straightforward stages:"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Discovery",
+              "body": [
+                "Understand your league structure, stakeholders, workflows and technical requirements."
+              ]
+            },
+            {
+              "title": "Product Planning",
+              "body": [
+                "Define the platform architecture, features, user roles and development scope."
+              ]
+            },
+            {
+              "title": "Development",
+              "body": [
+                "Build and review the platform in structured development cycles."
+              ]
+            },
+            {
+              "title": "Launch",
+              "body": [
+                "Deploy the solution, hand over code and accounts, and provide the option for continued product support."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "We focus on building products that are practical from day one and designed to evolve with your organization."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/league-management-system-section-2.webp",
+        "side": "left"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Build Your League Management System with Product Partner"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Your league deserves technology that reflects how it operates and where it wants to go.",
+              "lead": true
+            },
+            {
+              "text": "Product Partner works alongside sports organizations and founders to plan, build and grow digital products. From a custom league management system to complete sports websites and mobile applications, we bring product thinking and engineering together."
+            },
+            {
+              "text": "Have an idea for your league platform? Let's turn it into a working product."
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "text": "Book Your Free 45-Minute Discovery Call"
+        }
+      ]
+    }
+  ],
+  "faqTitle": "Frequently Asked Questions"
+}

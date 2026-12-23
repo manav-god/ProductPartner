@@ -1,0 +1,726 @@
+{
+  "/ecommerce/inventory-management-system": {
+    "name": "Inventory Management System Development Services",
+    "description": "Build a custom inventory management system for your business. Real-time stock visibility, replenishment, multi-location tracking, and integrations — engineered for U.S. companies.",
+    "serviceType": [
+      "Inventory Management System Development",
+      "Inventory Management Software Development"
+    ],
+    "audienceType": [
+      "Ecommerce Brands",
+      "Retailers",
+      "Wholesalers",
+      "Manufacturers"
+    ]
+  },
+  "/ecommerce/ecommerce-management-system": {
+    "name": "Ecommerce Management System Development Services",
+    "description": "Product Partner builds custom ecommerce management systems that help businesses centralize ecommerce operations, streamline workflows and manage their online commerce activities through one connected digital platform.",
+    "serviceType": [
+      "Ecommerce Management System Development",
+      "Ecommerce Management Software Development"
+    ],
+    "audienceType": [
+      "Ecommerce Businesses",
+      "Online Retailers",
+      "D2C Brands",
+      "Digital Commerce Startups"
+    ]
+  },
+  "/ecommerce/multi-vendor-management-system": {
+    "name": "Multi Vendor Management System Development Services",
+    "description": "Build a custom multi vendor management system for your marketplace. Vendor onboarding, commission, payouts, and analytics — engineered for U.S. businesses.",
+    "serviceType": [
+      "Multi Vendor Management System Development",
+      "Multi Vendor Management Software Development"
+    ],
+    "audienceType": [
+      "Marketplace Businesses",
+      "Retailers",
+      "Marketplace Startups"
+    ]
+  },
+  "/ecommerce/order-management-system": {
+    "name": "Order Management System Development Services",
+    "description": "Build a custom Order Management System for your business. Order processing, inventory sync, fulfillment, and returns — engineered for U.S. companies.",
+    "serviceType": [
+      "Order Management System Development",
+      "Order Management Software Development"
+    ],
+    "audienceType": [
+      "Ecommerce Brands",
+      "Retailers",
+      "Marketplaces",
+      "B2B Businesses"
+    ]
+  },
+  "/ecommerce/warehouse-management-system": {
+    "name": "Warehouse Management System Development Services",
+    "description": "Build a custom warehouse management system for your operation. Real-time inventory, picking, packing, shipping, and automation — engineered for U.S. businesses.",
+    "serviceType": [
+      "Warehouse Management System Development",
+      "Warehouse Management Software Development"
+    ],
+    "audienceType": [
+      "Ecommerce Businesses",
+      "Third-Party Logistics Providers",
+      "Distributors",
+      "Manufacturers"
+    ]
+  },
+  "/healthcare-technology/healthcare-data-analytics-software-development": {
+    "name": "Healthcare Data Analytics Software Development Services",
+    "description": "Build custom healthcare data analytics software with Product Partner. We develop dashboards, reporting tools and connected data platforms for healthcare organizations.",
+    "serviceType": [
+      "Healthcare Data Analytics Software Development",
+      "Custom Healthcare Analytics Software",
+      "Healthcare Dashboard Development",
+      "Healthcare Data Integration and ETL",
+      "Clinical and Operational Analytics",
+      "Predictive Analytics and AI-Powered Applications",
+      "Healthcare Reporting and Business Intelligence"
+    ],
+    "audienceType": [
+      "Hospitals",
+      "Healthcare Providers",
+      "Healthcare Networks",
+      "Digital Health Companies"
+    ]
+  },
+  "/healthcare-technology/custom-medical-billing-software-development": {
+    "name": "Medical Billing Software Development Services",
+    "description": "Build custom medical billing software for healthcare providers and billing companies. Product Partner plans and develops claims, payment and revenue cycle platforms.",
+    "serviceType": [
+      "Medical Billing Software Development",
+      "Medical Claims Management Software",
+      "Medical Billing and Revenue Cycle Management Software",
+      "Insurance Eligibility and Prior Authorization Software",
+      "Medical Billing Automation and Denial Management Software",
+      "Medical Billing Payment and Financial Reporting Software",
+      "Custom Healthcare Billing Web and Mobile App Development"
+    ],
+    "audienceType": [
+      "Medical Practices",
+      "Medical Billing Companies",
+      "Hospitals",
+      "Healthcare Technology Startups"
+    ]
+  },
+  "/healthcare-technology/clinical-decision-support-software-development": {
+    "name": "Clinical Decision Support Software Development Services",
+    "description": "Build custom clinical decision support software with Product Partner. We develop healthcare applications that help clinicians make informed decisions.",
+    "serviceType": [
+      "Clinical Decision Support Software Development",
+      "Custom Clinical Decision Support Software",
+      "AI-Powered Clinical Decision Support",
+      "Clinical Workflow Automation",
+      "EHR and Healthcare System Integration",
+      "Medication and Clinical Rule Management",
+      "Healthcare Data and Analytics Platforms"
+    ],
+    "audienceType": [
+      "Hospitals",
+      "Clinics",
+      "Healthcare Providers",
+      "Digital Health Companies"
+    ]
+  },
+  "/healthcare-technology/custom-healthcare-interoperability-software-development": {
+    "name": "Healthcare Interoperability Software Development Services",
+    "description": "Build custom healthcare interoperability software with Product Partner. We develop FHIR applications, healthcare APIs and connected platforms for healthtech companies.",
+    "serviceType": [
+      "Healthcare Interoperability Software Development",
+      "FHIR API Development",
+      "HL7 Integration",
+      "EHR and Healthcare System Integration",
+      "Healthcare Data Exchange Platforms",
+      "Data Mapping and Normalization",
+      "Custom Healthcare Applications"
+    ],
+    "audienceType": [
+      "Hospitals",
+      "Healthcare Providers",
+      "Laboratories",
+      "Digital Health Companies"
+    ]
+  },
+  "/healthcare-technology/laboratory-management-software-development": {
+    "name": "Laboratory Management Software Development Services",
+    "description": "Build custom laboratory management software with Product Partner. We develop LIMS, clinical laboratory and research platforms for laboratory organizations.",
+    "serviceType": [
+      "Laboratory Management Software Development",
+      "Custom Laboratory Management Software",
+      "LIMS and LIS Development",
+      "Laboratory Workflow Automation",
+      "Laboratory Inventory and Equipment Management",
+      "Laboratory System and Instrument Integration",
+      "Laboratory Analytics and Reporting Software"
+    ],
+    "audienceType": [
+      "Clinical Laboratories",
+      "Diagnostic Laboratories",
+      "Research Laboratories",
+      "Healthcare Providers"
+    ]
+  },
+  "/healthcare-technology/mental-health-app-development": {
+    "name": "Mental Health App Development Services",
+    "description": "Build custom mental health apps with Product Partner. We develop wellness apps, therapy platforms and provider tools for behavioral health organizations.",
+    "serviceType": [
+      "Mental Health App Development",
+      "Custom Mental Health App Development",
+      "Therapy and Counseling App Development",
+      "Mental Wellness App Development",
+      "AI-Powered Mental Health Applications",
+      "Behavioral Health Platform Integration",
+      "Mental Health Analytics and Progress Tracking"
+    ],
+    "audienceType": [
+      "Mental Health Providers",
+      "Digital Health Startups",
+      "Wellness Businesses",
+      "Healthcare Organizations"
+    ]
+  },
+  "/healthcare-technology/patient-engagement-software-development": {
+    "name": "Patient Engagement Software Development Services",
+    "description": "Build custom patient engagement software with Product Partner. We develop patient portals, mobile apps and communication platforms for healthcare organizations.",
+    "serviceType": [
+      "Patient Engagement Software Development",
+      "Custom Patient Engagement Software",
+      "Patient Portal Development",
+      "Patient Engagement Mobile App Development",
+      "Patient Communication and Messaging Platforms",
+      "Healthcare System and EHR Integration",
+      "Patient Data and Engagement Analytics"
+    ],
+    "audienceType": [
+      "Hospitals",
+      "Clinics",
+      "Healthcare Providers",
+      "Digital Health Companies"
+    ]
+  },
+  "/healthcare-technology/pharmacy-management-software-development": {
+    "name": "Pharmacy Management Software Development Services",
+    "description": "Build custom pharmacy management software with Product Partner. We develop prescription, inventory and multi-location platforms for pharmacy businesses.",
+    "serviceType": [
+      "Pharmacy Management Software Development",
+      "Custom Pharmacy Management Software",
+      "Prescription and Medication Management Software",
+      "Pharmacy Inventory Management Software",
+      "Pharmacy Billing and Claims Management",
+      "Pharmacy Workflow Automation and Integrations",
+      "Pharmacy Analytics and Reporting Software"
+    ],
+    "audienceType": [
+      "Retail Pharmacies",
+      "Specialty Pharmacies",
+      "Pharmacy Chains",
+      "Healthcare Technology Startups"
+    ]
+  },
+  "/logistics-transportation-technology/3pl-management-software-development": {
+    "name": "3PL Management Software Development Services",
+    "description": "Build custom 3PL management software with Product Partner. We develop multi-client warehouse, billing and fulfillment platforms for logistics businesses.",
+    "serviceType": [
+      "3PL Management Software Development",
+      "Custom 3PL Management Software",
+      "3PL Warehouse Management System Development",
+      "3PL Inventory and Order Management Software",
+      "3PL Billing and Client Management Software",
+      "3PL Customer Portal and System Integrations",
+      "3PL Analytics and Reporting Software"
+    ],
+    "audienceType": [
+      "Third-Party Logistics Providers",
+      "Warehouse Operators",
+      "Fulfillment Companies",
+      "Logistics Startups"
+    ]
+  },
+  "/logistics-transportation-technology/custom-fleet-management-software-development": {
+    "name": "Fleet Management Software Development Services",
+    "description": "Build custom fleet management software with Product Partner. We develop vehicle, driver, maintenance and telematics platforms for fleet businesses.",
+    "serviceType": [
+      "Fleet Management Software Development",
+      "Custom Fleet Management Software",
+      "GPS Fleet Tracking and Telematics Software",
+      "Fleet Maintenance Management Software",
+      "Driver and Fleet Operations Applications",
+      "Fuel and Fleet Expense Management Software",
+      "Fleet Analytics and System Integrations"
+    ],
+    "audienceType": [
+      "Fleet Operators",
+      "Transportation Companies",
+      "Delivery Businesses",
+      "Logistics Startups"
+    ]
+  },
+  "/logistics-transportation-technology/freight-brokerage-software-development": {
+    "name": "Freight Brokerage Software Development Services",
+    "description": "Build custom freight brokerage software with Product Partner. We develop load management, carrier sourcing and brokerage TMS platforms.",
+    "serviceType": [
+      "Freight Brokerage Software Development",
+      "Custom Freight Brokerage Software",
+      "Load Management and Freight Quoting Software",
+      "Carrier Onboarding and Management Software",
+      "Freight Dispatch and Shipment Tracking Software",
+      "Freight Brokerage Billing and Payment Software",
+      "Freight Analytics and System Integrations"
+    ],
+    "audienceType": [
+      "Freight Brokers",
+      "Freight Brokerages",
+      "Logistics Companies",
+      "Logistics Startups"
+    ]
+  },
+  "/logistics-transportation-technology/last-mile-delivery-software-development": {
+    "name": "Last-Mile Delivery Software Development Services",
+    "description": "Build custom last-mile delivery software with Product Partner. We develop dispatch, route optimization, driver and delivery tracking platforms.",
+    "serviceType": [
+      "Last-Mile Delivery Software Development",
+      "Custom Last-Mile Delivery Software",
+      "Route Optimization and Delivery Planning Software",
+      "Driver and Dispatch Management Applications",
+      "Real-Time Delivery Tracking Software",
+      "Proof of Delivery and Customer Experience Platforms",
+      "Delivery Analytics and System Integrations"
+    ],
+    "audienceType": [
+      "Delivery Companies",
+      "Courier Businesses",
+      "Retailers",
+      "Logistics Startups"
+    ]
+  },
+  "/logistics-transportation-technology/custom-logistics-software-development": {
+    "name": "Logistics Software Development Services",
+    "description": "Build custom logistics software with Product Partner. We develop transportation, warehouse, fleet and shipment tracking platforms for logistics businesses.",
+    "serviceType": [
+      "Logistics Software Development",
+      "Custom Logistics Management Software",
+      "Transportation Management System (TMS) Development",
+      "Warehouse Management Software Development",
+      "Fleet and Driver Management Software",
+      "Shipment Tracking and Delivery Management Software",
+      "Logistics Analytics and System Integrations"
+    ],
+    "audienceType": [
+      "Logistics Companies",
+      "Freight Businesses",
+      "Warehouse Operators",
+      "Supply Chain Teams"
+    ]
+  },
+  "/logistics-transportation-technology/custom-route-optimization-software-development": {
+    "name": "Route Optimization Software Development Services",
+    "description": "Build custom route optimization software with Product Partner. We develop multi-vehicle routing, dispatch and delivery scheduling platforms.",
+    "serviceType": [
+      "Route Optimization Software Development",
+      "Custom Route Optimization Software",
+      "Multi-Stop and Multi-Vehicle Route Planning",
+      "Dynamic Route Optimization and Re-Routing",
+      "Delivery Scheduling and Dispatch Software",
+      "Driver and Mobile Route Management Applications",
+      "Route Analytics and API Integrations"
+    ],
+    "audienceType": [
+      "Delivery Businesses",
+      "Field Service Companies",
+      "Fleet Operators",
+      "Logistics Companies"
+    ]
+  },
+  "/logistics-transportation-technology/supply-chain-visibility-software-development": {
+    "name": "Supply Chain Visibility Software Development Services",
+    "description": "Build custom supply chain visibility software with Product Partner. We develop shipment tracking, inventory dashboards and control tower platforms.",
+    "serviceType": [
+      "Supply Chain Visibility Software Development",
+      "Custom Supply Chain Visibility Software",
+      "Real-Time Shipment Tracking Software",
+      "Inventory and Supplier Visibility Platforms",
+      "Supply Chain Control Tower Development",
+      "Predictive Analytics and Exception Management",
+      "Supply Chain Data Integration and Reporting"
+    ],
+    "audienceType": [
+      "Manufacturers",
+      "Distributors",
+      "Retailers",
+      "Logistics Companies"
+    ]
+  },
+  "/logistics-transportation-technology/transportation-management-system-development": {
+    "name": "Transportation Management System Development Services",
+    "description": "Build custom transportation management software with Product Partner. We develop freight planning, carrier and shipment visibility platforms.",
+    "serviceType": [
+      "Transportation Management System Development",
+      "Custom Transportation Management System Development",
+      "Freight Planning and Route Optimization Software",
+      "Carrier and Freight Management Software",
+      "Shipment Tracking and Transportation Visibility",
+      "Transportation Workflow Automation and Integrations",
+      "Transportation Analytics and Reporting Software"
+    ],
+    "audienceType": [
+      "Shippers",
+      "Freight Businesses",
+      "Transportation Providers",
+      "Logistics Companies"
+    ]
+  },
+  "/sports-tech/athlete-management-system": {
+    "name": "Athlete Management System Development Services",
+    "description": "Product Partner builds custom athlete management systems that help sports organizations bring athlete data, training activities, performance information and development workflows into one connected digital platform.",
+    "serviceType": [
+      "Athlete Management System Development",
+      "Athlete Management Software Development"
+    ],
+    "audienceType": [
+      "Sports Clubs",
+      "Sports Academies",
+      "Coaches",
+      "Sports Organizations"
+    ]
+  },
+  "/sports-tech/sports-club-management-system": {
+    "name": "Sports Club Management System Development Services",
+    "description": "Product Partner builds custom sports club management systems that help sports organizations centralize club operations, simplify administration and create better digital experiences for members, coaches, athletes and administrators.",
+    "serviceType": [
+      "Sports Club Management System Development",
+      "Sports Club Management Software Development"
+    ],
+    "audienceType": [
+      "Sports Clubs",
+      "Sports Academies",
+      "Sports Facilities",
+      "Sports Organizations"
+    ]
+  },
+  "/sports-tech/league-management-system": {
+    "name": "League Management System Development Services",
+    "description": "Product Partner builds custom league management systems that help sports organizations streamline operations, improve participant experiences and manage competitions through one connected digital platform.",
+    "serviceType": [
+      "League Management System Development",
+      "League Management Software Development"
+    ],
+    "audienceType": [
+      "Sports Leagues",
+      "League Administrators",
+      "Sports Associations",
+      "Sports Technology Startups"
+    ]
+  },
+  "/sports-tech/tournament-management-system": {
+    "name": "Tournament Management System Development Services",
+    "description": "Product Partner builds custom tournament management systems that help sports organizations simplify event operations, manage competitions and deliver better digital experiences for teams, players, coaches and fans.",
+    "serviceType": [
+      "Tournament Management System Development",
+      "Tournament Management Software Development"
+    ],
+    "audienceType": [
+      "Tournament Organizers",
+      "Sports Associations",
+      "Sports Clubs",
+      "Sports Technology Startups"
+    ]
+  },
+  "/sports-tech/basketball-management-software-development": {
+    "name": "Basketball Management Software Development Services",
+    "description": "Build custom basketball management software with Product Partner. Develop platforms for basketball clubs, teams, leagues, academies and tournaments.",
+    "serviceType": [
+      "Basketball Management Software Development",
+      "Basketball Club Management Software",
+      "Basketball League Management Software",
+      "Basketball Team and Player Management Software",
+      "Basketball Tournament Management Software",
+      "Basketball Coaching and Performance Management Applications",
+      "Custom Basketball Web and Mobile Applications"
+    ],
+    "audienceType": [
+      "Basketball Clubs",
+      "Basketball Leagues",
+      "Tournament Organizers",
+      "Basketball Academies",
+      "Sports Technology Startups"
+    ]
+  },
+  "/sports-tech/custom-flag-football-app-development": {
+    "name": "Flag Football App Development Services",
+    "description": "Build custom flag football apps for leagues, teams, clubs and organizations. Product Partner plans and develops registration, scheduling and tournament platforms.",
+    "serviceType": [
+      "Flag Football App Development",
+      "Flag Football League Management Software",
+      "Flag Football Team and Player Management Apps",
+      "Flag Football Tournament Management Software",
+      "Flag Football Registration and Scheduling Software",
+      "Flag Football Coaching and Performance Apps",
+      "Custom Flag Football Web and Mobile App Development"
+    ],
+    "audienceType": [
+      "Flag Football Leagues",
+      "Youth Sports Organizations",
+      "Tournament Organizers",
+      "Coaches and Teams",
+      "Sports Technology Startups"
+    ]
+  },
+  "/sports-tech/football-management": {
+    "name": "Football Management Software Development Services",
+    "description": "Build custom football management software for clubs, teams and leagues. Product Partner develops scalable soccer and American football management platforms.",
+    "serviceType": [
+      "Football Management Software Development",
+      "Football Club Management Software",
+      "Football League Management Software",
+      "Football Team and Player Management Software",
+      "Football Tournament Management Software",
+      "Football Coaching and Performance Management Applications",
+      "Custom Football Web and Mobile Applications"
+    ],
+    "audienceType": [
+      "Football Clubs",
+      "Football Leagues",
+      "Football Academies",
+      "Tournament Organizers",
+      "Sports Technology Startups"
+    ]
+  },
+  "/sports-tech/custom-golf-app-development": {
+    "name": "Golf App Development Services",
+    "description": "Build custom golf apps for golf courses, clubs and sports businesses. Product Partner plans, designs and develops course, club and tournament platforms.",
+    "serviceType": [
+      "Golf App Development",
+      "Golf Course Management Software",
+      "Golf Club Management App Development",
+      "Golf Tournament Management Software",
+      "Golf League Management Software",
+      "Golf Player, GPS & Performance Apps",
+      "Custom Golf Web & Mobile Application Development"
+    ],
+    "audienceType": [
+      "Golf Courses",
+      "Golf Clubs",
+      "Tournament Organizers",
+      "Golf Businesses",
+      "Sports Technology Startups"
+    ]
+  },
+  "/sports-tech/custom-lacrosse-software-development": {
+    "name": "Lacrosse Software Development Services",
+    "description": "Build custom lacrosse software for clubs, leagues, teams and sports organizations. Product Partner plans, designs and develops registration, scheduling and tournament platforms.",
+    "serviceType": [
+      "Lacrosse Software Development",
+      "Lacrosse Club Management Software",
+      "Lacrosse League Management Software",
+      "Lacrosse Team & Player Management Apps",
+      "Lacrosse Tournament Management Software",
+      "Lacrosse Coaching & Player Development Apps",
+      "Custom Lacrosse Web & Mobile Application Development"
+    ],
+    "audienceType": [
+      "Lacrosse Clubs",
+      "Lacrosse Leagues",
+      "Tournament Organizers",
+      "Lacrosse Academies",
+      "Sports Technology Startups"
+    ]
+  },
+  "/sports-tech/custom-pickleball-app-development": {
+    "name": "Pickleball App Development Services",
+    "description": "Build custom pickleball apps for clubs, courts, leagues and sports businesses. Product Partner plans, designs and develops booking, league and tournament platforms.",
+    "serviceType": [
+      "Pickleball App Development",
+      "Pickleball Club Management Software",
+      "Pickleball Court Booking App Development",
+      "Pickleball League Management Software",
+      "Pickleball Tournament Management Software",
+      "Pickleball Player, Matchmaking & Performance Apps",
+      "Custom Pickleball Web & Mobile Application Development"
+    ],
+    "audienceType": [
+      "Pickleball Clubs",
+      "Pickleball Facilities",
+      "Pickleball Leagues",
+      "Tournament Organizers",
+      "Sports Technology Startups"
+    ]
+  },
+  "/sports-tech/soccer-app-development": {
+    "name": "Soccer App Development Services",
+    "description": "Build custom soccer apps with Product Partner. We develop soccer platforms for clubs, leagues, teams, athletes and sports startups across the USA.",
+    "serviceType": [
+      "Soccer App Development",
+      "Soccer Club Management App Development",
+      "Soccer League Management App Development",
+      "Soccer Team and Player Management Apps",
+      "Soccer Tournament App Development",
+      "Soccer Coaching and Performance Applications",
+      "Custom Soccer Web and Mobile Applications"
+    ],
+    "audienceType": [
+      "Soccer Clubs",
+      "Soccer Leagues",
+      "Soccer Academies",
+      "Tournament Organizers",
+      "Sports Technology Startups"
+    ]
+  },
+  "/sports-tech/custom-tennis-app-development": {
+    "name": "Tennis App Development Services",
+    "description": "Build custom tennis apps for clubs, leagues, coaches and players. Product Partner plans and develops court booking, coaching, tournament and league platforms.",
+    "serviceType": [
+      "Tennis App Development",
+      "Tennis Club Management Software",
+      "Tennis Court Booking App Development",
+      "Tennis Tournament Management Software",
+      "Tennis League Management Software",
+      "Tennis Coaching and Academy Management Apps",
+      "Custom Tennis Web and Mobile App Development"
+    ],
+    "audienceType": [
+      "Tennis Clubs",
+      "Tennis Academies",
+      "Tennis Leagues",
+      "Tournament Organizers",
+      "Sports Technology Startups"
+    ]
+  },
+  "/ai-development": {
+    "name": "AI Development Services",
+    "description": "AI development built around measurable business value, not novelty. Custom AI, LLM apps, automation. Fixed scope. Book a free product workshop.",
+    "serviceType": [
+      "AI Development",
+      "AI Feature Development",
+      "AI Application Development",
+      "AI Integration"
+    ],
+    "audienceType": [
+      "Startup Founders",
+      "Growing Businesses",
+      "Technology Teams"
+    ]
+  },
+  "/cloud-engineering": {
+    "name": "Cloud Engineering Services",
+    "description": "Cloud engineering built for the scale you actually need, not the complexity you don't. AWS, Azure, GCP. Book a free product workshop.",
+    "serviceType": [
+      "Cloud Engineering",
+      "Cloud Architecture",
+      "Cloud Migration",
+      "Cloud Infrastructure Development"
+    ],
+    "audienceType": [
+      "Startup Founders",
+      "Growing Businesses",
+      "Technology Teams"
+    ]
+  },
+  "/custom-software-development": {
+    "name": "Custom Software Development Services",
+    "description": "Custom software built to remove manual steps, not encode them into a screen. Fixed scope, direct founder access. Book a free product workshop.",
+    "serviceType": [
+      "Custom Software Development",
+      "Internal Tool Development",
+      "Software Integration",
+      "Business Software Development"
+    ],
+    "audienceType": [
+      "Startup Founders",
+      "Growing Businesses",
+      "Technology Teams"
+    ]
+  },
+  "/data-engineering": {
+    "name": "Data Engineering Services",
+    "description": "Data engineering that earns trust in your data before you build more analytics or AI on top of it. Fixed scope. Book a free product workshop.",
+    "serviceType": [
+      "Data Engineering",
+      "Data Pipeline Development",
+      "Data Modeling",
+      "Data Platform Development"
+    ],
+    "audienceType": [
+      "Startup Founders",
+      "Growing Businesses",
+      "Technology Teams"
+    ]
+  },
+  "/mobile-app-development": {
+    "name": "Mobile App Development Services",
+    "description": "Mobile app development built around how people actually use their phones. iOS, Android, fixed scope, direct founder access. Book a free workshop.",
+    "serviceType": [
+      "Mobile App Development",
+      "iOS App Development",
+      "Android App Development",
+      "Cross-Platform App Development"
+    ],
+    "audienceType": [
+      "Startup Founders",
+      "Growing Businesses",
+      "Technology Teams"
+    ]
+  },
+  "/mvp-app-development": {
+    "name": "MVP App Development Services",
+    "description": "Turn your app idea into a working MVP in 3-4 weeks. Product thinking before code, fixed scope, direct founder access. Book a free product workshop.",
+    "serviceType": [
+      "MVP App Development",
+      "MVP Development",
+      "Startup Product Development",
+      "Prototype Development"
+    ],
+    "audienceType": [
+      "Startup Founders",
+      "Growing Businesses",
+      "Technology Teams"
+    ]
+  },
+  "/saas-platform-development": {
+    "name": "SaaS Platform Development Services",
+    "description": "SaaS platforms designed around recurring revenue economics, not just a login screen. Fixed scope, direct founder access. Book a workshop.",
+    "serviceType": [
+      "SaaS Platform Development",
+      "SaaS Application Development",
+      "Multi-Tenant Platform Development",
+      "B2B Software Development"
+    ],
+    "audienceType": [
+      "Startup Founders",
+      "Growing Businesses",
+      "Technology Teams"
+    ]
+  },
+  "/sports-mvp-app-development": {
+    "name": "Sports MVP App Development Services",
+    "description": "Turn your sports app idea into a working MVP in 3-4 weeks. Free 45-minute product workshop, fixed scope, direct founder access, and full code ownership.",
+    "serviceType": [
+      "Sports MVP App Development",
+      "Sports App Development",
+      "MVP Development",
+      "Sports Platform Development"
+    ],
+    "audienceType": [
+      "Sports Technology Startups",
+      "Sports Organizations",
+      "Startup Founders"
+    ]
+  },
+  "/web-application-development": {
+    "name": "Web Application Development Services",
+    "description": "Web applications built to remove steps from a process, not move them onto a screen. Fixed scope, direct founder access. Book a workshop.",
+    "serviceType": [
+      "Web Application Development",
+      "Web App Development",
+      "Dashboard Development",
+      "Customer Portal Development"
+    ],
+    "audienceType": [
+      "Startup Founders",
+      "Growing Businesses",
+      "Technology Teams"
+    ]
+  }
+}

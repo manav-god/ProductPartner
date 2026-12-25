@@ -1,0 +1,293 @@
+{
+  "path": "/hire-sports-full-stack-developers",
+  "template": "solution",
+  "hero": {
+    "title": [
+      "Hire Sports Full-Stack Developers",
+      "for End-to-End Product Development"
+    ],
+    "paras": [
+      "Developing a sports technology product involves multiple connected components. The frontend provides the user experience, the backend manages application logic, databases store information and APIs connect different systems."
+    ],
+    "button": "Hire Sports Full-Stack Developers",
+    "image": {
+      "src": "/images/pages/hire-sports-full-stack-developers-hero.webp",
+      "alt": "Hire Sports Full-Stack Developers"
+    }
+  },
+  "quick": {
+    "label": "Quick summary",
+    "paras": [
+      "When these components are developed without coordination, integration and communication challenges can arise.",
+      "Product Partner helps sports businesses hire full-stack developers who can contribute across frontend and backend development to build complete sports web applications."
+    ]
+  },
+  "sections": [
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "What Do Sports Full-Stack Developers Do?",
+          "paras": [
+            {
+              "text": "Full-stack development involves working across multiple layers of an application."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 3,
+          "items": [
+            {
+              "title": "1. Frontend Development",
+              "graphic": "g01",
+              "span": "two",
+              "parts": [
+                {
+                  "p": "Build the interfaces users interact with, including dashboards, forms, navigation, data visualizations and interactive application components."
+                }
+              ]
+            },
+            {
+              "title": "2. Backend Development",
+              "graphic": "g25",
+              "parts": [
+                {
+                  "p": "Develop application logic, APIs, authentication, user permissions and server-side functionality."
+                }
+              ]
+            },
+            {
+              "title": "3. Database Development",
+              "graphic": "g32",
+              "parts": [
+                {
+                  "p": "Design and manage databases for athlete information, teams, events, transactions and application records."
+                }
+              ]
+            },
+            {
+              "title": "4. API Integrations",
+              "graphic": "g33",
+              "parts": [
+                {
+                  "p": "Connect applications with payment systems, sports data providers, notification services and other external platforms."
+                }
+              ]
+            },
+            {
+              "title": "5. Application Testing",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "Test interactions between the frontend, backend and integrations to validate application functionality."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Sports Products That Full-Stack Developers Can Support"
+        },
+        {
+          "type": "panel",
+          "blocks": [
+            {
+              "type": "ticks",
+              "cols": 2,
+              "items": [
+                "Athlete management platforms.",
+                "Team management systems.",
+                "Sports registration applications.",
+                "Tournament management platforms.",
+                "Sports marketplaces.",
+                "Coaching and training systems.",
+                "Fan engagement platforms.",
+                "Sports analytics applications."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Why Hire Full-Stack Developers?",
+          "paras": [
+            {
+              "text": "Full-stack developers can contribute across multiple application layers, which can be useful for MVP development and projects requiring coordinated frontend and backend implementation.",
+              "lead": true
+            },
+            {
+              "text": "Potential benefits include:"
+            }
+          ]
+        },
+        {
+          "type": "panel",
+          "blocks": [
+            {
+              "type": "ticks",
+              "cols": 2,
+              "items": [
+                "Broader technical contribution.",
+                "Reduced handoffs between development layers.",
+                "Support for end-to-end feature development.",
+                "Faster iteration on defined product requirements.",
+                "Greater flexibility in smaller engineering teams."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "The required level of specialization still depends on product complexity. Large-scale or highly specialized products may require additional frontend, backend, infrastructure or AI expertise."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Flexible Development Engagement",
+          "paras": [
+            {
+              "text": "You can engage full-stack development resources for:"
+            }
+          ]
+        },
+        {
+          "type": "panel",
+          "blocks": [
+            {
+              "type": "ticks",
+              "cols": 2,
+              "items": [
+                "Sports startup MVP development.",
+                "New web application development.",
+                "Existing platform improvements.",
+                "API and integration projects.",
+                "Additional engineering capacity.",
+                "Ongoing product development."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our Development Process"
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "Product discovery",
+              "Define the business problem, users and product scope."
+            ],
+            [
+              "Architecture planning",
+              "Identify application layers, data requirements and integrations."
+            ],
+            [
+              "Interface design",
+              "Plan the user experience and application structure."
+            ],
+            [
+              "Full-stack development",
+              "Build frontend, backend and database functionality."
+            ],
+            [
+              "Testing",
+              "Validate application behavior and integrations."
+            ],
+            [
+              "Deployment and support",
+              "Launch the product and support future improvements."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/hire-sports-full-stack-developers-section-1.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Why Product Partner?"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Product Partner understands that building software begins with understanding the product.",
+              "lead": true
+            },
+            {
+              "text": "We help businesses define features, prioritize development and coordinate the technical work required to create functional sports technology products."
+            },
+            {
+              "text": "From MVP planning and UX/UI to full-stack engineering and integrations, we support the development journey around your business objectives."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/hire-sports-full-stack-developers-section-2.webp",
+        "side": "left"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Build Your Sports Product End to End"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Looking to hire sports full-stack developers for your next sports technology project?"
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "text": "Hire Sports Full-Stack Developers",
+          "second": "Discuss Your Development Requirements"
+        },
+        {
+          "type": "tagline",
+          "text": "Product Partner — Your Sports Technology Product Development Partner."
+        }
+      ]
+    }
+  ],
+  "faqAt": 6,
+  "faqTitle": "Frequently Asked Questions"
+}

@@ -1,0 +1,256 @@
+{
+  "path": "/hire-sports-app-developers",
+  "template": "solution",
+  "hero": {
+    "title": [
+      "Hire Sports App Developers to Create Digital Sports Experiences"
+    ],
+    "paras": [
+      "Mobile applications have become an important part of how people participate in and experience sports. Athletes use apps to track activities, coaches manage training programs, teams coordinate operations and fans follow sporting events."
+    ],
+    "button": "Hire Sports App Developers",
+    "image": {
+      "src": "/images/pages/hire-sports-app-developers-hero.webp",
+      "alt": "Hire Sports App Developers"
+    }
+  },
+  "quick": {
+    "label": "Quick summary",
+    "paras": [
+      "Building a successful sports application requires more than an attractive interface. It needs reliable backend systems, intuitive user experiences, relevant integrations and workflows designed around the people using it.",
+      "Product Partner helps businesses and sports organizations hire sports app developers to create custom applications for different sports use cases."
+    ]
+  },
+  "sections": [
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "What Can Sports App Developers Build?",
+          "paras": [
+            {
+              "text": "Our development approach can support different types of sports applications."
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "Athlete applications",
+              "Athlete profiles, training plans, performance records, goals and progress tracking."
+            ],
+            [
+              "Team management applications",
+              "Rosters, schedules, attendance, team communication and player information."
+            ],
+            [
+              "Coaching applications",
+              "Training assignments, feedback, session management and athlete development."
+            ],
+            [
+              "Tournament applications",
+              "Registration, fixtures, scoring, results and event updates."
+            ],
+            [
+              "Fan applications",
+              "Live scores, content, notifications, communities and engagement features."
+            ],
+            [
+              "Sports marketplaces",
+              "Athlete services, equipment listings, facility bookings and commercial opportunities."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Sports App Development Capabilities"
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 3,
+          "items": [
+            {
+              "title": "1. Custom Application Development",
+              "graphic": "g01",
+              "span": "two",
+              "parts": [
+                {
+                  "p": "Develop applications around your business model, target audience and product requirements instead of forcing your workflows into a generic solution."
+                }
+              ]
+            },
+            {
+              "title": "2. User Interface and Experience Design",
+              "graphic": "g25",
+              "parts": [
+                {
+                  "p": "Create intuitive user journeys for athletes, parents, coaches, administrators and fans."
+                }
+              ]
+            },
+            {
+              "title": "3. Backend and API Integration",
+              "graphic": "g32",
+              "parts": [
+                {
+                  "p": "Connect applications with databases, external APIs, payment systems, authentication services and other platforms."
+                }
+              ]
+            },
+            {
+              "title": "4. Real-Time Features",
+              "graphic": "g33",
+              "parts": [
+                {
+                  "p": "Depending on the product, applications can include live updates, notifications, messaging and real-time information exchange."
+                }
+              ]
+            },
+            {
+              "title": "5. Testing and Maintenance",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "Validate application functionality, usability, security and compatibility before launch, followed by ongoing improvements."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Flexible Development Engagement",
+          "paras": [
+            {
+              "text": "Product Partner can help structure development support around your needs:"
+            }
+          ]
+        },
+        {
+          "type": "panel",
+          "blocks": [
+            {
+              "type": "ticks",
+              "cols": 2,
+              "items": [
+                "Dedicated sports app development resources.",
+                "Project-based app development.",
+                "MVP application development.",
+                "Additional development capacity.",
+                "Ongoing feature development and support."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our Development Process"
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "Discovery",
+              "Understand the app concept, target users and business objectives."
+            ],
+            [
+              "Planning",
+              "Define functionality, technical architecture and MVP priorities."
+            ],
+            [
+              "Design",
+              "Create application screens and user journeys."
+            ],
+            [
+              "Development",
+              "Build application functionality and backend integrations."
+            ],
+            [
+              "Testing",
+              "Validate performance, security and usability."
+            ],
+            [
+              "Launch and support",
+              "Prepare the product for deployment and future improvements."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "image": {
+        "src": "/images/pages/hire-sports-app-developers-section-1.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Why Choose Product Partner?"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "A sports application should solve a clearly defined problem for its users. Product Partner combines product planning and software development to help businesses move from an idea to a functional digital product.",
+              "lead": true
+            },
+            {
+              "text": "We can support the process from requirements gathering and MVP definition to UX/UI, development, integrations and ongoing product improvements."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/hire-sports-app-developers-section-2.webp",
+        "side": "left"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Let's Build Your Sports App"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Have an idea for an athlete, team, coaching or fan application?"
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "text": "Hire Sports App Developers",
+          "second": "Discuss Your App Idea"
+        },
+        {
+          "type": "tagline",
+          "text": "Product Partner — Your Sports Technology Product Development Partner."
+        }
+      ]
+    }
+  ],
+  "faqAt": 5,
+  "faqTitle": "Frequently Asked Questions"
+}

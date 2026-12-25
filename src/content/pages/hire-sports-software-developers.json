@@ -1,0 +1,237 @@
+{
+  "path": "/hire-sports-software-developers",
+  "template": "solution",
+  "hero": {
+    "title": [
+      "Hire Sports Software Developers to Build Your Next Sports Technology Product"
+    ],
+    "paras": [
+      "Sports businesses increasingly depend on digital platforms to manage athletes, teams, competitions, operations and fan experiences. Building these products requires developers who can understand both software requirements and the workflows of the sports industry."
+    ],
+    "button": "Hire Sports Software Developers",
+    "image": {
+      "src": "/images/pages/hire-sports-software-developers-hero.webp",
+      "alt": "Hire Sports Software Developers"
+    }
+  },
+  "quick": {
+    "label": "Quick summary",
+    "paras": [
+      "Whether you are developing an athlete management system, sports marketplace, tournament platform or performance analytics solution, having the right development expertise is essential.",
+      "Product Partner helps sports startups, organizations and businesses hire sports software developers to plan, build and scale custom digital products."
+    ]
+  },
+  "sections": [
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Why Hire Sports Software Developers?",
+          "paras": [
+            {
+              "text": "Sports software often involves multiple user roles, complex workflows, third-party integrations and sport-specific data.",
+              "lead": true
+            },
+            {
+              "text": "Experienced development support can help you:"
+            }
+          ]
+        },
+        {
+          "type": "panel",
+          "blocks": [
+            {
+              "type": "ticks",
+              "cols": 2,
+              "items": [
+                "Build custom sports management systems.",
+                "Develop web and mobile sports applications.",
+                "Integrate sports data and external APIs.",
+                "Create athlete and team management solutions.",
+                "Develop tournament and event platforms.",
+                "Improve existing sports technology products.",
+                "Scale software as business requirements evolve."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Sports Software Development Expertise",
+          "paras": [
+            {
+              "text": "Depending on your project, developers can work across several areas:"
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "Sports management software",
+              "Athlete records, team management, scheduling, registration and operational workflows."
+            ],
+            [
+              "Sports analytics software",
+              "Performance dashboards, statistical reporting, data visualization and integrations."
+            ],
+            [
+              "Sports marketplaces",
+              "Athlete-brand partnerships, service listings, booking workflows and transaction systems."
+            ],
+            [
+              "Sports event platforms",
+              "Registration, fixtures, scoring, ticketing and event administration."
+            ],
+            [
+              "Sports fan platforms",
+              "Community features, content experiences, engagement tools and notifications."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Flexible Developer Engagement",
+          "paras": [
+            {
+              "text": "You can engage development resources according to your product requirements."
+            }
+          ]
+        },
+        {
+          "type": "panel",
+          "blocks": [
+            {
+              "type": "ticks",
+              "cols": 2,
+              "items": [
+                "Dedicated developers for ongoing development.",
+                "Project-based development support.",
+                "Additional developers for an existing team.",
+                "MVP development resources.",
+                "Long-term product engineering support."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "The engagement model can be defined around your project scope, technical requirements and expected collaboration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our Development Process"
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "Discovery",
+              "Understand your business objectives and product requirements."
+            ],
+            [
+              "Technical planning",
+              "Define architecture, technology choices and development priorities."
+            ],
+            [
+              "Design",
+              "Plan user journeys and application interfaces."
+            ],
+            [
+              "Development",
+              "Build the required modules and integrations."
+            ],
+            [
+              "Testing",
+              "Validate functionality, security and performance."
+            ],
+            [
+              "Ongoing support",
+              "Improve and maintain the product as it evolves."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "image": {
+        "src": "/images/pages/hire-sports-software-developers-section-1.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Why Work with Product Partner?"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Product Partner approaches sports technology as a product development challenge, not just a coding assignment.",
+              "lead": true
+            },
+            {
+              "text": "We help translate business ideas into technical requirements, prioritize MVP features and develop software around real user workflows."
+            },
+            {
+              "text": "Our support can cover product discovery, UX/UI design, frontend and backend development, mobile applications, integrations and ongoing technology support."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/hire-sports-software-developers-section-2.webp",
+        "side": "left"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Build Your Sports Software with Product Partner"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Looking to hire sports software developers for your next product?"
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "text": "Hire Sports Software Developers",
+          "second": "Discuss Your Project"
+        },
+        {
+          "type": "tagline",
+          "text": "Product Partner — Your Sports Technology Product Development Partner."
+        }
+      ]
+    }
+  ],
+  "faqAt": 5,
+  "faqTitle": "Frequently Asked Questions"
+}

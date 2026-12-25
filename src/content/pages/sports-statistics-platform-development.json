@@ -1,0 +1,406 @@
+{
+  "path": "/sports-statistics-platform-development",
+  "template": "solution",
+  "hero": {
+    "title": [
+      "Sports Statistics Platform Development"
+    ],
+    "paras": [
+      "Sports statistics help teams, coaches, analysts, media organizations and fans understand what happens during competitions. From individual player records and team performance to match trends and competition comparisons, structured statistics can provide valuable context beyond the final score."
+    ],
+    "button": "Discuss Your Sports Statistics Project",
+    "image": {
+      "src": "/images/pages/sports-statistics-platform-development-hero.webp",
+      "alt": "Sports Statistics Platform Development"
+    }
+  },
+  "quick": {
+    "label": "Quick summary",
+    "paras": [
+      "However, collecting and presenting sports statistics can become difficult when information comes from different sources, manual records and disconnected systems.",
+      "At Product Partner, we help sports organizations, leagues, federations and sports technology startups plan and develop custom sports statistics platforms. We build digital products that organize sports data, present relevant metrics and make statistical information easier to access and analyze.",
+      "Whether you want to develop a player statistics application, a team analytics dashboard or a multi-sport statistics platform, we can help define and build the solution around your requirements."
+    ]
+  },
+  "sections": [
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/sports-statistics-platform-development-section-1.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "What Is a Sports Statistics Platform?"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "A sports statistics platform is a digital system used to collect, organize, analyze and present statistical information related to athletes, teams, matches and competitions.",
+              "lead": true
+            },
+            {
+              "text": "Depending on the sport and intended users, the platform may include player statistics, team comparisons, match summaries, historical records, leaderboards and performance dashboards."
+            },
+            {
+              "text": "Some platforms focus on official competition statistics, while others are designed for coaching analysis, sports media, fan engagement or sports research."
+            },
+            {
+              "text": "Custom development allows the platform's metrics, data structures, visualizations and user experiences to reflect the requirements of the selected sport."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our Sports Statistics Platform Development Services"
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 3,
+          "items": [
+            {
+              "title": "1. Player Statistics Platforms",
+              "graphic": "g01",
+              "parts": [
+                {
+                  "p": "Develop systems that organize individual athlete statistics, including appearances, scores, achievements, participation and other sport-specific metrics."
+                }
+              ]
+            },
+            {
+              "title": "2. Team Statistics and Comparison Systems",
+              "graphic": "g25",
+              "parts": [
+                {
+                  "p": "Build dashboards for reviewing team-level statistics, comparing performance and presenting historical records."
+                }
+              ]
+            },
+            {
+              "title": "3. Match Statistics Applications",
+              "graphic": "g32",
+              "parts": [
+                {
+                  "p": "Create interfaces to display match-related statistics, including scoring information, player contributions and other relevant events based on the sport."
+                }
+              ]
+            },
+            {
+              "title": "4. Sports Analytics Dashboards",
+              "graphic": "g33",
+              "parts": [
+                {
+                  "p": "Develop interactive dashboards that present statistical information through charts, tables, filters and visual summaries."
+                }
+              ]
+            },
+            {
+              "title": "5. Historical Statistics and Records Management",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "Build structured databases for maintaining historical player, team and competition records, allowing users to explore information across seasons or events."
+                }
+              ]
+            },
+            {
+              "title": "6. Sports Data API Integration",
+              "graphic": "g06",
+              "parts": [
+                {
+                  "p": "Integrate suitable external sports data providers or internal data systems to collect and display statistics."
+                },
+                {
+                  "p": "Integration depends on provider API availability, data licensing, coverage and technical requirements."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Essential Features of a Sports Statistics Platform",
+          "paras": [
+            {
+              "text": "A custom statistics platform may include:"
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "Player statistics",
+              "Individual athlete records and metrics."
+            ],
+            [
+              "Team statistics",
+              "Team-level performance information."
+            ],
+            [
+              "Match statistics",
+              "Match events and statistical summaries."
+            ],
+            [
+              "Competition leaderboards",
+              "Rankings and standings."
+            ],
+            [
+              "Historical records",
+              "Data across matches and seasons."
+            ],
+            [
+              "Statistical comparisons",
+              "Compare players, teams and competitions."
+            ],
+            [
+              "Interactive dashboards",
+              "Visualize data through charts and tables."
+            ],
+            [
+              "Search and filters",
+              "Find relevant statistics by sport, team or player."
+            ],
+            [
+              "Data import",
+              "Collect information from supported sources."
+            ],
+            [
+              "API integrations",
+              "Connect with third-party sports data systems."
+            ],
+            [
+              "Reports",
+              "Generate structured statistical summaries."
+            ],
+            [
+              "Admin tools",
+              "Manage data, users and platform content."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "The platform should distinguish between raw statistical records, calculated metrics and analytical interpretations so users understand what the information represents."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Who Needs Sports Statistics Software?"
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "Sports leagues and federations",
+              "Maintain and publish statistics across competitions and seasons."
+            ],
+            [
+              "Professional teams",
+              "Review player and team statistics for operational and performance-related analysis."
+            ],
+            [
+              "Sports clubs and organizations",
+              "Maintain structured match and athlete records."
+            ],
+            [
+              "Sports media businesses",
+              "Present statistical information alongside sports news and coverage."
+            ],
+            [
+              "Sports technology startups",
+              "Develop statistics products for specific sports, competitions or audiences."
+            ],
+            [
+              "Coaches and analysts",
+              "Access structured information to support performance reviews and analysis."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Custom Sports Statistics Platform vs. Basic Scoreboards",
+          "paras": [
+            {
+              "text": "A scoreboard primarily displays the current score or final result of a match. A statistics platform provides a broader view of sporting information.",
+              "lead": true
+            },
+            {
+              "text": "For example, a scoring system may record the final result, while a statistics platform can organize player contributions, team comparisons, historical performance and competition records."
+            },
+            {
+              "text": "A custom platform can also combine statistics with live scoring, athlete management and competition management systems."
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "The distinction is important when planning a product",
+              "not every statistics platform needs live scoring, and not every scoring application requires advanced statistical analysis."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our Sports Statistics Platform Development Process"
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 3,
+          "items": [
+            {
+              "title": "1. Product discovery",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Understand the sport, target users, data sources and intended use of the statistics."
+                }
+              ]
+            },
+            {
+              "title": "2. Data planning",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Define the required metrics, data structures, calculations and integration requirements."
+                }
+              ]
+            },
+            {
+              "title": "3. UX/UI design",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Design dashboards and statistical views that make information easy to explore."
+                }
+              ]
+            },
+            {
+              "title": "4. Custom development",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Build the platform, backend systems, data processing workflows and integrations."
+                }
+              ]
+            },
+            {
+              "title": "5. Testing and validation",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Verify data accuracy, calculations, filtering and reporting against agreed requirements."
+                }
+              ]
+            },
+            {
+              "title": "6. Ongoing product support",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Add new metrics, data sources, sports and analytical capabilities as the product evolves."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "image": {
+        "src": "/images/pages/sports-statistics-platform-development-section-2.webp",
+        "side": "left"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Why Choose Product Partner?"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Sports statistics products require careful planning around the data being collected, how it is structured and how users will interpret it.",
+              "lead": true
+            },
+            {
+              "text": "Product Partner combines sports industry understanding, product strategy and custom software development to help organizations and startups build statistics platforms suited to their requirements."
+            },
+            {
+              "text": "We help define the product scope, plan data workflows, design dashboards and develop web and mobile applications. We also consider integration requirements and future expansion so the platform can evolve as its data needs grow."
+            },
+            {
+              "text": "Our focus is on creating useful sports data experiences rather than simply displaying large amounts of information without context."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/sports-statistics-platform-development-section-3.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Build Your Sports Statistics Platform with Product Partner"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Planning a player statistics application, team analytics platform or digital sports data product?",
+              "lead": true
+            },
+            {
+              "text": "Product Partner can help you define the metrics, plan the data architecture and develop a custom statistics platform."
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "text": "Discuss Your Sports Statistics Project"
+        }
+      ]
+    }
+  ],
+  "faqAt": 7,
+  "faqTitle": "Frequently Asked Questions"
+}

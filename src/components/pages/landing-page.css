@@ -317,6 +317,40 @@
   margin-top: 10px;
 }
 
+.lp-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.lp-actions .svc-btn {
+  margin-top: 0;
+}
+
+.svc-page .lp-btn-outline {
+  background: transparent;
+  border: 1.5px solid var(--ink);
+  font-size: 16px;
+  padding: 0 26px;
+  min-height: 54px;
+}
+
+.svc-page .lp-btn-outline:hover {
+  background: var(--ink);
+  color: var(--white);
+}
+
+.lp-tagline {
+  font-family: var(--mono);
+  font-weight: 500;
+  font-size: 12.5px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  color: var(--muted);
+}
+
 /* ---------- Cards ---------- */
 
 .lp-cards {
@@ -698,6 +732,25 @@
   padding: 12px 0;
 }
 
+.svc-grey .lp-rows,
+.svc-dots .lp-rows {
+  background: var(--white);
+}
+
+/* Column names above the rows */
+.lp-rows-head {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  gap: 24px;
+  padding: 0 36px 14px;
+  font-family: var(--mono);
+  font-weight: 500;
+  font-size: 12.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
 .lp-rows > * + * {
   border-top: 1px solid var(--line);
 }
@@ -731,6 +784,33 @@
 
 .lp-rows .svc-tick {
   margin-top: 2px;
+}
+
+/* ---------- Cards, lists and rows on dark ---------- */
+
+.svc-dark .lp-card,
+.svc-dark .lp-panel,
+.svc-dark .lp-rows {
+  background: var(--dark-card);
+}
+
+.lp .svc-dark .lp-card h3 {
+  color: var(--paper);
+}
+
+.lp .svc-dark .lp-card p,
+.lp .svc-dark .lp-rows dd {
+  color: var(--on-dark-body);
+}
+
+.svc-dark .lp-card .svc-tick,
+.svc-dark .lp-panel .svc-tick {
+  background: var(--accent);
+  color: var(--ink);
+}
+
+.svc-dark .lp-rows > * + * {
+  border-top-color: rgba(244, 243, 239, 0.16);
 }
 
 /* ---------- Dark call-to-action panel ---------- */
@@ -1457,6 +1537,16 @@
     grid-template-columns: minmax(0, 1fr);
     gap: 6px;
     padding: 20px 24px;
+  }
+
+  /* Label and text are stacked, so the column names no longer line up. */
+  .lp-rows-head {
+    display: none;
+  }
+
+  .svc-page .lp-btn-outline {
+    padding-top: 12px;
+    padding-bottom: 12px;
   }
 
   .lp-rows > li {

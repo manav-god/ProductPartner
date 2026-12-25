@@ -1,0 +1,416 @@
+{
+  "path": "/sports-scheduling-software-development",
+  "template": "solution",
+  "hero": {
+    "title": [
+      "Sports Scheduling Software Development"
+    ],
+    "paras": [
+      "Sports organizations manage multiple schedules throughout their operations. Matches, training sessions, competitions, venue bookings, coaching activities and official assignments all need to be coordinated."
+    ],
+    "button": "Discuss Your Sports Scheduling Project",
+    "image": {
+      "src": "/images/pages/sports-scheduling-software-development-hero.webp",
+      "alt": "Sports Scheduling Software Development"
+    }
+  },
+  "quick": {
+    "label": "Quick summary",
+    "paras": [
+      "As the number of teams, venues and events increases, manual scheduling can become time-consuming. Changes may affect several stakeholders, and maintaining updated schedules across different channels can be challenging.",
+      "At Product Partner, we help sports organizations, leagues, federations, clubs, event organizers and sports technology startups develop custom sports scheduling software.",
+      "We build digital products that help manage calendars, coordinate activities and organize scheduling workflows around the needs of sports organizations."
+    ]
+  },
+  "sections": [
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/sports-scheduling-software-development-section-1.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "What Is Sports Scheduling Software?"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Sports scheduling software is a digital platform used to create, organize, update and distribute schedules for sports-related activities.",
+              "lead": true
+            },
+            {
+              "text": "Depending on the organization, it may support match fixtures, league calendars, training sessions, venue availability, coach assignments, official scheduling and event timetables."
+            },
+            {
+              "text": "A custom scheduling system can be designed for a single organization, a multi-team competition or a platform supporting multiple sports and venues."
+            },
+            {
+              "text": "It can also integrate with event management, team management and facility booking systems."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our Sports Scheduling Software Development Services"
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 3,
+          "items": [
+            {
+              "title": "1. Sports Fixture Scheduling Software",
+              "graphic": "g01",
+              "parts": [
+                {
+                  "p": "Develop systems for creating and managing match fixtures across teams, divisions, categories and competitions."
+                },
+                {
+                  "p": "Scheduling rules can reflect competition formats, venue availability and other agreed constraints."
+                }
+              ]
+            },
+            {
+              "title": "2. Team and Training Schedule Management",
+              "graphic": "g25",
+              "parts": [
+                {
+                  "p": "Build calendars for training sessions, practice activities, team meetings and other recurring events."
+                },
+                {
+                  "p": "Authorized coaches and administrators can manage schedules and communicate updates."
+                }
+              ]
+            },
+            {
+              "title": "3. League and Tournament Scheduling Platforms",
+              "graphic": "g32",
+              "parts": [
+                {
+                  "p": "Create scheduling systems for competitions involving multiple teams, rounds, divisions and venues."
+                },
+                {
+                  "p": "Depending on the sport, scheduling workflows can support different match formats and competition structures."
+                }
+              ]
+            },
+            {
+              "title": "4. Venue and Resource Scheduling",
+              "graphic": "g33",
+              "parts": [
+                {
+                  "p": "Develop features for allocating courts, fields, facilities and other resources to scheduled activities."
+                },
+                {
+                  "p": "Availability and booking information can be connected with venue management systems where appropriate."
+                }
+              ]
+            },
+            {
+              "title": "5. Coach and Official Scheduling",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "Manage coach availability, staff assignments and match-official schedules through dedicated workflows."
+                }
+              ]
+            },
+            {
+              "title": "6. Calendar and Notification Integration",
+              "graphic": "g06",
+              "parts": [
+                {
+                  "p": "Provide calendar views and notifications to help users access relevant schedule information and receive updates when activities change."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Essential Features of a Sports Scheduling Platform",
+          "paras": [
+            {
+              "text": "A custom platform may include:"
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "Centralized calendar",
+              "View activities and events in one place."
+            ],
+            [
+              "Match scheduling",
+              "Create and manage fixtures."
+            ],
+            [
+              "Training schedules",
+              "Organize practice sessions."
+            ],
+            [
+              "Team calendars",
+              "Display schedules by team or category."
+            ],
+            [
+              "Venue allocation",
+              "Assign facilities to activities."
+            ],
+            [
+              "Availability management",
+              "Record venue and staff availability."
+            ],
+            [
+              "Conflict detection",
+              "Identify scheduling overlaps based on defined rules."
+            ],
+            [
+              "Rescheduling workflows",
+              "Manage schedule changes."
+            ],
+            [
+              "Coach and official assignments",
+              "Coordinate relevant personnel."
+            ],
+            [
+              "Notifications",
+              "Share schedule updates and reminders."
+            ],
+            [
+              "Admin dashboard",
+              "Manage calendars and scheduling rules."
+            ],
+            [
+              "Reports",
+              "Review activity and scheduling information."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "More advanced scheduling logic can be considered where competitions involve multiple constraints, such as travel considerations, rest periods, venue requirements and participant availability."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Who Needs Sports Scheduling Software?"
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "Sports leagues and federations",
+              "Organize competition calendars, fixtures and match assignments."
+            ],
+            [
+              "Sports clubs and organizations",
+              "Coordinate training sessions, matches and team activities."
+            ],
+            [
+              "Tournament organizers",
+              "Plan fixtures, venues and event schedules."
+            ],
+            [
+              "Sports academies",
+              "Manage recurring sessions, coaches and athlete groups."
+            ],
+            [
+              "Facility operators",
+              "Coordinate court, field and venue availability."
+            ],
+            [
+              "Sports technology startups",
+              "Develop scheduling products for teams, leagues or sports facilities."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/sports-scheduling-software-development-section-2.webp",
+        "side": "left"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Custom Sports Scheduling Software vs. Manual Calendars"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Basic calendars and spreadsheets can be sufficient for small teams with limited activities. However, larger organizations often need more advanced scheduling workflows.",
+              "lead": true
+            },
+            {
+              "text": "A custom platform can support multiple teams, recurring activities, venue allocation, user permissions and schedule notifications."
+            },
+            {
+              "text": "For example, a league may need to create fixtures across several divisions while considering venue availability and competition rules. A training organization may instead prioritize coach availability, recurring sessions and athlete groups."
+            },
+            {
+              "text": "Custom development allows these requirements to be addressed within one platform."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our Sports Scheduling Software Development Process"
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 3,
+          "items": [
+            {
+              "title": "1. Requirement discovery",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Understand the sports activities, users, scheduling rules and organizational structure."
+                }
+              ]
+            },
+            {
+              "title": "2. Scheduling logic planning",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Define calendars, constraints, availability rules and conflict-handling workflows."
+                }
+              ]
+            },
+            {
+              "title": "3. UX/UI design",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Design calendar views and scheduling interfaces for administrators, coaches and participants."
+                }
+              ]
+            },
+            {
+              "title": "4. Custom development",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Build scheduling features, backend systems, notifications and required integrations."
+                }
+              ]
+            },
+            {
+              "title": "5. Testing and deployment",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Validate scheduling rules, calendar updates, conflict detection and user permissions."
+                }
+              ]
+            },
+            {
+              "title": "6. Ongoing product support",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Enhance the platform with additional scheduling capabilities and integrations."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "image": {
+        "src": "/images/pages/sports-scheduling-software-development-section-3.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Why Choose Product Partner?"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Sports scheduling is more complex than maintaining a calendar. It involves coordinating teams, venues, people, competition rules and changing operational requirements.",
+              "lead": true
+            },
+            {
+              "text": "Product Partner combines sports industry understanding, product strategy and custom software development to help organizations build scheduling platforms suited to their workflows."
+            },
+            {
+              "text": "We help define scheduling requirements, prioritize essential features, design user experiences and develop connected web and mobile solutions."
+            },
+            {
+              "text": "Our approach focuses on creating a practical scheduling product that can support current operations and adapt as the organization grows."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/sports-scheduling-software-development-section-4.webp",
+        "side": "left"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Build Your Sports Scheduling Platform with Product Partner"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Planning a sports fixture management system or looking to coordinate your organization's schedules through one digital platform?",
+              "lead": true
+            },
+            {
+              "text": "Product Partner can help you define the scheduling requirements and develop a custom solution around your operations."
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "text": "Discuss Your Sports Scheduling Project"
+        }
+      ]
+    }
+  ],
+  "faqAt": 7,
+  "faqTitle": "Frequently Asked Questions"
+}

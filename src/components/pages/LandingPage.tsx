@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { serviceFontClasses } from "@/components/services/service-fonts";
-import type { Block, Card, CardPart, LandingContent, Para } from "@/lib/page-content";
+import type { Block, Card, CardPart, LandingContent, LandingSection, Para } from "@/lib/page-content";
 import { Arrow, ContactButton, FaqItems, PageGraphic, Tick } from "./parts";
 import "@/components/services/offering-page.css";
 import "./landing-page.css";
@@ -137,7 +137,18 @@ function BlockView({ block }: { block: Block }) {
     case "title":
       return <h3 className="lp-title">{block.text}</h3>;
     case "button":
-      return <ContactButton>{block.text}</ContactButton>;
+      return block.second ? (
+        <div className="lp-actions">
+          <ContactButton>{block.text}</ContactButton>
+          <a className="svc-btn lp-btn-outline" href="#contact">
+            {block.second}
+          </a>
+        </div>
+      ) : (
+        <ContactButton>{block.text}</ContactButton>
+      );
+    case "tagline":
+      return <p className="lp-tagline">{block.text}</p>;
     case "ticks":
       return (
         <ul className={`lp-ticks lp-ticks--${block.cols}`}>
@@ -188,6 +199,18 @@ function BlockView({ block }: { block: Block }) {
         </ol>
       );
     case "rows":
+      if (block.head) {
+        return (
+          <div>
+            <p className="lp-rows-head">
+              {block.head.map((label) => (
+                <span key={label}>{label}</span>
+              ))}
+            </p>
+            <BlockView block={{ type: "rows", items: block.items }} />
+          </div>
+        );
+      }
       return block.items[0]?.length === 1 ? (
         <ul className="lp-rows lp-rows--ticks">
           {block.items.map(([text]) => (
@@ -248,13 +271,37 @@ export function LandingPage({
 }) {
   const { hero, chips, quick } = content;
   const overlap = Boolean(chips || quick);
+  const faqAt = content.faqAt ?? content.sections.length;
+
+  const renderSection = (section: LandingSection, i: number) => {
+    const blocks = section.blocks.map((block, j) => <BlockView key={j} block={block} />);
+    const className = [toneClass[section.tone], section.flush && "lp-flush"].filter(Boolean).join(" ");
+    return (
+      <section key={i} className={className || undefined}>
+        {section.image ? (
+          <div className={`svc-wrap lp-media lp-media--${section.image.side}`}>
+            <div className="lp-media-text">{blocks}</div>
+            <Image
+              src={section.image.src}
+              alt=""
+              width={1200}
+              height={980}
+              sizes="(max-width: 1179px) 100vw, 620px"
+            />
+          </div>
+        ) : (
+          <div className="svc-wrap lp-col">{blocks}</div>
+        )}
+      </section>
+    );
+  };
 
   return (
     <div className={`svc-page lp lp--${content.template} ${serviceFontClasses}`}>
       <section className={`svc-hero${overlap ? "" : " lp-hero--plain"}`}>
         <div className="svc-hero-row">
           <div className="svc-hero-text">
-            <p className="svc-crumb">{hero.eyebrow}</p>
+            {hero.eyebrow ? <p className="svc-crumb">{hero.eyebrow}</p> : null}
             <h1>
               <span className="h1-a">{hero.title[0]}</span>{" "}
               {hero.title[1] ? <span className="h1-b">{hero.title[1]}</span> : null}
@@ -313,30 +360,7 @@ export function LandingPage({
         </div>
       ) : null}
 
-      {content.sections.map((section, i) => {
-        const blocks = section.blocks.map((block, j) => <BlockView key={j} block={block} />);
-        const className = [toneClass[section.tone], section.flush && "lp-flush"]
-          .filter(Boolean)
-          .join(" ");
-        return (
-          <section key={i} className={className || undefined}>
-            {section.image ? (
-              <div className={`svc-wrap lp-media lp-media--${section.image.side}`}>
-                <div className="lp-media-text">{blocks}</div>
-                <Image
-                  src={section.image.src}
-                  alt=""
-                  width={1200}
-                  height={980}
-                  sizes="(max-width: 1179px) 100vw, 620px"
-                />
-              </div>
-            ) : (
-              <div className="svc-wrap lp-col">{blocks}</div>
-            )}
-          </section>
-        );
-      })}
+      {content.sections.slice(0, faqAt).map(renderSection)}
 
       {faqs.length ? (
         <section className="lp-faq">
@@ -346,6 +370,8 @@ export function LandingPage({
           </div>
         </section>
       ) : null}
+
+      {content.sections.slice(faqAt).map(renderSection)}
     </div>
   );
 }

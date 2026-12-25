@@ -1,0 +1,256 @@
+{
+  "path": "/hire-sports-web-developers",
+  "template": "solution",
+  "hero": {
+    "title": [
+      "Hire Sports Web Developers",
+      "for Custom Sports Platforms"
+    ],
+    "paras": [
+      "Sports organizations and businesses need digital platforms that help them manage operations, deliver services and connect with their audiences."
+    ],
+    "button": "Hire Sports Web Developers",
+    "image": {
+      "src": "/images/pages/hire-sports-web-developers-hero.webp",
+      "alt": "Hire Sports Web Developers"
+    }
+  },
+  "quick": {
+    "label": "Quick summary",
+    "paras": [
+      "From athlete management dashboards and tournament portals to sports marketplaces and fan engagement websites, web applications provide the foundation for many sports technology products.",
+      "Product Partner helps sports businesses hire sports web developers to design and develop custom websites and web-based applications."
+    ]
+  },
+  "sections": [
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "What Can Sports Web Developers Build?"
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Sports Management Portals",
+              "graphic": "g01",
+              "span": "two",
+              "parts": [
+                {
+                  "p": "Build web platforms for managing athletes, teams, coaches, memberships, schedules and organizational records."
+                }
+              ]
+            },
+            {
+              "title": "Tournament and Event Websites",
+              "graphic": "g25",
+              "parts": [
+                {
+                  "p": "Develop platforms for tournament information, team registration, fixtures, scoring, results and event administration."
+                }
+              ]
+            },
+            {
+              "title": "Sports Marketplaces",
+              "graphic": "g32",
+              "parts": [
+                {
+                  "p": "Create digital marketplaces for sports equipment, coaching services, facility bookings and athlete-brand collaborations."
+                }
+              ]
+            },
+            {
+              "title": "Sports Analytics Dashboards",
+              "graphic": "g33",
+              "parts": [
+                {
+                  "p": "Build dashboards that present athlete, team, match and performance data through interactive reports and visualizations."
+                }
+              ]
+            },
+            {
+              "title": "Fan Engagement Websites",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "Develop digital destinations for sports content, communities, updates, event information and fan interaction."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our Sports Web Development Capabilities"
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "Frontend development",
+              "Create responsive interfaces, dashboards, forms, navigation systems and interactive components."
+            ],
+            [
+              "Backend development",
+              "Build application logic, databases, authentication, APIs and business workflows."
+            ],
+            [
+              "API integrations",
+              "Connect external data sources, payment gateways, communication services and third-party systems."
+            ],
+            [
+              "Responsive web design",
+              "Develop interfaces that work across desktop, tablet and mobile devices."
+            ],
+            [
+              "Performance and security",
+              "Consider application speed, data protection, access controls and scalability throughout development."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/hire-sports-web-developers-section-1.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Why Build a Custom Sports Web Application?"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "A custom platform can be designed around your organization's specific workflows rather than relying on disconnected tools.",
+              "lead": true
+            },
+            {
+              "text": "It can help centralize information, automate repetitive administrative processes, improve access to data and create more consistent experiences for users."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Development Engagement Models"
+        },
+        {
+          "type": "panel",
+          "blocks": [
+            {
+              "type": "ticks",
+              "cols": 2,
+              "items": [
+                "Dedicated sports web developers.",
+                "Project-based web application development.",
+                "MVP development.",
+                "Existing platform enhancements.",
+                "Ongoing engineering support."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our Development Process"
+        },
+        {
+          "type": "panel",
+          "blocks": [
+            {
+              "type": "ticks",
+              "cols": 2,
+              "items": [
+                "Understand the business requirements and target users.",
+                "Define platform architecture and development scope.",
+                "Design interfaces and user journeys.",
+                "Develop frontend, backend and integrations.",
+                "Test functionality, security and responsiveness.",
+                "Deploy and support the platform."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/hire-sports-web-developers-section-2.webp",
+        "side": "left"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Why Product Partner?"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Product Partner works with sports businesses to translate operational challenges into practical digital products.",
+              "lead": true
+            },
+            {
+              "text": "Our approach combines product discovery, feature planning, UX/UI design, software engineering and integration planning. This helps ensure that web development decisions are connected to the product's actual purpose."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/hire-sports-web-developers-section-3.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Develop Your Sports Web Platform with Product Partner"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Build a sports website or web application designed around your users, workflows and business objectives."
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "text": "Hire Sports Web Developers",
+          "second": "Discuss Your Web Development Project"
+        },
+        {
+          "type": "tagline",
+          "text": "Product Partner — Your Sports Technology Product Development Partner."
+        }
+      ]
+    }
+  ],
+  "faqAt": 6,
+  "faqTitle": "Frequently Asked Questions"
+}

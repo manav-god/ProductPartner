@@ -1,0 +1,1174 @@
+[
+  {
+    "slug": "sports-team-management-software-development",
+    "label": "Sports team management software development",
+    "group": "software",
+    "metaTitle": "Sports Team Management Software Development | Product Partner",
+    "metaDescription": "Build custom sports team management software with Product Partner: athlete profiles, rosters, training schedules, attendance and reporting in one platform.",
+    "keywords": [
+      "Sports team management software development"
+    ],
+    "faqs": [
+      {
+        "question": "What is sports team management software development?",
+        "answer": "It is the process of designing and building digital platforms that help sports organizations manage athletes, teams, coaches, schedules, communication and administrative activities."
+      },
+      {
+        "question": "Can you develop software for multiple sports?",
+        "answer": "Yes. A custom platform can be designed to support multiple sports, teams, categories and organization-specific workflows."
+      },
+      {
+        "question": "Can the software include both web and mobile applications?",
+        "answer": "Yes. Depending on the project requirements, the solution can include a web-based administration platform and mobile applications for athletes, coaches, parents or other stakeholders."
+      },
+      {
+        "question": "How much does custom sports team management software cost?",
+        "answer": "The cost depends on feature complexity, user roles, integrations, platform requirements and development scope. A discovery and planning phase helps establish a more accurate estimate."
+      },
+      {
+        "question": "Can you integrate existing sports technology systems?",
+        "answer": "Yes. Integrations with third-party systems, APIs, payment services, wearables or other platforms can be considered based on technical availability and project requirements."
+      },
+      {
+        "question": "How long does it take to develop a sports team management platform?",
+        "answer": "The timeline depends on the scope, features, integrations and complexity. A focused MVP generally requires less development effort than a comprehensive multi-module platform."
+      }
+    ]
+  },
+  {
+    "slug": "sports-event-management-software-development",
+    "label": "Sports event management software development",
+    "group": "software",
+    "metaTitle": "Sports Event Management Software Development | Product Partner",
+    "metaDescription": "Build custom sports event management software with Product Partner: registration, fixtures, venues, scheduling, ticketing and live updates in one platform.",
+    "keywords": [
+      "Sports event management software development"
+    ],
+    "faqs": [
+      {
+        "question": "What is sports event management software?",
+        "answer": "It is a digital platform used to plan and manage sporting events, including registrations, participants, fixtures, schedules, venues, payments and results."
+      },
+      {
+        "question": "Can you develop custom tournament management software?",
+        "answer": "Yes. Tournament platforms can be designed around specific sports, competition formats, participant categories and operational workflows."
+      },
+      {
+        "question": "Can the platform support multiple sports and events?",
+        "answer": "Yes. A custom solution can support multiple sports, event types, categories and competitions, subject to the agreed product scope."
+      },
+      {
+        "question": "Can you integrate online registration and payments?",
+        "answer": "Yes. Registration workflows and payment gateway integrations can be included based on the selected providers, supported regions and project requirements."
+      },
+      {
+        "question": "Can sports event software include live scoring?",
+        "answer": "Yes. Live scoring and results modules can be developed for the relevant sport. The required scoring rules and workflows need to be defined during product planning."
+      },
+      {
+        "question": "How much does sports event management software development cost?",
+        "answer": "The cost depends on the platform's features, number of user roles, integrations, mobile requirements and overall complexity. Product discovery helps define the scope before estimating development costs."
+      }
+    ]
+  },
+  {
+    "slug": "sports-performance-tracking-software-development",
+    "label": "Sports performance tracking software development",
+    "group": "software",
+    "metaTitle": "Sports Performance Tracking Software Development | Product Partner",
+    "metaDescription": "Build custom sports performance tracking software with Product Partner to bring training, assessments and athlete progress together in one platform.",
+    "keywords": [
+      "Sports performance tracking software development"
+    ],
+    "faqs": [
+      {
+        "question": "What is sports performance tracking software?",
+        "answer": "It is software used to record, monitor and analyze athlete performance information, including assessments, training records, performance metrics and development progress."
+      },
+      {
+        "question": "Can you build a custom athlete performance tracking app?",
+        "answer": "Yes. We can develop web and mobile applications based on the sport, intended users, performance indicators and organizational requirements."
+      },
+      {
+        "question": "Can performance software integrate with wearable devices?",
+        "answer": "Yes, where compatible APIs or integration methods are available. Device compatibility, permissions and data availability must be evaluated during planning."
+      },
+      {
+        "question": "Can the platform track multiple sports?",
+        "answer": "Yes. A custom platform can support different sports through configurable performance metrics and assessment workflows."
+      },
+      {
+        "question": "Is athlete performance data secure?",
+        "answer": "Data protection should be considered from the beginning. Access controls, authentication, appropriate data storage and privacy requirements can be incorporated into the product architecture."
+      },
+      {
+        "question": "How much does performance tracking software development cost?",
+        "answer": "The cost depends on the metrics, integrations, dashboards, user roles and platform complexity. A defined MVP scope helps establish a realistic development estimate."
+      }
+    ]
+  },
+  {
+    "slug": "sports-coaching-software-development",
+    "label": "Sports coaching software development",
+    "group": "software",
+    "metaTitle": "Sports Coaching Software Development | Product Partner",
+    "metaDescription": "Build custom sports coaching software with Product Partner. Help coaches plan programs, evaluate athletes, track development and communicate with teams.",
+    "keywords": [
+      "Sports coaching software development"
+    ],
+    "faqs": [
+      {
+        "question": "What is sports coaching software?",
+        "answer": "Sports coaching software is a digital platform that helps coaches manage athletes, training plans, assessments, development goals, schedules and communication."
+      },
+      {
+        "question": "Can you develop a mobile app for sports coaches?",
+        "answer": "Yes. A custom mobile application can be developed for coaches, with features such as athlete profiles, training plans, session schedules, assessments and notifications."
+      },
+      {
+        "question": "Can coaching software support multiple coaches?",
+        "answer": "Yes. The platform can include multiple coach profiles, assignments, responsibilities and access permissions."
+      },
+      {
+        "question": "Can athletes access their development plans?",
+        "answer": "Yes. Athlete-facing dashboards can be developed to display assigned plans, goals, feedback and progress information."
+      },
+      {
+        "question": "Can coaching software connect with athlete management systems?",
+        "answer": "Yes. Integration can be planned through available APIs or custom interfaces, depending on the systems involved."
+      },
+      {
+        "question": "How much does sports coaching software development cost?",
+        "answer": "Development cost depends on features, user roles, platform requirements, integrations and complexity. Product discovery helps establish the required scope and estimate."
+      }
+    ]
+  },
+  {
+    "slug": "sports-marketplace-development",
+    "label": "Sports marketplace development",
+    "group": "software",
+    "metaTitle": "Sports Marketplace Development | Product Partner",
+    "metaDescription": "Build a custom sports marketplace with Product Partner. Connect buyers and sellers of sports equipment, coaching, training, facilities and event services.",
+    "keywords": [
+      "Sports marketplace development"
+    ],
+    "faqs": [
+      {
+        "question": "What is sports marketplace development?",
+        "answer": "It is the process of building digital platforms that connect users with sports products, services, facilities, coaches or other sports-related offerings."
+      },
+      {
+        "question": "Can you develop a multi-vendor sports marketplace?",
+        "answer": "Yes. A custom platform can support multiple vendors, individual dashboards, listing management, order workflows and administrative controls."
+      },
+      {
+        "question": "Can a sports marketplace include facility bookings?",
+        "answer": "Yes. Facility booking features can include availability calendars, time-slot selection, booking management and payment integration."
+      },
+      {
+        "question": "Can you build a sports marketplace mobile app?",
+        "answer": "Yes. Mobile applications can be developed for customers, vendors and administrators, depending on the product requirements."
+      },
+      {
+        "question": "How can a sports marketplace generate revenue?",
+        "answer": "Possible business models include transaction commissions, vendor subscriptions, listing fees, booking fees and premium placements. The appropriate model depends on the marketplace strategy."
+      },
+      {
+        "question": "How much does sports marketplace development cost?",
+        "answer": "The cost depends on the number of user roles, marketplace categories, transaction workflows, integrations and platform complexity."
+      }
+    ]
+  },
+  {
+    "slug": "sports-recruitment-platform-development",
+    "label": "Sports recruitment platform development",
+    "group": "software",
+    "metaTitle": "Sports Recruitment Platform Development | Product Partner",
+    "metaDescription": "Build a custom sports recruitment platform with Product Partner. Connect athletes, coaches and scouts through structured profiles and evaluations.",
+    "keywords": [
+      "Sports recruitment platform development"
+    ],
+    "faqs": [
+      {
+        "question": "What is a sports recruitment platform?",
+        "answer": "It is a digital platform that helps athletes present their profiles and allows recruiters, scouts and organizations to discover and evaluate potential talent."
+      },
+      {
+        "question": "Can you develop an athlete scouting application?",
+        "answer": "Yes. We can develop custom scouting platforms with athlete profiles, search filters, evaluation forms, reports and recruitment workflows."
+      },
+      {
+        "question": "Can athletes upload videos and performance information?",
+        "answer": "Yes. Video portfolios and relevant performance records can be incorporated, subject to media storage and integration requirements."
+      },
+      {
+        "question": "Can the platform support multiple sports?",
+        "answer": "Yes. Custom platforms can support multiple sports through configurable profiles, categories, search filters and evaluation criteria."
+      },
+      {
+        "question": "Can recruiters and athletes have different dashboards?",
+        "answer": "Yes. Separate user roles and permissions can be created for athletes, recruiters, scouts, organizations and administrators."
+      },
+      {
+        "question": "How much does sports recruitment platform development cost?",
+        "answer": "The cost depends on the number of user roles, profile features, search capabilities, media requirements, integrations and overall product complexity."
+      }
+    ]
+  },
+  {
+    "slug": "sports-fan-engagement-platform-development",
+    "label": "Sports fan engagement platform development",
+    "group": "software",
+    "metaTitle": "Sports Fan Engagement Platform Development | Product Partner",
+    "metaDescription": "Build a custom sports fan engagement platform with Product Partner. Give fans content, community and interactive experiences beyond matchday.",
+    "keywords": [
+      "Sports fan engagement platform development"
+    ],
+    "faqs": [
+      {
+        "question": "What is a sports fan engagement platform?",
+        "answer": "It is a digital platform that helps sports organizations connect with fans through content, updates, communities, loyalty programs and interactive experiences."
+      },
+      {
+        "question": "Can you develop a fan engagement mobile app?",
+        "answer": "Yes. We can develop custom mobile applications for sports teams, leagues, clubs and other sports organizations."
+      },
+      {
+        "question": "Can the platform include live scores?",
+        "answer": "Yes. Live scores and match updates can be integrated through suitable third-party data providers, depending on availability and licensing."
+      },
+      {
+        "question": "Can fan engagement software include loyalty programs?",
+        "answer": "Yes. Points, rewards, memberships and other engagement-based features can be developed around your business model."
+      },
+      {
+        "question": "Can the platform integrate with ticketing systems?",
+        "answer": "Yes. Ticketing, event and membership integrations can be considered based on the systems and APIs available."
+      },
+      {
+        "question": "How much does fan engagement platform development cost?",
+        "answer": "The cost depends on the features, user volume, integrations, content requirements and platform complexity."
+      }
+    ]
+  },
+  {
+    "slug": "sports-ticketing-software-development",
+    "label": "Sports ticketing software development",
+    "group": "software",
+    "metaTitle": "Sports Ticketing Software Development | Product Partner",
+    "metaDescription": "Build custom sports ticketing software with Product Partner: ticket sales, seat selection, digital passes and venue entry for organizers and spectators.",
+    "keywords": [
+      "Sports ticketing software development"
+    ],
+    "faqs": [
+      {
+        "question": "What is sports ticketing software?",
+        "answer": "It is a digital platform used to manage sports event ticket sales, bookings, payments, digital tickets and entry validation."
+      },
+      {
+        "question": "Can you develop a stadium ticketing system?",
+        "answer": "Yes. A custom platform can support venue-specific requirements, including seating categories, seat selection and entry management."
+      },
+      {
+        "question": "Can the system generate QR code tickets?",
+        "answer": "Yes. Digital tickets with unique QR codes can be developed, along with suitable validation workflows."
+      },
+      {
+        "question": "Can sports ticketing software integrate with payment gateways?",
+        "answer": "Yes. Supported payment providers can be integrated based on regional availability and project requirements."
+      },
+      {
+        "question": "Can ticketing software manage multiple events?",
+        "answer": "Yes. A custom platform can support multiple events, ticket categories, venues and organizers."
+      },
+      {
+        "question": "How much does sports ticketing software development cost?",
+        "answer": "The cost depends on booking complexity, seating requirements, payment integrations, event volume and platform features."
+      }
+    ]
+  },
+  {
+    "slug": "sports-streaming-platform-development",
+    "label": "Sports streaming platform development",
+    "group": "software",
+    "metaTitle": "Sports Streaming Platform Development | Product Partner",
+    "metaDescription": "Build a custom sports streaming platform with Product Partner. Deliver live matches, highlights and recorded sessions to viewers across devices.",
+    "keywords": [
+      "Sports streaming platform development"
+    ],
+    "faqs": [
+      {
+        "question": "What is sports streaming platform development?",
+        "answer": "It is the process of building digital platforms that distribute live or recorded sports content through web and mobile applications."
+      },
+      {
+        "question": "Can you develop a live sports streaming app?",
+        "answer": "Yes. We can develop applications that integrate suitable live video infrastructure, subject to streaming requirements and provider capabilities."
+      },
+      {
+        "question": "Can the platform support video-on-demand?",
+        "answer": "Yes. A video library can be developed to organize and distribute recorded matches, highlights, interviews and other content."
+      },
+      {
+        "question": "Can sports streaming platforms include subscriptions?",
+        "answer": "Yes. Subscription and pay-per-view workflows can be incorporated based on the business model and supported payment providers."
+      },
+      {
+        "question": "Can a streaming platform support mobile and web users?",
+        "answer": "Yes. The product can include web applications and mobile apps, depending on the target devices and development scope."
+      },
+      {
+        "question": "How much does sports streaming platform development cost?",
+        "answer": "The cost depends on application features, video infrastructure, expected viewers, storage, content delivery, monetization and integrations."
+      }
+    ]
+  },
+  {
+    "slug": "sports-mobile-app-development",
+    "label": "Sports mobile app development",
+    "group": "software",
+    "metaTitle": "Sports Mobile App Development | Product Partner",
+    "metaDescription": "Build a custom sports mobile app with Product Partner. Apps for athletes, coaches, teams, events and fans, from product discovery to launch.",
+    "keywords": [
+      "Sports mobile app development"
+    ],
+    "faqs": [
+      {
+        "question": "What is sports mobile app development?",
+        "answer": "It is the process of designing and building mobile applications for sports-related activities, including athlete management, coaching, training, events, ticketing and fan engagement."
+      },
+      {
+        "question": "Can you develop a custom sports app for my business?",
+        "answer": "Yes. We develop custom applications based on your business objectives, target users, required features and technology requirements."
+      },
+      {
+        "question": "Can one sports app support multiple user roles?",
+        "answer": "Yes. An application can support different roles, such as athletes, coaches, parents, administrators and other authorized users, with appropriate permissions."
+      },
+      {
+        "question": "Should I choose native or cross-platform app development?",
+        "answer": "The choice depends on device requirements, integrations, performance needs, budget and maintenance considerations. Product discovery helps determine the suitable approach."
+      },
+      {
+        "question": "Can a sports mobile app connect with wearable devices or third-party APIs?",
+        "answer": "Yes. Integrations can be explored based on device compatibility, API availability, permissions and technical requirements."
+      },
+      {
+        "question": "How much does sports mobile app development cost?",
+        "answer": "The cost depends on the app's features, number of platforms, backend requirements, integrations, design complexity and development scope."
+      }
+    ]
+  },
+  {
+    "slug": "athlete-sponsorship-platform-development",
+    "label": "Athlete sponsorship platform development",
+    "group": "software",
+    "metaTitle": "Athlete Sponsorship Platform Development | Product Partner",
+    "metaDescription": "Build a custom athlete sponsorship platform with Product Partner. Connect athletes and brands, manage agreements and track sponsorship campaigns.",
+    "keywords": [
+      "Athlete sponsorship platform development"
+    ],
+    "faqs": [
+      {
+        "question": "What is an athlete sponsorship platform?",
+        "answer": "It is a digital platform that connects athletes with brands and sponsors to discover, manage and coordinate partnership opportunities."
+      },
+      {
+        "question": "Can you develop an athlete sponsorship marketplace?",
+        "answer": "Yes. A custom marketplace can support athlete profiles, brand accounts, sponsorship listings, applications and partnership workflows."
+      },
+      {
+        "question": "Can brands search for athletes by sport or location?",
+        "answer": "Yes. Search and filtering can be configured around sport, location, category and other relevant profile information."
+      },
+      {
+        "question": "Can the platform manage sponsorship campaigns?",
+        "answer": "Yes. Campaign management features can organize deliverables, milestones, communication and reporting."
+      },
+      {
+        "question": "Can the platform support multiple sports?",
+        "answer": "Yes. A configurable platform can support multiple sports, athlete categories and sponsorship types."
+      },
+      {
+        "question": "How much does athlete sponsorship platform development cost?",
+        "answer": "The cost depends on user roles, marketplace functionality, campaign workflows, integrations and overall platform complexity."
+      }
+    ]
+  },
+  {
+    "slug": "sports-scoring-software-development",
+    "label": "Sports scoring software development",
+    "group": "software",
+    "metaTitle": "Sports Scoring Software Development | Product Partner",
+    "metaDescription": "Build custom sports scoring software with Product Partner. Record scores, manage match results and keep accurate records for every competition.",
+    "keywords": [
+      "Sports scoring software development"
+    ],
+    "faqs": [
+      {
+        "question": "What is sports scoring software?",
+        "answer": "It is software used to record, manage, calculate and display scores and results during sporting competitions."
+      },
+      {
+        "question": "Can you develop scoring software for a specific sport?",
+        "answer": "Yes. The scoring rules, match formats and workflows can be customized for the selected sport."
+      },
+      {
+        "question": "Can one scoring platform support multiple sports?",
+        "answer": "Yes. A configurable platform can support different sports with separate scoring rules and result structures."
+      },
+      {
+        "question": "Can scoring software integrate with tournament management systems?",
+        "answer": "Yes. Scoring data can be connected with fixtures, standings and competition records through suitable APIs or custom integrations."
+      },
+      {
+        "question": "Can scores be displayed on digital scoreboards?",
+        "answer": "Yes. Scoreboard interfaces can be developed for supported devices and display environments."
+      },
+      {
+        "question": "How much does sports scoring software development cost?",
+        "answer": "The cost depends on the number of sports, scoring complexity, user roles, integrations and platform requirements."
+      }
+    ]
+  },
+  {
+    "slug": "live-sports-scoring-platform-development",
+    "label": "Live sports scoring platform development",
+    "group": "software",
+    "metaTitle": "Live Sports Scoring Platform Development | Product Partner",
+    "metaDescription": "Build a custom live sports scoring platform with Product Partner. Share score updates and match progress with teams, organizers and fans as games happen.",
+    "keywords": [
+      "Live sports scoring platform development"
+    ],
+    "faqs": [
+      {
+        "question": "What is a live sports scoring platform?",
+        "answer": "It is a digital platform that records match events and distributes score updates to users while a sporting event is taking place."
+      },
+      {
+        "question": "Can you develop a real-time live score app?",
+        "answer": "Yes. We can develop mobile and web applications that display live scores through suitable real-time communication architecture."
+      },
+      {
+        "question": "Can the platform support multiple sports?",
+        "answer": "Yes. Different sports can be supported through configurable scoring rules, match structures and event types."
+      },
+      {
+        "question": "Can live scores be displayed on websites and venue screens?",
+        "answer": "Yes. Live scoring information can be presented through web interfaces, mobile apps and compatible digital displays."
+      },
+      {
+        "question": "Can live scoring connect with tournament management software?",
+        "answer": "Yes. The platform can integrate with fixtures, standings, results and other competition management systems."
+      },
+      {
+        "question": "How much does live sports scoring platform development cost?",
+        "answer": "The cost depends on the number of sports, real-time requirements, user volume, infrastructure, integrations and application features."
+      }
+    ]
+  },
+  {
+    "slug": "sports-statistics-platform-development",
+    "label": "Sports statistics platform development",
+    "group": "software",
+    "metaTitle": "Sports Statistics Platform Development | Product Partner",
+    "metaDescription": "Build a custom sports statistics platform with Product Partner. Turn player records, team performance and match data into clear, structured insight.",
+    "keywords": [
+      "Sports statistics platform development"
+    ],
+    "faqs": [
+      {
+        "question": "What is a sports statistics platform?",
+        "answer": "It is a digital platform that collects, manages and presents statistical information related to athletes, teams, matches and competitions."
+      },
+      {
+        "question": "Can you develop player and team statistics software?",
+        "answer": "Yes. Custom platforms can include individual athlete records, team statistics, match summaries and historical comparisons."
+      },
+      {
+        "question": "Can a sports statistics platform support multiple sports?",
+        "answer": "Yes. A configurable platform can support different sports through sport-specific data structures and statistical metrics."
+      },
+      {
+        "question": "Can the platform integrate external sports data APIs?",
+        "answer": "Yes. Third-party data integrations can be implemented where suitable APIs, permissions and licensing are available."
+      },
+      {
+        "question": "Can statistics be displayed through interactive dashboards?",
+        "answer": "Yes. Dashboards can include charts, tables, filters, comparisons and other visual representations of statistical information."
+      },
+      {
+        "question": "How much does sports statistics platform development cost?",
+        "answer": "The cost depends on data sources, statistical complexity, integrations, reporting requirements, user roles and overall platform scope."
+      }
+    ]
+  },
+  {
+    "slug": "fantasy-sports-platform-development",
+    "label": "Fantasy sports platform development",
+    "group": "software",
+    "metaTitle": "Fantasy Sports Platform Development | Product Partner",
+    "metaDescription": "Build a custom fantasy sports platform with Product Partner. Let fans create virtual teams, pick athletes and join contests based on real competitions.",
+    "keywords": [
+      "Fantasy sports platform development"
+    ],
+    "faqs": [
+      {
+        "question": "What is fantasy sports platform development?",
+        "answer": "It is the process of building digital platforms where users create virtual teams and participate in competitions based on real-world sporting performance."
+      },
+      {
+        "question": "Can you develop a fantasy cricket application?",
+        "answer": "Yes. A custom fantasy cricket platform can include player selection, team creation, contest management, scoring calculations and leaderboards."
+      },
+      {
+        "question": "Can one fantasy platform support multiple sports?",
+        "answer": "Yes. A configurable platform can support different sports through sport-specific player databases, team rules and scoring systems."
+      },
+      {
+        "question": "Can the platform integrate live sports data?",
+        "answer": "Yes. Relevant sports data APIs can be integrated, subject to provider availability, licensing and technical requirements."
+      },
+      {
+        "question": "Can fantasy sports platforms include paid contests?",
+        "answer": "The technical platform can be designed around different contest and payment models. However, paid participation and prize-based features require jurisdiction-specific legal and regulatory review before implementation."
+      },
+      {
+        "question": "How much does fantasy sports platform development cost?",
+        "answer": "The cost depends on supported sports, scoring complexity, user volume, integrations, payment requirements and overall product scope."
+      }
+    ]
+  },
+  {
+    "slug": "sports-data-management-software-development",
+    "label": "Sports data management software development",
+    "group": "software",
+    "metaTitle": "Sports Data Management Software Development | Product Partner",
+    "metaDescription": "Build custom sports data management software with Product Partner. Organize athlete profiles, team records, results and statistics in one system.",
+    "keywords": [
+      "Sports data management software development"
+    ],
+    "faqs": [
+      {
+        "question": "What is sports data management software?",
+        "answer": "It is software used to collect, organize, validate, store and retrieve information related to athletes, teams, competitions and sports operations."
+      },
+      {
+        "question": "Can you build a centralized sports database?",
+        "answer": "Yes. We can develop custom database systems around the organization's information structure, relationships and access requirements."
+      },
+      {
+        "question": "Can existing sports data be migrated?",
+        "answer": "Yes. Data migration can be planned for supported spreadsheets, databases and applications, subject to data quality and compatibility."
+      },
+      {
+        "question": "Can the platform connect with other sports applications?",
+        "answer": "Yes. API integrations and data exchange workflows can connect supported systems."
+      },
+      {
+        "question": "How do you manage data access?",
+        "answer": "Role-based permissions, authentication and appropriate access controls can be included according to organizational requirements."
+      },
+      {
+        "question": "How much does sports data management software development cost?",
+        "answer": "The cost depends on data volume, system complexity, migration requirements, integrations, reporting and security-related requirements."
+      }
+    ]
+  },
+  {
+    "slug": "sports-scheduling-software-development",
+    "label": "Sports scheduling software development",
+    "group": "software",
+    "metaTitle": "Sports Scheduling Software Development | Product Partner",
+    "metaDescription": "Build custom sports scheduling software with Product Partner. Coordinate matches, training, venues, coaches and officials from one platform.",
+    "keywords": [
+      "Sports scheduling software development"
+    ],
+    "faqs": [
+      {
+        "question": "What is sports scheduling software?",
+        "answer": "It is a digital system used to manage match fixtures, training sessions, event calendars, venue allocations and other sports-related schedules."
+      },
+      {
+        "question": "Can you develop automated sports fixture scheduling software?",
+        "answer": "Yes. Custom scheduling logic can be developed based on defined competition rules, venue availability and other constraints."
+      },
+      {
+        "question": "Can the platform manage training and match schedules together?",
+        "answer": "Yes. A centralized platform can manage multiple activity types through shared or separate calendars."
+      },
+      {
+        "question": "Can sports scheduling software identify conflicts?",
+        "answer": "Yes. Conflict detection can be implemented for defined constraints such as overlapping venues, team commitments or staff availability."
+      },
+      {
+        "question": "Can users receive schedule change notifications?",
+        "answer": "Yes. Notifications can be developed to communicate schedule changes, reminders and relevant updates."
+      },
+      {
+        "question": "How much does sports scheduling software development cost?",
+        "answer": "The cost depends on scheduling complexity, automation requirements, number of teams, venue integrations, user roles and platform features."
+      }
+    ]
+  },
+  {
+    "slug": "sports-venue-management-software-development",
+    "label": "Sports venue management software development",
+    "group": "software",
+    "metaTitle": "Sports Venue Management Software Development | Product Partner",
+    "metaDescription": "Build custom sports venue management software with Product Partner. Manage bookings, courts, equipment, memberships, payments and staff in one place.",
+    "keywords": [
+      "Sports venue management software development"
+    ],
+    "faqs": [
+      {
+        "question": "What is sports venue management software?",
+        "answer": "It is a digital platform used to manage sports facilities, bookings, schedules, memberships, payments and operational activities."
+      },
+      {
+        "question": "Can you develop a sports facility booking app?",
+        "answer": "Yes. A custom application can support facility discovery, availability calendars, time-slot selection, booking management and payments."
+      },
+      {
+        "question": "Can one platform manage multiple sports venues?",
+        "answer": "Yes. A multi-location platform can support different facilities, resources, administrators and booking rules."
+      },
+      {
+        "question": "Can the software manage memberships and subscriptions?",
+        "answer": "Yes. Membership registration, subscription plans, renewals and member records can be incorporated."
+      },
+      {
+        "question": "Can venue management software integrate with payment gateways?",
+        "answer": "Yes. Supported payment providers can be integrated according to regional availability and project requirements."
+      },
+      {
+        "question": "How much does sports venue management software development cost?",
+        "answer": "The cost depends on facility complexity, number of locations, booking workflows, memberships, integrations and platform requirements."
+      }
+    ]
+  },
+  {
+    "slug": "sports-crm-development",
+    "label": "Sports CRM development",
+    "group": "software",
+    "metaTitle": "Sports CRM Development | Product Partner",
+    "metaDescription": "Build a custom sports CRM with Product Partner. Manage relationships with athletes, parents, members, sponsors and partners in one connected system.",
+    "keywords": [
+      "Sports CRM development"
+    ],
+    "faqs": [
+      {
+        "question": "What is sports CRM software?",
+        "answer": "It is a customer relationship management platform designed to manage contacts, memberships, sponsors, leads and interactions within sports organizations."
+      },
+      {
+        "question": "Can you develop a CRM for a sports club?",
+        "answer": "Yes. A custom sports club CRM can manage members, athletes, parents, communication records and membership workflows."
+      },
+      {
+        "question": "Can sports CRM software manage sponsors?",
+        "answer": "Yes. Sponsor profiles, partnership discussions, follow-ups, agreement records and related activities can be included."
+      },
+      {
+        "question": "Can a sports CRM integrate with registration software?",
+        "answer": "Yes. Integrations can connect CRM records with supported registration, event management and other sports systems."
+      },
+      {
+        "question": "Can different teams have different CRM access permissions?",
+        "answer": "Yes. Role-based access can be configured for administrators, sales teams, membership staff and other authorized users."
+      },
+      {
+        "question": "How much does sports CRM development cost?",
+        "answer": "The cost depends on user roles, CRM modules, automation requirements, integrations, data migration and overall platform complexity."
+      }
+    ]
+  },
+  {
+    "slug": "nil-platform-development",
+    "label": "NIL platform development",
+    "group": "software",
+    "metaTitle": "NIL Platform Development | Product Partner",
+    "metaDescription": "Build a custom NIL platform with Product Partner. Connect student-athletes with brands and manage Name, Image and Likeness opportunities in one place.",
+    "keywords": [
+      "NIL platform development"
+    ],
+    "faqs": [
+      {
+        "question": "What is NIL platform development?",
+        "answer": "NIL platform development involves creating digital products that connect athletes with brands and commercial opportunities involving their name, image and likeness."
+      },
+      {
+        "question": "How much does it cost to develop an NIL platform?",
+        "answer": "The cost depends on the number of user roles, marketplace functionality, integrations, payment workflows, security requirements and overall product complexity. A clearly scoped MVP can help establish the initial development requirements."
+      },
+      {
+        "question": "What features should an NIL platform include?",
+        "answer": "Common features include athlete profiles, brand dashboards, opportunity listings, search and matching, messaging, campaign management, agreement records and analytics."
+      },
+      {
+        "question": "Can you develop an NIL marketplace?",
+        "answer": "Yes. A custom NIL marketplace can support athlete discovery, brand listings, partnership requests, campaign workflows and other features based on the intended business model."
+      },
+      {
+        "question": "Can an NIL platform integrate payment systems?",
+        "answer": "Yes. Payment integrations can be planned to support the platform's payment model, transaction tracking and relevant operational requirements."
+      },
+      {
+        "question": "Can an NIL platform support NCAA-related workflows?",
+        "answer": "A platform can help organize deal information, documents and reporting reminders. Official reporting and compliance decisions remain subject to the applicable governing processes and rules."
+      },
+      {
+        "question": "How long does it take to develop an NIL platform?",
+        "answer": "Development time depends on the product scope, integrations, design requirements and testing. The timeline can be estimated after defining the MVP and technical requirements."
+      }
+    ]
+  },
+  {
+    "slug": "nil-management-software-development",
+    "label": "NIL management software development",
+    "group": "software",
+    "metaTitle": "NIL Management Software Development | Product Partner",
+    "metaDescription": "Build custom NIL management software with Product Partner. Organize Name, Image and Likeness agreements, campaigns and stakeholders in one system.",
+    "keywords": [
+      "NIL management software development"
+    ],
+    "faqs": [
+      {
+        "question": "What is NIL management software?",
+        "answer": "NIL management software helps organizations manage athlete profiles, commercial agreements, sponsorship campaigns, deliverables, payment records and related administrative workflows."
+      },
+      {
+        "question": "What is the difference between an NIL platform and NIL management software?",
+        "answer": "An NIL platform often focuses on connecting athletes and brands through discovery and partnership opportunities. NIL management software focuses on organizing and managing deals, contracts, campaigns and operational records. A product can combine both capabilities."
+      },
+      {
+        "question": "Can NIL management software track athlete contracts?",
+        "answer": "Yes. It can include contract storage, agreement details, deal status, expiry dates, renewal reminders and document access controls."
+      },
+      {
+        "question": "Can the software manage multiple athletes?",
+        "answer": "Yes. A custom system can support multiple athlete profiles, portfolios, assigned representatives, partnership histories and role-based access."
+      },
+      {
+        "question": "Can NIL software manage sponsorship campaigns?",
+        "answer": "Yes. Campaign modules can support assignments, content submissions, approval workflows, deadlines and deliverable tracking."
+      },
+      {
+        "question": "Can NIL management software help with compliance?",
+        "answer": "It can support documentation, reminders, activity records and internal reporting workflows. However, software alone cannot guarantee compliance. Applicable rules and official reporting requirements must be verified separately."
+      },
+      {
+        "question": "Can you build NIL management software for a startup?",
+        "answer": "Yes. Product Partner can help define an MVP, prioritize essential modules and develop a custom NIL management product that can be expanded as the business grows."
+      }
+    ]
+  },
+  {
+    "slug": "sports-registration-platform-development",
+    "label": "Sports registration platform development",
+    "group": "software",
+    "metaTitle": "Sports Registration Platform Development | Product Partner",
+    "metaDescription": "Build a custom sports registration platform with Product Partner. Collect athlete information, process payments and verify eligibility in one system.",
+    "keywords": [
+      "Sports registration platform development"
+    ],
+    "faqs": [
+      {
+        "question": "What is sports registration platform development?",
+        "answer": "It is the process of building custom software that allows sports organizations to manage athlete enrollment, team registration, event applications, payments and participant records."
+      },
+      {
+        "question": "What features should sports registration software include?",
+        "answer": "Common features include online forms, athlete profiles, team registration, document uploads, payment processing, notifications, eligibility workflows and administrative dashboards."
+      },
+      {
+        "question": "Can a sports registration platform support both individuals and teams?",
+        "answer": "Yes. A custom platform can support individual athlete applications, team registration, roster submissions and organization-level accounts."
+      },
+      {
+        "question": "Can registration software collect online payments?",
+        "answer": "Yes. Payment gateway integrations can support registration fees, transaction records, receipts and payment-status updates."
+      },
+      {
+        "question": "Can the platform manage multiple tournaments?",
+        "answer": "Yes. It can support multiple events, registration periods, categories, participant limits and separate administrative workflows."
+      },
+      {
+        "question": "Can the registration platform integrate with other sports software?",
+        "answer": "Yes. Depending on available APIs and technical requirements, it can connect with athlete management systems, scheduling software, CRM platforms and other digital tools."
+      },
+      {
+        "question": "How much does it cost to develop a sports registration platform?",
+        "answer": "The cost depends on user roles, registration complexity, payment integrations, document management, reporting and other requirements. The MVP scope should be defined before estimating development costs."
+      }
+    ]
+  },
+  {
+    "slug": "sports-community-platform-development",
+    "label": "Sports community platform development",
+    "group": "software",
+    "metaTitle": "Sports Community Platform Development | Product Partner",
+    "metaDescription": "Build a custom sports community platform with Product Partner. Bring athletes, coaches, fans and members together in one connected digital space.",
+    "keywords": [
+      "Sports community platform development"
+    ],
+    "faqs": [
+      {
+        "question": "What is sports community platform development?",
+        "answer": "It involves building digital platforms where athletes, coaches, fans and sports organizations can connect, share content, participate in discussions and engage in community activities."
+      },
+      {
+        "question": "What features should a sports community platform include?",
+        "answer": "Common features include member profiles, groups, posts, discussions, comments, messaging, notifications, events and moderation tools."
+      },
+      {
+        "question": "Can you build a sports social networking app?",
+        "answer": "Yes. A custom sports social networking app can include user profiles, connections, feeds, groups, messaging and sport-specific features."
+      },
+      {
+        "question": "Can a sports community platform support multiple sports?",
+        "answer": "Yes. The platform can be structured around multiple sports, with separate communities, categories, groups and content experiences."
+      },
+      {
+        "question": "Can community platforms include event management?",
+        "answer": "Yes. Events can be integrated into the platform through event listings, registrations, reminders and participation tracking."
+      },
+      {
+        "question": "How do you manage inappropriate content on a sports community platform?",
+        "answer": "Moderation capabilities can include content reporting, administrator review, user restrictions, automated moderation integrations and community guidelines."
+      },
+      {
+        "question": "How much does sports community platform development cost?",
+        "answer": "Development costs depend on the platform's functionality, number of user roles, web and mobile requirements, communication features, integrations and scalability needs. Defining an MVP helps establish a realistic development scope."
+      }
+    ]
+  },
+  {
+    "slug": "hire-sports-software-developers",
+    "label": "Hire sports software developers",
+    "group": "hire",
+    "metaTitle": "Hire Sports Software Developers | Product Partner",
+    "metaDescription": "Hire sports software developers with Product Partner to build platforms for athletes, teams, competitions, operations and fan experiences.",
+    "keywords": [
+      "Hire sports software developers"
+    ],
+    "faqs": [
+      {
+        "question": "Can I hire sports software developers for a custom project?",
+        "answer": "Yes. Development support can be planned for custom sports platforms, management systems, analytics products and other sports technology solutions."
+      },
+      {
+        "question": "What types of sports software can you develop?",
+        "answer": "Potential solutions include athlete management, team management, tournament management, registration, scheduling, marketplaces, fan engagement and sports analytics software."
+      },
+      {
+        "question": "Can I hire developers for an existing sports platform?",
+        "answer": "Yes. Development resources can support existing products through feature development, integrations, maintenance and technical improvements."
+      },
+      {
+        "question": "Can you help develop an MVP?",
+        "answer": "Yes. Product discovery and MVP planning can help identify the essential features needed to validate your product concept."
+      },
+      {
+        "question": "Can developers work with our existing team?",
+        "answer": "Development engagement can be structured to support collaboration with your internal product, design or engineering teams."
+      },
+      {
+        "question": "How do I get started?",
+        "answer": "Share your product idea, technical requirements and preferred engagement model. The next step is to define the scope and development approach."
+      }
+    ]
+  },
+  {
+    "slug": "hire-sports-app-developers",
+    "label": "Hire sports app developers",
+    "group": "hire",
+    "metaTitle": "Hire Sports App Developers | Product Partner",
+    "metaDescription": "Hire sports app developers with Product Partner to build apps for athletes, coaches, teams, tournaments and fans, from first idea to launch.",
+    "keywords": [
+      "Hire sports app developers"
+    ],
+    "faqs": [
+      {
+        "question": "Can you develop custom sports applications?",
+        "answer": "Yes. Applications can be developed around specific sports, user groups and business requirements."
+      },
+      {
+        "question": "Can sports apps support both athletes and coaches?",
+        "answer": "Yes. Applications can include separate user experiences and permissions for athletes, coaches, parents and administrators."
+      },
+      {
+        "question": "Can you integrate live scores and sports data?",
+        "answer": "Yes. External sports data APIs can be integrated depending on data availability, licensing and technical requirements."
+      },
+      {
+        "question": "Can you build both Android and iOS applications?",
+        "answer": "The development approach can support Android, iOS or cross-platform requirements depending on the selected architecture."
+      },
+      {
+        "question": "Can you develop an MVP sports app?",
+        "answer": "Yes. An MVP can focus on essential user journeys and features before expanding into a broader product."
+      },
+      {
+        "question": "Can you improve an existing sports app?",
+        "answer": "Yes. Support can include new features, integrations, interface improvements, bug fixes and technical enhancements."
+      }
+    ]
+  },
+  {
+    "slug": "hire-sports-web-developers",
+    "label": "Hire sports web developers",
+    "group": "hire",
+    "metaTitle": "Hire Sports Web Developers | Product Partner",
+    "metaDescription": "Hire sports web developers with Product Partner to build management portals, tournament websites, marketplaces, dashboards and fan platforms.",
+    "keywords": [
+      "Hire sports web developers"
+    ],
+    "faqs": [
+      {
+        "question": "Can you develop custom sports websites?",
+        "answer": "Yes. Development can include informational websites, interactive portals, dashboards and complete web applications."
+      },
+      {
+        "question": "What types of sports web applications can you build?",
+        "answer": "Examples include team management systems, tournament platforms, athlete databases, registration portals, marketplaces and analytics dashboards."
+      },
+      {
+        "question": "Can sports web applications connect with mobile apps?",
+        "answer": "Yes. A shared backend and API architecture can support both web and mobile applications where appropriate."
+      },
+      {
+        "question": "Can you integrate third-party sports APIs?",
+        "answer": "Yes. Integrations depend on API availability, licensing, documentation and technical compatibility."
+      },
+      {
+        "question": "Can you work on an existing sports website?",
+        "answer": "Yes. Support can include redesigns, functionality improvements, integrations and performance enhancements."
+      },
+      {
+        "question": "Are web applications mobile-friendly?",
+        "answer": "Responsive interfaces can be designed to work across different screen sizes and devices."
+      }
+    ]
+  },
+  {
+    "slug": "hire-sports-backend-developers",
+    "label": "Hire sports backend developers",
+    "group": "hire",
+    "metaTitle": "Hire Sports Backend Developers | Product Partner",
+    "metaDescription": "Hire sports backend developers with Product Partner for reliable APIs, databases, access control, integrations and real-time sports features.",
+    "keywords": [
+      "Hire sports backend developers"
+    ],
+    "faqs": [
+      {
+        "question": "What do sports backend developers do?",
+        "answer": "They develop the server-side systems, APIs, databases and application logic that power sports websites and mobile applications."
+      },
+      {
+        "question": "Can backend developers build sports APIs?",
+        "answer": "Yes. Custom APIs can support athlete data, team management, event information, scoring, statistics and other product functionality."
+      },
+      {
+        "question": "Can you integrate third-party sports data APIs?",
+        "answer": "Yes. Integration depends on provider documentation, licensing, data availability and technical compatibility."
+      },
+      {
+        "question": "Can backend developers improve an existing application?",
+        "answer": "Yes. They can work on database optimization, API improvements, integrations, security and new backend features."
+      },
+      {
+        "question": "Can backend architecture support both web and mobile applications?",
+        "answer": "Yes. A shared backend and API layer can support multiple application interfaces."
+      },
+      {
+        "question": "How do I hire sports backend developers?",
+        "answer": "Start by sharing your application requirements, existing technology stack and development priorities so the engagement can be scoped appropriately."
+      }
+    ]
+  },
+  {
+    "slug": "hire-sports-frontend-developers",
+    "label": "Hire sports frontend developers",
+    "group": "hire",
+    "metaTitle": "Hire Sports Frontend Developers | Product Partner",
+    "metaDescription": "Hire sports frontend developers with Product Partner to build clear, responsive dashboards, portals and websites for athletes, coaches and fans.",
+    "keywords": [
+      "Hire sports frontend developers"
+    ],
+    "faqs": [
+      {
+        "question": "What do sports frontend developers do?",
+        "answer": "They build the visual and interactive parts of sports websites and applications that users access through browsers or supported devices."
+      },
+      {
+        "question": "Can frontend developers build sports dashboards?",
+        "answer": "Yes. They can develop dashboards for athlete information, team operations, statistics, registration and administrative reporting."
+      },
+      {
+        "question": "Can you develop responsive sports websites?",
+        "answer": "Yes. Interfaces can be designed to adapt to desktop, tablet and mobile screen sizes."
+      },
+      {
+        "question": "Can frontend developers integrate APIs?",
+        "answer": "Yes. Frontend applications can connect with backend APIs to display and update application information."
+      },
+      {
+        "question": "Can you improve an existing sports application interface?",
+        "answer": "Yes. Support can include interface redesigns, component development, usability improvements and performance optimization."
+      },
+      {
+        "question": "Can frontend development support complex sports data?",
+        "answer": "Yes. Charts, tables, filters and interactive visualizations can be developed according to the product's data and user requirements."
+      }
+    ]
+  },
+  {
+    "slug": "hire-sports-reactjs-developers",
+    "label": "Hire sports React.js developers",
+    "group": "hire",
+    "metaTitle": "Hire Sports React.js Developers | Product Partner",
+    "metaDescription": "Hire sports React.js developers with Product Partner to build interactive web apps for athlete management, analytics, tournaments and fan platforms.",
+    "keywords": [
+      "Hire sports React.js developers"
+    ],
+    "faqs": [
+      {
+        "question": "Can React.js be used to develop sports applications?",
+        "answer": "Yes. React.js can be used to develop browser-based sports applications, dashboards, portals and interactive web platforms."
+      },
+      {
+        "question": "Can React.js support live sports scores?",
+        "answer": "Yes. A React frontend can display real-time score updates when connected to a suitable backend or live data service."
+      },
+      {
+        "question": "Can React.js integrate with sports APIs?",
+        "answer": "Yes. React applications can communicate with APIs to retrieve and display sports information."
+      },
+      {
+        "question": "Can you build sports analytics dashboards using React?",
+        "answer": "Yes. React can support interactive dashboards containing charts, tables, filters and performance information."
+      },
+      {
+        "question": "Can React.js applications work with mobile apps?",
+        "answer": "Yes. A shared backend and API architecture can support a React web application alongside separately developed mobile applications."
+      },
+      {
+        "question": "Can you work on an existing React project?",
+        "answer": "Yes. Support can include feature development, bug fixes, refactoring, API integrations and frontend optimization."
+      }
+    ]
+  },
+  {
+    "slug": "hire-sports-mobile-app-developers",
+    "label": "Hire sports mobile app developers",
+    "group": "hire",
+    "metaTitle": "Hire Sports Mobile App Developers | Product Partner",
+    "metaDescription": "Hire sports mobile app developers with Product Partner to build training, coaching, team, event and fan engagement apps for connected experiences.",
+    "keywords": [
+      "Hire sports mobile app developers"
+    ],
+    "faqs": [
+      {
+        "question": "Can you build both Android and iOS sports apps?",
+        "answer": "Yes. The development approach can support Android, iOS or both, depending on the product requirements."
+      },
+      {
+        "question": "Can you develop cross-platform sports applications?",
+        "answer": "Yes. Cross-platform technologies can be considered when they meet the application's functionality and performance requirements."
+      },
+      {
+        "question": "Can sports mobile apps include push notifications?",
+        "answer": "Yes. Notifications can support event reminders, team updates, training assignments and other relevant activities."
+      },
+      {
+        "question": "Can you integrate live sports data into mobile apps?",
+        "answer": "Yes. Live data can be integrated through supported third-party APIs and backend services."
+      },
+      {
+        "question": "Can you develop an MVP mobile application?",
+        "answer": "Yes. An MVP can focus on essential functionality and user journeys before additional features are introduced."
+      },
+      {
+        "question": "Can you improve an existing sports mobile app?",
+        "answer": "Yes. Development support can include feature additions, integrations, interface improvements, testing and maintenance."
+      }
+    ]
+  },
+  {
+    "slug": "hire-sports-full-stack-developers",
+    "label": "Hire sports full-stack developers",
+    "group": "hire",
+    "metaTitle": "Hire Sports Full-Stack Developers | Product Partner",
+    "metaDescription": "Hire sports full-stack developers with Product Partner to build your product end to end: frontend, backend, databases, APIs and integrations.",
+    "keywords": [
+      "Hire sports full-stack developers"
+    ],
+    "faqs": [
+      {
+        "question": "What is a sports full-stack developer?",
+        "answer": "A sports full-stack developer works across the frontend and backend components of sports websites and applications."
+      },
+      {
+        "question": "Can full-stack developers build complete sports applications?",
+        "answer": "Yes. They can contribute to complete application development, although complex products may require additional specialized engineering roles."
+      },
+      {
+        "question": "Can full-stack developers build sports dashboards?",
+        "answer": "Yes. They can develop dashboard interfaces, backend services, databases and APIs required to support them."
+      },
+      {
+        "question": "Can full-stack developers integrate sports APIs?",
+        "answer": "Yes. They can connect application components with external sports data and other third-party services."
+      },
+      {
+        "question": "Are full-stack developers suitable for sports startup MVPs?",
+        "answer": "They can be useful for MVP projects where a developer needs to contribute across multiple application layers."
+      },
+      {
+        "question": "Can full-stack developers work with an existing engineering team?",
+        "answer": "Yes. They can support feature development, integrations and ongoing product engineering alongside internal developers."
+      }
+    ]
+  },
+  {
+    "slug": "hire-sports-software-development-team",
+    "label": "Hire sports software development team",
+    "group": "hire",
+    "metaTitle": "Hire Sports Software Development Team | Product Partner",
+    "metaDescription": "Hire a sports software development team with Product Partner: product planning, design, engineering, testing and support for your digital product.",
+    "keywords": [
+      "Hire sports software development team"
+    ],
+    "faqs": [
+      {
+        "question": "What does a sports software development team do?",
+        "answer": "A sports software development team plans, designs, develops, tests and supports digital products for sports businesses and organizations."
+      },
+      {
+        "question": "Can I hire a dedicated sports software development team?",
+        "answer": "Engagement can be structured around dedicated development resources and your product roadmap, subject to project requirements and team availability."
+      },
+      {
+        "question": "What roles are required for a sports software development project?",
+        "answer": "Depending on complexity, a project may require product strategy, UI/UX design, frontend, backend, mobile development, AI expertise and quality assurance."
+      },
+      {
+        "question": "Can your team develop an MVP?",
+        "answer": "Yes. MVP development can focus on essential functionality and the primary user journeys required to validate a product concept."
+      },
+      {
+        "question": "Can you work with our existing development team?",
+        "answer": "Yes. Team extension can be considered when your business needs additional engineering or product development capabilities."
+      },
+      {
+        "question": "Can you develop both web and mobile sports platforms?",
+        "answer": "Yes. The architecture and team composition can be planned to support web applications, mobile apps or both."
+      },
+      {
+        "question": "How much does it cost to hire a sports software development team?",
+        "answer": "The cost depends on team composition, engagement model, project scope, technology requirements and development duration. A discovery discussion can help establish a realistic scope and estimate."
+      }
+    ]
+  }
+]

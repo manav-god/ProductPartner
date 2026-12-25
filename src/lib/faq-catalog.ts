@@ -24,6 +24,7 @@ import { supplyChainVisibility } from "@/lib/industries/supply-chain-visibility"
 import { tennisAppDevelopment } from "@/lib/industries/tennis-app-development";
 import { transportationManagement } from "@/lib/industries/transportation-management";
 import type { IndustryPageData } from "@/lib/industries/types";
+import { sportsPages } from "@/lib/sports-pages";
 
 export type FaqItem = {
   question: string;
@@ -640,6 +641,11 @@ export const faqPages: FaqPage[] = [
   industryFaq("/logistics-transportation-technology/freight-brokerage-software-development", "Logistics / Freight brokerage", freightBrokerage),
   industryFaq("/logistics-transportation-technology/custom-fleet-management-software-development", "Logistics / Fleet management", fleetManagement),
   industryFaq("/logistics-transportation-technology/custom-route-optimization-software-development", "Logistics / Route optimization", routeOptimization),
+  ...sportsPages.map((page) => ({
+    path: `/${page.slug}`,
+    label: `${page.group === "hire" ? "Hire" : "Sports software"} / ${page.label}`,
+    items: page.faqs,
+  })),
 ];
 
 export function faqPageByPath(path: string) {

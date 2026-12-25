@@ -1,0 +1,412 @@
+{
+  "path": "/fantasy-sports-platform-development",
+  "template": "solution",
+  "hero": {
+    "title": [
+      "Fantasy Sports Platform Development"
+    ],
+    "paras": [
+      "Fantasy sports platforms bring sports fans closer to competitions by allowing them to create virtual teams, select athletes and participate in contests based on real-world sporting performance."
+    ],
+    "button": "Discuss Your Fantasy Sports Product",
+    "image": {
+      "src": "/images/pages/fantasy-sports-platform-development-hero.webp",
+      "alt": "Fantasy Sports Platform Development"
+    }
+  },
+  "quick": {
+    "label": "Quick summary",
+    "paras": [
+      "Developing a successful fantasy sports product requires more than a team-selection interface. It involves competition formats, player databases, scoring rules, leaderboard calculations, user accounts and reliable data integrations.",
+      "At Product Partner, we help sports startups, entrepreneurs and organizations plan and develop custom fantasy sports platforms. We focus on building digital products around your business model, target audience, selected sports and technical requirements.",
+      "Whether you want to develop a fantasy cricket application, a multi-sport fantasy platform or a custom fantasy league product, we can help define and build the solution."
+    ]
+  },
+  "sections": [
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/fantasy-sports-platform-development-section-1.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "What Is Fantasy Sports Platform Development?"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Fantasy sports platform development involves designing and building digital applications where users create virtual teams using real-world athletes and participate in competitions based on defined scoring rules.",
+              "lead": true
+            },
+            {
+              "text": "Depending on the platform model, users may join public or private contests, select players, manage teams, view points and track leaderboard positions."
+            },
+            {
+              "text": "A fantasy platform can support individual sports or multiple sporting categories. Its competition formats, scoring calculations and user journeys should be designed around the selected sport and applicable business requirements."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our Fantasy Sports Platform Development Services"
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 3,
+          "items": [
+            {
+              "title": "1. Custom Fantasy Sports App Development",
+              "graphic": "g01",
+              "parts": [
+                {
+                  "p": "We develop fantasy sports applications with user registration, team creation, contest participation, player selection and leaderboard features."
+                },
+                {
+                  "p": "The platform can be designed for mobile, web or both, depending on the target audience."
+                }
+              ]
+            },
+            {
+              "title": "2. Fantasy Cricket and Multi-Sport Platform Development",
+              "graphic": "g25",
+              "parts": [
+                {
+                  "p": "Build sport-specific fantasy products or configurable platforms that support multiple sports."
+                },
+                {
+                  "p": "Each sport can have its own player attributes, team composition rules, match formats and scoring calculations."
+                }
+              ]
+            },
+            {
+              "title": "3. Fantasy Team and Player Selection Systems",
+              "graphic": "g32",
+              "parts": [
+                {
+                  "p": "Develop interfaces that allow users to explore player information, create virtual teams and manage selections within defined platform rules."
+                }
+              ]
+            },
+            {
+              "title": "4. Contest and League Management",
+              "graphic": "g33",
+              "parts": [
+                {
+                  "p": "Create public contests, private leagues, competition categories and participation workflows."
+                },
+                {
+                  "p": "Administrators can manage contest structures, eligibility requirements and competition settings."
+                }
+              ]
+            },
+            {
+              "title": "5. Points Calculation and Leaderboards",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "Build scoring engines that calculate fantasy points using predefined rules and relevant sporting data."
+                },
+                {
+                  "p": "Leaderboards can display individual and contest rankings based on validated calculations."
+                }
+              ]
+            },
+            {
+              "title": "6. Sports Data API Integration",
+              "graphic": "g06",
+              "parts": [
+                {
+                  "p": "Integrate supported data providers to obtain match information, player statistics and relevant sporting events."
+                },
+                {
+                  "p": "Data availability, licensing and update frequency depend on the selected provider."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Essential Features of a Fantasy Sports Platform",
+          "paras": [
+            {
+              "text": "A custom fantasy sports product may include:"
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "User registration",
+              "Account creation and authentication."
+            ],
+            [
+              "Player database",
+              "Player profiles and relevant sporting information."
+            ],
+            [
+              "Team creation",
+              "Select athletes for virtual teams."
+            ],
+            [
+              "Team composition rules",
+              "Define selection limits and eligibility."
+            ],
+            [
+              "Contest management",
+              "Create and manage competitions."
+            ],
+            [
+              "Private leagues",
+              "Support invitation-based competitions."
+            ],
+            [
+              "Points engine",
+              "Calculate scores based on configured rules."
+            ],
+            [
+              "Leaderboards",
+              "Display contest rankings and user standings."
+            ],
+            [
+              "Match integration",
+              "Connect with relevant sports data providers."
+            ],
+            [
+              "Notifications",
+              "Share match and contest updates."
+            ],
+            [
+              "Admin dashboard",
+              "Manage users, contests and scoring settings."
+            ],
+            [
+              "Analytics",
+              "Review participation and platform activity."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Additional features can be introduced based on the business model and user experience strategy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Who Needs Fantasy Sports Platform Development?"
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "Sports technology startups",
+              "Launch fantasy sports products for specific sports or markets."
+            ],
+            [
+              "Sports entrepreneurs",
+              "Build digital fantasy competition businesses."
+            ],
+            [
+              "Sports media companies",
+              "Extend their audience experience through interactive fantasy features."
+            ],
+            [
+              "Sports organizations",
+              "Create fan engagement experiences connected to competitions."
+            ],
+            [
+              "Existing gaming businesses",
+              "Explore sports-focused digital products where legally permitted."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/fantasy-sports-platform-development-section-2.webp",
+        "side": "left"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Custom Fantasy Sports Software vs. Ready-Made Platforms"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Ready-made fantasy sports solutions may provide standard features, but they may not match every business model, competition format or user experience requirement.",
+              "lead": true
+            },
+            {
+              "text": "Custom development allows businesses to define their own scoring logic, contest structures, player selection rules, integrations and platform branding."
+            },
+            {
+              "text": "It also creates greater flexibility when expanding into additional sports or introducing new competition formats."
+            },
+            {
+              "text": "However, fantasy sports products require careful legal and compliance planning. Regulations can differ significantly by jurisdiction, particularly where paid contests, prizes or other monetary participation models are involved."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our Fantasy Sports Platform Development Process"
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 3,
+          "items": [
+            {
+              "title": "1. Product discovery",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Understand your target audience, sports categories, business model and market requirements."
+                }
+              ]
+            },
+            {
+              "title": "2. Product planning",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Define competition formats, player selection rules, scoring logic and MVP priorities."
+                }
+              ]
+            },
+            {
+              "title": "3. UX/UI design",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Design team creation, contest participation and leaderboard experiences."
+                }
+              ]
+            },
+            {
+              "title": "4. Custom development",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Build the applications, backend, scoring engine and required integrations."
+                }
+              ]
+            },
+            {
+              "title": "5. Testing and validation",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Test scoring calculations, match data, competition rules, permissions and platform workflows."
+                }
+              ]
+            },
+            {
+              "title": "6. Ongoing support",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Improve the product with additional sports, features, integrations and performance enhancements."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "image": {
+        "src": "/images/pages/fantasy-sports-platform-development-section-3.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Why Choose Product Partner?"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Fantasy sports platforms combine sports data, competition logic, user experience and complex product workflows.",
+              "lead": true
+            },
+            {
+              "text": "Product Partner brings sports industry understanding, product strategy and custom software development to help startups and organizations turn fantasy sports concepts into digital products."
+            },
+            {
+              "text": "We work with clients to define the business model, plan the MVP, structure the scoring system, design user journeys and develop web and mobile applications."
+            },
+            {
+              "text": "Our focus is on building a product that can evolve as the business introduces new sports, competition formats and audience experiences."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/fantasy-sports-platform-development-section-4.webp",
+        "side": "left"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Build Your Fantasy Sports Platform with Product Partner"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Planning a fantasy cricket application or a multi-sport fantasy platform?",
+              "lead": true
+            },
+            {
+              "text": "Product Partner can help you define the product model, plan the architecture and develop a custom fantasy sports solution."
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "text": "Discuss Your Fantasy Sports Product"
+        }
+      ]
+    }
+  ],
+  "faqAt": 7,
+  "faqTitle": "Frequently Asked Questions"
+}

@@ -1,0 +1,393 @@
+{
+  "path": "/sports-scoring-software-development",
+  "template": "solution",
+  "hero": {
+    "title": [
+      "Sports Scoring Software Development"
+    ],
+    "paras": [
+      "Accurate scoring is essential to sporting competitions. Organizers, officials and teams need reliable ways to record scores, manage match results and maintain competition records."
+    ],
+    "button": "Discuss Your Sports Scoring Project",
+    "image": {
+      "src": "/images/pages/sports-scoring-software-development-hero.webp",
+      "alt": "Sports Scoring Software Development"
+    }
+  },
+  "quick": {
+    "label": "Quick summary",
+    "paras": [
+      "When scoring is handled manually or through disconnected tools, updating results and maintaining consistent records can become difficult, particularly across multiple matches, venues and competitions.",
+      "At Product Partner, we help sports organizations, leagues, federations, event organizers and sports technology startups develop custom sports scoring software. We build digital products that organize scoring workflows, maintain match records and support competition operations.",
+      "Whether you need a scoring application for a particular sport or a configurable platform for multiple competitions, we can help plan and develop the solution around your requirements."
+    ]
+  },
+  "sections": [
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/sports-scoring-software-development-section-1.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "What Is Sports Scoring Software?"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Sports scoring software is a digital system used to record, manage and display scores and results during sporting competitions.",
+              "lead": true
+            },
+            {
+              "text": "The scoring process varies significantly by sport. Some sports use points and periods, while others involve sets, innings, goals, rounds, penalties or other scoring structures."
+            },
+            {
+              "text": "A custom scoring platform can be designed around the rules of the selected sport, including match formats, scoring events, result calculations and competition requirements."
+            },
+            {
+              "text": "Depending on the product scope, the system may also support scoreboards, match reports, standings and integrations with event management platforms."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our Sports Scoring Software Development Services"
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 3,
+          "items": [
+            {
+              "title": "1. Custom Sports Scoring Applications",
+              "graphic": "g01",
+              "parts": [
+                {
+                  "p": "We develop scoring applications around the requirements of specific sports and competition formats. The application can provide interfaces for officials, scorekeepers, organizers and other authorized users."
+                }
+              ]
+            },
+            {
+              "title": "2. Match Score Management Systems",
+              "graphic": "g25",
+              "parts": [
+                {
+                  "p": "Create workflows to record match scores, update results and maintain match histories. The system can support different match stages and scoring events based on the sport."
+                }
+              ]
+            },
+            {
+              "title": "3. Multi-Sport Scoring Platforms",
+              "graphic": "g32",
+              "parts": [
+                {
+                  "p": "Develop configurable scoring products that support multiple sports through separate scoring rules, event structures and result formats."
+                }
+              ]
+            },
+            {
+              "title": "4. Tournament and League Scoring Integration",
+              "graphic": "g33",
+              "parts": [
+                {
+                  "p": "Connect scoring workflows with tournament management systems to update fixtures, standings and competition records."
+                }
+              ]
+            },
+            {
+              "title": "5. Digital Scoreboards and Result Displays",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "Develop interfaces that display match scores and results for spectators, participants and event administrators. Display options can be planned for web applications, mobile devices or venue screens."
+                }
+              ]
+            },
+            {
+              "title": "6. Scoring Reports and Analytics",
+              "graphic": "g06",
+              "parts": [
+                {
+                  "p": "Create reports that organize match outcomes, scoring records and competition statistics. The available analysis depends on the data captured by the scoring system."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Essential Features of a Sports Scoring Platform",
+          "paras": [
+            {
+              "text": "A custom scoring platform may include:"
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "Sport-specific scoring rules",
+              "Configure scoring logic for the selected sport."
+            ],
+            [
+              "Match setup",
+              "Create matches, teams, participants and competition details."
+            ],
+            [
+              "Score entry",
+              "Record scores and relevant match events."
+            ],
+            [
+              "Score updates",
+              "Modify records through authorized workflows."
+            ],
+            [
+              "Match status",
+              "Track match progress and completion."
+            ],
+            [
+              "Result calculation",
+              "Calculate outcomes based on configured rules."
+            ],
+            [
+              "Scoreboard display",
+              "Present match information through digital interfaces."
+            ],
+            [
+              "Match history",
+              "Maintain historical scores and results."
+            ],
+            [
+              "Competition integration",
+              "Connect scores with fixtures and standings."
+            ],
+            [
+              "User permissions",
+              "Provide appropriate access to officials and administrators."
+            ],
+            [
+              "Notifications",
+              "Share relevant score and result updates."
+            ],
+            [
+              "Reports",
+              "Generate match and competition summaries."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Who Needs Sports Scoring Software?"
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "Sports leagues and federations",
+              "Standardize scoring workflows across competitions."
+            ],
+            [
+              "Tournament organizers",
+              "Record match scores and maintain competition results."
+            ],
+            [
+              "Sports clubs and teams",
+              "Manage internal match records and sporting activities."
+            ],
+            [
+              "Sports event companies",
+              "Support scoring operations across multiple events."
+            ],
+            [
+              "Sports technology startups",
+              "Develop scoring applications for specific sports or markets."
+            ],
+            [
+              "Officials and scorekeepers",
+              "Use structured digital workflows to record match information."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/sports-scoring-software-development-section-2.webp",
+        "side": "left"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Custom Sports Scoring Software vs. Manual Scorekeeping"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Manual scorekeeping can be appropriate for informal competitions or simple events. However, larger competitions may require consistent records, multiple authorized users, structured result management and integration with other event systems.",
+              "lead": true
+            },
+            {
+              "text": "Custom sports scoring software can help standardize these processes."
+            },
+            {
+              "text": "It can also be designed around the rules of a particular sport instead of relying on generic score-entry functionality. This is important because the meaning and calculation of scores vary across sporting disciplines."
+            },
+            {
+              "text": "The software should be tested against the relevant competition rules and validated by appropriate sports officials before operational use."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our Sports Scoring Software Development Process"
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 3,
+          "items": [
+            {
+              "title": "1. Requirement discovery",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Understand the sport, scoring rules, competition formats and intended users."
+                }
+              ]
+            },
+            {
+              "title": "2. Scoring logic planning",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Define scoring events, calculations, match states and correction workflows."
+                }
+              ]
+            },
+            {
+              "title": "3. UX/UI design",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Design clear interfaces for officials, scorekeepers and administrators."
+                }
+              ]
+            },
+            {
+              "title": "4. Software development",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Build the application, backend, score management features and integrations."
+                }
+              ]
+            },
+            {
+              "title": "5. Testing and validation",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Test scoring scenarios, calculations, permissions and result accuracy against agreed rules."
+                }
+              ]
+            },
+            {
+              "title": "6. Ongoing development",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Support rule updates, additional sports and new reporting or integration requirements."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "image": {
+        "src": "/images/pages/sports-scoring-software-development-section-3.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Why Choose Product Partner?"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Scoring software needs to reflect the actual rules and operational processes of a sport. A generic application may not adequately support different match formats, scoring events and competition structures.",
+              "lead": true
+            },
+            {
+              "text": "Product Partner combines sports industry understanding, product strategy and custom software development. We help sports organizations and startups translate scoring requirements into clear workflows and functional digital products."
+            },
+            {
+              "text": "From scoring logic and interface design to integrations and ongoing technology support, we focus on building solutions that fit the competition environment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/sports-scoring-software-development-section-4.webp",
+        "side": "left"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Build Your Sports Scoring Software with Product Partner"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Planning a digital scoring application or looking to modernize your competition's scorekeeping process?",
+              "lead": true
+            },
+            {
+              "text": "Product Partner can help you define the scoring requirements and develop a custom platform around your sport."
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "text": "Discuss Your Sports Scoring Project"
+        }
+      ]
+    }
+  ],
+  "faqAt": 7,
+  "faqTitle": "Frequently Asked Questions"
+}

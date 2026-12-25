@@ -1,0 +1,447 @@
+{
+  "path": "/sports-recruitment-platform-development",
+  "template": "solution",
+  "hero": {
+    "title": [
+      "Sports Recruitment Platform Development"
+    ],
+    "paras": [
+      "Identifying and recruiting the right athletes requires access to reliable information, structured evaluations and effective communication between athletes, coaches, scouts and sports organizations."
+    ],
+    "button": "Discuss Your Recruitment Platform",
+    "image": {
+      "src": "/images/pages/sports-recruitment-platform-development-hero.webp",
+      "alt": "Sports Recruitment Platform Development"
+    }
+  },
+  "quick": {
+    "label": "Quick summary",
+    "paras": [
+      "Traditional recruitment processes can involve scattered athlete profiles, video links, spreadsheets, manual evaluations and disconnected communication channels. As recruitment networks expand, maintaining consistent records and coordinating decisions becomes increasingly difficult.",
+      "At Product Partner, we help sports startups, organizations, clubs, leagues and federations plan and develop custom sports recruitment platforms. Our goal is to build digital products that organize athlete information, support talent discovery and simplify recruitment workflows.",
+      "Whether you are creating an athlete scouting application, a recruitment marketplace or a platform connecting athletes with sports organizations, we can help shape and develop your product."
+    ]
+  },
+  "sections": [
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/sports-recruitment-platform-development-section-1.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "What Is a Sports Recruitment Platform?"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "A sports recruitment platform is a digital system that helps athletes present their profiles and helps recruiters, scouts, coaches or organizations discover and evaluate potential talent.",
+              "lead": true
+            },
+            {
+              "text": "Depending on the business model, the platform may include athlete profiles, performance information, video portfolios, search and filtering, scouting reports, evaluation tools and communication features."
+            },
+            {
+              "text": "Some recruitment platforms focus on specific sports or age groups, while others support multiple sports and recruitment categories."
+            },
+            {
+              "text": "Custom development allows the platform to reflect the recruitment process, evaluation criteria and user roles relevant to its intended audience."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our Sports Recruitment Platform Development Services"
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 3,
+          "items": [
+            {
+              "title": "1. Athlete Profile and Portfolio Platforms",
+              "graphic": "g01",
+              "parts": [
+                {
+                  "p": "Develop structured athlete profiles containing relevant information such as sport, position, experience, achievements, statistics and supporting media."
+                },
+                {
+                  "p": "Profiles can be designed to help athletes present their sporting background to authorized recruiters and organizations."
+                }
+              ]
+            },
+            {
+              "title": "2. Athlete Discovery and Search Systems",
+              "graphic": "g25",
+              "parts": [
+                {
+                  "p": "Build discovery tools that allow recruiters to search and filter athlete profiles based on relevant criteria."
+                },
+                {
+                  "p": "Filters may include sport, position, age category, location, experience, performance indicators and other defined attributes."
+                }
+              ]
+            },
+            {
+              "title": "3. Sports Scouting Software",
+              "graphic": "g32",
+              "parts": [
+                {
+                  "p": "Develop scouting workflows that help scouts and recruiters maintain observations, evaluation records and athlete shortlists."
+                },
+                {
+                  "p": "The platform can include structured forms, assessment criteria and reporting tools."
+                }
+              ]
+            },
+            {
+              "title": "4. Video and Performance Portfolio Integration",
+              "graphic": "g33",
+              "parts": [
+                {
+                  "p": "Support athlete video uploads, portfolio links and relevant performance information."
+                },
+                {
+                  "p": "Video storage, streaming and external media integrations can be planned according to technical availability and content requirements."
+                }
+              ]
+            },
+            {
+              "title": "5. Recruitment Workflow Management",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "Create structured workflows for applications, profile reviews, shortlisting, communication and recruitment status tracking."
+                },
+                {
+                  "p": "These workflows can help organizations coordinate recruitment activities across multiple staff members."
+                }
+              ]
+            },
+            {
+              "title": "6. Recruiter and Organization Dashboards",
+              "graphic": "g06",
+              "parts": [
+                {
+                  "p": "Provide dedicated dashboards for scouts, coaches, recruiters and administrators. Access permissions can be configured according to each user's role."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Essential Features of a Sports Recruitment Platform",
+          "paras": [
+            {
+              "text": "A custom recruitment platform may include:"
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "Athlete profiles",
+              "Centralized sporting background and personal information."
+            ],
+            [
+              "Video portfolios",
+              "Supporting media and performance clips."
+            ],
+            [
+              "Athlete discovery",
+              "Search and filters for talent identification."
+            ],
+            [
+              "Performance records",
+              "Relevant statistics and assessment information."
+            ],
+            [
+              "Scouting reports",
+              "Structured observations and evaluations."
+            ],
+            [
+              "Recruitment pipelines",
+              "Track applications and recruitment stages."
+            ],
+            [
+              "Shortlisting",
+              "Save and organize potential athlete profiles."
+            ],
+            [
+              "Communication tools",
+              "Support relevant interactions between users."
+            ],
+            [
+              "Organization profiles",
+              "Maintain recruiter and sports organization details."
+            ],
+            [
+              "Notifications",
+              "Share application and recruitment updates."
+            ],
+            [
+              "Admin dashboard",
+              "Manage users, profiles and platform activity."
+            ],
+            [
+              "Analytics and reporting",
+              "Review recruitment and discovery activity."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "The platform should be designed around the intended recruitment process rather than treating every sport as having identical evaluation requirements."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Who Needs Sports Recruitment Software?"
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "Sports clubs and organizations",
+              "Discover and assess athletes for teams and development programs."
+            ],
+            [
+              "Leagues and federations",
+              "Support talent identification initiatives and structured recruitment activities."
+            ],
+            [
+              "Sports academies",
+              "Maintain athlete portfolios and support progression into competitive opportunities."
+            ],
+            [
+              "Scouts and recruiters",
+              "Organize athlete discovery, evaluation and shortlisting workflows."
+            ],
+            [
+              "Sports startups",
+              "Develop digital recruitment products connecting athletes and organizations."
+            ],
+            [
+              "Colleges and educational sports programs",
+              "Organize athlete profiles and recruitment-related information where appropriate."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/sports-recruitment-platform-development-section-2.webp",
+        "side": "left"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Custom Recruitment Platforms vs. Traditional Recruitment Methods"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Traditional recruitment processes often depend on manual records, personal networks and scattered communication. These methods may become difficult to manage when the number of athletes, recruiters and opportunities increases.",
+              "lead": true
+            },
+            {
+              "text": "A custom recruitment platform can centralize profiles, discovery, evaluations and communication within one digital environment."
+            },
+            {
+              "text": "It can also support sport-specific filters, evaluation criteria and organizational workflows that generic recruitment systems may not provide."
+            },
+            {
+              "text": "However, software should support recruitment decisions, not replace human judgment. Athlete assessments should be interpreted by qualified professionals using relevant context and consistent criteria."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our Sports Recruitment Platform Development Process"
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 3,
+          "items": [
+            {
+              "title": "1. Recruitment workflow discovery",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Understand the target users, recruitment model, sports requirements and evaluation process."
+                }
+              ]
+            },
+            {
+              "title": "2. Product planning",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Define athlete profiles, search filters, evaluation workflows and MVP priorities."
+                }
+              ]
+            },
+            {
+              "title": "3. UX/UI design",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Design clear experiences for athletes, scouts, recruiters and administrators."
+                }
+              ]
+            },
+            {
+              "title": "4. Custom software development",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Build the platform, dashboards, media features and integrations."
+                }
+              ]
+            },
+            {
+              "title": "5. Testing and deployment",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Validate search functionality, profile permissions, recruitment workflows and data handling."
+                }
+              ]
+            },
+            {
+              "title": "6. Ongoing product support",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Support improvements, new features and platform enhancements."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "image": {
+        "src": "/images/pages/sports-recruitment-platform-development-section-3.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Privacy and Athlete Data Considerations"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Recruitment platforms may handle personal information, photographs, videos, performance records and information relating to younger athletes.",
+              "lead": true
+            },
+            {
+              "text": "Privacy and safeguarding should therefore be considered during product planning."
+            },
+            {
+              "text": "Depending on the intended markets and users, the platform may require appropriate consent workflows, age-related safeguards, controlled profile visibility, secure authentication, data access permissions and relevant data protection measures."
+            },
+            {
+              "text": "The applicable requirements should be reviewed for the regions in which the product operates."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/sports-recruitment-platform-development-section-4.webp",
+        "side": "left"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Why Choose Product Partner?"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Sports recruitment products need to connect athlete discovery with practical recruitment workflows. This requires a clear understanding of user roles, profile structures, evaluation processes and the intended business model.",
+              "lead": true
+            },
+            {
+              "text": "Product Partner combines sports industry understanding with product strategy and custom software development. We help startups and sports organizations define recruitment requirements, plan MVPs, design user experiences and develop web and mobile platforms."
+            },
+            {
+              "text": "From athlete profile management and discovery tools to scouting workflows and integrations, we focus on building a product that supports the complete recruitment journey."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/sports-recruitment-platform-development-section-1.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Build Your Sports Recruitment Platform with Product Partner"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Planning a sports scouting application or a digital platform connecting athletes with recruitment opportunities?",
+              "lead": true
+            },
+            {
+              "text": "Product Partner can help you define the recruitment workflow, prioritize features and develop a custom sports recruitment product."
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "text": "Discuss Your Recruitment Platform"
+        }
+      ]
+    }
+  ],
+  "faqAt": 8,
+  "faqTitle": "Frequently Asked Questions"
+}

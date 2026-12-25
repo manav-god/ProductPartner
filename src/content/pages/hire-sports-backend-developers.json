@@ -1,0 +1,295 @@
+{
+  "path": "/hire-sports-backend-developers",
+  "template": "solution",
+  "hero": {
+    "title": [
+      "Hire Sports Backend Developers",
+      "for Reliable Sports Applications"
+    ],
+    "paras": [
+      "Behind every successful sports application is a backend system responsible for processing information, managing users and supporting application functionality."
+    ],
+    "button": "Hire Sports Backend Developers",
+    "image": {
+      "src": "/images/pages/hire-sports-backend-developers-hero.webp",
+      "alt": "Hire Sports Backend Developers"
+    }
+  },
+  "quick": {
+    "label": "Quick summary",
+    "paras": [
+      "Whether you are building an athlete management platform, a tournament system, a sports marketplace or a performance analytics product, backend architecture plays an important role in reliability and scalability.",
+      "Product Partner helps sports businesses hire sports backend developers to build the server-side systems that power modern sports applications."
+    ]
+  },
+  "sections": [
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "What Do Sports Backend Developers Build?"
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 3,
+          "items": [
+            {
+              "title": "1. Backend Application Architecture",
+              "graphic": "g01",
+              "parts": [
+                {
+                  "p": "Develop the application logic and server-side architecture required to support your product's functionality, user roles and business workflows."
+                }
+              ]
+            },
+            {
+              "title": "2. Database Development",
+              "graphic": "g25",
+              "parts": [
+                {
+                  "p": "Design structured databases for athlete profiles, teams, competitions, schedules, transactions, statistics and other sports-related information."
+                }
+              ]
+            },
+            {
+              "title": "3. API Development",
+              "graphic": "g32",
+              "parts": [
+                {
+                  "p": "Build APIs that allow web applications, mobile applications and external services to exchange information."
+                }
+              ]
+            },
+            {
+              "title": "4. Authentication and Access Control",
+              "graphic": "g33",
+              "parts": [
+                {
+                  "p": "Implement user authentication, authorization, role-based permissions and account management."
+                }
+              ]
+            },
+            {
+              "title": "5. Third-Party Integrations",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "Connect external systems such as payment gateways, sports data providers, communication services and analytics platforms."
+                }
+              ]
+            },
+            {
+              "title": "6. Real-Time Backend Functionality",
+              "graphic": "g06",
+              "parts": [
+                {
+                  "p": "Depending on product requirements, backend systems can support live scores, notifications, messaging and real-time updates."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Backend Development for Different Sports Products",
+          "paras": [
+            {
+              "text": "Our development approach can support:"
+            }
+          ]
+        },
+        {
+          "type": "panel",
+          "blocks": [
+            {
+              "type": "ticks",
+              "cols": 2,
+              "items": [
+                "Athlete and team management platforms.",
+                "Sports registration and tournament systems.",
+                "Sports scoring and statistics applications.",
+                "Sports marketplaces and booking platforms.",
+                "Fan engagement applications.",
+                "Sports analytics products.",
+                "Coaching and training management systems."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Backend Technologies and Capabilities",
+          "paras": [
+            {
+              "text": "Technology choices depend on the application architecture and project requirements.",
+              "lead": true
+            },
+            {
+              "text": "Development may involve:"
+            }
+          ]
+        },
+        {
+          "type": "panel",
+          "blocks": [
+            {
+              "type": "ticks",
+              "cols": 2,
+              "items": [
+                "Server-side programming and application frameworks.",
+                "REST APIs and other integration patterns.",
+                "SQL and NoSQL databases.",
+                "Authentication and authorization.",
+                "Cloud infrastructure.",
+                "Data processing and integrations.",
+                "Monitoring, testing and performance optimization."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Why Hire Dedicated Sports Backend Developers?",
+          "paras": [
+            {
+              "text": "A well-designed backend supports reliable application functionality, organized data and future product expansion.",
+              "lead": true
+            },
+            {
+              "text": "Dedicated development support can help you:"
+            }
+          ]
+        },
+        {
+          "type": "panel",
+          "blocks": [
+            {
+              "type": "ticks",
+              "cols": 2,
+              "items": [
+                "Develop new backend modules.",
+                "Improve existing API architecture.",
+                "Integrate third-party platforms.",
+                "Optimize database structures.",
+                "Support additional application users.",
+                "Improve security and system reliability."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our Development Process"
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "Requirements",
+              "Define application workflows and backend responsibilities."
+            ],
+            [
+              "Architecture",
+              "Plan databases, APIs, services and integrations."
+            ],
+            [
+              "Development",
+              "Build backend functionality and business logic."
+            ],
+            [
+              "Integration",
+              "Connect frontend applications and external services."
+            ],
+            [
+              "Testing",
+              "Validate API responses, permissions, data handling and performance."
+            ],
+            [
+              "Maintenance",
+              "Monitor and improve backend systems as requirements evolve."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/hire-sports-backend-developers-section-1.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Why Product Partner?"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Product Partner connects product requirements with technical development. We help sports businesses define what their backend needs to support before development begins.",
+              "lead": true
+            },
+            {
+              "text": "This includes user roles, data structures, integration requirements, application workflows and scalability considerations."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/hire-sports-backend-developers-section-2.webp",
+        "side": "left"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Build a Strong Backend for Your Sports Product"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Create the technical foundation your sports application needs to operate and grow."
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "text": "Hire Sports Backend Developers",
+          "second": "Discuss Your Backend Requirements"
+        },
+        {
+          "type": "tagline",
+          "text": "Product Partner — Your Sports Technology Product Development Partner."
+        }
+      ]
+    }
+  ],
+  "faqAt": 6,
+  "faqTitle": "Frequently Asked Questions"
+}

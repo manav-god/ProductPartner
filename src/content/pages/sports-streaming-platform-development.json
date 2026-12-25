@@ -1,0 +1,471 @@
+{
+  "path": "/sports-streaming-platform-development",
+  "template": "solution",
+  "hero": {
+    "title": [
+      "Sports Streaming Platform Development"
+    ],
+    "paras": [
+      "Sports audiences increasingly expect to access sporting content across devices and locations. Live matches, tournaments, interviews, highlights and recorded sessions can all become part of a digital sports viewing experience."
+    ],
+    "button": "Discuss Your Sports Streaming Product",
+    "image": {
+      "src": "/images/pages/sports-streaming-platform-development-hero.webp",
+      "alt": "Sports Streaming Platform Development"
+    }
+  },
+  "quick": {
+    "label": "Quick summary",
+    "paras": [
+      "For sports organizations, leagues, broadcasters and startups, a dedicated streaming platform can create new ways to distribute content, reach audiences and build digital revenue models.",
+      "At Product Partner, we help sports organizations and sports technology startups plan and develop custom sports streaming platforms. From live video experiences to video-on-demand applications, we focus on building products around your content strategy, audience and commercial requirements.",
+      "Whether you want to develop a sports OTT platform, a live tournament streaming application or a digital video library, we can help define and build the solution."
+    ]
+  },
+  "sections": [
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/sports-streaming-platform-development-section-1.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "What Is Sports Streaming Platform Development?"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Sports streaming platform development involves creating digital systems that allow users to access live or recorded sports content through web and mobile applications.",
+              "lead": true
+            },
+            {
+              "text": "Depending on the business model, a platform may support live streaming, video-on-demand, subscriptions, pay-per-view access, content libraries, user accounts and analytics."
+            },
+            {
+              "text": "Some platforms focus on live competitions, while others provide recorded matches, training videos, interviews, highlights or exclusive content."
+            },
+            {
+              "text": "A custom solution allows the viewing experience, content structure, monetization model and user workflows to be designed around the organization's objectives."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our Sports Streaming Platform Development Services"
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 3,
+          "items": [
+            {
+              "title": "1. Custom Sports OTT Platform Development",
+              "graphic": "g01",
+              "parts": [
+                {
+                  "p": "We develop digital streaming platforms that allow sports organizations to distribute content through dedicated web and mobile experiences."
+                },
+                {
+                  "p": "The platform can include user accounts, content categories, subscriptions and video libraries."
+                }
+              ]
+            },
+            {
+              "title": "2. Live Sports Streaming Applications",
+              "graphic": "g25",
+              "parts": [
+                {
+                  "p": "Develop applications that provide access to live sporting events and competitions."
+                },
+                {
+                  "p": "Live streaming architecture may involve video capture, encoding, delivery infrastructure and playback functionality. The required setup depends on expected audiences, video quality and geographic reach."
+                }
+              ]
+            },
+            {
+              "title": "3. Video-on-Demand Platforms",
+              "graphic": "g32",
+              "parts": [
+                {
+                  "p": "Build content libraries where users can access recorded matches, highlights, interviews, training videos and other sports-related content."
+                },
+                {
+                  "p": "Content can be organized by sport, team, competition, event or category."
+                }
+              ]
+            },
+            {
+              "title": "4. Subscription and Pay-Per-View Integration",
+              "graphic": "g33",
+              "parts": [
+                {
+                  "p": "Develop monetization workflows based on the intended commercial model."
+                },
+                {
+                  "p": "Possible options include recurring subscriptions, event-specific payments, premium access and pay-per-view content."
+                },
+                {
+                  "p": "Payment and access rules can be designed around the selected providers and regional requirements."
+                }
+              ]
+            },
+            {
+              "title": "5. Streaming Content Management Systems",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "Build administrative tools to upload, organize, categorize and manage sports content."
+                },
+                {
+                  "p": "Content management workflows can include publishing controls, access permissions and metadata management."
+                }
+              ]
+            },
+            {
+              "title": "6. Sports Streaming Mobile App Development",
+              "graphic": "g06",
+              "parts": [
+                {
+                  "p": "Develop applications for supported mobile platforms, allowing users to discover content, watch streams, manage accounts and receive relevant notifications."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Essential Features of a Sports Streaming Platform",
+          "paras": [
+            {
+              "text": "A custom sports streaming solution may include:"
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "Live streaming",
+              "Access live sports events."
+            ],
+            [
+              "Video-on-demand",
+              "Browse and watch recorded content."
+            ],
+            [
+              "Content library",
+              "Organize videos by sport, event or category."
+            ],
+            [
+              "User accounts",
+              "Manage profiles and viewing preferences."
+            ],
+            [
+              "Subscriptions",
+              "Provide recurring paid access."
+            ],
+            [
+              "Pay-per-view",
+              "Sell access to selected events or content."
+            ],
+            [
+              "Video player",
+              "Deliver a responsive viewing experience."
+            ],
+            [
+              "Content management",
+              "Upload and manage video assets."
+            ],
+            [
+              "Search and discovery",
+              "Help users find relevant content."
+            ],
+            [
+              "Notifications",
+              "Share live event and content updates."
+            ],
+            [
+              "Analytics",
+              "Review viewing activity and engagement."
+            ],
+            [
+              "Admin dashboard",
+              "Manage users, content and subscriptions."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Advanced features such as multiple camera angles, live chat, replay controls or interactive viewing experiences can be considered where they fit the product strategy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Who Needs Sports Streaming Software?"
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "Sports leagues and federations",
+              "Distribute competitions and sporting content to wider audiences."
+            ],
+            [
+              "Professional sports teams",
+              "Create digital channels for matches, interviews and exclusive content."
+            ],
+            [
+              "Sports event organizers",
+              "Stream tournaments and competitions to remote viewers."
+            ],
+            [
+              "Sports broadcasters",
+              "Develop specialized digital distribution experiences."
+            ],
+            [
+              "Sports startups",
+              "Build OTT products focused on particular sports or audiences."
+            ],
+            [
+              "Training organizations",
+              "Distribute coaching sessions, tutorials and educational sports content."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/sports-streaming-platform-development-section-2.webp",
+        "side": "left"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Custom Sports Streaming Platform vs. Third-Party Streaming Services"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Third-party streaming services can be useful when organizations need a simple way to distribute video content.",
+              "lead": true
+            },
+            {
+              "text": "However, businesses that want greater control over branding, content access, subscriptions, user experience and monetization may benefit from a custom platform."
+            },
+            {
+              "text": "Custom development allows organizations to design their own content library, subscription model, user roles and integration strategy."
+            },
+            {
+              "text": "It also creates opportunities to connect streaming with other products, such as fan engagement applications, ticketing systems and membership platforms."
+            },
+            {
+              "text": "The choice depends on content rights, audience size, delivery requirements, budget and the organization's long-term strategy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Technical Considerations for Sports Streaming",
+          "paras": [
+            {
+              "text": "Streaming platforms require careful technical planning beyond the application interface.",
+              "lead": true
+            },
+            {
+              "text": "Important considerations include:"
+            }
+          ]
+        },
+        {
+          "type": "panel",
+          "blocks": [
+            {
+              "type": "ticks",
+              "cols": 3,
+              "items": [
+                "Video encoding and supported formats.",
+                "Content delivery network selection.",
+                "Playback quality and adaptive streaming.",
+                "Expected concurrent viewers.",
+                "Video storage and content delivery costs.",
+                "Authentication and content access controls.",
+                "Device and browser compatibility.",
+                "Content rights and geographic restrictions.",
+                "Subscription and payment workflows."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "The technology architecture should be selected according to the expected audience, viewing experience and operational requirements. Third-party streaming infrastructure may be appropriate where it offers the required capabilities."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our Sports Streaming Platform Development Process"
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 3,
+          "items": [
+            {
+              "title": "1. Product discovery",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Understand the content strategy, audience, business model and streaming requirements."
+                }
+              ]
+            },
+            {
+              "title": "2. Architecture and product planning",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Define live and on-demand requirements, infrastructure options, integrations and MVP scope."
+                }
+              ]
+            },
+            {
+              "title": "3. UX/UI design",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Create user experiences for content discovery, playback, subscriptions and administration."
+                }
+              ]
+            },
+            {
+              "title": "4. Custom development",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Build the applications, backend systems, content management tools and integrations."
+                }
+              ]
+            },
+            {
+              "title": "5. Testing and launch",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Validate playback, access controls, device compatibility and payment workflows."
+                }
+              ]
+            },
+            {
+              "title": "6. Ongoing product support",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Support infrastructure improvements, additional features and platform enhancements."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/sports-streaming-platform-development-section-3.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Why Choose Product Partner?"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Sports streaming products combine software development with video delivery, content management and commercial access requirements.",
+              "lead": true
+            },
+            {
+              "text": "Product Partner helps sports organizations and startups approach these requirements through structured product discovery, technical planning and custom software development."
+            },
+            {
+              "text": "We work with clients to define the product model, prioritize features, plan integrations and develop web and mobile experiences."
+            },
+            {
+              "text": "Our focus is on creating a digital product that fits your content strategy and can evolve as your audience and requirements grow."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/sports-streaming-platform-development-section-4.webp",
+        "side": "left"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Build Your Sports Streaming Platform with Product Partner"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Planning a sports OTT application or a digital platform for live and recorded sports content?",
+              "lead": true
+            },
+            {
+              "text": "Product Partner can help you define the product, plan the technical architecture and develop a custom streaming solution."
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "text": "Discuss Your Sports Streaming Product"
+        }
+      ]
+    }
+  ],
+  "faqAt": 8,
+  "faqTitle": "Frequently Asked Questions"
+}

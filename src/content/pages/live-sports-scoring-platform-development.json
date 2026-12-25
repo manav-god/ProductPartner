@@ -1,0 +1,450 @@
+{
+  "path": "/live-sports-scoring-platform-development",
+  "template": "solution",
+  "hero": {
+    "title": [
+      "Live Sports Scoring Platform Development"
+    ],
+    "paras": [
+      "Sports audiences want timely access to match information, even when they cannot attend an event in person. Teams, coaches, organizers and spectators may all need access to score updates and match progress while a competition is taking place."
+    ],
+    "button": "Discuss Your Live Scoring Platform",
+    "image": {
+      "src": "/images/pages/live-sports-scoring-platform-development-hero.webp",
+      "alt": "Live Sports Scoring Platform Development"
+    }
+  },
+  "quick": {
+    "label": "Quick summary",
+    "paras": [
+      "A live sports scoring platform can make this information available through connected digital experiences. It can support score entry, match-event updates, live displays, notifications and competition information.",
+      "At Product Partner, we help sports organizations, leagues, federations, event organizers and sports technology startups plan and develop custom live sports scoring platforms. We focus on building digital products that connect live match operations with real-time information delivery.",
+      "Whether you want to build a live score application for a specific sport or a multi-sport platform for competitions, we can help define and develop the product."
+    ]
+  },
+  "sections": [
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/live-sports-scoring-platform-development-section-1.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "What Is a Live Sports Scoring Platform?"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "A live sports scoring platform is a digital system that captures match information and makes relevant updates available to users while a sporting event is in progress.",
+              "lead": true
+            },
+            {
+              "text": "Depending on the sport, updates may include scores, match periods, goals, points, wickets, sets, penalties, player events and match status."
+            },
+            {
+              "text": "A typical platform includes an interface for authorized scorekeepers or officials, a backend system that processes updates and user-facing applications that display the latest information."
+            },
+            {
+              "text": "The architecture can support mobile apps, websites, digital scoreboards and other connected platforms."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our Live Sports Scoring Platform Development Services"
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 3,
+          "items": [
+            {
+              "title": "1. Real-Time Score Update Systems",
+              "graphic": "g01",
+              "parts": [
+                {
+                  "p": "Develop systems that capture scoring events and distribute updates to connected applications. The implementation can use suitable real-time communication technologies based on latency, reliability and infrastructure requirements."
+                }
+              ]
+            },
+            {
+              "title": "2. Live Match Scoring Applications",
+              "graphic": "g25",
+              "parts": [
+                {
+                  "p": "Create interfaces for authorized users to record scores and match events during competitions. Workflows can be designed around the selected sport and its rules."
+                }
+              ]
+            },
+            {
+              "title": "3. Live Score Mobile App Development",
+              "graphic": "g32",
+              "parts": [
+                {
+                  "p": "Build mobile applications that allow users to follow matches, view score updates and access relevant competition information."
+                }
+              ]
+            },
+            {
+              "title": "4. Digital Scoreboard Development",
+              "graphic": "g33",
+              "parts": [
+                {
+                  "p": "Develop live scoreboard interfaces for websites, mobile devices and venue displays. Layouts can be adapted to match formats and event requirements."
+                }
+              ]
+            },
+            {
+              "title": "5. Match Events and Statistics Integration",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "Support updates for relevant match events and statistics, depending on the data collected and available integrations."
+                }
+              ]
+            },
+            {
+              "title": "6. Competition and League Integrations",
+              "graphic": "g06",
+              "parts": [
+                {
+                  "p": "Connect live scoring systems with fixtures, standings, tournament management platforms and other sports applications."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Essential Features of a Live Sports Scoring Platform",
+          "paras": [
+            {
+              "text": "A custom platform may include:"
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "Live score entry",
+              "Record match scores through authorized interfaces."
+            ],
+            [
+              "Real-time updates",
+              "Distribute score changes to connected users."
+            ],
+            [
+              "Match status",
+              "Display current match state and progress."
+            ],
+            [
+              "Sport-specific events",
+              "Capture goals, points, sets or other relevant events."
+            ],
+            [
+              "Live scoreboard",
+              "Display current match information."
+            ],
+            [
+              "Match timelines",
+              "Present a sequence of recorded events."
+            ],
+            [
+              "Notifications",
+              "Send score and match-related updates."
+            ],
+            [
+              "Competition information",
+              "Display fixtures and standings."
+            ],
+            [
+              "User access controls",
+              "Manage officials, scorekeepers and administrators."
+            ],
+            [
+              "Match history",
+              "Maintain completed match records."
+            ],
+            [
+              "Analytics and reports",
+              "Review scoring and match activity."
+            ],
+            [
+              "API integrations",
+              "Share scoring information with external systems."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "The feature set depends on the selected sport, competition format and expected audience."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Who Needs Live Sports Scoring Platforms?"
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "Sports leagues and federations",
+              "Distribute live competition information across their digital channels."
+            ],
+            [
+              "Tournament organizers",
+              "Make match scores accessible to participants and spectators."
+            ],
+            [
+              "Sports clubs and teams",
+              "Provide live updates for matches and internal competitions."
+            ],
+            [
+              "Sports media businesses",
+              "Integrate live scoring information into sports content experiences."
+            ],
+            [
+              "Sports technology startups",
+              "Develop real-time scoring applications for particular sports."
+            ],
+            [
+              "Event organizers",
+              "Display live results across venues and digital platforms."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/live-sports-scoring-platform-development-section-2.webp",
+        "side": "left"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Live Sports Scoring vs. Standard Sports Scoring Software"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Standard scoring software focuses on recording and managing match scores. A live scoring platform adds the capability to distribute relevant updates while the event is in progress.",
+              "lead": true
+            },
+            {
+              "text": "For example, a standard scoring system may maintain the final result after a match. A live scoring platform also needs to capture match events, process updates and make them available to connected users during the match."
+            },
+            {
+              "text": "This requires additional consideration for real-time communication, data consistency, user permissions, connectivity and system availability."
+            },
+            {
+              "text": "The required level of update speed and reliability should be defined according to the sport and operational environment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Technical Considerations for Live Scoring",
+          "paras": [
+            {
+              "text": "A live scoring product needs careful technical planning.",
+              "lead": true
+            },
+            {
+              "text": "Important considerations include:"
+            }
+          ]
+        },
+        {
+          "type": "panel",
+          "blocks": [
+            {
+              "type": "ticks",
+              "cols": 3,
+              "items": [
+                "Real-time communication architecture.",
+                "Network connectivity at event venues.",
+                "Reliable score-entry workflows.",
+                "Validation and correction of match events.",
+                "Handling simultaneous updates.",
+                "Data synchronization across devices.",
+                "User authentication and permissions.",
+                "Infrastructure capacity for concurrent viewers.",
+                "Recovery and continuity when connectivity is interrupted."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "The system should also distinguish between authorized scoring inputs and public-facing updates, particularly when match information is used for official competition records."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our Development Process"
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 3,
+          "items": [
+            {
+              "title": "1. Product discovery",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Understand the sport, match operations, data requirements and user groups."
+                }
+              ]
+            },
+            {
+              "title": "2. Technical planning",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Define real-time update needs, data structures, architecture and integrations."
+                }
+              ]
+            },
+            {
+              "title": "3. UX/UI design",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Design scorekeeper interfaces, spectator experiences and administrative dashboards."
+                }
+              ]
+            },
+            {
+              "title": "4. Development",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Build the mobile and web applications, backend services and real-time update mechanisms."
+                }
+              ]
+            },
+            {
+              "title": "5. Testing",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Validate scoring accuracy, synchronization, connectivity scenarios and concurrent usage."
+                }
+              ]
+            },
+            {
+              "title": "6. Ongoing support",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Improve the platform through additional sports, integrations and operational enhancements."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/live-sports-scoring-platform-development-section-3.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Why Choose Product Partner?"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Live sports scoring requires a combination of sport-specific scoring logic and reliable digital information delivery.",
+              "lead": true
+            },
+            {
+              "text": "Product Partner combines sports industry understanding, product strategy and custom software development to help organizations build live scoring products around their competition requirements."
+            },
+            {
+              "text": "We work with clients to define the match workflows, identify technical requirements, plan the MVP and develop connected web and mobile experiences."
+            },
+            {
+              "text": "Our focus is on creating a platform that supports accurate scoring operations and makes relevant match information accessible to its intended users."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/live-sports-scoring-platform-development-section-4.webp",
+        "side": "left"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Build Your Live Sports Scoring Platform with Product Partner"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Planning a live score application or a platform for distributing real-time match information?",
+              "lead": true
+            },
+            {
+              "text": "Product Partner can help you plan the architecture, define the scoring workflows and develop a custom live sports scoring product."
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "text": "Discuss Your Live Scoring Platform"
+        }
+      ]
+    }
+  ],
+  "faqAt": 8,
+  "faqTitle": "Frequently Asked Questions"
+}

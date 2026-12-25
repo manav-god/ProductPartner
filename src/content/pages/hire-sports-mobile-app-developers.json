@@ -1,0 +1,254 @@
+{
+  "path": "/hire-sports-mobile-app-developers",
+  "template": "solution",
+  "hero": {
+    "title": [
+      "Hire Sports Mobile App Developers",
+      "for Connected Sports Experiences"
+    ],
+    "paras": [
+      "Mobile applications have changed how athletes train, coaches communicate, teams coordinate and fans follow sporting activities."
+    ],
+    "button": "Hire Sports Mobile App Developers",
+    "image": {
+      "src": "/images/pages/hire-sports-mobile-app-developers-hero.webp",
+      "alt": "Hire Sports Mobile App Developers"
+    }
+  },
+  "quick": {
+    "label": "Quick summary",
+    "paras": [
+      "Sports businesses need mobile experiences that make important information accessible while supporting the specific workflows of their users.",
+      "Product Partner helps sports businesses and organizations hire sports mobile app developers to build custom applications for Android and iOS platforms."
+    ]
+  },
+  "sections": [
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "What Can Sports Mobile App Developers Build?"
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Athlete and Training Applications",
+              "graphic": "g01",
+              "parts": [
+                {
+                  "p": "Develop applications that help athletes access training programs, track progress, view goals and manage their sports profiles."
+                }
+              ]
+            },
+            {
+              "title": "Team Management Applications",
+              "graphic": "g25",
+              "parts": [
+                {
+                  "p": "Build mobile tools for team communication, player information, attendance, schedules and team updates."
+                }
+              ]
+            },
+            {
+              "title": "Coaching Applications",
+              "graphic": "g32",
+              "parts": [
+                {
+                  "p": "Create applications for assigning training activities, reviewing athlete progress and sharing feedback."
+                }
+              ]
+            },
+            {
+              "title": "Tournament and Event Applications",
+              "graphic": "g33",
+              "parts": [
+                {
+                  "p": "Develop applications for event registration, match schedules, live scores, notifications and results."
+                }
+              ]
+            },
+            {
+              "title": "Fan Engagement Applications",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "Build mobile experiences for sports content, live updates, communities, event information and notifications."
+                }
+              ]
+            },
+            {
+              "title": "Sports Marketplace Applications",
+              "graphic": "g06",
+              "parts": [
+                {
+                  "p": "Create applications that support sports equipment listings, facility bookings, coaching services and athlete-brand opportunities."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Mobile App Development Capabilities"
+        },
+        {
+          "type": "panel",
+          "blocks": [
+            {
+              "type": "ticks",
+              "cols": 3,
+              "items": [
+                "Android application development.",
+                "iOS application development.",
+                "Cross-platform application development where appropriate.",
+                "Mobile UI/UX design.",
+                "API and backend integration.",
+                "Push notifications.",
+                "Authentication and user management.",
+                "Payment integrations.",
+                "Mobile testing and deployment.",
+                "Ongoing application support."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/hire-sports-mobile-app-developers-section-1.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Native or Cross-Platform Development?"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "The right approach depends on the application's functionality, performance requirements, device features, budget and long-term roadmap.",
+              "lead": true
+            },
+            {
+              "text": "Native development may be appropriate when a product requires deeper platform-specific functionality. Cross-platform approaches may be suitable when a shared codebase can meet the application's requirements."
+            },
+            {
+              "text": "Product Partner can help define the appropriate technical approach during discovery and planning."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our Development Process"
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "Discovery",
+              "Define the application concept, target users and core functionality."
+            ],
+            [
+              "Planning",
+              "Select platforms, architecture and MVP features."
+            ],
+            [
+              "Design",
+              "Create mobile user journeys and interface designs."
+            ],
+            [
+              "Development",
+              "Build application functionality and integrations."
+            ],
+            [
+              "Testing",
+              "Validate application behavior across supported devices."
+            ],
+            [
+              "Deployment",
+              "Prepare the application for the relevant app distribution channels."
+            ],
+            [
+              "Support",
+              "Improve and maintain the product after launch."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "image": {
+        "src": "/images/pages/hire-sports-mobile-app-developers-section-2.webp",
+        "side": "left"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Why Product Partner?"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Sports mobile apps must be designed around the needs of their users. An athlete application has different priorities from a fan engagement app or tournament management system.",
+              "lead": true
+            },
+            {
+              "text": "Product Partner helps businesses define these requirements and translate them into custom mobile products through product planning, UX/UI design, development and integrations."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/hire-sports-mobile-app-developers-section-3.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Develop Your Sports Mobile App with Product Partner"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Have an idea for a sports mobile application?"
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "text": "Hire Sports Mobile App Developers",
+          "second": "Discuss Your Mobile App Idea"
+        },
+        {
+          "type": "tagline",
+          "text": "Product Partner — Your Sports Technology Product Development Partner."
+        }
+      ]
+    }
+  ],
+  "faqAt": 5,
+  "faqTitle": "Frequently Asked Questions"
+}

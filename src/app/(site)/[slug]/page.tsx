@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { pageUrl } from "@/lib/site-url";
 import { loadPageSeoEntry, withPageSeoOverride } from "@/lib/page-seo";
 import { notFound } from "next/navigation";
+import { ConnectedLandingPage } from "@/components/pages/ConnectedLandingPage";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { PageAuthor } from "@/components/seo/PageAuthor";
 import { OfferingPage } from "@/components/services/OfferingPage";
@@ -9,6 +10,8 @@ import { getOffering, offeringPages } from "@/lib/offering-pages";
 import { resolvePageFaqs } from "@/lib/resolve-faqs";
 import { faqPageGraph } from "@/lib/schema";
 import { serviceNode, type ServicePath } from "@/lib/service-schema";
+import { sportsPageContent } from "@/lib/sports-page-content";
+import { getSportsPage, sportsPages } from "@/lib/sports-pages";
 
 export const revalidate = 60;
 
@@ -17,13 +20,23 @@ type PageProps = {
 };
 
 export function generateStaticParams() {
-  return offeringPages.map((page) => ({ slug: page.slug }));
+  return [...offeringPages, ...sportsPages].map((page) => ({ slug: page.slug }));
 }
 
 export const dynamicParams = false;
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { slug } = await params;
+  const sportsPage = getSportsPage(slug);
+  if (sportsPage) {
+    return withPageSeoOverride(`/${slug}`, {
+      title: { absolute: sportsPage.metaTitle },
+      description: sportsPage.metaDescription,
+      keywords: sportsPage.keywords,
+      robots: { index: true, follow: true },
+    });
+  }
+
   const page = getOffering(slug);
   if (!page) return { title: { absolute: "Product Partner" } };
 
@@ -58,6 +71,17 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
 export default async function OfferingRoute({ params }: PageProps) {
   const { slug } = await params;
+  const sportsPage = getSportsPage(slug);
+  if (sportsPage) {
+    return (
+      <ConnectedLandingPage
+        content={sportsPageContent[slug]}
+        path={`/${slug}` as ServicePath}
+        faqs={sportsPage.faqs}
+      />
+    );
+  }
+
   const page = getOffering(slug);
   if (!page) notFound();
 

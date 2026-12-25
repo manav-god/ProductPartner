@@ -1,6 +1,8 @@
 // Every public page whose meta title and description can be set in Page SEO.
 // A Page SEO entry overrides the text in the page code; without one the code text is used.
 
+import { sportsPages } from "@/lib/sports-pages";
+
 export type SeoPage = { path: string; label: string };
 
 export const seoPages: SeoPage[] = [
@@ -60,6 +62,7 @@ export const seoPages: SeoPage[] = [
   { path: "/sports-tech/tournament-management-system", label: "Tournament management system" },
   { path: "/logistics-transportation-technology/transportation-management-system-development", label: "Transportation management system development" },
   { path: "/ecommerce/warehouse-management-system", label: "Warehouse management system" },
+  ...sportsPages.map((page) => ({ path: `/${page.slug}`, label: page.label })),
 ];
 
 export const seoPagePaths = new Set(seoPages.map((page) => page.path));

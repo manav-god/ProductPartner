@@ -26,7 +26,9 @@ export type Block =
   | { type: "head"; eyebrow?: string; title: string; align?: "start"; paras?: Para[] }
   | { type: "text"; paras: Para[] }
   | { type: "title"; text: string }
-  | { type: "button"; text: string }
+  /** `second` is an outlined button beside the main one. */
+  | { type: "button"; text: string; second?: string }
+  | { type: "tagline"; text: string }
   | { type: "ticks"; cols: number; items: string[] }
   | { type: "pains"; items: { text: string; graphic: string; arrow?: boolean }[] }
   | {
@@ -37,7 +39,7 @@ export type Block =
     }
   | { type: "steps"; items: { title: string; body: string[]; arrow?: boolean }[] }
   /** One entry per row: [text] shows a tick, [label, text] shows two columns. */
-  | { type: "rows"; items: string[][] }
+  | { type: "rows"; head?: string[]; items: string[][] }
   | { type: "cta"; title?: string; paras?: string[]; lead?: string; button: string }
   | { type: "group"; blocks: Block[] }
   | { type: "panel"; blocks: Block[] };
@@ -54,7 +56,7 @@ export type LandingContent = {
   path: string;
   template: "hub" | "sub" | "solution";
   hero: {
-    eyebrow: string;
+    eyebrow?: string;
     title: string[];
     paras: string[];
     button: string;
@@ -64,6 +66,8 @@ export type LandingContent = {
   chips?: { label: string; caption: string; items: string[] };
   quick?: { label: string; paras: string[] };
   sections: LandingSection[];
+  /** Number of sections shown before the questions; without it the questions come last. */
+  faqAt?: number;
   faqTitle: string;
 };
 

@@ -1,0 +1,404 @@
+{
+  "path": "/sports-performance-tracking-software-development",
+  "template": "solution",
+  "hero": {
+    "title": [
+      "Sports Performance Tracking Software Development"
+    ],
+    "paras": [
+      "Understanding athlete performance requires more than recording match results. Sports organizations need structured information about training, physical development, assessments, participation and progress over time."
+    ],
+    "button": "Discuss Your Performance Tracking Product",
+    "image": {
+      "src": "/images/pages/sports-performance-tracking-software-development-hero.webp",
+      "alt": "Sports Performance Tracking Software Development"
+    }
+  },
+  "quick": {
+    "label": "Quick summary",
+    "paras": [
+      "However, when performance information is stored across spreadsheets, manual reports and disconnected systems, coaches and administrators may struggle to identify patterns or maintain consistent athlete records.",
+      "At Product Partner, we help sports organizations, sports technology startups, teams, leagues and federations plan and develop custom sports performance tracking software. We build digital products that help collect, organize, analyze and present performance-related information in a meaningful way.",
+      "Whether you are creating an athlete monitoring platform, a performance analytics application or a custom solution for your organization, we can help turn your requirements into a functional digital product."
+    ]
+  },
+  "sections": [
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/sports-performance-tracking-software-development-section-1.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "What Is Sports Performance Tracking Software?"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Sports performance tracking software is a digital platform designed to collect and manage information related to athlete performance, development and training activities.",
+              "lead": true
+            },
+            {
+              "text": "Depending on the sport and intended users, the platform can track assessments, training participation, performance metrics, progress indicators, match statistics and other relevant data."
+            },
+            {
+              "text": "It can also integrate information from connected devices, wearables or external systems where technically supported."
+            },
+            {
+              "text": "The objective is to give coaches, athletes and sports organizations a structured view of performance information that can support monitoring and decision-making."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our Sports Performance Tracking Software Development Services"
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 3,
+          "items": [
+            {
+              "title": "1. Athlete Performance Monitoring Platforms",
+              "graphic": "g01",
+              "parts": [
+                {
+                  "p": "We develop centralized platforms for recording and reviewing athlete performance information. These systems can support individual profiles, historical records, assessment results and progress tracking."
+                }
+              ]
+            },
+            {
+              "title": "2. Performance Analytics Dashboards",
+              "graphic": "g25",
+              "parts": [
+                {
+                  "p": "Custom dashboards can present relevant performance indicators through charts, summaries and comparisons. Different dashboards can be designed for coaches, athletes, performance staff and administrators."
+                }
+              ]
+            },
+            {
+              "title": "3. Training Load and Activity Tracking",
+              "graphic": "g32",
+              "parts": [
+                {
+                  "p": "Depending on the sport and available data, software can record training duration, session participation, activity levels and other training-related indicators."
+                },
+                {
+                  "p": "These records can help organizations review training patterns and understand athlete workloads."
+                }
+              ]
+            },
+            {
+              "title": "4. Wearable and Third-Party Integrations",
+              "graphic": "g33",
+              "parts": [
+                {
+                  "p": "Performance platforms may integrate with supported wearable devices, GPS systems, fitness applications or external data providers."
+                },
+                {
+                  "p": "Integration possibilities depend on API availability, device compatibility, data permissions and technical limitations."
+                }
+              ]
+            },
+            {
+              "title": "5. Athlete Assessment and Progress Tracking",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "Create assessment workflows to record relevant physical, technical or sport-specific measurements. Historical records can help coaches review changes and track development against defined goals."
+                }
+              ]
+            },
+            {
+              "title": "6. Reporting and Data Management",
+              "graphic": "g06",
+              "parts": [
+                {
+                  "p": "Generate structured reports for individuals, teams and organizational administrators. Role-based access can help ensure that users see only the information relevant to their responsibilities."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Essential Features of a Sports Performance Tracking Platform",
+          "paras": [
+            {
+              "text": "A custom platform may include:"
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "Athlete profiles",
+              "Centralized athlete information and performance history."
+            ],
+            [
+              "Performance metrics",
+              "Sport-specific measurements and indicators."
+            ],
+            [
+              "Assessment management",
+              "Record physical and technical assessments."
+            ],
+            [
+              "Training records",
+              "Maintain session and participation information."
+            ],
+            [
+              "Progress tracking",
+              "Compare historical performance records."
+            ],
+            [
+              "Analytics dashboards",
+              "Present data through visual summaries."
+            ],
+            [
+              "Wearable integrations",
+              "Connect supported devices and external data sources."
+            ],
+            [
+              "Coach dashboards",
+              "Review athlete and team performance information."
+            ],
+            [
+              "Reporting",
+              "Generate individual and team-level reports."
+            ],
+            [
+              "Access management",
+              "Control information access through user roles."
+            ],
+            [
+              "Notifications",
+              "Share relevant updates and assessment reminders."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "The right feature set depends on the sport, data sources, intended users and the decisions the platform is expected to support."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Who Needs Sports Performance Tracking Software?",
+          "paras": [
+            {
+              "text": "Custom performance tracking systems can support:"
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "Professional and competitive teams",
+              "Organize performance information and support coaching and performance staff."
+            ],
+            [
+              "Sports academies and development programs",
+              "Track athlete assessments and progress over different development stages."
+            ],
+            [
+              "Leagues and federations",
+              "Build structured systems for collecting and reviewing performance information across programs."
+            ],
+            [
+              "Sports technology startups",
+              "Develop performance analytics products for specific sports or user groups."
+            ],
+            [
+              "Multi-sport organizations",
+              "Manage performance records across different sports and teams through a centralized system."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/sports-performance-tracking-software-development-section-2.webp",
+        "side": "left"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Custom Performance Software vs. Generic Tracking Tools"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Generic fitness applications may be useful for basic activity tracking. However, sports organizations often need sport-specific metrics, custom assessments, team-level reporting and organizational access controls.",
+              "lead": true
+            },
+            {
+              "text": "Custom software allows these requirements to be defined as part of the product architecture."
+            },
+            {
+              "text": "For example, a platform designed for a team sport may need to organize data by athlete, position, team and training session. A different sport may require entirely different assessment structures."
+            },
+            {
+              "text": "Custom development makes it possible to build around these differences rather than relying on a one-size-fits-all tracking tool."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our Development Process"
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 3,
+          "items": [
+            {
+              "title": "1. Product discovery",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Understand the sport, performance workflows, users, data requirements and intended outcomes."
+                }
+              ]
+            },
+            {
+              "title": "2. Data and feature planning",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Define performance indicators, data structures, integrations and MVP priorities."
+                }
+              ]
+            },
+            {
+              "title": "3. UX/UI design",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Create dashboards and workflows that make performance information easier to record and interpret."
+                }
+              ]
+            },
+            {
+              "title": "4. Software development",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Build the web platform, mobile applications, backend services and required integrations."
+                }
+              ]
+            },
+            {
+              "title": "5. Testing and deployment",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Validate calculations, data handling, permissions and integrations."
+                }
+              ]
+            },
+            {
+              "title": "6. Ongoing improvements",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Support additional metrics, integrations, reporting features and product enhancements."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "image": {
+        "src": "/images/pages/sports-performance-tracking-software-development-section-3.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Why Choose Product Partner?"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Performance tracking products require careful product planning because different sports collect and interpret different types of information.",
+              "lead": true
+            },
+            {
+              "text": "Product Partner combines sports industry understanding, product strategy and custom software engineering. We help sports organizations and startups define their performance technology requirements, prioritize MVP features, build web and mobile platforms, and integrate relevant data sources."
+            },
+            {
+              "text": "We also consider how athletes, coaches, performance staff and administrators will interact with the system. This helps shape a product around real operational workflows instead of building dashboards without a clear purpose."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/sports-performance-tracking-software-development-section-4.webp",
+        "side": "left"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Build Your Sports Performance Tracking Platform"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Planning an athlete monitoring application or a sports performance analytics product?",
+              "lead": true
+            },
+            {
+              "text": "Product Partner can help you define the data requirements, plan the product and develop a solution aligned with your sports technology objectives."
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "text": "Discuss Your Performance Tracking Product"
+        }
+      ]
+    }
+  ],
+  "faqAt": 7,
+  "faqTitle": "Frequently Asked Questions"
+}

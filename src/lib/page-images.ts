@@ -36,6 +36,7 @@ import tournamentManagementSystem from "@/content/pages/tournament-management-sy
 import transportationManagementSystemDevelopment from "@/content/pages/transportation-management-system-development.json";
 import warehouseManagementSystem from "@/content/pages/warehouse-management-system.json";
 import { offeringPages } from "@/lib/offering-pages";
+import { sportsPageContent } from "@/lib/sports-page-content";
 
 export type PageImage = {
   src: string;
@@ -92,6 +93,7 @@ const landingPages: { path: string; hero: { image: PageImage } }[] = [
   tournamentManagementSystem,
   transportationManagementSystemDevelopment,
   warehouseManagementSystem,
+  ...Object.values(sportsPageContent),
 ];
 
 /** Page address -> its main picture. */

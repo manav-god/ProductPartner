@@ -1,0 +1,404 @@
+{
+  "path": "/hire-sports-software-development-team",
+  "template": "solution",
+  "hero": {
+    "title": [
+      "Hire a Sports Software Development Team to Build Your Digital Product"
+    ],
+    "paras": [
+      "Building a successful sports technology product requires more than individual development skills. It involves product planning, design, engineering, testing, integrations and ongoing improvements."
+    ],
+    "button": "Hire a Sports Software Development Team",
+    "image": {
+      "src": "/images/pages/hire-sports-software-development-team-hero.webp",
+      "alt": "Hire Sports Software Development Team"
+    }
+  },
+  "quick": {
+    "label": "Quick summary",
+    "paras": [
+      "For startups and sports organizations, assembling an entire technical team internally can require significant time and resources.",
+      "Product Partner helps sports businesses hire a sports software development team to plan, design and build custom digital products around their business objectives.",
+      "Whether you are launching a new sports technology startup, developing an internal platform or expanding an existing application, we help structure the development support your project requires."
+    ]
+  },
+  "sections": [
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Why Hire a Dedicated Sports Software Development Team?",
+          "paras": [
+            {
+              "text": "A dedicated development team can bring multiple technical capabilities together under a coordinated development process.",
+              "lead": true
+            },
+            {
+              "text": "Instead of managing separate development resources independently, businesses can work with a team aligned around a shared product roadmap."
+            },
+            {
+              "text": "Potential benefits include:"
+            }
+          ]
+        },
+        {
+          "type": "panel",
+          "blocks": [
+            {
+              "type": "ticks",
+              "cols": 2,
+              "items": [
+                "Coordinated product development.",
+                "Access to different technical capabilities.",
+                "Support across the software development lifecycle.",
+                "Flexible development capacity.",
+                "Structured feature planning and execution.",
+                "Ongoing product improvement."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "What Can Our Sports Development Team Build?"
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 3,
+          "items": [
+            {
+              "title": "Sports Management Platforms",
+              "graphic": "g01",
+              "span": "two",
+              "parts": [
+                {
+                  "p": "Develop software for athlete records, team operations, coaching workflows, scheduling and organizational management."
+                }
+              ]
+            },
+            {
+              "title": "Sports Mobile Applications",
+              "graphic": "g25",
+              "parts": [
+                {
+                  "p": "Build applications for athletes, coaches, parents, teams and fans across supported mobile platforms."
+                }
+              ]
+            },
+            {
+              "title": "Sports Web Applications",
+              "graphic": "g32",
+              "parts": [
+                {
+                  "p": "Develop web portals, dashboards, marketplaces, event platforms and management systems."
+                }
+              ]
+            },
+            {
+              "title": "Sports Analytics Solutions",
+              "graphic": "g33",
+              "parts": [
+                {
+                  "p": "Create data-driven products for performance reporting, statistics, athlete monitoring and operational insights."
+                }
+              ]
+            },
+            {
+              "title": "Sports Marketplaces and Platforms",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "Build products that connect athletes, brands, service providers, sports organizations and other stakeholders."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Development Capabilities Within a Team",
+          "paras": [
+            {
+              "text": "Depending on the project scope, development support can involve different roles and responsibilities."
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "head": [
+            "Capability",
+            "Responsibility"
+          ],
+          "items": [
+            [
+              "Product strategy",
+              "Requirements, roadmap and MVP planning"
+            ],
+            [
+              "UI/UX design",
+              "User journeys and interface design"
+            ],
+            [
+              "Frontend development",
+              "Web application interfaces"
+            ],
+            [
+              "Backend development",
+              "APIs, databases and application logic"
+            ],
+            [
+              "Mobile development",
+              "Android and iOS applications"
+            ],
+            [
+              "AI development",
+              "Suitable AI and data-driven capabilities"
+            ],
+            [
+              "Quality assurance",
+              "Testing and validation"
+            ],
+            [
+              "Integration support",
+              "External systems and services"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "The actual team composition is determined by the project's requirements rather than assuming every project needs every role."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Flexible Team Engagement Models"
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "Dedicated team engagement",
+              "Work with development resources aligned to your ongoing product roadmap."
+            ],
+            [
+              "Project-based engagement",
+              "Define a specific scope and engage development support for that project."
+            ],
+            [
+              "MVP development team",
+              "Focus on building and validating the first version of your product."
+            ],
+            [
+              "Team extension",
+              "Add development capabilities to support your existing engineering team."
+            ],
+            [
+              "Ongoing product development",
+              "Continue improving and maintaining your product after launch."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our Sports Software Development Process"
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 3,
+          "items": [
+            {
+              "title": "1. Discovery and planning",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Understand your business model, product concept, target users and technical requirements."
+                }
+              ]
+            },
+            {
+              "title": "2. Team and scope definition",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Identify the capabilities and development resources required."
+                }
+              ]
+            },
+            {
+              "title": "3. UX/UI design",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Create product flows, wireframes and interface designs."
+                }
+              ]
+            },
+            {
+              "title": "4. Engineering",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Develop the frontend, backend, mobile applications and integrations included in the agreed scope."
+                }
+              ]
+            },
+            {
+              "title": "5. Quality assurance",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Test functionality, security, performance and usability."
+                }
+              ]
+            },
+            {
+              "title": "6. Deployment",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Prepare the product for launch."
+                }
+              ]
+            },
+            {
+              "title": "7. Ongoing support",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Improve the product through future releases and technical enhancements."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Who Should Hire a Sports Software Development Team?"
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "Sports technology startups",
+              "Build an MVP and establish the technical foundation for a new product."
+            ],
+            [
+              "Sports organizations",
+              "Develop internal systems and digital platforms for operations and engagement."
+            ],
+            [
+              "Sports agencies",
+              "Create software to manage athletes, commercial partnerships and workflows."
+            ],
+            [
+              "Sports businesses",
+              "Modernize existing processes through custom software."
+            ],
+            [
+              "Established technology companies",
+              "Extend their engineering capacity for sports-focused projects."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "image": {
+        "src": "/images/pages/hire-sports-software-development-team-section-1.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Why Choose Product Partner?"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Product Partner focuses on connecting product strategy with software development.",
+              "lead": true
+            },
+            {
+              "text": "We understand that sports businesses have different requirements depending on their users, operating models and digital ambitions."
+            },
+            {
+              "text": "Our approach starts with understanding the problem, defining the product scope and identifying the technology required to solve it."
+            },
+            {
+              "text": "From discovery and UX/UI design to software development, integrations and ongoing support, we help businesses move from product concepts to functional digital solutions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/hire-sports-software-development-team-section-2.webp",
+        "side": "left"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Build Your Sports Technology Product with Product Partner"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Need a development team that understands the requirements of sports technology products?",
+              "lead": true
+            },
+            {
+              "text": "Let's discuss your idea, define the right development approach and plan the team capabilities needed to move your product forward."
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "text": "Hire a Sports Software Development Team",
+          "second": "Book a Discovery Call"
+        },
+        {
+          "type": "tagline",
+          "text": "Product Partner — Your Sports Technology Product Development Partner."
+        }
+      ]
+    }
+  ],
+  "faqAt": 7,
+  "faqTitle": "Frequently Asked Questions"
+}

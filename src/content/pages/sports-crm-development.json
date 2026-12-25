@@ -1,0 +1,415 @@
+{
+  "path": "/sports-crm-development",
+  "template": "solution",
+  "hero": {
+    "title": [
+      "Sports CRM Development"
+    ],
+    "paras": [
+      "Sports organizations interact with a wide range of stakeholders, including athletes, parents, members, coaches, sponsors, partners and prospective customers."
+    ],
+    "button": "Discuss Your Sports CRM Project",
+    "image": {
+      "src": "/images/pages/sports-crm-development-hero.webp",
+      "alt": "Sports CRM Development"
+    }
+  },
+  "quick": {
+    "label": "Quick summary",
+    "paras": [
+      "Managing these relationships across spreadsheets, emails and separate applications can make communication inconsistent and reduce visibility into important interactions.",
+      "A sports-focused customer relationship management platform can help centralize contact information, organize communication and manage relationship-related workflows.",
+      "At Product Partner, we help sports organizations, clubs, leagues, federations and sports technology startups plan and develop custom sports CRM software. We build digital products that help businesses manage stakeholder information, track interactions and organize relationship management processes.",
+      "Whether you need a CRM for a sports club, a membership-focused system or a platform for managing sponsors and business partnerships, we can help define and develop the solution."
+    ]
+  },
+  "sections": [
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/sports-crm-development-section-1.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "What Is Sports CRM Software?"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Sports CRM software is a digital platform designed to manage relationships and interactions between a sports organization and its stakeholders.",
+              "lead": true
+            },
+            {
+              "text": "Depending on the organization's needs, it can support contact records, membership information, communication history, lead management, sponsor relationships, event participation and follow-up activities."
+            },
+            {
+              "text": "A sports CRM can be developed as a standalone product or integrated with existing systems such as athlete management, registration, ticketing and event management platforms."
+            },
+            {
+              "text": "Custom development allows the CRM to reflect the organization's stakeholder structure, communication requirements and business processes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our Sports CRM Development Services"
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 3,
+          "items": [
+            {
+              "title": "1. Custom Sports CRM Platform Development",
+              "graphic": "g01",
+              "parts": [
+                {
+                  "p": "We develop centralized CRM platforms for managing contacts, organizations, interactions and relationship-related information."
+                },
+                {
+                  "p": "The platform can be designed around the stakeholder categories and workflows relevant to your business."
+                }
+              ]
+            },
+            {
+              "title": "2. Sports Club and Membership CRM",
+              "graphic": "g25",
+              "parts": [
+                {
+                  "p": "Build systems for managing member profiles, membership status, renewals, communication and engagement history."
+                }
+              ]
+            },
+            {
+              "title": "3. Athlete and Parent Relationship Management",
+              "graphic": "g32",
+              "parts": [
+                {
+                  "p": "Develop structured workflows for managing relevant athlete and parent interactions, contact records, updates and administrative communication."
+                }
+              ]
+            },
+            {
+              "title": "4. Sponsor and Partnership CRM",
+              "graphic": "g33",
+              "parts": [
+                {
+                  "p": "Create tools for managing sponsor information, commercial relationships, partnership discussions, agreements and follow-up activities."
+                }
+              ]
+            },
+            {
+              "title": "5. Lead and Opportunity Management",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "Develop pipelines to track prospective members, customers, sponsors or business partners from initial contact through subsequent interactions."
+                }
+              ]
+            },
+            {
+              "title": "6. CRM Integration and Automation",
+              "graphic": "g06",
+              "parts": [
+                {
+                  "p": "Connect the CRM with registration systems, email platforms, event management software and other supported applications."
+                },
+                {
+                  "p": "Workflow automation can support reminders, follow-ups and notifications based on defined conditions."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Essential Features of a Sports CRM Platform",
+          "paras": [
+            {
+              "text": "A custom sports CRM may include:"
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "Contact management",
+              "Centralized records for relevant stakeholders."
+            ],
+            [
+              "Organization management",
+              "Maintain club, sponsor and partner information."
+            ],
+            [
+              "Membership tracking",
+              "Manage member status and renewals."
+            ],
+            [
+              "Lead management",
+              "Organize prospective customers and members."
+            ],
+            [
+              "Sponsor management",
+              "Maintain partnership and sponsor records."
+            ],
+            [
+              "Interaction history",
+              "Record relevant communication and activities."
+            ],
+            [
+              "Follow-up reminders",
+              "Manage tasks and next steps."
+            ],
+            [
+              "Communication tools",
+              "Support approved email or notification workflows."
+            ],
+            [
+              "Event and activity records",
+              "Connect contacts with relevant events."
+            ],
+            [
+              "Dashboards",
+              "Review relationship and pipeline activity."
+            ],
+            [
+              "Reporting",
+              "Generate summaries and operational reports."
+            ],
+            [
+              "Role-based access",
+              "Control access to stakeholder information."
+            ],
+            [
+              "System integrations",
+              "Connect CRM data with other business applications."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "The feature set should be based on the organization's relationship management needs rather than assuming every sports business requires the same CRM structure."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Who Needs Sports CRM Software?"
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "Sports clubs and organizations",
+              "Manage members, athletes, parents and communication records."
+            ],
+            [
+              "Sports academies",
+              "Organize prospective enrollments, athlete relationships and follow-up activities."
+            ],
+            [
+              "Leagues and federations",
+              "Maintain stakeholder and partner information across programs and competitions."
+            ],
+            [
+              "Sports event companies",
+              "Manage client relationships, event inquiries and commercial opportunities."
+            ],
+            [
+              "Sports sponsorship teams",
+              "Track sponsors, partnership discussions and campaign-related relationships."
+            ],
+            [
+              "Sports technology startups",
+              "Develop CRM products tailored to sports businesses and organizations."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/sports-crm-development-section-2.webp",
+        "side": "left"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Custom Sports CRM vs. Generic CRM Software"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Generic CRM systems provide standard tools for contact management, lead tracking and sales workflows. However, sports organizations may have more specialized relationship structures.",
+              "lead": true
+            },
+            {
+              "text": "For example, a club may need to manage athletes, parents, coaches, members and sponsors, while a league may prioritize teams, commercial partners and event stakeholders."
+            },
+            {
+              "text": "Custom sports CRM development allows these different relationships to be represented through relevant profiles, permissions and workflows."
+            },
+            {
+              "text": "It can also connect with sports-specific applications, reducing the need to maintain separate records across multiple systems."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our Sports CRM Development Process"
+        },
+        {
+          "type": "cards",
+          "kind": "plain",
+          "cols": 3,
+          "items": [
+            {
+              "title": "1. Business discovery",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Understand the organization, stakeholder groups, communication processes and relationship management objectives."
+                }
+              ]
+            },
+            {
+              "title": "2. CRM planning",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Define data structures, user roles, pipelines, automation and MVP requirements."
+                }
+              ]
+            },
+            {
+              "title": "3. UX/UI design",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Create clear interfaces for contact management, follow-ups and reporting."
+                }
+              ]
+            },
+            {
+              "title": "4. Custom development",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Build the CRM platform, backend systems, dashboards and integrations."
+                }
+              ]
+            },
+            {
+              "title": "5. Testing and deployment",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Validate data handling, workflows, permissions and integrations."
+                }
+              ]
+            },
+            {
+              "title": "6. Ongoing product support",
+              "marker": "tick",
+              "parts": [
+                {
+                  "p": "Improve the CRM with additional modules, automation and reporting capabilities."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "image": {
+        "src": "/images/pages/sports-crm-development-section-3.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Why Choose Product Partner?"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Sports CRM systems need to reflect how sports organizations build and manage relationships with their communities and business stakeholders.",
+              "lead": true
+            },
+            {
+              "text": "Product Partner combines sports industry understanding, product strategy and custom software development to help organizations build CRM solutions around their actual workflows."
+            },
+            {
+              "text": "We work with clients to identify stakeholder groups, define information structures, plan MVP features and develop connected web and mobile applications."
+            },
+            {
+              "text": "Our approach focuses on building a CRM that supports day-to-day relationship management and connects with the wider sports technology ecosystem."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/sports-crm-development-section-4.webp",
+        "side": "left"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Build Your Sports CRM with Product Partner"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Looking to centralize stakeholder relationships or develop a CRM designed around your sports business?",
+              "lead": true
+            },
+            {
+              "text": "Product Partner can help you define the workflows, plan the product and develop a custom sports CRM platform."
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "text": "Discuss Your Sports CRM Project"
+        }
+      ]
+    }
+  ],
+  "faqAt": 7,
+  "faqTitle": "Frequently Asked Questions"
+}

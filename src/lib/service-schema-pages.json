@@ -722,5 +722,475 @@
       "Growing Businesses",
       "Technology Teams"
     ]
+  },
+  "/sports-team-management-software-development": {
+    "name": "Sports Team Management Software Development Services",
+    "description": "Build custom sports team management software with Product Partner: athlete profiles, rosters, training schedules, attendance and reporting in one platform.",
+    "serviceType": [
+      "Sports Team Management Software Development",
+      "Sports Team Management Platform Development"
+    ],
+    "audienceType": [
+      "Sports Teams",
+      "Sports Clubs and Academies",
+      "Leagues and Federations",
+      "Youth Sports Organizations",
+      "Sports Technology Startups"
+    ]
+  },
+  "/sports-event-management-software-development": {
+    "name": "Sports Event Management Software Development Services",
+    "description": "Build custom sports event management software with Product Partner: registration, fixtures, venues, scheduling, ticketing and live updates in one platform.",
+    "serviceType": [
+      "Sports Event Management Software Development",
+      "Sports Event Management Platform Development"
+    ],
+    "audienceType": [
+      "Sports Leagues and Federations",
+      "Sports Clubs",
+      "Tournament Organizers",
+      "Sports Event Companies",
+      "Sports Technology Startups"
+    ]
+  },
+  "/sports-performance-tracking-software-development": {
+    "name": "Sports Performance Tracking Software Development Services",
+    "description": "Build custom sports performance tracking software with Product Partner to bring training, assessments and athlete progress together in one platform.",
+    "serviceType": [
+      "Sports Performance Tracking Software Development",
+      "Athlete Performance Tracking Platform Development"
+    ],
+    "audienceType": [
+      "Professional and Competitive Teams",
+      "Sports Academies",
+      "Leagues and Federations",
+      "Sports Technology Startups"
+    ]
+  },
+  "/sports-coaching-software-development": {
+    "name": "Sports Coaching Software Development Services",
+    "description": "Build custom sports coaching software with Product Partner. Help coaches plan programs, evaluate athletes, track development and communicate with teams.",
+    "serviceType": [
+      "Sports Coaching Software Development",
+      "Sports Coaching Platform Development"
+    ],
+    "audienceType": [
+      "Sports Academies and Clubs",
+      "Professional Teams",
+      "Sports Coaches",
+      "Leagues and Federations",
+      "Sports Technology Startups"
+    ]
+  },
+  "/sports-marketplace-development": {
+    "name": "Sports Marketplace Development Services",
+    "description": "Build a custom sports marketplace with Product Partner. Connect buyers and sellers of sports equipment, coaching, training, facilities and event services.",
+    "serviceType": [
+      "Sports Marketplace Development",
+      "Sports Marketplace Platform Development"
+    ],
+    "audienceType": [
+      "Sports Entrepreneurs",
+      "Sports Equipment Businesses",
+      "Sports Facility Operators",
+      "Coaching and Training Businesses",
+      "Sports Technology Startups"
+    ]
+  },
+  "/sports-recruitment-platform-development": {
+    "name": "Sports Recruitment Platform Development Services",
+    "description": "Build a custom sports recruitment platform with Product Partner. Connect athletes, coaches and scouts through structured profiles and evaluations.",
+    "serviceType": [
+      "Sports Recruitment Platform Development",
+      "Sports Recruitment Software Development"
+    ],
+    "audienceType": [
+      "Sports Clubs",
+      "Leagues and Federations",
+      "Sports Academies",
+      "Scouts and Recruiters",
+      "College Sports Programs",
+      "Sports Technology Startups"
+    ]
+  },
+  "/sports-fan-engagement-platform-development": {
+    "name": "Sports Fan Engagement Platform Development Services",
+    "description": "Build a custom sports fan engagement platform with Product Partner. Give fans content, community and interactive experiences beyond matchday.",
+    "serviceType": [
+      "Sports Fan Engagement Platform Development",
+      "Sports Fan Engagement Software Development"
+    ],
+    "audienceType": [
+      "Professional Sports Teams",
+      "Leagues and Federations",
+      "Sports Clubs",
+      "Sports Event Organizers",
+      "Sports Media Businesses",
+      "Sports Technology Startups"
+    ]
+  },
+  "/sports-ticketing-software-development": {
+    "name": "Sports Ticketing Software Development Services",
+    "description": "Build custom sports ticketing software with Product Partner: ticket sales, seat selection, digital passes and venue entry for organizers and spectators.",
+    "serviceType": [
+      "Sports Ticketing Software Development",
+      "Sports Ticketing Platform Development"
+    ],
+    "audienceType": [
+      "Leagues and Federations",
+      "Professional Sports Teams",
+      "Stadium and Venue Operators",
+      "Sports Event Organizers",
+      "Sports Technology Startups"
+    ]
+  },
+  "/sports-streaming-platform-development": {
+    "name": "Sports Streaming Platform Development Services",
+    "description": "Build a custom sports streaming platform with Product Partner. Deliver live matches, highlights and recorded sessions to viewers across devices.",
+    "serviceType": [
+      "Sports Streaming Platform Development",
+      "Sports Streaming Software Development"
+    ],
+    "audienceType": [
+      "Leagues and Federations",
+      "Professional Sports Teams",
+      "Sports Event Organizers",
+      "Sports Broadcasters",
+      "Sports Technology Startups"
+    ]
+  },
+  "/sports-mobile-app-development": {
+    "name": "Sports Mobile App Development Services",
+    "description": "Build a custom sports mobile app with Product Partner. Apps for athletes, coaches, teams, events and fans, from product discovery to launch.",
+    "serviceType": [
+      "Sports Mobile App Development",
+      "Sports App Development"
+    ],
+    "audienceType": [
+      "Sports Teams",
+      "Sports Coaches",
+      "Sports Event Organizers",
+      "Sports Organizations",
+      "Sports Technology Startups"
+    ]
+  },
+  "/athlete-sponsorship-platform-development": {
+    "name": "Athlete Sponsorship Platform Development Services",
+    "description": "Build a custom athlete sponsorship platform with Product Partner. Connect athletes and brands, manage agreements and track sponsorship campaigns.",
+    "serviceType": [
+      "Athlete Sponsorship Platform Development",
+      "Athlete Sponsorship Software Development"
+    ],
+    "audienceType": [
+      "Athletes and Athlete Representatives",
+      "Brands and Marketing Agencies",
+      "Sports Organizations",
+      "Leagues and Federations",
+      "Sports Technology Startups"
+    ]
+  },
+  "/sports-scoring-software-development": {
+    "name": "Sports Scoring Software Development Services",
+    "description": "Build custom sports scoring software with Product Partner. Record scores, manage match results and keep accurate records for every competition.",
+    "serviceType": [
+      "Sports Scoring Software Development",
+      "Sports Scoring Platform Development"
+    ],
+    "audienceType": [
+      "Leagues and Federations",
+      "Tournament Organizers",
+      "Sports Clubs and Teams",
+      "Officials and Scorekeepers",
+      "Sports Technology Startups"
+    ]
+  },
+  "/live-sports-scoring-platform-development": {
+    "name": "Live Sports Scoring Platform Development Services",
+    "description": "Build a custom live sports scoring platform with Product Partner. Share score updates and match progress with teams, organizers and fans as games happen.",
+    "serviceType": [
+      "Live Sports Scoring Platform Development",
+      "Live Sports Scoring Software Development"
+    ],
+    "audienceType": [
+      "Leagues and Federations",
+      "Tournament Organizers",
+      "Sports Clubs and Teams",
+      "Sports Media Businesses",
+      "Sports Technology Startups"
+    ]
+  },
+  "/sports-statistics-platform-development": {
+    "name": "Sports Statistics Platform Development Services",
+    "description": "Build a custom sports statistics platform with Product Partner. Turn player records, team performance and match data into clear, structured insight.",
+    "serviceType": [
+      "Sports Statistics Platform Development",
+      "Sports Statistics Software Development"
+    ],
+    "audienceType": [
+      "Leagues and Federations",
+      "Professional Teams",
+      "Sports Media Businesses",
+      "Coaches and Analysts",
+      "Sports Technology Startups"
+    ]
+  },
+  "/fantasy-sports-platform-development": {
+    "name": "Fantasy Sports Platform Development Services",
+    "description": "Build a custom fantasy sports platform with Product Partner. Let fans create virtual teams, pick athletes and join contests based on real competitions.",
+    "serviceType": [
+      "Fantasy Sports Platform Development",
+      "Fantasy Sports Software Development"
+    ],
+    "audienceType": [
+      "Sports Entrepreneurs",
+      "Sports Media Companies",
+      "Sports Organizations",
+      "Gaming Businesses",
+      "Sports Technology Startups"
+    ]
+  },
+  "/sports-data-management-software-development": {
+    "name": "Sports Data Management Software Development Services",
+    "description": "Build custom sports data management software with Product Partner. Organize athlete profiles, team records, results and statistics in one system.",
+    "serviceType": [
+      "Sports Data Management Software Development",
+      "Sports Data Management Platform Development"
+    ],
+    "audienceType": [
+      "Sports Federations and Governing Bodies",
+      "Professional Teams",
+      "Sports Clubs",
+      "Sports Leagues",
+      "Sports Analytics Businesses",
+      "Sports Technology Startups"
+    ]
+  },
+  "/sports-scheduling-software-development": {
+    "name": "Sports Scheduling Software Development Services",
+    "description": "Build custom sports scheduling software with Product Partner. Coordinate matches, training, venues, coaches and officials from one platform.",
+    "serviceType": [
+      "Sports Scheduling Software Development",
+      "Sports Scheduling Platform Development"
+    ],
+    "audienceType": [
+      "Leagues and Federations",
+      "Sports Clubs",
+      "Tournament Organizers",
+      "Sports Academies",
+      "Facility Operators",
+      "Sports Technology Startups"
+    ]
+  },
+  "/sports-venue-management-software-development": {
+    "name": "Sports Venue Management Software Development Services",
+    "description": "Build custom sports venue management software with Product Partner. Manage bookings, courts, equipment, memberships, payments and staff in one place.",
+    "serviceType": [
+      "Sports Venue Management Software Development",
+      "Sports Facility Management Software Development"
+    ],
+    "audienceType": [
+      "Sports Facility Operators",
+      "Sports Clubs",
+      "Sports Complexes",
+      "Facility Booking Businesses",
+      "Sports Technology Startups"
+    ]
+  },
+  "/sports-crm-development": {
+    "name": "Sports CRM Development Services",
+    "description": "Build a custom sports CRM with Product Partner. Manage relationships with athletes, parents, members, sponsors and partners in one connected system.",
+    "serviceType": [
+      "Sports CRM Development",
+      "Sports CRM Software Development"
+    ],
+    "audienceType": [
+      "Sports Clubs",
+      "Sports Academies",
+      "Leagues and Federations",
+      "Sports Event Companies",
+      "Sports Sponsorship Teams",
+      "Sports Technology Startups"
+    ]
+  },
+  "/nil-platform-development": {
+    "name": "NIL Platform Development Services",
+    "description": "Build a custom NIL platform with Product Partner. Connect student-athletes with brands and manage Name, Image and Likeness opportunities in one place.",
+    "serviceType": [
+      "NIL Platform Development",
+      "NIL Marketplace Development"
+    ],
+    "audienceType": [
+      "Sports Agencies",
+      "Brands",
+      "Universities and Sports Organizations",
+      "Entrepreneurs",
+      "Sports Technology Startups"
+    ]
+  },
+  "/nil-management-software-development": {
+    "name": "NIL Management Software Development Services",
+    "description": "Build custom NIL management software with Product Partner. Organize Name, Image and Likeness agreements, campaigns and stakeholders in one system.",
+    "serviceType": [
+      "NIL Management Software Development",
+      "NIL Management Platform Development"
+    ],
+    "audienceType": [
+      "Sports Agencies",
+      "Universities and Athletic Departments",
+      "Sports Organizations",
+      "Athlete Management Businesses",
+      "NIL Startups"
+    ]
+  },
+  "/sports-registration-platform-development": {
+    "name": "Sports Registration Platform Development Services",
+    "description": "Build a custom sports registration platform with Product Partner. Collect athlete information, process payments and verify eligibility in one system.",
+    "serviceType": [
+      "Sports Registration Platform Development",
+      "Sports Registration Software Development"
+    ],
+    "audienceType": [
+      "Leagues and Federations",
+      "Tournament Organizers",
+      "Sports Academies",
+      "Sports Event Companies",
+      "Sports Technology Startups"
+    ]
+  },
+  "/sports-community-platform-development": {
+    "name": "Sports Community Platform Development Services",
+    "description": "Build a custom sports community platform with Product Partner. Bring athletes, coaches, fans and members together in one connected digital space.",
+    "serviceType": [
+      "Sports Community Platform Development",
+      "Sports Community Software Development"
+    ],
+    "audienceType": [
+      "Sports Organizations",
+      "Sports Clubs and Leagues",
+      "Athlete Networks",
+      "Fan Communities",
+      "Sports Technology Startups"
+    ]
+  },
+  "/hire-sports-software-developers": {
+    "name": "Hire Sports Software Developers",
+    "description": "Hire sports software developers with Product Partner to build platforms for athletes, teams, competitions, operations and fan experiences.",
+    "serviceType": [
+      "Sports Software Development",
+      "Dedicated Sports Software Developers"
+    ],
+    "audienceType": [
+      "Sports Organizations",
+      "Sports Businesses",
+      "Sports Technology Startups"
+    ]
+  },
+  "/hire-sports-app-developers": {
+    "name": "Hire Sports App Developers",
+    "description": "Hire sports app developers with Product Partner to build apps for athletes, coaches, teams, tournaments and fans, from first idea to launch.",
+    "serviceType": [
+      "Sports App Development",
+      "Dedicated Sports App Developers"
+    ],
+    "audienceType": [
+      "Sports Organizations",
+      "Sports Teams",
+      "Sports Coaches",
+      "Sports Technology Startups"
+    ]
+  },
+  "/hire-sports-web-developers": {
+    "name": "Hire Sports Web Developers",
+    "description": "Hire sports web developers with Product Partner to build management portals, tournament websites, marketplaces, dashboards and fan platforms.",
+    "serviceType": [
+      "Sports Web Development",
+      "Dedicated Sports Web Developers"
+    ],
+    "audienceType": [
+      "Sports Organizations",
+      "Sports Businesses",
+      "Sports Technology Startups"
+    ]
+  },
+  "/hire-sports-backend-developers": {
+    "name": "Hire Sports Backend Developers",
+    "description": "Hire sports backend developers with Product Partner for reliable APIs, databases, access control, integrations and real-time sports features.",
+    "serviceType": [
+      "Sports Backend Development",
+      "Dedicated Sports Backend Developers"
+    ],
+    "audienceType": [
+      "Sports Organizations",
+      "Sports Businesses",
+      "Sports Technology Startups"
+    ]
+  },
+  "/hire-sports-frontend-developers": {
+    "name": "Hire Sports Frontend Developers",
+    "description": "Hire sports frontend developers with Product Partner to build clear, responsive dashboards, portals and websites for athletes, coaches and fans.",
+    "serviceType": [
+      "Sports Frontend Development",
+      "Dedicated Sports Frontend Developers"
+    ],
+    "audienceType": [
+      "Sports Organizations",
+      "Sports Businesses",
+      "Sports Technology Startups"
+    ]
+  },
+  "/hire-sports-reactjs-developers": {
+    "name": "Hire Sports React.js Developers",
+    "description": "Hire sports React.js developers with Product Partner to build interactive web apps for athlete management, analytics, tournaments and fan platforms.",
+    "serviceType": [
+      "React.js Development for Sports",
+      "Dedicated Sports React.js Developers"
+    ],
+    "audienceType": [
+      "Sports Organizations",
+      "Sports Businesses",
+      "Sports Technology Startups"
+    ]
+  },
+  "/hire-sports-mobile-app-developers": {
+    "name": "Hire Sports Mobile App Developers",
+    "description": "Hire sports mobile app developers with Product Partner to build training, coaching, team, event and fan engagement apps for connected experiences.",
+    "serviceType": [
+      "Sports Mobile App Development",
+      "Dedicated Sports Mobile App Developers"
+    ],
+    "audienceType": [
+      "Sports Organizations",
+      "Sports Teams",
+      "Sports Coaches",
+      "Sports Technology Startups"
+    ]
+  },
+  "/hire-sports-full-stack-developers": {
+    "name": "Hire Sports Full-Stack Developers",
+    "description": "Hire sports full-stack developers with Product Partner to build your product end to end: frontend, backend, databases, APIs and integrations.",
+    "serviceType": [
+      "Sports Full-Stack Development",
+      "Dedicated Sports Full-Stack Developers"
+    ],
+    "audienceType": [
+      "Sports Organizations",
+      "Sports Businesses",
+      "Sports Technology Startups"
+    ]
+  },
+  "/hire-sports-software-development-team": {
+    "name": "Hire Sports Software Development Team",
+    "description": "Hire a sports software development team with Product Partner: product planning, design, engineering, testing and support for your digital product.",
+    "serviceType": [
+      "Sports Software Development",
+      "Dedicated Sports Software Development Team"
+    ],
+    "audienceType": [
+      "Sports Organizations",
+      "Sports Agencies",
+      "Sports Businesses",
+      "Technology Companies",
+      "Sports Technology Startups"
+    ]
   }
 }

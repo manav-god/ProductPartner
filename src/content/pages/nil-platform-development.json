@@ -1,0 +1,375 @@
+{
+  "path": "/nil-platform-development",
+  "template": "solution",
+  "hero": {
+    "title": [
+      "NIL Platform Development",
+      "for the Sports Industry"
+    ],
+    "paras": [
+      "Name, Image and Likeness (NIL) has created new opportunities for student-athletes to build personal brands, collaborate with businesses and generate commercial value from their identities. As this ecosystem expands, athletes, brands, agencies and sports organizations need digital platforms that make these partnerships easier to discover, manage and coordinate."
+    ],
+    "button": "Discuss Your NIL Platform",
+    "image": {
+      "src": "/images/pages/nil-platform-development-hero.webp",
+      "alt": "NIL Platform Development"
+    }
+  },
+  "quick": {
+    "label": "Quick summary",
+    "paras": [
+      "Product Partner develops custom NIL platforms that connect athletes with brands and commercial opportunities through structured digital experiences.",
+      "Whether you are building an NIL marketplace, an athlete-brand collaboration platform or a dedicated NIL ecosystem, we help turn your concept into a scalable digital product."
+    ]
+  },
+  "sections": [
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "What Is an NIL Platform?",
+          "paras": [
+            {
+              "text": "An NIL platform is a digital environment that facilitates commercial partnerships involving an athlete's name, image and likeness. It can connect athletes with brands, marketing agencies, collectives and other organizations looking to establish promotional partnerships.",
+              "lead": true
+            },
+            {
+              "text": "Depending on the business model, an NIL platform may support:"
+            }
+          ]
+        },
+        {
+          "type": "panel",
+          "blocks": [
+            {
+              "type": "ticks",
+              "cols": 2,
+              "items": [
+                "Athlete discovery and profile management.",
+                "Brand registration and opportunity listings.",
+                "Sponsorship and endorsement requests.",
+                "Campaign communication and collaboration.",
+                "Agreement and deliverable tracking.",
+                "Partnership performance reporting."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "For example, a brand could search for athletes based on sport, location, audience or social media presence, review their profiles and initiate a potential collaboration through the platform."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our NIL Platform Development Services"
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 3,
+          "items": [
+            {
+              "title": "1. Athlete Profile and Discovery System",
+              "graphic": "g01",
+              "span": "two",
+              "parts": [
+                {
+                  "p": "Athletes need a structured way to present their identity, achievements and commercial value. We develop athlete profiles that can include:"
+                },
+                {
+                  "list": [
+                    "Personal and athletic information.",
+                    "Sports, teams and competition history.",
+                    "Social media profiles and audience metrics.",
+                    "Content portfolios and media galleries.",
+                    "Sponsorship interests and collaboration preferences."
+                  ]
+                },
+                {
+                  "p": "Search and filtering capabilities can help brands identify athletes based on relevant criteria."
+                }
+              ]
+            },
+            {
+              "title": "2. Brand and Sponsor Management",
+              "graphic": "g25",
+              "parts": [
+                {
+                  "p": "A successful NIL platform must support both sides of the partnership. We build brand dashboards where businesses can create profiles, define campaign requirements and discover potential athlete partners."
+                },
+                {
+                  "p": "Features can include brand onboarding, campaign briefs, athlete shortlists, collaboration requests and communication workflows."
+                }
+              ]
+            },
+            {
+              "title": "3. NIL Marketplace and Opportunity Listings",
+              "graphic": "g32",
+              "parts": [
+                {
+                  "p": "A marketplace can help athletes discover commercial opportunities and help brands find relevant talent."
+                },
+                {
+                  "p": "Depending on the platform's requirements, we can develop:"
+                },
+                {
+                  "list": [
+                    "Brand campaign listings.",
+                    "Athlete application workflows.",
+                    "Sponsored content opportunities.",
+                    "Event appearances and promotional activities.",
+                    "Product endorsement opportunities.",
+                    "Partnership matching and recommendation features."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "4. Campaign and Collaboration Management",
+              "graphic": "g33",
+              "parts": [
+                {
+                  "p": "Once a partnership begins, both parties need visibility into its progress. We can build campaign management features for task assignments, content submissions, approval workflows, deadlines and deliverable tracking."
+                }
+              ]
+            },
+            {
+              "title": "5. Payments and Agreement Workflows",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "NIL partnerships may involve different compensation structures. A custom platform can support payment status tracking, agreement records, invoices and transaction histories."
+                },
+                {
+                  "p": "Payment integrations and contract workflows can be designed around the platform's business model and operating requirements."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Key Features of a Custom NIL Platform",
+          "paras": [
+            {
+              "text": "A platform's feature set should reflect its intended users and commercial model. Common components include:"
+            }
+          ]
+        },
+        {
+          "type": "rows",
+          "head": [
+            "Platform component",
+            "Purpose"
+          ],
+          "items": [
+            [
+              "Athlete dashboard",
+              "Manage profiles and opportunities"
+            ],
+            [
+              "Brand dashboard",
+              "Discover athletes and create campaigns"
+            ],
+            [
+              "Search and matching",
+              "Identify relevant partnership opportunities"
+            ],
+            [
+              "Messaging",
+              "Coordinate brand-athlete communication"
+            ],
+            [
+              "Campaign management",
+              "Track deliverables and approvals"
+            ],
+            [
+              "Agreement management",
+              "Store contracts and deal records"
+            ],
+            [
+              "Payment integration",
+              "Support payment workflows"
+            ],
+            [
+              "Analytics dashboard",
+              "Monitor campaign and platform activity"
+            ],
+            [
+              "Admin panel",
+              "Manage users, content and platform operations"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "image": {
+        "src": "/images/pages/nil-platform-development-section-1.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Building NIL Platforms with Compliance-Aware Workflows"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "NIL technology must account for the rules and processes relevant to its users. In the United States, NCAA Division I third-party NIL deals worth $600 or more in aggregate are subject to reporting through the College Sports Commission's NIL Go process. Applicable reporting timelines and requirements should be considered when designing supporting workflows.",
+              "lead": true
+            },
+            {
+              "text": "A custom platform can help organize deal information, retain documentation, flag missing fields and provide reminders. However, it should not be presented as a substitute for official reporting systems, institutional policies or legal advice."
+            },
+            {
+              "text": "The platform's requirements should be reviewed against applicable NCAA rules, state laws, contractual obligations and other relevant requirements. College Sports Commission NIL guidance ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Our NIL Platform Development Process"
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "Discovery and product strategy",
+              "Define the target users, commercial model, platform objectives and core workflows."
+            ],
+            [
+              "Product architecture and UX/UI",
+              "Plan the platform structure, user journeys, dashboards and interaction design."
+            ],
+            [
+              "MVP development",
+              "Prioritize essential features such as athlete profiles, brand onboarding, opportunity listings and communication."
+            ],
+            [
+              "Integrations and testing",
+              "Connect relevant third-party services and test the platform's functionality, security and user experience."
+            ],
+            [
+              "Launch and ongoing development",
+              "Deploy the product, evaluate user feedback and introduce improvements as the platform grows."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Who Can Benefit from NIL Platform Development?",
+          "paras": [
+            {
+              "text": "Custom NIL platforms can serve:"
+            }
+          ]
+        },
+        {
+          "type": "panel",
+          "blocks": [
+            {
+              "type": "ticks",
+              "cols": 2,
+              "items": [
+                "Sports technology startups building NIL products.",
+                "Sports agencies facilitating athlete-brand partnerships.",
+                "Brands seeking structured athlete collaborations.",
+                "Universities and sports organizations supporting athlete opportunities.",
+                "Entrepreneurs developing athlete sponsorship marketplaces."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "image": {
+        "src": "/images/pages/nil-platform-development-section-2.webp",
+        "side": "left"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Why Choose Product Partner for NIL Platform Development?"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Building an NIL platform requires more than connecting two user groups. It requires a clear product strategy, structured workflows and technology that can support different stakeholders as the ecosystem grows.",
+              "lead": true
+            },
+            {
+              "text": "Product Partner works with sports businesses and organizations to plan, design and develop custom digital products. From MVP definition and user experience to software development, integrations and ongoing product support, we help bring sports technology ideas into practical digital solutions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/nil-platform-development-section-3.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Build Your NIL Platform with Product Partner"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Have an idea for an NIL marketplace or athlete-brand partnership platform?",
+              "lead": true
+            },
+            {
+              "text": "Let's define your product requirements, identify the right MVP features and plan a scalable technology solution."
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "text": "Discuss Your NIL Platform",
+          "second": "Plan Your MVP"
+        },
+        {
+          "type": "tagline",
+          "text": "Product Partner — Your Sports Technology Product Development Partner."
+        }
+      ]
+    }
+  ],
+  "faqAt": 7,
+  "faqTitle": "Frequently Asked Questions"
+}

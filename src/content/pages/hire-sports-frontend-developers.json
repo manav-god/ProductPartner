@@ -1,0 +1,245 @@
+{
+  "path": "/hire-sports-frontend-developers",
+  "template": "solution",
+  "hero": {
+    "title": [
+      "Hire Sports Frontend Developers to Build Better Sports Experiences"
+    ],
+    "paras": [
+      "The frontend is where users interact with your sports application. Athletes view their profiles, coaches manage training activities, administrators monitor operations and fans explore sporting content through the application's interface."
+    ],
+    "button": "Hire Sports Frontend Developers",
+    "image": {
+      "src": "/images/pages/hire-sports-frontend-developers-hero.webp",
+      "alt": "Hire Sports Frontend Developers"
+    }
+  },
+  "quick": {
+    "label": "Quick summary",
+    "paras": [
+      "A clear and responsive frontend can make these experiences easier to navigate and use.",
+      "Product Partner helps sports businesses hire sports frontend developers to build responsive websites, dashboards and interactive sports application interfaces."
+    ]
+  },
+  "sections": [
+    {
+      "tone": "dots",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "What Can Sports Frontend Developers Build?"
+        },
+        {
+          "type": "cards",
+          "kind": "preview",
+          "cols": 3,
+          "items": [
+            {
+              "title": "1. Sports Application Interfaces",
+              "graphic": "g01",
+              "span": "two",
+              "parts": [
+                {
+                  "p": "Create interfaces for athlete management, team operations, event registration, coaching, fan engagement and other sports use cases."
+                }
+              ]
+            },
+            {
+              "title": "2. Administrative Dashboards",
+              "graphic": "g25",
+              "parts": [
+                {
+                  "p": "Develop dashboards that help administrators manage users, teams, events, registrations and application activity."
+                }
+              ]
+            },
+            {
+              "title": "3. Athlete and Coach Portals",
+              "graphic": "g32",
+              "parts": [
+                {
+                  "p": "Build user experiences for accessing athlete information, training programs, performance reports and coaching assignments."
+                }
+              ]
+            },
+            {
+              "title": "4. Sports Analytics Dashboards",
+              "graphic": "g33",
+              "parts": [
+                {
+                  "p": "Present sports data through charts, tables, filters and interactive visualizations."
+                }
+              ]
+            },
+            {
+              "title": "5. Responsive Sports Websites",
+              "graphic": "g03",
+              "parts": [
+                {
+                  "p": "Develop interfaces that adapt to different devices and screen sizes, supporting desktop, tablet and mobile users."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Frontend Development Capabilities",
+          "paras": [
+            {
+              "text": "Our frontend development scope can include:"
+            }
+          ]
+        },
+        {
+          "type": "panel",
+          "blocks": [
+            {
+              "type": "ticks",
+              "cols": 3,
+              "items": [
+                "Responsive interface development.",
+                "Reusable UI components.",
+                "Interactive dashboards.",
+                "API integration.",
+                "Form and validation workflows.",
+                "Data visualization.",
+                "Authentication and user permissions.",
+                "Accessibility considerations.",
+                "Frontend performance optimization."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/hire-sports-frontend-developers-section-1.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Why Hire Sports Frontend Developers?"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Sports applications often serve different user groups with different needs.",
+              "lead": true
+            },
+            {
+              "text": "An athlete may need quick access to training information, while an administrator may require detailed reports and management controls."
+            },
+            {
+              "text": "Frontend development can help organize these experiences through clear navigation, relevant information architecture and role-specific interfaces."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dark",
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Development Process"
+        },
+        {
+          "type": "rows",
+          "items": [
+            [
+              "Discovery",
+              "Understand target users and interface requirements."
+            ],
+            [
+              "UI planning",
+              "Define screens, navigation and component structure."
+            ],
+            [
+              "Development",
+              "Build responsive interfaces and reusable components."
+            ],
+            [
+              "Integration",
+              "Connect frontend functionality to APIs and backend services."
+            ],
+            [
+              "Testing",
+              "Validate usability, responsiveness and browser compatibility."
+            ],
+            [
+              "Optimization",
+              "Improve performance and refine the user experience."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "white",
+      "image": {
+        "src": "/images/pages/hire-sports-frontend-developers-section-2.webp",
+        "side": "left"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Why Product Partner?"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Product Partner approaches frontend development as part of the complete product experience.",
+              "lead": true
+            },
+            {
+              "text": "We consider the user's goals, business workflows and backend requirements before building interfaces. This helps create applications that are not only visually clear but also useful in everyday sports operations."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "dots",
+      "image": {
+        "src": "/images/pages/hire-sports-frontend-developers-section-3.webp",
+        "side": "right"
+      },
+      "blocks": [
+        {
+          "type": "head",
+          "title": "Create Better Digital Experiences with Product Partner"
+        },
+        {
+          "type": "text",
+          "paras": [
+            {
+              "text": "Build a sports application interface that makes complex workflows easier to understand and use."
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "text": "Hire Sports Frontend Developers",
+          "second": "Discuss Your Frontend Project"
+        },
+        {
+          "type": "tagline",
+          "text": "Product Partner — Your Sports Technology Product Development Partner."
+        }
+      ]
+    }
+  ],
+  "faqAt": 5,
+  "faqTitle": "Frequently Asked Questions"
+}

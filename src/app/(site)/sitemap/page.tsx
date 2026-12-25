@@ -8,6 +8,7 @@ import { resolvePageSeo, withAdminSeo } from "@/lib/page-seo";
 import { pageGraph } from "@/lib/schema";
 import { seoPages } from "@/lib/seo-pages";
 import { pageUrl } from "@/lib/site-url";
+import { sportsPages } from "@/lib/sports-pages";
 import "./sitemap.css";
 
 // Layout follows the "Sitemap page" board of the design file; widths follow the rest of the site.
@@ -78,6 +79,11 @@ function buildGroups(): SitemapGroup[] {
     used.add(href);
     return { label: labelFor(href), href };
   };
+  const sportsLinks = (group: "software" | "hire") =>
+    sportsPages
+      .filter((page) => page.group === group)
+      .map((page) => take(`/${page.slug}`))
+      .sort(byLabel);
   const solutionPaths = new Set(Object.values(solutions).flat());
 
   const groups: SitemapGroup[] = [
@@ -108,6 +114,14 @@ function buildGroups(): SitemapGroup[] {
     {
       title: "Solutions (Sports & Ecommerce)",
       lists: Object.entries(solutions).map(([eyebrow, hrefs]) => ({ eyebrow, links: hrefs.map(take) })),
+    },
+    {
+      title: "Sports software development",
+      lists: [{ links: sportsLinks("software") }],
+    },
+    {
+      title: "Hire sports developers",
+      lists: [{ links: sportsLinks("hire") }],
     },
   ];
 

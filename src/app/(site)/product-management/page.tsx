@@ -230,7 +230,7 @@ export default async function ProductManagementPage() {
   return (
     <>
       <JsonLd data={data} />
-      <MainServicePage content={content} faqs={faqs} panel={<RoadmapPanel />} />
+      <MainServicePage content={content} faqs={faqs} panel={<RoadmapPanel alt={seo.imageAlt} />} />
       <PageAuthor path="/product-management" />
     </>
   );

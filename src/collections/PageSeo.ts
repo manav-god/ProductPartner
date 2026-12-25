@@ -103,7 +103,7 @@ export const PageSeo: CollectionConfig = {
       maxLength: 200,
       admin: {
         description:
-          "One short sentence that describes the picture above. Leave empty to use the text shown under the picture.",
+          "One short sentence that describes the picture above. The note under the picture says what is used when this is empty.",
       },
     },
     {

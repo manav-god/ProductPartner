@@ -24,14 +24,18 @@ export function PageImagePreviewClient({ images }: { images: Record<string, Page
               alt={image.alt}
               style={{
                 display: "block",
-                maxWidth: "min(320px, 100%)",
+                maxWidth: `min(${image.drawn && page === "/" ? 640 : 320}px, 100%)`,
                 maxHeight: 320,
                 border: "1px solid var(--theme-elevation-150)",
                 borderRadius: 4,
               }}
             />
           </a>
-          <p style={noteStyle}>Text used when the box below is empty: “{image.alt}”</p>
+          <p style={noteStyle}>
+            {image.drawn
+              ? "This graphic is drawn on the page, so it is not an image file. Screen readers read your alt text; when the box is empty they read the words in the graphic."
+              : `Text used when the box below is empty: “${image.alt}”`}
+          </p>
         </>
       ) : (
         <p style={{ ...noteStyle, margin: 0 }}>

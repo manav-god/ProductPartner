@@ -251,7 +251,7 @@ export default async function ProductMarketingPage() {
   return (
     <>
       <JsonLd data={data} />
-      <MainServicePage content={content} faqs={faqs} panel={<AiAnswerPanel />} />
+      <MainServicePage content={content} faqs={faqs} panel={<AiAnswerPanel alt={seo.imageAlt} />} />
       <PageAuthor path="/product-marketing" />
     </>
   );

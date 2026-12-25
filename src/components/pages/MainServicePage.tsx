@@ -40,9 +40,14 @@ function Title({ eyebrow, children }: { eyebrow: string; children: ReactNode }) 
   );
 }
 
-function HeroPanel({ children }: { children: ReactNode }) {
+type PanelProps = {
+  /** Main image alt text from Page SEO. When set, screen readers read it instead of the words in the graphic. */
+  alt?: string | null;
+};
+
+function HeroPanel({ alt, children }: PanelProps & { children: ReactNode }) {
   return (
-    <div className="ms-panel">
+    <div className="ms-panel" {...(alt ? { role: "img", "aria-label": alt } : {})}>
       <div className="ms-panel-back" aria-hidden="true">
         <span />
         <span />
@@ -54,9 +59,9 @@ function HeroPanel({ children }: { children: ReactNode }) {
 }
 
 /** Build plan card: Product Development. */
-export function BuildPlanPanel() {
+export function BuildPlanPanel({ alt }: PanelProps) {
   return (
-    <HeroPanel>
+    <HeroPanel alt={alt}>
       <div className="ms-panel-top">
         <p className="svc-eyebrow">Build plan</p>
         <p className="ms-tag">MVP</p>
@@ -92,9 +97,9 @@ const roadmap = [
 ];
 
 /** Roadmap card: Fractional Product Leadership. */
-export function RoadmapPanel() {
+export function RoadmapPanel({ alt }: PanelProps) {
   return (
-    <HeroPanel>
+    <HeroPanel alt={alt}>
       <div className="ms-panel-top">
         <p className="svc-eyebrow">Roadmap</p>
         <p className="ms-tag ms-tag--light">this quarter</p>
@@ -116,9 +121,9 @@ export function RoadmapPanel() {
 }
 
 /** AI answer card: Product Marketing. */
-export function AiAnswerPanel() {
+export function AiAnswerPanel({ alt }: PanelProps) {
   return (
-    <HeroPanel>
+    <HeroPanel alt={alt}>
       <div className="ms-panel-top">
         <p className="ms-chat-question">What’s the best tool for [your category]?</p>
       </div>

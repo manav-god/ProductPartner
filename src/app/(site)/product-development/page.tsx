@@ -251,7 +251,7 @@ export default async function ProductDevelopmentPage() {
   return (
     <>
       <JsonLd data={data} />
-      <MainServicePage content={content} faqs={faqs} panel={<BuildPlanPanel />} />
+      <MainServicePage content={content} faqs={faqs} panel={<BuildPlanPanel alt={seo.imageAlt} />} />
       <PageAuthor path="/product-development" />
     </>
   );

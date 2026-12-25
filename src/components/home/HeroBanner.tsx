@@ -128,7 +128,8 @@ const stages = [
   { label: "04 · Live", offset: "xl:mt-[8px]", card: <LiveCard /> },
 ];
 
-export function HeroBanner() {
+/** `imageAlt` comes from Page SEO. When set, screen readers read it instead of the words in the four cards. */
+export function HeroBanner({ imageAlt }: { imageAlt?: string | null }) {
   const { eyebrow, titleLead, titleTail, description, primaryCta, secondaryCta } =
     heroContent;
 
@@ -170,7 +171,10 @@ export function HeroBanner() {
         </div>
       </div>
 
-      <div className="mx-auto grid w-full max-w-[1400px] justify-items-center gap-x-6 gap-y-10 px-5 pb-12 sm:grid-cols-2 sm:px-[50px] sm:pb-[50px] xl:flex xl:items-start xl:justify-between xl:gap-6">
+      <div
+        {...(imageAlt ? { role: "img", "aria-label": imageAlt } : {})}
+        className="mx-auto grid w-full max-w-[1400px] justify-items-center gap-x-6 gap-y-10 px-5 pb-12 sm:grid-cols-2 sm:px-[50px] sm:pb-[50px] xl:flex xl:items-start xl:justify-between xl:gap-6"
+      >
           {stages.map((stage) => (
             <div
               key={stage.label}

@@ -37,7 +37,21 @@ import transportationManagementSystemDevelopment from "@/content/pages/transport
 import warehouseManagementSystem from "@/content/pages/warehouse-management-system.json";
 import { offeringPages } from "@/lib/offering-pages";
 
-export type PageImage = { src: string; alt: string };
+export type PageImage = {
+  src: string;
+  /** Alt text in the page code, used when Page SEO has none. */
+  alt: string;
+  /** The graphic is drawn in code; `src` is a screenshot of it, used only in the admin. */
+  drawn?: boolean;
+};
+
+// Retake the screenshot when one of these graphics changes.
+const drawnImages: Record<string, PageImage> = {
+  "/": { src: "/images/admin/home-hero.webp", alt: "", drawn: true },
+  "/product-development": { src: "/images/admin/product-development-hero.webp", alt: "", drawn: true },
+  "/product-management": { src: "/images/admin/product-management-hero.webp", alt: "", drawn: true },
+  "/product-marketing": { src: "/images/admin/product-marketing-hero.webp", alt: "", drawn: true },
+};
 
 // The pages with a large picture at the top. Add a new page's file here so the admin can show its picture.
 const landingPages: { path: string; hero: { image: PageImage } }[] = [
@@ -80,8 +94,9 @@ const landingPages: { path: string; hero: { image: PageImage } }[] = [
   warehouseManagementSystem,
 ];
 
-/** Page address -> its main picture and the alt text in the code (used when Page SEO has none). */
-export const pageImages: Record<string, PageImage> = Object.fromEntries([
-  ...landingPages.map((page) => [page.path, page.hero.image]),
-  ...offeringPages.map((page) => [`/${page.slug}`, { src: page.image, alt: page.name }]),
+/** Page address -> its main picture. */
+export const pageImages: Record<string, PageImage> = Object.fromEntries<PageImage>([
+  ...Object.entries(drawnImages),
+  ...landingPages.map((page): [string, PageImage] => [page.path, page.hero.image]),
+  ...offeringPages.map((page): [string, PageImage] => [`/${page.slug}`, { src: page.image, alt: page.name }]),
 ]);

@@ -38,7 +38,7 @@ export default async function Home() {
           crumbs: [{ name: "Home", path: "/" }],
         })}
       />
-      <HeroBanner />
+      <HeroBanner imageAlt={seo.imageAlt} />
       <ServiceTicker />
       <ProblemSection />
       <WaysToWorkSection />

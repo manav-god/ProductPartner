@@ -75,6 +75,19 @@ export default function SiteLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
+      {/* Google Analytics (GA4), as given in its install instructions. Skipped in local dev, like Clarity below. */}
+      {process.env.NODE_ENV === "production" && (
+        <head>
+          <script async src="https://www.googletagmanager.com/gtm.js?id=G-WHWLV4QKDJ" />
+          <script
+            dangerouslySetInnerHTML={{
+              __html: `window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`,
+            }}
+          />
+        </head>
+      )}
       <body suppressHydrationWarning className="flex min-h-dvh flex-col bg-[#111111] text-white">
         <JsonLd data={siteGraph()} />
         <SmoothScroll />

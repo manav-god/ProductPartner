@@ -1,0 +1,79 @@
+/* Author section at the end of a page. Same width, padding and colours as the service pages. */
+.page-author {
+  padding: 64px 0;
+  background: #f4f3ef;
+  color: #0e0e0e;
+  font-family: var(--font-inter-tight), "Inter", system-ui, sans-serif;
+}
+.page-author-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 28px;
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 50px;
+}
+.page-author img {
+  flex: none;
+  width: 96px;
+  height: 96px;
+  border-radius: 999px;
+  object-fit: cover;
+}
+.page-author-text {
+  min-width: 0;
+  max-width: 760px;
+}
+.page-author p {
+  margin: 0;
+}
+.page-author .page-author-label {
+  font-family: var(--font-jetbrains-mono), ui-monospace, monospace;
+  font-size: 13px;
+  color: #5e5c58;
+}
+.page-author .page-author-name {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+.page-author-name a {
+  display: inline-grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 4px;
+  background: #0a66c2;
+  color: #ffffff;
+}
+.page-author-name svg {
+  width: 14px;
+  height: 14px;
+}
+.page-author .page-author-role {
+  margin-top: 4px;
+  font-size: 16px;
+  color: #5e5c58;
+}
+.page-author .page-author-bio {
+  margin-top: 14px;
+  font-size: 17px;
+  line-height: 1.6;
+  color: #45433f;
+  white-space: pre-line;
+}
+@media (max-width: 600px) {
+  .page-author {
+    padding: 48px 0;
+  }
+  .page-author-row {
+    flex-direction: column;
+    gap: 20px;
+    padding: 0 20px;
+  }
+}

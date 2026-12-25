@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { ContactContent } from "@/components/contact/ContactContent";
+import { PageAuthor } from "@/components/seo/PageAuthor";
 import { resolvePageSeo, withAdminSeo } from "@/lib/page-seo";
 
 export const revalidate = 60;
@@ -110,6 +111,7 @@ export default async function ContactPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }}
       />
       <ContactContent />
+      <PageAuthor path="/contact" />
     </>
   );
 }

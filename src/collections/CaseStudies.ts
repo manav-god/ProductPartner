@@ -1,4 +1,5 @@
 import type { CollectionConfig } from "payload";
+import { canonicalUrlField } from "./seo-fields";
 
 function pageLink(title: string) {
   return title
@@ -488,6 +489,7 @@ export const CaseStudies: CollectionConfig = {
                   "The sentence under that link. Include the focus keyword once, in a normal sentence.",
               },
             },
+            canonicalUrlField,
           ],
         },
       ],

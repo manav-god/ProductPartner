@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { PageAuthor } from "@/components/seo/PageAuthor";
 import { LegalContent } from "@/components/legal/LegalContent";
 import { resolvePageSeo, withAdminSeo } from "@/lib/page-seo";
 import { pageGraph } from "@/lib/schema";
@@ -158,6 +159,7 @@ export default async function TermsPage() {
         },
       ]}
     />
+    <PageAuthor path="/terms" />
     </>
   );
 }

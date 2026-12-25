@@ -44,6 +44,8 @@ export type CaseStudy = CaseStudyCardData & {
   metaTitle: string;
   metaDescription: string;
   focusKeywords: string[];
+  /** Set only when Google should show another address for this study. */
+  canonicalUrl?: string | null;
   createdAt?: string;
   updatedAt?: string;
 };

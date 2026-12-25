@@ -60,7 +60,14 @@ function Tick() {
   );
 }
 
-export function OfferingPage({ page }: { page: OfferingPageData & { faqs: Faq[] } }) {
+export function OfferingPage({
+  page,
+  imageAlt,
+}: {
+  page: OfferingPageData & { faqs: Faq[] };
+  /** Main image alt text from Page SEO; the page name is used when it is empty. */
+  imageAlt?: string | null;
+}) {
   const g = getServiceGraphics(page.slug);
   const [h1a, h1b] = splitHeading(page.heading);
   const [featured, ...cards] = page.build.cards;
@@ -93,7 +100,7 @@ export function OfferingPage({ page }: { page: OfferingPageData & { faqs: Faq[] 
           <Image
             className="svc-hero-img"
             src={page.image}
-            alt={page.name}
+            alt={imageAlt || page.name}
             width={600}
             height={650}
             sizes="540px"

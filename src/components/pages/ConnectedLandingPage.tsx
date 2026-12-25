@@ -1,6 +1,8 @@
 import { JsonLd } from "@/components/seo/JsonLd";
+import { PageAuthor } from "@/components/seo/PageAuthor";
 import type { FaqItem } from "@/lib/faq-catalog";
 import type { LandingContent } from "@/lib/page-content";
+import { loadPageSeoEntry } from "@/lib/page-seo";
 import { resolvePageFaqs } from "@/lib/resolve-faqs";
 import { faqPageGraph } from "@/lib/schema";
 import { serviceSchema, type ServicePath } from "@/lib/service-schema";
@@ -19,14 +21,15 @@ export async function ConnectedLandingPage({
   path: ServicePath;
   faqs: FaqItem[];
 }) {
-  const faqs = await resolvePageFaqs(path, fallback);
+  const [faqs, seo] = await Promise.all([resolvePageFaqs(path, fallback), loadPageSeoEntry(path)]);
   const faqSchema = faqPageGraph(path, faqs);
 
   return (
     <>
       <JsonLd data={serviceSchema(path)} />
       {faqSchema ? <JsonLd data={faqSchema} /> : null}
-      <LandingPage content={content as LandingContent} faqs={faqs} />
+      <LandingPage content={content as LandingContent} faqs={faqs} imageAlt={seo?.imageAlt} />
+      <PageAuthor path={path} />
     </>
   );
 }

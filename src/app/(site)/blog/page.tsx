@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { PageAuthor } from "@/components/seo/PageAuthor";
 import { BlogIndex } from "@/components/blog/BlogIndex";
 import { resolvePageSeo, withAdminSeo } from "@/lib/page-seo";
 import { pageGraph } from "@/lib/schema";
@@ -28,6 +29,7 @@ export default async function BlogPage() {
         })}
       />
       <BlogIndex />
+      <PageAuthor path="/blog" />
     </>
   );
 }

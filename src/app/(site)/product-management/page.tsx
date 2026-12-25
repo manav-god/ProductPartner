@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { PageAuthor } from "@/components/seo/PageAuthor";
 import { RoadmapPanel, MainServicePage } from "@/components/pages/MainServicePage";
 import content from "@/content/pages/product-management.json";
 import { faqPageByPath } from "@/lib/faq-catalog";
@@ -56,27 +57,6 @@ const pageMetadata: Metadata = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
-    {
-      "@type": "Organization",
-      "@id": "https://www.productpartner.net/#organization",
-      name: "Product Partner",
-      url: "https://www.productpartner.net/",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://www.productpartner.net/logo.png",
-      },
-      sameAs: [
-        "https://www.linkedin.com/company/productpartner",
-        "https://twitter.com/productpartner",
-      ],
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://www.productpartner.net/#website",
-      url: "https://www.productpartner.net/",
-      name: "Product Partner",
-      publisher: { "@id": "https://www.productpartner.net/#organization" },
-    },
     {
       "@type": "BreadcrumbList",
       "@id": "https://www.productpartner.net/product-management#breadcrumb",
@@ -251,6 +231,7 @@ export default async function ProductManagementPage() {
     <>
       <JsonLd data={data} />
       <MainServicePage content={content} faqs={faqs} panel={<RoadmapPanel />} />
+      <PageAuthor path="/product-management" />
     </>
   );
 }

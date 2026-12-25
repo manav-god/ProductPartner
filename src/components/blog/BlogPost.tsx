@@ -19,6 +19,7 @@ import {
   ViewCount,
 } from "@/components/blog/BlogPostClient";
 import { FaqList } from "@/components/services/SmoothFaq";
+import type { Author } from "@/lib/author";
 import { plainHeading, uniqueHeadingId } from "@/lib/blog-headings";
 import { blogStructure } from "@/lib/blog-structure";
 
@@ -27,15 +28,6 @@ type Cover = {
   alt?: string | null;
   width?: number | null;
   height?: number | null;
-};
-
-export type BlogAuthor = {
-  name: string;
-  role?: string | null;
-  bio?: string | null;
-  photoUrl?: string | null;
-  photoAlt?: string | null;
-  linkedinUrl?: string | null;
 };
 
 const headingTags = new Set(["h1", "h2", "h3", "h4", "h5", "h6"]);
@@ -215,7 +207,7 @@ export function BlogPostView({
   content?: SerializedEditorState | null;
   publishedAt?: string | null;
   updatedAt?: string | null;
-  author?: BlogAuthor | null;
+  author?: Author | null;
 }) {
   const structure = blogStructure(content ?? null);
   const { body, faqs, contents, readMinutes } = structure;
@@ -234,7 +226,7 @@ export function BlogPostView({
   ) : null;
   const published = formatDate(publishedAt);
   const updated = formatDate(updatedAt);
-  const writer: BlogAuthor = author ?? {
+  const writer: Author = author ?? {
     name: "Product Partner",
     photoUrl: "/icon-192.png",
     photoAlt: "Product Partner",

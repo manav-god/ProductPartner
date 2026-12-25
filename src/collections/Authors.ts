@@ -11,7 +11,7 @@ export const Authors: CollectionConfig = {
     group: "Blog",
     useAsTitle: "name",
     defaultColumns: ["name", "role"],
-    description: "The person shown as the writer of a blog post, with a short bio.",
+    description: "The person shown as the writer of a blog post, or of a page when chosen in Page SEO, with a short bio.",
   },
   access: {
     read: () => true,
@@ -49,7 +49,7 @@ export const Authors: CollectionConfig = {
       name: "bio",
       type: "textarea",
       admin: {
-        description: "Two or three sentences shown at the end of each post.",
+        description: "Two or three sentences shown with each post, and at the end of a page when chosen in Page SEO.",
       },
     },
     {

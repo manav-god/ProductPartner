@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import { pageUrl } from "@/lib/site-url";
-import { withPageSeoOverride } from "@/lib/page-seo";
+import { loadPageSeoEntry, withPageSeoOverride } from "@/lib/page-seo";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { PageAuthor } from "@/components/seo/PageAuthor";
 import { OfferingPage } from "@/components/services/OfferingPage";
 import { getOffering, offeringPages } from "@/lib/offering-pages";
 import { resolvePageFaqs } from "@/lib/resolve-faqs";
@@ -62,7 +63,7 @@ export default async function OfferingRoute({ params }: PageProps) {
 
   const path = `/${page.slug}`;
   const url = pageUrl(path);
-  const faqs = await resolvePageFaqs(path, page.faqs);
+  const [faqs, seo] = await Promise.all([resolvePageFaqs(path, page.faqs), loadPageSeoEntry(path)]);
   const faqSchema = faqPageGraph(path, faqs);
 
   return (
@@ -99,7 +100,8 @@ export default async function OfferingRoute({ params }: PageProps) {
           ],
         }}
       />
-      <OfferingPage page={{ ...page, faqs }} />
+      <OfferingPage page={{ ...page, faqs }} imageAlt={seo?.imageAlt} />
+      <PageAuthor path={path} />
     </>
   );
 }

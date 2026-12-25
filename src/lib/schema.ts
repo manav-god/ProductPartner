@@ -9,7 +9,7 @@ type GraphNode = {
   [key: string]: unknown;
 };
 
-export function organizationNode() {
+function organizationNode() {
   return {
     "@type": "Organization",
     "@id": `${siteUrl}/#organization`,
@@ -26,13 +26,21 @@ export function organizationNode() {
   };
 }
 
-export function websiteNode() {
+function websiteNode() {
   return {
     "@type": "WebSite",
     "@id": `${siteUrl}/#website`,
     url: `${siteUrl}/`,
     name: "Product Partner",
     publisher: { "@id": `${siteUrl}/#organization` },
+  };
+}
+
+/** The site and its owner, on every page (from the site layout). Pages point at these with their @id. */
+export function siteGraph() {
+  return {
+    "@context": "https://schema.org",
+    "@graph": [organizationNode(), websiteNode()],
   };
 }
 
@@ -115,8 +123,6 @@ export function pageGraph({
   return {
     "@context": "https://schema.org",
     "@graph": [
-      organizationNode(),
-      websiteNode(),
       {
         "@type": "BreadcrumbList",
         "@id": `${url}#breadcrumb`,

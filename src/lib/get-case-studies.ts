@@ -1,5 +1,6 @@
 import { unstable_cache } from "next/cache";
 import { caseStudies, type CaseStudy } from "@/lib/case-studies";
+import { canonicalUrlOf } from "@/lib/canonical-url";
 import { getCms } from "@/lib/cms";
 import { focusKeywords as cleanFocusKeywords } from "@/lib/focus-keywords";
 
@@ -34,6 +35,7 @@ type Row = {
   metaTitle?: string | null;
   metaDescription?: string | null;
   focusKeywords?: { phrase?: string | null }[] | null;
+  canonicalUrl?: string | null;
   createdAt?: string | Date | null;
   updatedAt?: string | Date | null;
 };
@@ -91,6 +93,7 @@ export function mapCaseStudy(doc: Row): CaseStudy {
         ? doc.focusKeywords.map((keyword) => keyword?.phrase)
         : [],
     ),
+    canonicalUrl: canonicalUrlOf(doc.canonicalUrl),
     createdAt: iso(doc.createdAt),
     updatedAt: iso(doc.updatedAt),
   };

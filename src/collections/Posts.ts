@@ -6,6 +6,7 @@ import {
 import type { CollectionConfig } from "payload";
 import { parsePersonSchema } from "@/lib/person-schema";
 import { BlogButtonBlock, BlogCtaBlock, BlogImageBlock } from "./blog-blocks";
+import { canonicalUrlField } from "./seo-fields";
 
 export const Posts: CollectionConfig = {
   slug: "posts",
@@ -172,6 +173,7 @@ export const Posts: CollectionConfig = {
               "The sentence under that link, also shown under the heading at the top of the post. Include the focus keyword once, in a normal sentence.",
           },
         },
+        canonicalUrlField,
         {
           name: "personSchema",
           label: "Person schema",

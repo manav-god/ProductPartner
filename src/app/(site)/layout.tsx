@@ -4,6 +4,8 @@ import Script from "next/script";
 import { SmoothScroll } from "@/components/SmoothScroll";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { siteGraph } from "@/lib/schema";
 import "../globals.css";
 
 const geistSans = Geist({
@@ -74,6 +76,7 @@ export default function SiteLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body suppressHydrationWarning className="flex min-h-dvh flex-col bg-[#111111] text-white">
+        <JsonLd data={siteGraph()} />
         <SmoothScroll />
         <Header />
         <main className="site-main flex-1">{children}</main>

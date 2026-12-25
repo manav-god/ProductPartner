@@ -1,6 +1,10 @@
 import type { Metadata } from "next";
 import { unstable_cache } from "next/cache";
+import { authorOf, type Author, type AuthorDoc } from "@/lib/author";
+import { canonicalUrlOf } from "@/lib/canonical-url";
 import { getCms } from "@/lib/cms";
+import { focusKeywords } from "@/lib/focus-keywords";
+import { resolvePageFaqs } from "@/lib/resolve-faqs";
 import { pageUrl } from "@/lib/site-url";
 import {
   pageSeoDefaults,
@@ -11,56 +15,70 @@ import {
 export type { FaqItem, PageSeoEntry };
 export { pageSeoDefaults };
 
-export const resolvePageSeo = unstable_cache(
-  async (path: string): Promise<PageSeoEntry> => {
-  const fallback =
-    pageSeoDefaults.find((entry) => entry.path === path) ?? pageSeoDefaults[0];
+/** What the admin can set for a page in Page SEO. */
+type PageSeoFields = {
+  metaTitle: string;
+  metaDescription: string;
+  focusKeywords?: string[];
+  canonicalUrl?: string | null;
+  imageAlt?: string | null;
+  author?: Author | null;
+};
 
-  try {
-    const payload = await getCms();
-    const result = await payload.find({
-      collection: "page-seo",
-      where: { path: { equals: path } },
-      limit: 1,
-    });
-    const doc = result.docs[0];
-    let faqs = fallback.faqs ?? [];
+type PageSeoDoc = {
+  label?: string | null;
+  metaTitle?: string | null;
+  metaDescription?: string | null;
+  focusKeywords?: { phrase?: string | null }[] | null;
+  canonicalUrl?: string | null;
+  imageAlt?: string | null;
+  author?: AuthorDoc | number | null;
+};
 
+/** The page's Page SEO entry, or null when it has none. */
+export const loadPageSeoEntry = unstable_cache(
+  async (path: string): Promise<(PageSeoFields & { label: string }) | null> => {
     try {
-      const faqResult = await payload.find({
-        collection: "faqs",
-        where: { page: { equals: path } },
+      const payload = await getCms();
+      const result = await payload.find({
+        collection: "page-seo",
+        where: { path: { equals: path } },
+        // 2 = the author and the author's photo
+        depth: 2,
         limit: 1,
       });
-      const set = faqResult.docs[0];
-      const items = Array.isArray(set?.items) ? set.items : [];
-      const fromCms = items.flatMap((item) => {
-        if (!item?.question || !item?.answer) return [];
-        return [{ question: item.question, answer: item.answer }];
-      });
-      if (fromCms.length) faqs = fromCms;
-    } catch {
-      faqs = fallback.faqs ?? [];
-    }
-
-    if (doc?.metaTitle && doc?.metaDescription) {
+      const doc = result.docs[0] as PageSeoDoc | undefined;
+      const metaTitle = doc?.metaTitle?.trim();
+      const metaDescription = doc?.metaDescription?.trim();
+      if (!doc || !metaTitle || !metaDescription) return null;
       return {
-        label: doc.label || fallback.label,
-        path,
-        metaTitle: doc.metaTitle,
-        metaDescription: doc.metaDescription,
-        faqs,
+        label: doc.label?.trim() ?? "",
+        metaTitle,
+        metaDescription,
+        focusKeywords: focusKeywords((doc.focusKeywords ?? []).map((row) => row.phrase)),
+        canonicalUrl: canonicalUrlOf(doc.canonicalUrl),
+        imageAlt: doc.imageAlt?.trim() || null,
+        author: authorOf(doc.author),
       };
+    } catch {
+      return null;
     }
-
-    return { ...fallback, faqs };
-  } catch {
-    return { ...fallback, faqs: fallback.faqs ?? [] };
-  }
   },
-  ["page-seo"],
+  ["page-seo-entry"],
   { revalidate: 60 },
 );
+
+/** Title, description and questions of a page: from the admin, else the defaults in the code. */
+export async function resolvePageSeo(path: string): Promise<PageSeoEntry & PageSeoFields> {
+  const fallback = pageSeoDefaults.find((entry) => entry.path === path) ?? pageSeoDefaults[0];
+  const [entry, faqs] = await Promise.all([
+    loadPageSeoEntry(path),
+    resolvePageFaqs(path, fallback.faqs ?? []),
+  ]);
+  return entry
+    ? { ...entry, label: entry.label || fallback.label, path, faqs }
+    : { ...fallback, faqs };
+}
 
 /** Every page gets one canonical address (www, no trailing slash); og:url matches it. */
 export function withCanonical(path: string, metadata: Metadata): Metadata {
@@ -75,9 +93,18 @@ export function withCanonical(path: string, metadata: Metadata): Metadata {
 
 export function withAdminSeo(
   metadata: Metadata,
-  seo: Pick<PageSeoEntry, "metaTitle" | "metaDescription"> & { path?: string },
+  seo: PageSeoFields & { path?: string },
 ): Metadata {
-  if (seo.path) metadata = withCanonical(seo.path, metadata);
+  if (seo.canonicalUrl) {
+    // An address set in the admin wins over the page's own, in the canonical link and og:url.
+    metadata = {
+      ...metadata,
+      alternates: { ...metadata.alternates, canonical: seo.canonicalUrl },
+      openGraph: { ...metadata.openGraph, url: seo.canonicalUrl },
+    };
+  } else if (seo.path) {
+    metadata = withCanonical(seo.path, metadata);
+  }
   const openGraph =
     metadata.openGraph && typeof metadata.openGraph === "object"
       ? metadata.openGraph
@@ -91,6 +118,8 @@ export function withAdminSeo(
     ...metadata,
     title: { absolute: seo.metaTitle },
     description: seo.metaDescription,
+    ...(seo.focusKeywords?.length ? { keywords: seo.focusKeywords } : {}),
+    ...(seo.author ? { authors: [{ name: seo.author.name }] } : {}),
     openGraph: {
       ...openGraph,
       title: seo.metaTitle,
@@ -104,40 +133,15 @@ export function withAdminSeo(
   };
 }
 
-const loadPageSeoOverride = unstable_cache(
-  async (
-    path: string,
-  ): Promise<Pick<PageSeoEntry, "metaTitle" | "metaDescription"> | null> => {
-    try {
-      const payload = await getCms();
-      const result = await payload.find({
-        collection: "page-seo",
-        where: { path: { equals: path } },
-        depth: 0,
-        limit: 1,
-      });
-      const doc = result.docs[0];
-      const metaTitle = typeof doc?.metaTitle === "string" ? doc.metaTitle.trim() : "";
-      const metaDescription =
-        typeof doc?.metaDescription === "string" ? doc.metaDescription.trim() : "";
-      return metaTitle && metaDescription ? { metaTitle, metaDescription } : null;
-    } catch {
-      return null;
-    }
-  },
-  ["page-seo-override"],
-  { revalidate: 60 },
-);
-
 /**
  * Uses the page's Page SEO entry when one exists; otherwise keeps the
- * title and description written in the page code.
+ * title, description and keywords written in the page code.
  */
 export async function withPageSeoOverride(
   path: string,
   metadata: Metadata,
 ): Promise<Metadata> {
-  const seo = await loadPageSeoOverride(path);
+  const seo = await loadPageSeoEntry(path);
   const withUrl = withCanonical(path, metadata);
   return seo ? withAdminSeo(withUrl, seo) : withUrl;
 }

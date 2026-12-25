@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { WorkContent } from "@/components/work/WorkContent";
+import { PageAuthor } from "@/components/seo/PageAuthor";
 import { resolvePageSeo, withAdminSeo } from "@/lib/page-seo";
 
 export const revalidate = 60;
@@ -94,6 +95,7 @@ export default async function WorkPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }}
       />
       <WorkContent />
+      <PageAuthor path="/work" />
     </>
   );
 }

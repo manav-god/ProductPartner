@@ -2,8 +2,10 @@ import type { Metadata } from "next";
 import type { SerializedEditorState } from "@payloadcms/richtext-lexical/lexical";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { notFound } from "next/navigation";
-import { BlogPostView, type BlogAuthor } from "@/components/blog/BlogPost";
+import { BlogPostView } from "@/components/blog/BlogPost";
+import { authorOf, personNode, type AuthorDoc } from "@/lib/author";
 import { blogStructure } from "@/lib/blog-structure";
+import { canonicalUrlOf } from "@/lib/canonical-url";
 import { focusKeywords } from "@/lib/focus-keywords";
 import { personSchemaOf } from "@/lib/person-schema";
 import { getPublishedPost } from "@/lib/posts";
@@ -29,37 +31,16 @@ type PostSeo = {
   metaTitle?: string | null;
   metaDescription?: string | null;
   focusKeywords?: { phrase?: string | null }[] | null;
+  canonicalUrl?: string | null;
 };
 
-type Named = { name?: string | null };
-
 type PostLinks = {
-  author?:
-    | (Named & {
-        role?: string | null;
-        bio?: string | null;
-        linkedinUrl?: string | null;
-        photo?: Cover | number | null;
-      })
-    | number
-    | null;
-  category?: Named | number | null;
+  author?: AuthorDoc | number | null;
+  category?: { name?: string | null } | number | null;
 };
 
 function postLinks(post: PostLinks) {
-  const a =
-    post.author && typeof post.author === "object" ? post.author : null;
-  const photo = a?.photo && typeof a.photo === "object" ? a.photo : null;
-  const author: BlogAuthor | null = a?.name?.trim()
-    ? {
-        name: a.name.trim(),
-        role: a.role?.trim() || null,
-        bio: a.bio?.trim() || null,
-        photoUrl: photo?.url || null,
-        photoAlt: photo?.alt || null,
-        linkedinUrl: a.linkedinUrl?.trim() || null,
-      }
-    : null;
+  const author = authorOf(post.author);
   const category =
     post.category && typeof post.category === "object"
       ? post.category.name?.trim() || null
@@ -79,7 +60,8 @@ function postSeo(post: PostSeo) {
   const keywords = focusKeywords(
     (post.focusKeywords ?? []).map((row) => row.phrase),
   );
-  return { title, description, keywords };
+  const canonical = canonicalUrlOf(post.canonicalUrl);
+  return { title, description, keywords, canonical };
 }
 
 export async function generateMetadata({ params }: Args): Promise<Metadata> {
@@ -91,21 +73,23 @@ export async function generateMetadata({ params }: Args): Promise<Metadata> {
 
     const cover =
       post.cover && typeof post.cover === "object" ? post.cover : null;
-    const { title, description, keywords } = postSeo(post as unknown as PostSeo);
+    const seo = postSeo(post as unknown as PostSeo);
+    const { title, description, keywords } = seo;
+    const canonical = seo.canonical ?? pageUrl(`/blog/${post.slug}`);
 
     return {
       title: { absolute: title },
       description,
       ...(keywords.length > 0 ? { keywords } : {}),
       alternates: {
-        canonical: `https://www.productpartner.net/blog/${post.slug}`,
+        canonical,
       },
       openGraph: {
         type: "article",
         siteName: "Product Partner",
         title,
         description,
-        url: `https://www.productpartner.net/blog/${post.slug}`,
+        url: canonical,
         images: cover?.url ? [{ url: cover.url, alt: cover.alt || post.title }] : undefined,
       },
       twitter: {
@@ -146,18 +130,7 @@ export default async function BlogPostPage({ params }: Args) {
   const person = ownPerson
     ? { "@id": `${url}#author`, ...ownPerson }
     : links.author
-      ? {
-          "@type": "Person",
-          "@id": `${url}#author`,
-          name: links.author.name,
-          ...(links.author.role ? { jobTitle: links.author.role } : {}),
-          ...(links.author.bio ? { description: links.author.bio.replace(/\s+/g, " ") } : {}),
-          ...(links.author.photoUrl ? { image: links.author.photoUrl } : {}),
-          ...(links.author.linkedinUrl
-            ? { url: links.author.linkedinUrl, sameAs: [links.author.linkedinUrl] }
-            : {}),
-          worksFor: { "@id": "https://www.productpartner.net/#organization" },
-        }
+      ? personNode(links.author, url)
       : null;
 
   const jsonLd = {

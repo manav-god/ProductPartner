@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { PageAuthor } from "@/components/seo/PageAuthor";
 // import { FounderNoteSection } from "@/components/home/FounderNoteSection";
 import { HeroBanner } from "@/components/home/HeroBanner";
 import { HowWeWorkSection } from "@/components/home/HowWeWorkSection";
@@ -45,6 +46,7 @@ export default async function Home() {
       {/* <PortfolioSection /> */}
       <TestimonialsSection />
       {/* <FounderNoteSection /> */}
+      <PageAuthor path="/" />
     </>
   );
 }

@@ -236,7 +236,16 @@ function BlockView({ block }: { block: Block }) {
 
 const toneClass = { white: "", grey: "svc-grey", dots: "svc-dots", dark: "svc-dark" };
 
-export function LandingPage({ content, faqs }: { content: LandingContent; faqs: Faq[] }) {
+export function LandingPage({
+  content,
+  faqs,
+  imageAlt,
+}: {
+  content: LandingContent;
+  faqs: Faq[];
+  /** Main image alt text from Page SEO; the text in the page's JSON file is used when it is empty. */
+  imageAlt?: string | null;
+}) {
   const { hero, chips, quick } = content;
   const overlap = Boolean(chips || quick);
 
@@ -263,7 +272,7 @@ export function LandingPage({ content, faqs }: { content: LandingContent; faqs: 
           <Image
             className="svc-hero-img"
             src={hero.image.src}
-            alt={hero.image.alt}
+            alt={imageAlt || hero.image.alt}
             width={1200}
             height={1300}
             sizes="(max-width: 600px) 100vw, 540px"

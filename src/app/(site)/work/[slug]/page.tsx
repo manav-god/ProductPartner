@@ -31,6 +31,7 @@ export async function generateMetadata({
     undefined;
   const keywords = focusKeywords(study.focusKeywords);
   const url = pageUrl(`/work/${study.slug}`);
+  const canonical = study.canonicalUrl || url;
   const image = study.image
     ? [{ url: study.image, alt: study.imageAlt || study.title }]
     : undefined;
@@ -48,14 +49,14 @@ export async function generateMetadata({
       "max-video-preview": -1,
     },
     alternates: {
-      canonical: url,
+      canonical,
     },
     openGraph: {
       type: "article",
       siteName: "Product Partner",
       title,
       description,
-      url,
+      url: canonical,
       images: image,
     },
     twitter: {

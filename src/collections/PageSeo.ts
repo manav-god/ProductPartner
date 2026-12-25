@@ -87,13 +87,23 @@ export const PageSeo: CollectionConfig = {
     },
     canonicalUrlField,
     {
+      // Shows the chosen page's main picture above its alt text box. Saves nothing.
+      name: "mainImagePreview",
+      type: "ui",
+      admin: {
+        components: {
+          Field: "/components/admin/PageImagePreview#PageImagePreview",
+        },
+      },
+    },
+    {
       name: "imageAlt",
       label: "Main image alt text",
       type: "text",
       maxLength: 200,
       admin: {
         description:
-          "One short sentence that describes the large picture at the top of the page. Used on the industry, solution and Product Development sub-pages; the other pages have no main picture. Leave empty to keep the current text.",
+          "One short sentence that describes the picture above. Leave empty to use the text shown under the picture.",
       },
     },
     {

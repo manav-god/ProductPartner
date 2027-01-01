@@ -37,7 +37,10 @@ function hasServiceDesign(pathname: string) {
 }
 
 export function FooterContact() {
-  const pathname = usePathname();
+  // When Vercel refreshes the cached home page, the server sees its address as "/index". Without this, the
+  // server sends another version of this section than the browser expects, and React redraws the whole page.
+  const path = usePathname();
+  const pathname = path === "/index" ? "/" : path;
 
   if (pathname === "/contact") return null;
 

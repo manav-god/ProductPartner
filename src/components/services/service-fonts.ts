@@ -9,6 +9,9 @@ export const interTight = Inter_Tight({
   weight: ["400", "500", "600", "700"],
   variable: "--font-inter-tight",
   preload: false,
+  // Our own stand-in (globals.css). The automatic one has no bold, so headings rewrapped and the page moved.
+  adjustFontFallback: false,
+  fallback: ["Inter Tight Stand-in"],
 });
 
 export const jetbrainsMono = JetBrains_Mono({
@@ -16,6 +19,8 @@ export const jetbrainsMono = JetBrains_Mono({
   weight: "500",
   variable: "--font-jetbrains-mono",
   preload: false,
+  adjustFontFallback: false,
+  fallback: ["JetBrains Mono Stand-in"],
 });
 
 export const serviceFontClasses = `${interTight.variable} ${jetbrainsMono.variable}`;

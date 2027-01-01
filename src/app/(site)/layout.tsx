@@ -11,6 +11,9 @@ import "../globals.css";
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
+  // Our own stand-in (globals.css), sized so text wraps the same before the font arrives.
+  adjustFontFallback: false,
+  fallback: ["Geist Stand-in"],
 });
 
 const geistMono = Geist_Mono({

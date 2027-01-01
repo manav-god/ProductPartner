@@ -12,6 +12,16 @@ const nextConfig: NextConfig = {
   turbopack: {
     root: path.dirname(fileURLToPath(import.meta.url)),
   },
+  images: {
+    // Pictures uploaded in the CMS (blog), so they can be resized for each screen.
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "kznlwggfprbcpwjyxebp.supabase.co",
+        pathname: "/storage/v1/object/public/media/**",
+      },
+    ],
+  },
   async redirects() {
     // old flat addresses -> address under the parent industry page (permanent)
     // (an old address with a trailing slash first loses the slash, then lands here)

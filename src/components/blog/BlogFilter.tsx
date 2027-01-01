@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
+import { CmsImage } from "@/components/blog/CmsImage";
 import { ArrowRight } from "@/components/icons";
 
 export type BlogCategoryOption = { slug: string; name: string };
@@ -23,14 +24,13 @@ export function BlogCards({ posts }: { posts: BlogCard[] }) {
         <Link key={post.id} href={`/blog/${post.slug}`} className="blog-card">
           {post.cover?.url ? (
             <div className="blog-card-media">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
+              <CmsImage
                 src={post.cover.url}
                 alt={post.cover.alt || ""}
-                width={post.cover.width ?? undefined}
-                height={post.cover.height ?? undefined}
+                width={post.cover.width}
+                height={post.cover.height}
+                sizes="(max-width: 767px) 100vw, (max-width: 1400px) 50vw, 645px"
                 loading={index < 3 ? "eager" : "lazy"}
-                decoding="async"
               />
             </div>
           ) : null}

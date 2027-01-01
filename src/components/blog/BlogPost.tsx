@@ -18,6 +18,7 @@ import {
   ShareButton,
   ViewCount,
 } from "@/components/blog/BlogPostClient";
+import { CmsImage } from "@/components/blog/CmsImage";
 import { FaqList } from "@/components/services/SmoothFaq";
 import type { Author } from "@/lib/author";
 import { plainHeading, uniqueHeadingId } from "@/lib/blog-headings";
@@ -323,12 +324,12 @@ export function BlogPostView({
             <div className={`bp-banner${takeaways.length > 0 && cover?.url ? "" : " is-single"}`}>
               {cover?.url ? (
                 <div className="bp-banner-media">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
+                  <CmsImage
                     src={cover.url}
                     alt={cover.alt || ""}
-                    width={cover.width ?? undefined}
-                    height={cover.height ?? undefined}
+                    width={cover.width}
+                    height={cover.height}
+                    sizes={`(max-width: 1023px) 100vw, ${takeaways.length > 0 ? "774px" : "970px"}`}
                     fetchPriority="high"
                   />
                 </div>

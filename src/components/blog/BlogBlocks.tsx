@@ -1,3 +1,4 @@
+import { CmsImage } from "@/components/blog/CmsImage";
 import { FillButton, type FillButtonVariant } from "@/components/FillButton";
 
 type Align = "left" | "center" | "right";
@@ -39,14 +40,13 @@ export function BlogImage({ fields }: { fields: BlogImageFields }) {
 
   return (
     <figure className={`blog-figure blog-figure--${size} blog-align--${align}`}>
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img
+      <CmsImage
         src={media.url}
         alt={media.alt || ""}
-        width={media.width ?? undefined}
-        height={media.height ?? undefined}
+        width={media.width}
+        height={media.height}
+        sizes="(max-width: 1023px) 100vw, 900px"
         loading="lazy"
-        decoding="async"
       />
       {caption ? <figcaption>{caption}</figcaption> : null}
     </figure>

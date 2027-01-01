@@ -104,7 +104,8 @@ export function OfferingPage({
             width={600}
             height={650}
             sizes="540px"
-            priority
+            loading="eager"
+            fetchPriority="high"
           />
         </div>
       </section>

@@ -323,7 +323,8 @@ export function LandingPage({
             width={1200}
             height={1300}
             sizes="(max-width: 600px) 100vw, 540px"
-            priority
+            loading="eager"
+            fetchPriority="high"
           />
         </div>
       </section>

@@ -1,15 +1,10 @@
 "use client";
 
-import { Inter } from "next/font/google";
+import { inter } from "@/lib/fonts";
 import { usePathname } from "next/navigation";
 import { ContactForm } from "@/components/ContactForm";
 import { serviceFontClasses } from "@/components/services/service-fonts";
 import "@/components/services/offering-page.css";
-
-const inter = Inter({
-  subsets: ["latin"],
-  weight: ["400", "600"],
-});
 
 const servicePaths = new Set([
   "/product-development",

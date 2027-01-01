@@ -1,16 +1,6 @@
-import { Inter, JetBrains_Mono } from "next/font/google";
+import { inter, jetbrains } from "@/lib/fonts";
 import Link from "next/link";
 import { waysToWork, type WayToWork } from "@/lib/ways-to-work";
-
-const inter = Inter({
-  subsets: ["latin"],
-  weight: ["400", "600"],
-});
-
-const jetbrains = JetBrains_Mono({
-  subsets: ["latin"],
-  weight: "400",
-});
 
 function ServiceMark({ icon }: { icon: WayToWork["icon"] }) {
   return (

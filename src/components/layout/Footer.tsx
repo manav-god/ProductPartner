@@ -1,13 +1,8 @@
-import { Inter } from "next/font/google";
+import { inter } from "@/lib/fonts";
 import Link from "next/link";
 import { SiteLogo } from "@/components/SiteLogo";
 import { FooterContact } from "@/components/layout/FooterContact";
 import { footerCompany, footerIndustries, footerServices, socialLinks } from "@/lib/navigation";
-
-const inter = Inter({
-  subsets: ["latin"],
-  weight: ["400", "600"],
-});
 
 function FooterColumn({
   title,

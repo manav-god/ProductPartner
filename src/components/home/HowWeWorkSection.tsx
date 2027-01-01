@@ -1,17 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Inter, JetBrains_Mono } from "next/font/google";
-
-const inter = Inter({
-  subsets: ["latin"],
-  weight: ["400", "600"],
-});
-
-const jetbrains = JetBrains_Mono({
-  subsets: ["latin"],
-  weight: "400",
-});
+import { inter, jetbrains } from "@/lib/fonts";
 
 const steps = [
   {

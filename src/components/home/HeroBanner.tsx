@@ -1,21 +1,6 @@
-import { Caveat, Inter, JetBrains_Mono } from "next/font/google";
+import { caveat, inter, jetbrains } from "@/lib/fonts";
 import { FillButton } from "@/components/FillButton";
 import { heroContent } from "@/lib/hero";
-
-const inter = Inter({
-  subsets: ["latin"],
-  weight: ["400", "600"],
-});
-
-const caveat = Caveat({
-  subsets: ["latin"],
-  weight: "400",
-});
-
-const jetbrains = JetBrains_Mono({
-  subsets: ["latin"],
-  weight: "400",
-});
 
 function StageLabel({ children }: { children: string }) {
   return (

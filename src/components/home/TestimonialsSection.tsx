@@ -1,9 +1,4 @@
-import { Inter } from "next/font/google";
-
-const inter = Inter({
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-});
+import { inter } from "@/lib/fonts";
 
 const clientLogos = [
   { src: "/images/clientlogo/web/clubeduelz.webp", width: 43, alt: "Club Duelz" },

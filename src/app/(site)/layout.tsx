@@ -75,10 +75,9 @@ export default function SiteLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      {/* Google Analytics (GA4), as given in its install instructions. Skipped in local dev, like Clarity below. */}
+      {/* Google Analytics (GA4): its queue starts here, its script loads at the end of the body. Skipped in local dev. */}
       {process.env.NODE_ENV === "production" && (
         <head>
-          <script async src="https://www.googletagmanager.com/gtm.js?id=G-WHWLV4QKDJ" />
           <script
             dangerouslySetInnerHTML={{
               __html: `window.dataLayer = window.dataLayer || [];
@@ -94,9 +93,17 @@ gtag('js', new Date());`,
         <Header />
         <main className="site-main flex-1">{children}</main>
         <Footer />
-        {/* Microsoft Clarity. Skipped in local dev so our own visits aren't recorded. */}
+        {/* The Google tag and Microsoft Clarity load once the page has finished, so they don't slow its first
+            text on phones. Skipped in local dev so our own visits aren't recorded. */}
         {process.env.NODE_ENV === "production" && (
-          <Script id="microsoft-clarity" strategy="afterInteractive">
+          <Script
+            id="google-analytics"
+            src="https://www.googletagmanager.com/gtm.js?id=G-WHWLV4QKDJ"
+            strategy="lazyOnload"
+          />
+        )}
+        {process.env.NODE_ENV === "production" && (
+          <Script id="microsoft-clarity" strategy="lazyOnload">
             {`(function(c,l,a,r,i,t,y){
               c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
               t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;

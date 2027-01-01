@@ -5,6 +5,10 @@ import type { NextConfig } from "next";
 import { movedPages } from "./src/lib/moved-pages";
 
 const nextConfig: NextConfig = {
+  experimental: {
+    // Put each page's CSS in its HTML, so phones can draw the first text without waiting for more files.
+    inlineCss: true,
+  },
   turbopack: {
     root: path.dirname(fileURLToPath(import.meta.url)),
   },

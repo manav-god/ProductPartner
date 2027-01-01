@@ -103,7 +103,7 @@ export function OfferingPage({
             alt={imageAlt || page.name}
             width={600}
             height={650}
-            sizes="540px"
+            sizes="(max-width: 600px) 100vw, 540px"
             loading="eager"
             fetchPriority="high"
           />
